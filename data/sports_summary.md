@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T22:51:54Z
+Mis à jour : 2026-11-28T22:57:54Z
 
 - Bankroll disponible : **81.63 $** (départ 100 $)
 - En jeu : 9 pari(s), 18.47 $
@@ -44,5 +44,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Jong Ajax Amsterdam vs. Heracles Almelo | Draw (Jong Ajax Amsterdam vs. Heracles Almelo) — NON | perdu | -3.89 $ |
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 489 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 492 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 481 / 500
