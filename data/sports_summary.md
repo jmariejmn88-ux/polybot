@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T19:07:41Z
+Mis à jour : 2026-11-28T19:12:34Z
 
 - Bankroll disponible : **76.67 $** (départ 100 $)
-- En jeu : 15 pari(s), 26.87 $
-- Réglés : 8 (gagnés 3, perdus 5)
-- Résultat réel : **+3.53 $** (ROI +18.1%)
-- Résultat « attendu » selon Pinnacle : +2.33 $
+- En jeu : 14 pari(s), 24.87 $
+- Réglés : 9 (gagnés 3, perdus 6)
+- Résultat réel : **+1.53 $** (ROI +7.1%)
+- Résultat « attendu » selon Pinnacle : +2.70 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -23,7 +23,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Queen of the South FC vs. Dunfermline Athletic FC (2026-11-28T15:00) | Dunfermline Athletic FC — NON | 0.22 | 29% | 1.14 $ |
 | Elgin City FC vs. Partick Thistle FC (2026-11-28T15:00) | Partick Thistle FC — NON | 0.26 | 31% | 1.35 $ |
 | Stranraer FC vs. Clachnacuddin FC (2026-11-28T15:00) | Stranraer FC — NON | 0.25 | 32% | 1.30 $ |
-| Queen's Park FC vs. The Spartans FC (2026-11-28T15:00) | The Spartans FC — OUI | 0.18 | 22% | 2.00 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari (2026-11-29T13:30) | Ravenna FC 1913 — NON | 0.33 | 38% | 2.00 $ |
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo (2026-11-28T19:00) | Rs Berkane — NON | 0.20 | 25% | 2.00 $ |
@@ -34,6 +33,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
@@ -43,5 +43,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 | Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 423 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 426 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 482 / 500
