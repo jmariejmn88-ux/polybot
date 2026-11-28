@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T20:37:41Z
+Mis à jour : 2026-11-28T20:38:42Z
 
 - Bankroll disponible : **76.09 $** (départ 100 $)
-- En jeu : 13 pari(s), 26.65 $
-- Réglés : 12 (gagnés 4, perdus 8)
-- Résultat réel : **+2.75 $** (ROI +10.9%)
-- Résultat « attendu » selon Pinnacle : +3.52 $
+- En jeu : 12 pari(s), 24.47 $
+- Réglés : 13 (gagnés 4, perdus 9)
+- Résultat réel : **+0.56 $** (ROI +2.0%)
+- Résultat « attendu » selon Pinnacle : +3.83 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| FC Emmen vs. Helmond Sport (2026-11-28T15:30) | FC Emmen — OUI | 0.42 | 50% | 2.19 $ |
 | US Castanet vs. Pau FC (2026-11-28T17:30) | Pau FC — NON | 0.35 | 40% | 2.00 $ |
 | Vannes OC vs. US Concarneau (2026-11-28T19:00) | US Concarneau — NON | 0.36 | 40% | 2.00 $ |
 | US Feurs vs. FC Annecy (2026-11-28T16:00) | US Feurs — OUI | 0.23 | 28% | 2.00 $ |
@@ -32,6 +31,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 | Elgin City FC vs. Partick Thistle FC | Partick Thistle FC — NON | perdu | -1.35 $ |
 | Queen of the South FC vs. Dunfermline Athletic FC | Dunfermline Athletic FC — NON | perdu | -1.14 $ |
