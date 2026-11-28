@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T20:08:43Z
+Mis à jour : 2026-11-28T20:14:34Z
 
-- Bankroll disponible : **81.67 $** (départ 100 $)
-- En jeu : 11 pari(s), 21.08 $
+- Bankroll disponible : **76.09 $** (départ 100 $)
+- En jeu : 13 pari(s), 26.65 $
 - Réglés : 12 (gagnés 4, perdus 8)
 - Résultat réel : **+2.75 $** (ROI +10.9%)
 - Résultat « attendu » selon Pinnacle : +3.52 $
@@ -25,6 +25,8 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo (2026-11-28T19:00) | Rs Berkane — NON | 0.20 | 25% | 2.00 $ |
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
+| FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
+| Çorum FK vs. Kocaelispor (2026-11-29T10:30) | Çorum FK — NON | 0.53 | 74% | 2.71 $ |
 
 ## 15 derniers résultats
 
@@ -43,5 +45,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 | Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 441 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 444 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 482 / 500
