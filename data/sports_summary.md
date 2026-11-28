@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T21:56:28Z
+Mis à jour : 2026-11-28T22:00:42Z
 
 - Bankroll disponible : **76.09 $** (départ 100 $)
-- En jeu : 11 pari(s), 22.47 $
-- Réglés : 14 (gagnés 4, perdus 10)
-- Résultat réel : **-1.44 $** (ROI -4.9%)
-- Résultat « attendu » selon Pinnacle : +4.20 $
+- En jeu : 10 pari(s), 20.47 $
+- Réglés : 15 (gagnés 4, perdus 11)
+- Résultat réel : **-3.44 $** (ROI -10.9%)
+- Résultat « attendu » selon Pinnacle : +4.52 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -17,7 +17,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Castanet vs. Pau FC (2026-11-28T17:30) | Pau FC — NON | 0.35 | 40% | 2.00 $ |
 | Vannes OC vs. US Concarneau (2026-11-28T19:00) | US Concarneau — NON | 0.36 | 40% | 2.00 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
-| FCSB vs. FK Csíkszereda Miercurea Ciuc (2026-11-28T18:00) | FCSB — NON | 0.20 | 24% | 2.00 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari (2026-11-29T13:30) | Ravenna FC 1913 — NON | 0.33 | 38% | 2.00 $ |
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo (2026-11-28T19:00) | Rs Berkane — NON | 0.20 | 25% | 2.00 $ |
@@ -30,6 +29,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
