@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T21:20:42Z
+Mis à jour : 2026-11-28T21:26:28Z
 
 - Bankroll disponible : **76.09 $** (départ 100 $)
-- En jeu : 12 pari(s), 24.47 $
-- Réglés : 13 (gagnés 4, perdus 9)
-- Résultat réel : **+0.56 $** (ROI +2.0%)
-- Résultat « attendu » selon Pinnacle : +3.83 $
+- En jeu : 11 pari(s), 22.47 $
+- Réglés : 14 (gagnés 4, perdus 10)
+- Résultat réel : **-1.44 $** (ROI -4.9%)
+- Résultat « attendu » selon Pinnacle : +4.20 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,7 +16,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | US Castanet vs. Pau FC (2026-11-28T17:30) | Pau FC — NON | 0.35 | 40% | 2.00 $ |
 | Vannes OC vs. US Concarneau (2026-11-28T19:00) | US Concarneau — NON | 0.36 | 40% | 2.00 $ |
-| US Feurs vs. FC Annecy (2026-11-28T16:00) | US Feurs — OUI | 0.23 | 28% | 2.00 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
 | FCSB vs. FK Csíkszereda Miercurea Ciuc (2026-11-28T18:00) | FCSB — NON | 0.20 | 24% | 2.00 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
@@ -31,6 +30,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 | Elgin City FC vs. Partick Thistle FC | Partick Thistle FC — NON | perdu | -1.35 $ |
@@ -45,5 +45,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 | Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 462 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 465 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 482 / 500
