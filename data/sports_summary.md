@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T20:50:41Z
+Mis à jour : 2026-11-28T20:56:42Z
 
 - Bankroll disponible : **76.09 $** (départ 100 $)
 - En jeu : 12 pari(s), 24.47 $
@@ -45,5 +45,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 | Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 453 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 456 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 482 / 500
