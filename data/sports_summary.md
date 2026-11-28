@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T23:14:54Z
+Mis à jour : 2026-11-28T23:20:54Z
 
 - Bankroll disponible : **81.63 $** (départ 100 $)
 - En jeu : 8 pari(s), 16.47 $
@@ -43,5 +43,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Pays de Saint-Omer vs. SM Caen | US Pays de Saint-Omer — OUI | gagné | +8.75 $ |
 | Jong Ajax Amsterdam vs. Heracles Almelo | Draw (Jong Ajax Amsterdam vs. Heracles Almelo) — NON | perdu | -3.89 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 495 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 498 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 481 / 500
