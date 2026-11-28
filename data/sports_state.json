@@ -3,28 +3,6 @@
  "start_bankroll": 100.0,
  "open": [
   {
-   "id": "S17957961499",
-   "sport": "foot",
-   "ligue": "France - Cup",
-   "match": "Vannes OC vs. US Concarneau",
-   "evt": "cde-van-con-2026-11-28",
-   "coup_envoi": "2026-11-28T19:00:00Z",
-   "selection": "US Concarneau \u2014 NON",
-   "token": "37129916737582638161414857351872486033870651003735334193673710503177244060945",
-   "marche": "7123527",
-   "prix": 0.36,
-   "cout_part": 0.3715,
-   "parts": 5.3833,
-   "mise": 2.0,
-   "proba_pinnacle": 0.4026,
-   "avantage": 0.0311,
-   "kelly": 0.0124,
-   "ouvert_le": "2026-11-27T16:15:49Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179582411712",
    "sport": "foot",
    "ligue": "Bolivia - Primera Division",
@@ -553,13 +531,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-11-28T23:08:54Z"
+  },
+  {
+   "id": "S17957961499",
+   "sport": "foot",
+   "ligue": "France - Cup",
+   "match": "Vannes OC vs. US Concarneau",
+   "evt": "cde-van-con-2026-11-28",
+   "coup_envoi": "2026-11-28T19:00:00Z",
+   "selection": "US Concarneau \u2014 NON",
+   "token": "37129916737582638161414857351872486033870651003735334193673710503177244060945",
+   "marche": "7123527",
+   "prix": 0.36,
+   "cout_part": 0.3715,
+   "parts": 5.3833,
+   "mise": 2.0,
+   "proba_pinnacle": 0.4026,
+   "avantage": 0.0311,
+   "kelly": 0.0124,
+   "ouvert_le": "2026-11-27T16:15:49Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-11-28T23:38:54Z"
   }
  ],
  "pinn_calls": {
   "2026-11-28": 504
  },
  "log": [
-  "2026-11-27T21:47:27Z foot : 388 matchs Polymarket, 1031 Pinnacle, 320 appari\u00e9s, 45 pistes",
   "2026-11-27T21:57:42Z foot : 388 matchs Polymarket, 1031 Pinnacle, 320 appari\u00e9s, 44 pistes",
   "2026-11-27T22:07:59Z foot : 393 matchs Polymarket, 1028 Pinnacle, 320 appari\u00e9s, 48 pistes",
   "2026-11-27T22:18:21Z foot : 393 matchs Polymarket, 1037 Pinnacle, 323 appari\u00e9s, 49 pistes",
@@ -758,7 +757,8 @@
   "2026-11-28T23:08:54Z PERDU Rs Berkane vs. Colombe Sportive Du Dja Et Lobo / Rs Berkane \u2014 NON : -2.00 $ \u2192 bankroll 81.63 $",
   "2026-11-28T23:16:29Z foot : 249 matchs Polymarket, 800 Pinnacle, 200 appari\u00e9s, 34 pistes",
   "2026-11-28T23:26:29Z foot : 249 matchs Polymarket, 800 Pinnacle, 200 appari\u00e9s, 34 pistes",
-  "2026-11-28T23:36:31Z foot : 249 matchs Polymarket, 800 Pinnacle, 200 appari\u00e9s, 36 pistes"
+  "2026-11-28T23:36:31Z foot : 249 matchs Polymarket, 800 Pinnacle, 200 appari\u00e9s, 36 pistes",
+  "2026-11-28T23:38:54Z PERDU Vannes OC vs. US Concarneau / US Concarneau \u2014 NON : -2.00 $ \u2192 bankroll 81.63 $"
  ],
  "last_scan": "2026-11-28T23:35:54Z",
  "odds_remaining": 481,
@@ -17756,7 +17756,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-11-28T23:35:54Z",
-  "last_totals": "2026-11-28T23:08:54Z",
+  "last_totals": "2026-11-28T23:38:54Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
