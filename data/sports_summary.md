@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T21:37:41Z
+Mis à jour : 2026-11-28T21:43:46Z
 
 - Bankroll disponible : **76.09 $** (départ 100 $)
 - En jeu : 11 pari(s), 22.47 $
@@ -46,4 +46,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 468 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 482 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 481 / 500
