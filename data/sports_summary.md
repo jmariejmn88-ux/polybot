@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T23:03:54Z
+Mis à jour : 2026-11-28T23:08:54Z
 
 - Bankroll disponible : **81.63 $** (départ 100 $)
-- En jeu : 9 pari(s), 18.47 $
-- Réglés : 16 (gagnés 5, perdus 11)
-- Résultat réel : **+0.09 $** (ROI +0.3%)
-- Résultat « attendu » selon Pinnacle : +4.74 $
+- En jeu : 8 pari(s), 16.47 $
+- Réglés : 17 (gagnés 5, perdus 12)
+- Résultat réel : **-1.91 $** (ROI -5.4%)
+- Résultat « attendu » selon Pinnacle : +5.10 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -18,7 +18,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari (2026-11-29T13:30) | Ravenna FC 1913 — NON | 0.33 | 38% | 2.00 $ |
-| Rs Berkane vs. Colombe Sportive Du Dja Et Lobo (2026-11-28T19:00) | Rs Berkane — NON | 0.20 | 25% | 2.00 $ |
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
@@ -28,6 +27,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Rs Berkane vs. Colombe Sportive Du Dja Et Lobo | Rs Berkane — NON | perdu | -2.00 $ |
 | US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
@@ -42,7 +42,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Le Pays du Valois vs. Valenciennes FC | Valenciennes FC — NON | perdu | -2.76 $ |
 | US Pays de Saint-Omer vs. SM Caen | US Pays de Saint-Omer — OUI | gagné | +8.75 $ |
 | Jong Ajax Amsterdam vs. Heracles Almelo | Draw (Jong Ajax Amsterdam vs. Heracles Almelo) — NON | perdu | -3.89 $ |
-| FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 492 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 495 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 481 / 500
