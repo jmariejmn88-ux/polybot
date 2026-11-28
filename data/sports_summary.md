@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T22:28:54Z
+Mis à jour : 2026-11-28T22:33:54Z
 
-- Bankroll disponible : **76.09 $** (départ 100 $)
-- En jeu : 10 pari(s), 20.47 $
-- Réglés : 15 (gagnés 4, perdus 11)
-- Résultat réel : **-3.44 $** (ROI -10.9%)
-- Résultat « attendu » selon Pinnacle : +4.52 $
+- Bankroll disponible : **81.63 $** (départ 100 $)
+- En jeu : 9 pari(s), 18.47 $
+- Réglés : 16 (gagnés 5, perdus 11)
+- Résultat réel : **+0.09 $** (ROI +0.3%)
+- Résultat « attendu » selon Pinnacle : +4.74 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| US Castanet vs. Pau FC (2026-11-28T17:30) | Pau FC — NON | 0.35 | 40% | 2.00 $ |
 | Vannes OC vs. US Concarneau (2026-11-28T19:00) | US Concarneau — NON | 0.36 | 40% | 2.00 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
@@ -29,6 +28,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
@@ -43,7 +43,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Pays de Saint-Omer vs. SM Caen | US Pays de Saint-Omer — OUI | gagné | +8.75 $ |
 | Jong Ajax Amsterdam vs. Heracles Almelo | Draw (Jong Ajax Amsterdam vs. Heracles Almelo) — NON | perdu | -3.89 $ |
 | FK Buxoro vs. PFK Mash AL Mubarek | FK Buxoro — NON | gagné | +6.03 $ |
-| Tai Po FC vs. Adelaide United FC | Adelaide United FC — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 483 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 481 / 500
