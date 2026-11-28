@@ -515,7 +515,6 @@
   "2026-11-28": 435
  },
  "log": [
-  "2026-11-27T16:26:27Z foot : 419 matchs Polymarket, 1105 Pinnacle, 335 appari\u00e9s, 66 pistes",
   "2026-11-27T16:37:00Z foot : 419 matchs Polymarket, 1101 Pinnacle, 335 appari\u00e9s, 69 pistes",
   "2026-11-27T16:47:29Z foot : 411 matchs Polymarket, 1105 Pinnacle, 327 appari\u00e9s, 70 pistes",
   "2026-11-27T16:57:58Z foot : 411 matchs Polymarket, 1105 Pinnacle, 327 appari\u00e9s, 68 pistes",
@@ -714,7 +713,8 @@
   "2026-11-28T19:15:42Z GAGN\u00c9 Stranraer FC vs. Clachnacuddin FC / Stranraer FC \u2014 NON : +3.70 $ \u2192 bankroll 81.67 $",
   "2026-11-28T19:23:18Z foot : 274 matchs Polymarket, 819 Pinnacle, 225 appari\u00e9s, 33 pistes",
   "2026-11-28T19:33:19Z foot : 267 matchs Polymarket, 815 Pinnacle, 218 appari\u00e9s, 33 pistes",
-  "2026-11-28T19:43:17Z foot : 267 matchs Polymarket, 818 Pinnacle, 218 appari\u00e9s, 35 pistes"
+  "2026-11-28T19:43:17Z foot : 267 matchs Polymarket, 818 Pinnacle, 218 appari\u00e9s, 35 pistes",
+  "2026-11-28T19:46:42Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Elche CF vs. Club Atl\u00e9tico de Madrid -1.00 $"
  ],
  "last_scan": "2026-11-28T19:42:41Z",
  "odds_remaining": 482,
@@ -18661,27 +18661,6 @@
     "regle_le": ""
    },
    {
-    "id": "L8",
-    "strategie": "laliga_outsiders",
-    "slug": "lal-elc-mad-2026-11-28",
-    "match": "Elche CF vs. Club Atl\u00e9tico de Madrid",
-    "ligue": "Spain - La Liga",
-    "coup_envoi": "2026-11-28T17:30:00Z",
-    "selection": "Elche CF gagne",
-    "token": "35469971928416747008838406557385855512677694847579349253883520942001351755725",
-    "marche": "7204707",
-    "prix": 0.14,
-    "cout_part": 0.146,
-    "parts": 6.8484,
-    "mise": 1.0,
-    "proba_pinnacle": 0.1455,
-    "ecart_pinnacle": -0.0005,
-    "ouvert_le": "2026-11-27T05:34:15Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L9",
     "strategie": "serieb_under25",
     "slug": "itsb-sud-man-2026-11-29-more-markets",
@@ -18871,6 +18850,27 @@
     "statut": "gagn\u00e9",
     "gain": 0.8102,
     "regle_le": "2026-11-28T18:01:42Z"
+   },
+   {
+    "id": "L8",
+    "strategie": "laliga_outsiders",
+    "slug": "lal-elc-mad-2026-11-28",
+    "match": "Elche CF vs. Club Atl\u00e9tico de Madrid",
+    "ligue": "Spain - La Liga",
+    "coup_envoi": "2026-11-28T17:30:00Z",
+    "selection": "Elche CF gagne",
+    "token": "35469971928416747008838406557385855512677694847579349253883520942001351755725",
+    "marche": "7204707",
+    "prix": 0.14,
+    "cout_part": 0.146,
+    "parts": 6.8484,
+    "mise": 1.0,
+    "proba_pinnacle": 0.1455,
+    "ecart_pinnacle": -0.0005,
+    "ouvert_le": "2026-11-27T05:34:15Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-11-28T19:46:42Z"
    }
   ],
   "strategies": {
@@ -18883,9 +18883,9 @@
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
     "paris": 3,
-    "regles": 2,
+    "regles": 3,
     "gagnes": 1,
-    "gain": 3.34,
+    "gain": 2.34,
     "ecart_moyen": -0.0015
    },
    "serieb_under25": {
