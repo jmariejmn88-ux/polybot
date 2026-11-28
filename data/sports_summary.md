@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-28T19:12:34Z
+Mis à jour : 2026-11-28T19:15:42Z
 
-- Bankroll disponible : **76.67 $** (départ 100 $)
-- En jeu : 14 pari(s), 24.87 $
-- Réglés : 9 (gagnés 3, perdus 6)
-- Résultat réel : **+1.53 $** (ROI +7.1%)
-- Résultat « attendu » selon Pinnacle : +2.70 $
+- Bankroll disponible : **81.67 $** (départ 100 $)
+- En jeu : 11 pari(s), 21.08 $
+- Réglés : 12 (gagnés 4, perdus 8)
+- Résultat réel : **+2.75 $** (ROI +10.9%)
+- Résultat « attendu » selon Pinnacle : +3.52 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -20,9 +20,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Feurs vs. FC Annecy (2026-11-28T16:00) | US Feurs — OUI | 0.23 | 28% | 2.00 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
 | FCSB vs. FK Csíkszereda Miercurea Ciuc (2026-11-28T18:00) | FCSB — NON | 0.20 | 24% | 2.00 $ |
-| Queen of the South FC vs. Dunfermline Athletic FC (2026-11-28T15:00) | Dunfermline Athletic FC — NON | 0.22 | 29% | 1.14 $ |
-| Elgin City FC vs. Partick Thistle FC (2026-11-28T15:00) | Partick Thistle FC — NON | 0.26 | 31% | 1.35 $ |
-| Stranraer FC vs. Clachnacuddin FC (2026-11-28T15:00) | Stranraer FC — NON | 0.25 | 32% | 1.30 $ |
 | Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari (2026-11-29T13:30) | Ravenna FC 1913 — NON | 0.33 | 38% | 2.00 $ |
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo (2026-11-28T19:00) | Rs Berkane — NON | 0.20 | 25% | 2.00 $ |
@@ -33,6 +30,9 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
+| Elgin City FC vs. Partick Thistle FC | Partick Thistle FC — NON | perdu | -1.35 $ |
+| Queen of the South FC vs. Dunfermline Athletic FC | Dunfermline Athletic FC — NON | perdu | -1.14 $ |
 | Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
