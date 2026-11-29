@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T03:09:55Z
+Mis à jour : 2026-11-29T03:12:42Z
 
-- Bankroll disponible : **86.63 $** (départ 100 $)
-- En jeu : 6 pari(s), 12.31 $
+- Bankroll disponible : **85.33 $** (départ 100 $)
+- En jeu : 7 pari(s), 13.60 $
 - Réglés : 19 (gagnés 6, perdus 13)
 - Résultat réel : **-1.07 $** (ROI -2.7%)
 - Résultat « attendu » selon Pinnacle : +5.43 $
@@ -20,6 +20,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
 | Çorum FK vs. Kocaelispor (2026-11-29T10:30) | Çorum FK — NON | 0.53 | 74% | 2.71 $ |
+| PSIS Semarang vs. PSGC Ciamis (2026-11-29T08:30) | PSIS Semarang — NON | 0.25 | 29% | 1.30 $ |
 
 ## 15 derniers résultats
 
@@ -41,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 | US Le Pays du Valois vs. Valenciennes FC | Valenciennes FC — NON | perdu | -2.76 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 54 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 57 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 480 / 500
