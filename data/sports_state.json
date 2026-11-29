@@ -1,5 +1,5 @@
 {
- "bankroll": 81.6266,
+ "bankroll": 86.6266,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -20,28 +20,6 @@
    "avantage": 0.0322,
    "kelly": 0.0093,
    "ouvert_le": "2026-11-28T00:01:57Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179584353318",
-   "sport": "foot",
-   "ligue": "Bolivia - Primera Division",
-   "match": "Club Guabir\u00e1 vs. FC Universitario",
-   "evt": "bol1-gua-uvi-2026-11-28",
-   "coup_envoi": "2026-11-28T21:15:00Z",
-   "selection": "Club Guabir\u00e1 \u2014 NON",
-   "token": "103628958048784944761783202002238024482414069521662258670063575967692988875130",
-   "marche": "7327813",
-   "prix": 0.42,
-   "cout_part": 0.4322,
-   "parts": 5.0,
-   "mise": 2.1609,
-   "proba_pinnacle": 0.4638,
-   "avantage": 0.0316,
-   "kelly": 0.0139,
-   "ouvert_le": "2026-11-28T05:25:33Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -553,13 +531,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-11-28T23:38:54Z"
+  },
+  {
+   "id": "S179584353318",
+   "sport": "foot",
+   "ligue": "Bolivia - Primera Division",
+   "match": "Club Guabir\u00e1 vs. FC Universitario",
+   "evt": "bol1-gua-uvi-2026-11-28",
+   "coup_envoi": "2026-11-28T21:15:00Z",
+   "selection": "Club Guabir\u00e1 \u2014 NON",
+   "token": "103628958048784944761783202002238024482414069521662258670063575967692988875130",
+   "marche": "7327813",
+   "prix": 0.42,
+   "cout_part": 0.4322,
+   "parts": 5.0,
+   "mise": 2.1609,
+   "proba_pinnacle": 0.4638,
+   "avantage": 0.0316,
+   "kelly": 0.0139,
+   "ouvert_le": "2026-11-28T05:25:33Z",
+   "statut": "gagn\u00e9",
+   "gain": 2.8391,
+   "regle_le": "2026-11-29T03:09:55Z"
   }
  ],
  "pinn_calls": {
   "2026-11-29": 54
  },
  "log": [
-  "2026-11-28T00:22:22Z foot : 404 matchs Polymarket, 1077 Pinnacle, 333 appari\u00e9s, 52 pistes",
   "2026-11-28T00:22:26Z PARI foot FCSB vs. FK Cs\u00edkszereda Miercurea Ciuc / FCSB \u2014 NON @ 0.200 (Pinnacle 24.1%, avantage +3.3%) mise 2.00 $",
   "2026-11-28T00:23:39Z GAGN\u00c9 Hercules de Alicante CF vs. Antequera CF / Hercules de Alicante CF \u2014 NON : +2.19 $ \u2192 bankroll 91.35 $",
   "2026-11-28T00:32:35Z foot : 414 matchs Polymarket, 1079 Pinnacle, 337 appari\u00e9s, 49 pistes",
@@ -758,7 +757,8 @@
   "2026-11-29T02:30:35Z foot : 242 matchs Polymarket, 863 Pinnacle, 196 appari\u00e9s, 30 pistes",
   "2026-11-29T02:40:32Z foot : 242 matchs Polymarket, 864 Pinnacle, 195 appari\u00e9s, 34 pistes",
   "2026-11-29T02:51:33Z foot : 241 matchs Polymarket, 888 Pinnacle, 195 appari\u00e9s, 34 pistes",
-  "2026-11-29T03:02:40Z foot : 240 matchs Polymarket, 888 Pinnacle, 194 appari\u00e9s, 35 pistes"
+  "2026-11-29T03:02:40Z foot : 240 matchs Polymarket, 888 Pinnacle, 194 appari\u00e9s, 35 pistes",
+  "2026-11-29T03:09:55Z GAGN\u00c9 Club Guabir\u00e1 vs. FC Universitario / Club Guabir\u00e1 \u2014 NON : +2.84 $ \u2192 bankroll 86.63 $"
  ],
  "last_scan": "2026-11-29T03:01:54Z",
  "odds_remaining": 480,

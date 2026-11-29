@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T03:05:55Z
+Mis à jour : 2026-11-29T03:09:55Z
 
-- Bankroll disponible : **81.63 $** (départ 100 $)
-- En jeu : 7 pari(s), 14.47 $
-- Réglés : 18 (gagnés 5, perdus 13)
-- Résultat réel : **-3.91 $** (ROI -10.4%)
-- Résultat « attendu » selon Pinnacle : +5.27 $
+- Bankroll disponible : **86.63 $** (départ 100 $)
+- En jeu : 6 pari(s), 12.31 $
+- Réglés : 19 (gagnés 6, perdus 13)
+- Résultat réel : **-1.07 $** (ROI -2.7%)
+- Résultat « attendu » selon Pinnacle : +5.43 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,7 +15,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | CA Nacional Potosí vs. CD Oriente Petrolero (2026-11-28T23:30) | CA Nacional Potosí — NON | 0.13 | 17% | 2.00 $ |
-| Club Guabirá vs. FC Universitario (2026-11-28T21:15) | Club Guabirá — NON | 0.42 | 46% | 2.16 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari (2026-11-29T13:30) | Ravenna FC 1913 — NON | 0.33 | 38% | 2.00 $ |
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
@@ -26,6 +25,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Club Guabirá vs. FC Universitario | Club Guabirá — NON | gagné | +2.84 $ |
 | Vannes OC vs. US Concarneau | US Concarneau — NON | perdu | -2.00 $ |
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo | Rs Berkane — NON | perdu | -2.00 $ |
 | US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
@@ -40,7 +40,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 | US Le Pays du Valois vs. Valenciennes FC | Valenciennes FC — NON | perdu | -2.76 $ |
-| US Pays de Saint-Omer vs. SM Caen | US Pays de Saint-Omer — OUI | gagné | +8.75 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 54 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 480 / 500
