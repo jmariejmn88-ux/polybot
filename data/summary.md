@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-29 05:37:07 UTC_
+_Mis à jour : 2026-11-29 05:43:04 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,18 +38,6 @@ _Mis à jour : 2026-11-29 05:37:07 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-29 05:31:04 UTC  BTC : 836s restantes, hors plage d'entrée
-2026-11-29 05:31:04 UTC  ETH : 836s restantes, hors plage d'entrée
-2026-11-29 05:32:04 UTC  — exécution — MODE : PAPER
-2026-11-29 05:32:04 UTC  BTC : 776s restantes, hors plage d'entrée
-2026-11-29 05:32:04 UTC  ETH : 776s restantes, hors plage d'entrée
-2026-11-29 05:33:04 UTC  — exécution — MODE : PAPER
-2026-11-29 05:33:04 UTC  BTC : 716s restantes, hors plage d'entrée
-2026-11-29 05:33:04 UTC  ETH : 716s restantes, hors plage d'entrée
-2026-11-29 05:34:04 UTC  — exécution — MODE : PAPER
-2026-11-29 05:34:04 UTC  BTC : 656s restantes, hors plage d'entrée
-2026-11-29 05:34:04 UTC  ETH : 656s restantes, hors plage d'entrée
-2026-11-29 05:35:04 UTC  — exécution — MODE : PAPER
 2026-11-29 05:35:04 UTC  BTC ouverture 59,386.14 spot 59,343.41 σ/min 0.024% → P(Up) modèle 0.31 (brut 0.16, marché 0.47) | pas d'avantage suffisant (-0.190 sur Down à 0.87)
 2026-11-29 05:35:05 UTC  ETH ouverture 1,645.13 spot 1,643.66 σ/min 0.028% → P(Up) modèle 0.25 (brut 0.15, marché 0.34) | pas d'avantage suffisant (-0.143 sur Down à 0.89)
 2026-11-29 05:36:04 UTC  — exécution — MODE : PAPER
@@ -58,4 +46,16 @@ _Mis à jour : 2026-11-29 05:37:07 UTC_
 2026-11-29 05:37:04 UTC  — exécution — MODE : PAPER
 2026-11-29 05:37:05 UTC  BTC ouverture 59,386.14 spot 59,387.42 σ/min 0.024% → P(Up) modèle 0.32 (brut 0.51, marché 0.12) | 🟢 ACHAT fictif 5.00 parts Down à 0.57 (coût 2.94 $, avantage +0.094, Kelly ¼ suggère 4.95 $) | baleines x0.88, funding bottom 25%
 2026-11-29 05:37:07 UTC  ETH ouverture 1,645.09 spot 1,645.03 σ/min 0.029% → P(Up) modèle 0.30 (brut 0.48, marché 0.12) | 🟢 ACHAT fictif 5.00 parts Down à 0.60 (coût 3.08 $, avantage +0.079, Kelly ¼ suggère 4.35 $) | baleines x0.26, funding typical
+2026-11-29 05:38:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:38:04 UTC  ⏸ nombre max de paris du jour atteint
+2026-11-29 05:39:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:39:04 UTC  ⏸ nombre max de paris du jour atteint
+2026-11-29 05:40:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:40:04 UTC  ⏸ nombre max de paris du jour atteint
+2026-11-29 05:41:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:41:04 UTC  ⏸ nombre max de paris du jour atteint
+2026-11-29 05:42:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:42:04 UTC  ⏸ nombre max de paris du jour atteint
+2026-11-29 05:43:04 UTC  — exécution — MODE : PAPER
+2026-11-29 05:43:04 UTC  ⏸ nombre max de paris du jour atteint
 ```
