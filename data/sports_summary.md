@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T17:23:35Z
+Mis à jour : 2026-11-29T17:28:46Z
 
 - Bankroll disponible : **88.33 $** (départ 100 $)
 - En jeu : 4 pari(s), 9.12 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Queen of the South FC vs. Dunfermline Athletic FC | Dunfermline Athletic FC — NON | perdu | -1.14 $ |
 | Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 310 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 313 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 475 / 500
