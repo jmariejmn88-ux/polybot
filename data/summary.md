@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-29 00:31:54 UTC_
+_Mis à jour : 2026-11-29 00:36:55 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,24 +36,24 @@ _Mis à jour : 2026-11-29 00:31:54 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-29 00:25:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 00:26:53 UTC  — exécution — MODE : PAPER
-2026-11-29 00:26:54 UTC  BTC ouverture 59,244.76 spot 59,156.65 σ/min 0.030% → P(Up) modèle 0.04 (brut 0.03, marché 0.05) | pas d'avantage suffisant (aucun prix)
-2026-11-29 00:26:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 00:27:53 UTC  — exécution — MODE : PAPER
-2026-11-29 00:27:54 UTC  BTC ouverture 59,244.76 spot 59,136.08 σ/min 0.030% → P(Up) modèle 0.04 (brut 0.03, marché 0.05) | pas d'avantage suffisant (aucun prix)
-2026-11-29 00:27:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 00:28:53 UTC  — exécution — MODE : PAPER
-2026-11-29 00:28:54 UTC  BTC : 66s restantes, hors plage d'entrée
-2026-11-29 00:28:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 00:29:53 UTC  — exécution — MODE : PAPER
-2026-11-29 00:29:54 UTC  BTC : 6s restantes, hors plage d'entrée
-2026-11-29 00:29:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 00:30:53 UTC  — exécution — MODE : PAPER
-2026-11-29 00:30:54 UTC  BTC : 846s restantes, hors plage d'entrée
 2026-11-29 00:30:54 UTC  ETH : 846s restantes, hors plage d'entrée
 2026-11-29 00:31:53 UTC  — exécution — MODE : PAPER
 2026-11-29 00:31:54 UTC  ❌ PERDU Ethereum Up or Down - November 28, 7:15PM-7:30PM ET [Up] P&L -2.00 $ → capital 83.63 $
 2026-11-29 00:31:54 UTC  BTC : 786s restantes, hors plage d'entrée
 2026-11-29 00:31:54 UTC  ETH : 786s restantes, hors plage d'entrée
+2026-11-29 00:32:53 UTC  — exécution — MODE : PAPER
+2026-11-29 00:32:53 UTC  BTC : 727s restantes, hors plage d'entrée
+2026-11-29 00:32:53 UTC  ETH : 727s restantes, hors plage d'entrée
+2026-11-29 00:33:53 UTC  — exécution — MODE : PAPER
+2026-11-29 00:33:53 UTC  BTC : 667s restantes, hors plage d'entrée
+2026-11-29 00:33:53 UTC  ETH : 667s restantes, hors plage d'entrée
+2026-11-29 00:34:53 UTC  — exécution — MODE : PAPER
+2026-11-29 00:34:53 UTC  BTC : 607s restantes, hors plage d'entrée
+2026-11-29 00:34:53 UTC  ETH : 607s restantes, hors plage d'entrée
+2026-11-29 00:35:53 UTC  — exécution — MODE : PAPER
+2026-11-29 00:35:54 UTC  BTC ouverture 59,141.85 spot 59,165.35 σ/min 0.029% → P(Up) modèle 0.71 (brut 0.68, marché 0.74) | pas d'avantage suffisant (+0.035 sur Down à 0.24)
+2026-11-29 00:35:55 UTC  ETH ouverture 1,638.74 spot 1,641.16 σ/min 0.042% → P(Up) modèle 0.71 (brut 0.89, marché 0.53) | pas d'avantage suffisant (-0.199 sur Up à 0.90)
+2026-11-29 00:36:53 UTC  — exécution — MODE : PAPER
+2026-11-29 00:36:54 UTC  BTC ouverture 59,141.85 spot 59,162.06 σ/min 0.029% → P(Up) modèle 0.71 (brut 0.67, marché 0.74) | pas d'avantage suffisant (+0.022 sur Down à 0.26)
+2026-11-29 00:36:55 UTC  ETH ouverture 1,638.74 spot 1,640.51 σ/min 0.042% → P(Up) modèle 0.68 (brut 0.83, marché 0.53) | pas d'avantage suffisant (-0.220 sur Up à 0.89)
 ```
