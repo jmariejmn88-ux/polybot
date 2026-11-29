@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T19:42:35Z
+Mis à jour : 2026-11-29T19:43:35Z
 
-- Bankroll disponible : **93.57 $** (départ 100 $)
-- En jeu : 2 pari(s), 5.12 $
-- Réglés : 25 (gagnés 8, perdus 17)
-- Résultat réel : **-1.31 $** (ROI -2.6%)
-- Résultat « attendu » selon Pinnacle : +7.68 $
+- Bankroll disponible : **98.57 $** (départ 100 $)
+- En jeu : 1 pari(s), 2.26 $
+- Réglés : 26 (gagnés 9, perdus 17)
+- Résultat réel : **+0.83 $** (ROI +1.6%)
+- Résultat « attendu » selon Pinnacle : +7.91 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,12 +15,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
-| FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 | Qarabag FK vs. Sumqayit FK | Sumqayit FK — OUI | perdu | -0.47 $ |
@@ -35,7 +35,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
-| Elgin City FC vs. Partick Thistle FC | Partick Thistle FC — NON | perdu | -1.35 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 352 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 474 / 500

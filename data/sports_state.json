@@ -1,5 +1,5 @@
 {
- "bankroll": 93.57,
+ "bankroll": 98.57,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -20,28 +20,6 @@
    "avantage": 0.0384,
    "kelly": 0.0175,
    "ouvert_le": "2026-11-28T09:50:28Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179589686423",
-   "sport": "foot",
-   "ligue": "France - Cup",
-   "match": "FC Limonest Saint-Didier vs. Hauts Lyonnais",
-   "evt": "cde-lim-hau-2026-11-29",
-   "coup_envoi": "2026-11-29T14:00:00Z",
-   "selection": "Hauts Lyonnais \u2014 NON",
-   "token": "22624000493146110545128201035782804596076717122903649909972851977161908817055",
-   "marche": "7123618",
-   "prix": 0.56,
-   "cout_part": 0.5723,
-   "parts": 5.0,
-   "mise": 2.8616,
-   "proba_pinnacle": 0.6172,
-   "avantage": 0.0449,
-   "kelly": 0.0262,
-   "ouvert_le": "2026-11-28T20:14:24Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -597,13 +575,34 @@
    "statut": "gagn\u00e9",
    "gain": 3.2403,
    "regle_le": "2026-11-29T18:00:35Z"
+  },
+  {
+   "id": "S179589686423",
+   "sport": "foot",
+   "ligue": "France - Cup",
+   "match": "FC Limonest Saint-Didier vs. Hauts Lyonnais",
+   "evt": "cde-lim-hau-2026-11-29",
+   "coup_envoi": "2026-11-29T14:00:00Z",
+   "selection": "Hauts Lyonnais \u2014 NON",
+   "token": "22624000493146110545128201035782804596076717122903649909972851977161908817055",
+   "marche": "7123618",
+   "prix": 0.56,
+   "cout_part": 0.5723,
+   "parts": 5.0,
+   "mise": 2.8616,
+   "proba_pinnacle": 0.6172,
+   "avantage": 0.0449,
+   "kelly": 0.0262,
+   "ouvert_le": "2026-11-28T20:14:24Z",
+   "statut": "gagn\u00e9",
+   "gain": 2.1384,
+   "regle_le": "2026-11-29T19:43:35Z"
   }
  ],
  "pinn_calls": {
   "2026-11-29": 352
  },
  "log": [
-  "2026-11-28T16:57:22Z foot : 319 matchs Polymarket, 886 Pinnacle, 258 appari\u00e9s, 49 pistes",
   "2026-11-28T17:07:20Z foot : 318 matchs Polymarket, 861 Pinnacle, 257 appari\u00e9s, 43 pistes",
   "2026-11-28T17:18:27Z foot : 309 matchs Polymarket, 866 Pinnacle, 250 appari\u00e9s, 45 pistes",
   "2026-11-28T17:28:23Z foot : 309 matchs Polymarket, 866 Pinnacle, 250 appari\u00e9s, 45 pistes",
@@ -802,7 +801,8 @@
   "2026-11-29T19:08:43Z foot : 57 matchs Polymarket, 619 Pinnacle, 42 appari\u00e9s, 7 pistes",
   "2026-11-29T19:18:42Z foot : 56 matchs Polymarket, 624 Pinnacle, 41 appari\u00e9s, 7 pistes",
   "2026-11-29T19:28:44Z foot : 56 matchs Polymarket, 629 Pinnacle, 41 appari\u00e9s, 7 pistes",
-  "2026-11-29T19:38:42Z foot : 54 matchs Polymarket, 629 Pinnacle, 40 appari\u00e9s, 7 pistes"
+  "2026-11-29T19:38:42Z foot : 54 matchs Polymarket, 629 Pinnacle, 40 appari\u00e9s, 7 pistes",
+  "2026-11-29T19:43:35Z GAGN\u00c9 FC Limonest Saint-Didier vs. Hauts Lyonnais / Hauts Lyonnais \u2014 NON : +2.14 $ \u2192 bankroll 98.57 $"
  ],
  "last_scan": "2026-11-29T19:38:35Z",
  "odds_remaining": 474,
