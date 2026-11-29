@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T17:42:35Z
+Mis à jour : 2026-11-29T17:48:46Z
 
 - Bankroll disponible : **88.33 $** (départ 100 $)
 - En jeu : 3 pari(s), 7.12 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Elgin City FC vs. Partick Thistle FC | Partick Thistle FC — NON | perdu | -1.35 $ |
 | Queen of the South FC vs. Dunfermline Athletic FC | Dunfermline Athletic FC — NON | perdu | -1.14 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 316 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 319 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 475 / 500
