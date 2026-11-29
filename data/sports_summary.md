@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T02:47:54Z
+Mis à jour : 2026-11-29T02:53:55Z
 
 - Bankroll disponible : **81.63 $** (départ 100 $)
 - En jeu : 7 pari(s), 14.47 $
@@ -42,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Le Pays du Valois vs. Valenciennes FC | Valenciennes FC — NON | perdu | -2.76 $ |
 | US Pays de Saint-Omer vs. SM Caen | US Pays de Saint-Omer — OUI | gagné | +8.75 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 48 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 51 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 480 / 500
