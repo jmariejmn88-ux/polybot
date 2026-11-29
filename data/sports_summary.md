@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T14:25:23Z
+Mis à jour : 2026-11-29T14:30:23Z
 
-- Bankroll disponible : **83.33 $** (départ 100 $)
-- En jeu : 6 pari(s), 12.31 $
-- Réglés : 21 (gagnés 6, perdus 15)
-- Résultat réel : **-4.36 $** (ROI -10.2%)
-- Résultat « attendu » selon Pinnacle : +6.08 $
+- Bankroll disponible : **88.33 $** (départ 100 $)
+- En jeu : 5 pari(s), 9.59 $
+- Réglés : 22 (gagnés 7, perdus 15)
+- Résultat réel : **-2.08 $** (ROI -4.6%)
+- Résultat « attendu » selon Pinnacle : +7.05 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -18,13 +18,13 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
-| Çorum FK vs. Kocaelispor (2026-11-29T10:30) | Çorum FK — NON | 0.53 | 74% | 2.71 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard (2026-11-29T13:00) | FC Sochaux-Montbéliard — NON | 0.37 | 43% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Çorum FK vs. Kocaelispor | Çorum FK — NON | gagné | +2.29 $ |
 | PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
 | Club Guabirá vs. FC Universitario | Club Guabirá — NON | gagné | +2.84 $ |
@@ -39,7 +39,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Queen of the South FC vs. Dunfermline Athletic FC | Dunfermline Athletic FC — NON | perdu | -1.14 $ |
 | Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
-| Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 256 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 259 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 476 / 500
