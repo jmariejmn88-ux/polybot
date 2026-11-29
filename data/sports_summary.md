@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T14:42:24Z
+Mis à jour : 2026-11-29T14:47:45Z
 
 - Bankroll disponible : **88.33 $** (départ 100 $)
 - En jeu : 5 pari(s), 9.59 $
@@ -40,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 262 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 265 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 476 / 500
