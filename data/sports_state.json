@@ -113,28 +113,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179592195925",
-   "sport": "foot",
-   "ligue": "Indonesia - Championship",
-   "match": "PSIS Semarang vs. PSGC Ciamis",
-   "evt": "idn2-sem-cia-2026-11-29",
-   "coup_envoi": "2026-11-29T08:30:00Z",
-   "selection": "PSIS Semarang \u2014 NON",
-   "token": "99826913020484842861602292535286937460463171374211165311544574581076531403877",
-   "marche": "7416229",
-   "prix": 0.25,
-   "cout_part": 0.2594,
-   "parts": 5.0,
-   "mise": 1.2969,
-   "proba_pinnacle": 0.2943,
-   "avantage": 0.0349,
-   "kelly": 0.0118,
-   "ouvert_le": "2026-11-29T03:12:39Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179594807726",
    "sport": "foot",
    "ligue": "France - Cup",
@@ -597,13 +575,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-11-29T03:50:55Z"
+  },
+  {
+   "id": "S179592195925",
+   "sport": "foot",
+   "ligue": "Indonesia - Championship",
+   "match": "PSIS Semarang vs. PSGC Ciamis",
+   "evt": "idn2-sem-cia-2026-11-29",
+   "coup_envoi": "2026-11-29T08:30:00Z",
+   "selection": "PSIS Semarang \u2014 NON",
+   "token": "99826913020484842861602292535286937460463171374211165311544574581076531403877",
+   "marche": "7416229",
+   "prix": 0.25,
+   "cout_part": 0.2594,
+   "parts": 5.0,
+   "mise": 1.2969,
+   "proba_pinnacle": 0.2943,
+   "avantage": 0.0349,
+   "kelly": 0.0118,
+   "ouvert_le": "2026-11-29T03:12:39Z",
+   "statut": "perdu",
+   "gain": -1.2969,
+   "regle_le": "2026-11-29T12:33:24Z"
   }
  ],
  "pinn_calls": {
   "2026-11-29": 223
  },
  "log": [
-  "2026-11-28T08:57:48Z foot : 527 matchs Polymarket, 1275 Pinnacle, 444 appari\u00e9s, 87 pistes",
   "2026-11-28T09:08:00Z foot : donn\u00e9es indisponibles (GET https://gamma-api.polymarket.com/events?tag_id=100350&closed=false&limit=50&offset=2050&end_date_min=2026-11-28T08%3A22%3A09Z&end_date_max=2026-11-29T22%3A07%3A09Z a \u00e9chou\u00e9 : HTTP Error 422: Unknown)",
   "2026-11-28T09:18:31Z foot : 530 matchs Polymarket, 1276 Pinnacle, 447 appari\u00e9s, 77 pistes",
   "2026-11-28T09:29:06Z foot : 530 matchs Polymarket, 1276 Pinnacle, 447 appari\u00e9s, 81 pistes",
@@ -802,7 +801,8 @@
   "2026-11-29T11:57:52Z foot : 192 matchs Polymarket, 837 Pinnacle, 151 appari\u00e9s, 21 pistes",
   "2026-11-29T12:07:51Z foot : 191 matchs Polymarket, 813 Pinnacle, 150 appari\u00e9s, 20 pistes",
   "2026-11-29T12:17:51Z foot : 181 matchs Polymarket, 817 Pinnacle, 145 appari\u00e9s, 25 pistes",
-  "2026-11-29T12:27:52Z foot : 181 matchs Polymarket, 817 Pinnacle, 145 appari\u00e9s, 24 pistes"
+  "2026-11-29T12:27:52Z foot : 181 matchs Polymarket, 817 Pinnacle, 145 appari\u00e9s, 24 pistes",
+  "2026-11-29T12:33:24Z PERDU PSIS Semarang vs. PSGC Ciamis / PSIS Semarang \u2014 NON : -1.30 $ \u2192 bankroll 83.33 $"
  ],
  "last_scan": "2026-11-29T12:27:23Z",
  "odds_remaining": 477,

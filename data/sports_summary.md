@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T12:27:59Z
+Mis à jour : 2026-11-29T12:33:24Z
 
 - Bankroll disponible : **83.33 $** (départ 100 $)
-- En jeu : 7 pari(s), 13.60 $
-- Réglés : 20 (gagnés 6, perdus 14)
-- Résultat réel : **-3.07 $** (ROI -7.4%)
-- Résultat « attendu » selon Pinnacle : +5.90 $
+- En jeu : 6 pari(s), 12.31 $
+- Réglés : 21 (gagnés 6, perdus 15)
+- Résultat réel : **-4.36 $** (ROI -10.2%)
+- Résultat « attendu » selon Pinnacle : +6.08 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -19,13 +19,13 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Qarabag FK vs. Sumqayit FK (2026-11-29T13:00) | Sumqayit FK — OUI | 0.09 | 13% | 0.47 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
 | Çorum FK vs. Kocaelispor (2026-11-29T10:30) | Çorum FK — NON | 0.53 | 74% | 2.71 $ |
-| PSIS Semarang vs. PSGC Ciamis (2026-11-29T08:30) | PSIS Semarang — NON | 0.25 | 29% | 1.30 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard (2026-11-29T13:00) | FC Sochaux-Montbéliard — NON | 0.37 | 43% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
 | Club Guabirá vs. FC Universitario | Club Guabirá — NON | gagné | +2.84 $ |
 | Vannes OC vs. US Concarneau | US Concarneau — NON | perdu | -2.00 $ |
@@ -40,7 +40,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Queen's Park FC vs. The Spartans FC | The Spartans FC — OUI | perdu | -2.00 $ |
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
-| Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 223 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 477 / 500
