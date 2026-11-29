@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-29 02:28:54 UTC_
+_Mis à jour : 2026-11-29 02:34:54 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,24 +38,24 @@ _Mis à jour : 2026-11-29 02:28:54 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-29 02:22:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:22:55 UTC  ETH ouverture 1,642.59 spot 1,643.10 σ/min 0.041% → P(Up) modèle 0.48 (brut 0.62, marché 0.34) | 🟢 ACHAT fictif 5.00 parts Down à 0.39 (coût 2.03 $, avantage +0.116, Kelly ¼ suggère 4.07 $) | baleines x0.23, funding typical
-2026-11-29 02:23:53 UTC  — exécution — MODE : PAPER
-2026-11-29 02:23:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:23:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 02:24:53 UTC  — exécution — MODE : PAPER
-2026-11-29 02:24:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:24:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 02:25:53 UTC  — exécution — MODE : PAPER
-2026-11-29 02:25:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:25:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 02:26:53 UTC  — exécution — MODE : PAPER
-2026-11-29 02:26:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:26:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 02:27:53 UTC  — exécution — MODE : PAPER
-2026-11-29 02:27:54 UTC  BTC : déjà positionné sur cette fenêtre
-2026-11-29 02:27:54 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-29 02:28:53 UTC  — exécution — MODE : PAPER
 2026-11-29 02:28:54 UTC  BTC : déjà positionné sur cette fenêtre
 2026-11-29 02:28:54 UTC  ETH : déjà positionné sur cette fenêtre
+2026-11-29 02:29:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:29:54 UTC  BTC : déjà positionné sur cette fenêtre
+2026-11-29 02:29:54 UTC  ETH : déjà positionné sur cette fenêtre
+2026-11-29 02:30:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:30:54 UTC  BTC : 846s restantes, hors plage d'entrée
+2026-11-29 02:30:54 UTC  ETH : 846s restantes, hors plage d'entrée
+2026-11-29 02:31:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:31:54 UTC  BTC : 786s restantes, hors plage d'entrée
+2026-11-29 02:31:54 UTC  ETH : 786s restantes, hors plage d'entrée
+2026-11-29 02:32:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:32:54 UTC  BTC : 726s restantes, hors plage d'entrée
+2026-11-29 02:32:54 UTC  ETH : 726s restantes, hors plage d'entrée
+2026-11-29 02:33:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:33:54 UTC  BTC : 666s restantes, hors plage d'entrée
+2026-11-29 02:33:54 UTC  ETH : 666s restantes, hors plage d'entrée
+2026-11-29 02:34:54 UTC  — exécution — MODE : PAPER
+2026-11-29 02:34:54 UTC  BTC : 606s restantes, hors plage d'entrée
+2026-11-29 02:34:54 UTC  ETH : 606s restantes, hors plage d'entrée
 ```
