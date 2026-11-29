@@ -1971,9 +1971,6 @@
     }
   ],
   "log": [
-    "2026-11-29 02:28:53 UTC  — exécution — MODE : PAPER",
-    "2026-11-29 02:28:54 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-11-29 02:28:54 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-11-29 02:29:54 UTC  — exécution — MODE : PAPER",
     "2026-11-29 02:29:54 UTC  BTC : déjà positionné sur cette fenêtre",
     "2026-11-29 02:29:54 UTC  ETH : déjà positionné sur cette fenêtre",
@@ -2270,7 +2267,10 @@
     "2026-11-29 04:05:55 UTC  ETH ouverture 1,641.99 spot 1,641.86 σ/min 0.035% → P(Up) modèle 0.43 (brut 0.47, marché 0.39) | pas d'avantage suffisant (+0.015 sur Down à 0.54)",
     "2026-11-29 04:06:54 UTC  — exécution — MODE : PAPER",
     "2026-11-29 04:06:54 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-11-29 04:06:55 UTC  ETH ouverture 1,641.99 spot 1,642.41 σ/min 0.034% → P(Up) modèle 0.50 (brut 0.61, marché 0.39) | 🟢 ACHAT fictif 5.04 parts Down à 0.38 (coût 2.00 $, avantage +0.107, Kelly ¼ suggère 3.61 $) | baleines x0.26, funding typical"
+    "2026-11-29 04:06:55 UTC  ETH ouverture 1,641.99 spot 1,642.41 σ/min 0.034% → P(Up) modèle 0.50 (brut 0.61, marché 0.39) | 🟢 ACHAT fictif 5.04 parts Down à 0.38 (coût 2.00 $, avantage +0.107, Kelly ¼ suggère 3.61 $) | baleines x0.26, funding typical",
+    "2026-11-29 04:08:04 UTC  — exécution — MODE : PAPER",
+    "2026-11-29 04:08:04 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-11-29 04:08:04 UTC  ETH : déjà positionné sur cette fenêtre"
   ],
   "halted": false,
   "last_report": "2026-11-28",
