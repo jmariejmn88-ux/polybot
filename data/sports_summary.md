@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T10:23:23Z
+Mis à jour : 2026-11-29T10:28:02Z
 
-- Bankroll disponible : **85.33 $** (départ 100 $)
-- En jeu : 6 pari(s), 11.60 $
+- Bankroll disponible : **83.33 $** (départ 100 $)
+- En jeu : 7 pari(s), 13.60 $
 - Réglés : 20 (gagnés 6, perdus 14)
 - Résultat réel : **-3.07 $** (ROI -7.4%)
 - Résultat « attendu » selon Pinnacle : +5.90 $
@@ -20,6 +20,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Limonest Saint-Didier vs. Hauts Lyonnais (2026-11-29T14:00) | Hauts Lyonnais — NON | 0.56 | 62% | 2.86 $ |
 | Çorum FK vs. Kocaelispor (2026-11-29T10:30) | Çorum FK — NON | 0.53 | 74% | 2.71 $ |
 | PSIS Semarang vs. PSGC Ciamis (2026-11-29T08:30) | PSIS Semarang — NON | 0.25 | 29% | 1.30 $ |
+| SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard (2026-11-29T13:00) | FC Sochaux-Montbéliard — NON | 0.37 | 43% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -41,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 184 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 187 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 477 / 500
