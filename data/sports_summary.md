@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T12:15:23Z
+Mis à jour : 2026-11-29T12:21:23Z
 
 - Bankroll disponible : **83.33 $** (départ 100 $)
 - En jeu : 7 pari(s), 13.60 $
@@ -42,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club Independiente Petrolero vs. CDT Real Oruro | Club Independiente Petrolero — NON | perdu | -2.26 $ |
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 217 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 220 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 477 / 500
