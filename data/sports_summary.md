@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T03:17:54Z
+Mis à jour : 2026-11-29T03:23:55Z
 
 - Bankroll disponible : **85.33 $** (départ 100 $)
 - En jeu : 7 pari(s), 13.60 $
@@ -42,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Hercules de Alicante CF vs. Antequera CF | Hercules de Alicante CF — NON | gagné | +2.19 $ |
 | US Le Pays du Valois vs. Valenciennes FC | Valenciennes FC — NON | perdu | -2.76 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 57 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 60 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 480 / 500
