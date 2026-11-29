@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-29T15:38:50Z
+Mis à jour : 2026-11-29T15:44:38Z
 
 - Bankroll disponible : **88.33 $** (départ 100 $)
 - En jeu : 5 pari(s), 9.59 $
@@ -41,4 +41,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Samsunspor vs. Gençlerbirliği SK | Samsunspor — NON | perdu | -2.51 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 280 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 476 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 475 / 500
