@@ -622,10 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 66
+  "2026-11-30": 69
  },
  "log": [
-  "2026-11-28T22:56:30Z foot : 251 matchs Polymarket, 796 Pinnacle, 202 appari\u00e9s, 37 pistes",
   "2026-11-28T23:06:30Z foot : 252 matchs Polymarket, 788 Pinnacle, 201 appari\u00e9s, 32 pistes",
   "2026-11-28T23:08:54Z PERDU Rs Berkane vs. Colombe Sportive Du Dja Et Lobo / Rs Berkane \u2014 NON : -2.00 $ \u2192 bankroll 81.63 $",
   "2026-11-28T23:16:29Z foot : 249 matchs Polymarket, 800 Pinnacle, 200 appari\u00e9s, 34 pistes",
@@ -824,14 +823,15 @@
   "2026-11-30T03:24:01Z foot : 29 matchs Polymarket, 686 Pinnacle, 18 appari\u00e9s, 3 pistes",
   "2026-11-30T03:34:01Z foot : 29 matchs Polymarket, 687 Pinnacle, 18 appari\u00e9s, 3 pistes",
   "2026-11-30T03:44:01Z foot : 29 matchs Polymarket, 687 Pinnacle, 18 appari\u00e9s, 3 pistes",
-  "2026-11-30T03:44:55Z nba : 7 matchs Polymarket, 4 Pinnacle, 2 appari\u00e9s, 0 pistes"
+  "2026-11-30T03:44:55Z nba : 7 matchs Polymarket, 4 Pinnacle, 2 appari\u00e9s, 0 pistes",
+  "2026-11-30T03:54:01Z foot : 29 matchs Polymarket, 687 Pinnacle, 18 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-11-30T03:44:55Z",
+ "last_scan": "2026-11-30T03:53:55Z",
  "odds_remaining": 471,
  "odds_used": 29,
  "watch": {
   "foot": {
-   "at": "2026-11-30T03:44:01Z",
+   "at": "2026-11-30T03:54:01Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1010,8 +1010,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.45,
-        "away": 0.55
+        "home": 0.455,
+        "away": 0.545
        },
        "pin": {},
        "edge": {},
@@ -1024,8 +1024,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.535,
-        "under": 0.465
+        "over": 0.54,
+        "under": 0.46
        },
        "pin": {},
        "edge": {},
@@ -1113,7 +1113,7 @@
      "start": "2026-11-30T15:00:00Z",
      "ligue": "bulgaria-parva-liga-2026",
      "pm": {
-      "home": 0.089,
+      "home": 0.0555,
       "draw": 0.42,
       "away": 0.555
      },
@@ -1152,8 +1152,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.44,
-        "under": 0.56
+        "over": 0.445,
+        "under": 0.555
        },
        "pin": {},
        "edge": {},
@@ -1490,8 +1490,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.205,
-        "away": 0.795
+        "home": 0.215,
+        "away": 0.785
        },
        "pin": {},
        "edge": {},
@@ -1663,7 +1663,7 @@
      "pm": {
       "home": 0.0345,
       "draw": 0.1,
-      "away": 0.83
+      "away": 0.835
      },
      "pin": {},
      "edge": {},
@@ -1851,7 +1851,7 @@
      "pm": {
       "home": 0.36,
       "draw": 0.29,
-      "away": 0.365
+      "away": 0.36
      },
      "pin": {
       "home": 0.3541,
@@ -1861,7 +1861,7 @@
      "edge": {
       "home": -0.0174,
       "draw": -0.0125,
-      "away": -0.0185
+      "away": -0.0134
      },
      "tok": {
       "home": "49176884820893480763402454324853087406520359269282888398494509396824568955552",
@@ -1997,8 +1997,8 @@
      "start": "2026-11-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.42,
-      "draw": 0.31,
+      "home": 0.43,
+      "draw": 0.315,
       "away": 0.275
      },
      "pin": {},
@@ -2022,8 +2022,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.32,
+        "away": 0.68
        },
        "pin": {},
        "edge": {},
@@ -2575,9 +2575,9 @@
      "start": "2026-11-30T12:00:00Z",
      "ligue": "idn2-games",
      "pm": {
-      "home": 0.385,
-      "draw": 0.305,
-      "away": 0.335
+      "home": 0.38,
+      "draw": 0.3,
+      "away": 0.34
      },
      "pin": {},
      "edge": {},
@@ -2600,8 +2600,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.375,
+        "away": 0.625
        },
        "pin": {},
        "edge": {},
@@ -2614,8 +2614,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.475,
-        "under": 0.525
+        "over": 0.48,
+        "under": 0.52
        },
        "pin": {},
        "edge": {},
@@ -2924,14 +2924,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T03:43:55Z",
+  "pinnfeed": "2026-11-30T03:53:55Z",
   "oddsapi": "2026-11-30T03:44:55Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T03:44:55Z",
+ "combo_try": "2026-11-30T03:53:55Z",
  "lab": {
   "open": [
    {
@@ -3214,7 +3214,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T03:44:55Z",
+  "last_watch": "2026-11-30T03:53:55Z",
   "last_totals": "2026-11-30T03:42:55Z",
   "bilan": {
    "laliga_outsiders": {
