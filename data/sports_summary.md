@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T01:26:44Z
+Mis à jour : 2026-11-30T01:32:44Z
 
 - Bankroll disponible : **97.48 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.35 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 24 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 27 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 472 / 500
