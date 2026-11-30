@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T12:44:32Z
+Mis à jour : 2026-11-30T12:50:16Z
 
 - Bankroll disponible : **92.72 $** (départ 100 $)
 - En jeu : 4 pari(s), 8.12 $
@@ -40,4 +40,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 228 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 469 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 468 / 500
