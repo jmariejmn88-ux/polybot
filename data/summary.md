@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-30 01:20:44 UTC_
+_Mis à jour : 2026-11-30 01:26:44 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-11-30 01:20:44 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-30 01:14:44 UTC  ETH : déjà positionné sur cette fenêtre
-2026-11-30 01:15:44 UTC  — exécution — MODE : PAPER
-2026-11-30 01:15:44 UTC  BTC : 856s restantes, hors plage d'entrée
-2026-11-30 01:15:44 UTC  ETH : 856s restantes, hors plage d'entrée
-2026-11-30 01:16:44 UTC  — exécution — MODE : PAPER
-2026-11-30 01:16:44 UTC  ❌ PERDU Ethereum Up or Down - November 29, 8:00PM-8:15PM ET [Down] P&L -2.54 $ → capital 69.59 $
-2026-11-30 01:16:44 UTC  BTC : 796s restantes, hors plage d'entrée
-2026-11-30 01:16:44 UTC  ETH : 796s restantes, hors plage d'entrée
-2026-11-30 01:17:44 UTC  — exécution — MODE : PAPER
-2026-11-30 01:17:44 UTC  BTC : 736s restantes, hors plage d'entrée
-2026-11-30 01:17:44 UTC  ETH : 736s restantes, hors plage d'entrée
-2026-11-30 01:18:44 UTC  — exécution — MODE : PAPER
 2026-11-30 01:18:44 UTC  BTC : 676s restantes, hors plage d'entrée
 2026-11-30 01:18:44 UTC  ETH : 676s restantes, hors plage d'entrée
 2026-11-30 01:19:44 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-11-30 01:20:44 UTC_
 2026-11-30 01:20:44 UTC  — exécution — MODE : PAPER
 2026-11-30 01:20:44 UTC  ❌ PERDU Bitcoin Up or Down - November 29, 8:00PM-8:15PM ET [Down] P&L -2.69 $ → capital 69.59 $
 2026-11-30 01:20:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:21:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:21:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:22:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:22:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:23:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:23:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:24:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:24:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:25:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:25:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 01:26:44 UTC  — exécution — MODE : PAPER
+2026-11-30 01:26:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
 ```
