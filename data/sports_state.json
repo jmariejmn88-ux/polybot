@@ -622,12 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 87
+  "2026-11-30": 90
  },
  "log": [
-  "2026-11-29T00:43:55Z nba : 11 matchs Polymarket, 4 Pinnacle, 3 appari\u00e9s, 1 pistes",
-  "2026-11-29T00:48:28Z foot : 241 matchs Polymarket, 812 Pinnacle, 194 appari\u00e9s, 33 pistes",
-  "2026-11-29T00:58:31Z foot : 241 matchs Polymarket, 812 Pinnacle, 194 appari\u00e9s, 35 pistes",
   "2026-11-29T01:08:32Z foot : 242 matchs Polymarket, 799 Pinnacle, 195 appari\u00e9s, 37 pistes",
   "2026-11-29T01:19:28Z foot : 241 matchs Polymarket, 807 Pinnacle, 194 appari\u00e9s, 34 pistes",
   "2026-11-29T01:29:31Z foot : 241 matchs Polymarket, 808 Pinnacle, 194 appari\u00e9s, 36 pistes",
@@ -824,14 +821,17 @@
   "2026-11-30T04:44:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
   "2026-11-30T04:54:02Z foot : 31 matchs Polymarket, 693 Pinnacle, 20 appari\u00e9s, 6 pistes",
   "2026-11-30T04:54:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
-  "2026-11-30T04:54:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
+  "2026-11-30T04:54:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
+  "2026-11-30T05:04:01Z foot : 35 matchs Polymarket, 694 Pinnacle, 24 appari\u00e9s, 7 pistes",
+  "2026-11-30T05:04:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
+  "2026-11-30T05:04:03Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
  ],
- "last_scan": "2026-11-30T04:53:55Z",
+ "last_scan": "2026-11-30T05:03:55Z",
  "odds_remaining": 471,
  "odds_used": 29,
  "watch": {
   "foot": {
-   "at": "2026-11-30T04:54:02Z",
+   "at": "2026-11-30T05:04:01Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -841,19 +841,19 @@
      "start": "2026-11-30T14:00:00Z",
      "ligue": "India - Super League",
      "pm": {
-      "home": 0.49,
-      "draw": 0.255,
+      "home": 0.485,
+      "draw": 0.265,
       "away": 0.265
      },
      "pin": {
-      "home": 0.4849,
-      "draw": 0.2554,
-      "away": 0.2596
+      "home": 0.4853,
+      "draw": 0.2563,
+      "away": 0.2584
      },
      "edge": {
-      "home": -0.0175,
-      "draw": -0.0091,
-      "away": -0.0151
+      "home": -0.0122,
+      "draw": -0.0184,
+      "away": -0.0163
      },
      "tok": {
       "home": "101449324089162825355465775328018850537130669162539100963087204534218949629136",
@@ -909,8 +909,8 @@
      "start": "2026-11-30T11:00:00Z",
      "ligue": "Ukraine - Premier League",
      "pm": {
-      "home": 0.08,
-      "draw": 0.155,
+      "home": 0.075,
+      "draw": 0.165,
       "away": 0.765
      },
      "pin": {
@@ -919,8 +919,8 @@
       "away": 0.7481
      },
      "edge": {
-      "home": 0.0053,
-      "draw": 0.0013,
+      "home": 0.0105,
+      "draw": -0.009,
       "away": -0.0258
      },
      "tok": {
@@ -942,8 +942,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.021,
-        "away": 0.979
+        "home": 0.0185,
+        "away": 0.9815
        },
        "pin": {},
        "edge": {},
@@ -982,14 +982,14 @@
       "away": 0.11
      },
      "pin": {
-      "home": 0.688,
-      "draw": 0.1876,
-      "away": 0.1244
+      "home": 0.6904,
+      "draw": 0.1861,
+      "away": 0.1236
      },
      "edge": {
-      "home": -0.0274,
-      "draw": 0.0002,
-      "away": 0.0095
+      "home": -0.025,
+      "draw": -0.0013,
+      "away": 0.0087
      },
      "tok": {
       "home": "8625468508518639508461745004266025444807850967456300227213832299345202650977",
@@ -1050,14 +1050,14 @@
       "away": 0.515
      },
      "pin": {
-      "home": 0.2364,
-      "draw": 0.2492,
-      "away": 0.5144
+      "home": 0.2355,
+      "draw": 0.2488,
+      "away": 0.5157
      },
      "edge": {
-      "home": 0.0027,
-      "draw": -0.0051,
-      "away": -0.013
+      "home": 0.0018,
+      "draw": -0.0054,
+      "away": -0.0118
      },
      "tok": {
       "home": "39926714433619626432033937845382338805282751578620877690937144014459019361346",
@@ -1113,9 +1113,9 @@
      "start": "2026-11-30T15:00:00Z",
      "ligue": "bulgaria-parva-liga-2026",
      "pm": {
-      "home": 0.0295,
-      "draw": 0.515,
-      "away": 0.5
+      "home": 0.0305,
+      "draw": 0.505,
+      "away": 0.51
      },
      "pin": {},
      "edge": {},
@@ -1390,18 +1390,18 @@
      "ligue": "Portugal - Primeira Liga",
      "pm": {
       "home": 0.845,
-      "draw": 0.115,
+      "draw": 0.105,
       "away": 0.055
      },
      "pin": {
-      "home": 0.8145,
-      "draw": 0.1171,
-      "away": 0.0684
+      "home": 0.8182,
+      "draw": 0.1152,
+      "away": 0.0666
      },
      "edge": {
-      "home": -0.037,
-      "draw": -0.0029,
-      "away": 0.0108
+      "home": -0.0334,
+      "draw": 0.0055,
+      "away": 0.009
      },
      "tok": {
       "home": "114973496987856789369444190375092529334711258528016872608136977742926804877224",
@@ -1490,8 +1490,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.215,
-        "away": 0.785
+        "home": 0.2,
+        "away": 0.8
        },
        "pin": {},
        "edge": {},
@@ -1848,6 +1848,154 @@
      }
     },
     {
+     "slug": "wwcquefa-por-ice-2026-12-01",
+     "match": "Portugal vs. Iceland",
+     "t1": "Portugal",
+     "t2": "Iceland",
+     "start": "2026-12-01T17:00:00Z",
+     "ligue": "FIFA - World Cup Qualifiers Europe Women",
+     "pm": {
+      "home": 0.395,
+      "draw": 0.275,
+      "away": 0.295
+     },
+     "pin": {
+      "home": 0.4054,
+      "draw": 0.2775,
+      "away": 0.3171
+     },
+     "edge": {
+      "home": -0.0015,
+      "draw": -0.0075,
+      "away": 0.0117
+     },
+     "tok": {
+      "home": "96323950691584920224629546141970477404082999919400276241772996012183222264727",
+      "draw": "107802466905987226159969560700491192718278573692451909392867997926106561217591",
+      "away": "100998764541875888106512309623073480674078514448106538635791035020504012721671"
+     },
+     "mid": {
+      "home": "7317470",
+      "draw": "7317472",
+      "away": "7317474"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.41,
+        "away": 0.59
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7338291",
+       "tok": {
+        "home": "4150656667700451397720793463712599147124260861193253064774760885923031514076",
+        "away": "25607415754929954931225747650886301785015922417383876306741585079475808844598"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.485,
+        "under": 0.515
+       },
+       "pin": {
+        "over": 0.4981,
+        "under": 0.5019
+       },
+       "edge": {
+        "over": 0.0006,
+        "under": -0.0256
+       },
+       "mid": "7338303",
+       "tok": {
+        "over": "1462511960890147391326900191355518189761462534465496118795012875835020243317",
+        "under": "47610547433587293594654282712619013520901100509945665554216408575753257491922"
+       }
+      }
+     }
+    },
+    {
+     "slug": "wwcquefa-pol-ire-2026-12-01",
+     "match": "Poland vs. Ireland",
+     "t1": "Poland",
+     "t2": "Ireland",
+     "start": "2026-12-01T17:00:00Z",
+     "ligue": "FIFA - World Cup Qualifiers Europe Women",
+     "pm": {
+      "home": 0.37,
+      "draw": 0.28,
+      "away": 0.385
+     },
+     "pin": {
+      "home": 0.3573,
+      "draw": 0.2782,
+      "away": 0.3645
+     },
+     "edge": {
+      "home": -0.0243,
+      "draw": -0.0119,
+      "away": -0.0323
+     },
+     "tok": {
+      "home": "26834761079243794203860102150970882836616517029108807682320812514536911767674",
+      "draw": "84607317645681220793157780554947302235162293836737897089605734360265211807878",
+      "away": "94430348307554868981186227817652334168737796517104680978768278884926272498298"
+     },
+     "mid": {
+      "home": "7317484",
+      "draw": "7317485",
+      "away": "7317487"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.32,
+        "away": 0.68
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7338247",
+       "tok": {
+        "home": "61701844452371024156129041838883794894222055491516904997618885625955910940558",
+        "away": "41197201709449736434629875425400934492466482683682687962151982408446332395552"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.485,
+        "under": 0.515
+       },
+       "pin": {
+        "over": 0.4829,
+        "under": 0.5171
+       },
+       "edge": {
+        "over": -0.0146,
+        "under": -0.0104
+       },
+       "mid": "7338259",
+       "tok": {
+        "over": "77213429274976614941570872853944290287898496719407134190254061437448003997138",
+        "under": "59856081878742558386927141066009288944846989783175466639599401035288080977391"
+       }
+      }
+     }
+    },
+    {
      "slug": "ecu1-mur-tec-2026-11-29",
      "match": "Mushuc Runa SC vs. CD Tecnico Universitario",
      "t1": "Mushuc Runa SC",
@@ -2071,7 +2219,7 @@
      "start": "2026-12-01T16:30:00Z",
      "ligue": "Bulgaria - First League",
      "pm": {
-      "home": 0.0575,
+      "home": 0.0585,
       "draw": 0.515,
       "away": 0.435
      },
@@ -2081,7 +2229,7 @@
       "away": 0.6772
      },
      "edge": {
-      "home": 0.0098,
+      "home": 0.0088,
       "draw": -0.2747,
       "away": 0.2299
      },
@@ -2124,8 +2272,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.555,
-        "under": 0.445
+        "over": 0.565,
+        "under": 0.435
        },
        "pin": {},
        "edge": {},
@@ -2170,8 +2318,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.325,
+        "away": 0.675
        },
        "pin": {},
        "edge": {},
@@ -2298,8 +2446,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.25,
-        "away": 0.75
+        "home": 0.325,
+        "away": 0.675
        },
        "pin": {},
        "edge": {},
@@ -2426,8 +2574,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.14,
-        "away": 0.86
+        "home": 0.12,
+        "away": 0.88
        },
        "pin": {},
        "edge": {},
@@ -2529,7 +2677,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "norway-eliteserien",
      "pm": {
-      "home": 0.595,
+      "home": 0.605,
       "draw": 0.205,
       "away": 0.195
      },
@@ -2716,6 +2864,84 @@
      }
     },
     {
+     "slug": "dfb-ksv-koe-2026-12-01",
+     "match": "Holstein Kiel vs. 1. FC K\u00f6ln",
+     "t1": "Holstein Kiel",
+     "t2": "1. FC K\u00f6ln",
+     "start": "2026-12-01T17:00:00Z",
+     "ligue": "Germany - Cup",
+     "pm": {
+      "home": 0.235,
+      "draw": 0.23,
+      "away": 0.53
+     },
+     "pin": {
+      "home": 0.2398,
+      "draw": 0.2351,
+      "away": 0.5251
+     },
+     "edge": {
+      "home": -0.0042,
+      "draw": -0.0038,
+      "away": -0.0173
+     },
+     "tok": {
+      "home": "56744977310901895208398882092860620142848414829158168270053323083007729235417",
+      "draw": "74614829035783299853128434679108075913810866090018242606960992866195514020109",
+      "away": "102182815953158725195688080385730435122662340389553000025091480788704265582131"
+     },
+     "mid": {
+      "home": "7397947",
+      "draw": "7397948",
+      "away": "7397949"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
+    },
+    {
+     "slug": "dfb-stu-dyn-2026-12-01",
+     "match": "VfB Stuttgart vs. SG Dynamo Dresden",
+     "t1": "VfB Stuttgart",
+     "t2": "SG Dynamo Dresden",
+     "start": "2026-12-01T17:00:00Z",
+     "ligue": "Germany - Cup",
+     "pm": {
+      "home": 0.755,
+      "draw": 0.135,
+      "away": 0.1
+     },
+     "pin": {
+      "home": 0.7522,
+      "draw": 0.1357,
+      "away": 0.112
+     },
+     "edge": {
+      "home": -0.012,
+      "draw": -0.0051,
+      "away": 0.0075
+     },
+     "tok": {
+      "home": "98173092377338378909288772961745149533998843368781946463688986657496506211561",
+      "draw": "105883053369116134294100822941796259028609489051831904937873908250654379584634",
+      "away": "86023483821623270799546771837617979102999696123687919668234574577953575576873"
+     },
+     "mid": {
+      "home": "7397955",
+      "draw": "7397957",
+      "away": "7397959"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
+    },
+    {
      "slug": "idn2-adb-spf-2026-11-30",
      "match": "FC Adhyaksa Bekasi vs. Semen Padang FC",
      "t1": "FC Adhyaksa Bekasi",
@@ -2748,8 +2974,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.365,
+        "away": 0.635
        },
        "pin": {},
        "edge": {},
@@ -3072,14 +3298,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T04:53:55Z",
+  "pinnfeed": "2026-11-30T05:03:55Z",
   "oddsapi": "2026-11-30T03:44:55Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T04:53:55Z",
+ "combo_try": "2026-11-30T05:03:55Z",
  "lab": {
   "open": [
    {
@@ -3362,7 +3588,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T04:53:55Z",
+  "last_watch": "2026-11-30T05:03:55Z",
   "last_totals": "2026-11-30T04:42:55Z",
   "bilan": {
    "laliga_outsiders": {
