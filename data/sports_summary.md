@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T20:23:35Z
+Mis à jour : 2026-11-30T20:25:04Z
 
 - Bankroll disponible : **94.51 $** (départ 100 $)
 - En jeu : 3 pari(s), 7.97 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 363 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 366 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 466 / 500
