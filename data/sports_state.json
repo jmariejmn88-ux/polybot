@@ -622,12 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 117
+  "2026-11-30": 120
  },
  "log": [
-  "2026-11-29T05:05:31Z foot : 217 matchs Polymarket, 886 Pinnacle, 168 appari\u00e9s, 28 pistes",
-  "2026-11-29T05:16:30Z foot : 216 matchs Polymarket, 895 Pinnacle, 168 appari\u00e9s, 29 pistes",
-  "2026-11-29T05:26:32Z foot : 216 matchs Polymarket, 895 Pinnacle, 168 appari\u00e9s, 29 pistes",
   "2026-11-29T05:36:31Z foot : 217 matchs Polymarket, 895 Pinnacle, 169 appari\u00e9s, 29 pistes",
   "2026-11-29T05:42:06Z LABO Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. US Avellino 1912 / Moins de 2,5 buts @ 0.490 (Pinnacle 48%, \u00e9cart -2.6%)",
   "2026-11-29T05:47:30Z foot : 213 matchs Polymarket, 898 Pinnacle, 165 appari\u00e9s, 27 pistes",
@@ -824,14 +821,17 @@
   "2026-11-30T06:24:04Z ignor\u00e9 (avantage 24% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
   "2026-11-30T06:34:02Z foot : 44 matchs Polymarket, 703 Pinnacle, 31 appari\u00e9s, 9 pistes",
   "2026-11-30T06:34:04Z ignor\u00e9 (avantage 23% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
-  "2026-11-30T06:34:04Z ignor\u00e9 (avantage 24% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
+  "2026-11-30T06:34:04Z ignor\u00e9 (avantage 24% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
+  "2026-11-30T06:44:03Z foot : 44 matchs Polymarket, 702 Pinnacle, 31 appari\u00e9s, 9 pistes",
+  "2026-11-30T06:44:04Z ignor\u00e9 (avantage 23% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
+  "2026-11-30T06:44:04Z ignor\u00e9 (avantage 24% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
  ],
- "last_scan": "2026-11-30T06:33:55Z",
+ "last_scan": "2026-11-30T06:43:55Z",
  "odds_remaining": 471,
  "odds_used": 29,
  "watch": {
   "foot": {
-   "at": "2026-11-30T06:34:02Z",
+   "at": "2026-11-30T06:44:03Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -984,7 +984,7 @@
      "ligue": "Ukraine - Premier League",
      "pm": {
       "home": 0.705,
-      "draw": 0.175,
+      "draw": 0.17,
       "away": 0.11
      },
      "pin": {
@@ -994,7 +994,7 @@
      },
      "edge": {
       "home": -0.0186,
-      "draw": -0.0015,
+      "draw": 0.0037,
       "away": 0.0076
      },
      "tok": {
@@ -1082,8 +1082,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.34,
-        "away": 0.66
+        "home": 0.31,
+        "away": 0.69
        },
        "pin": {},
        "edge": {},
@@ -1096,8 +1096,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.545,
-        "under": 0.455
+        "over": 0.53,
+        "under": 0.47
        },
        "pin": {},
        "edge": {},
@@ -1186,7 +1186,7 @@
      "ligue": "bulgaria-parva-liga-2026",
      "pm": {
       "home": 0.029,
-      "draw": 0.51,
+      "draw": 0.5,
       "away": 0.48
      },
      "pin": {},
@@ -1224,8 +1224,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.47,
-        "under": 0.53
+        "over": 0.465,
+        "under": 0.535
        },
        "pin": {},
        "edge": {},
@@ -1389,17 +1389,17 @@
      "pm": {
       "home": 0.125,
       "draw": 0.215,
-      "away": 0.655
+      "away": 0.665
      },
      "pin": {
-      "home": 0.1321,
-      "draw": 0.2188,
-      "away": 0.6491
+      "home": 0.1249,
+      "draw": 0.2129,
+      "away": 0.6622
      },
      "edge": {
-      "home": 0.0017,
-      "draw": -0.0046,
-      "away": -0.0172
+      "home": -0.0056,
+      "draw": -0.0105,
+      "away": -0.0139
      },
      "tok": {
       "home": "76272992338131049269503837472065230348665283316565080133411470524058681527889",
@@ -1438,12 +1438,12 @@
         "under": 0.515
        },
        "pin": {
-        "over": 0.4809,
-        "under": 0.5191
+        "over": 0.4863,
+        "under": 0.5137
        },
        "edge": {
-        "over": -0.0166,
-        "under": -0.0084
+        "over": -0.0112,
+        "under": -0.0138
        },
        "mid": "7283755",
        "tok": {
@@ -1960,8 +1960,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.395,
-        "away": 0.605
+        "home": 0.39,
+        "away": 0.61
        },
        "pin": {},
        "edge": {},
@@ -2108,8 +2108,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.29,
-        "away": 0.71
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -2168,8 +2168,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.36,
+        "away": 0.64
        },
        "pin": {},
        "edge": {},
@@ -2236,8 +2236,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.29,
-        "away": 0.71
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -2608,16 +2608,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.5,
-        "under": 0.5
+        "over": 0.495,
+        "under": 0.505
        },
        "pin": {
         "over": 0.502,
         "under": 0.498
        },
        "edge": {
-        "over": -0.0105,
-        "under": -0.0145
+        "over": -0.0055,
+        "under": -0.0195
        },
        "mid": "7338227",
        "tok": {
@@ -2635,9 +2635,9 @@
      "start": "2026-11-30T20:30:00Z",
      "ligue": "Ecuador - Serie A",
      "pm": {
-      "home": 0.345,
+      "home": 0.355,
       "draw": 0.285,
-      "away": 0.375
+      "away": 0.365
      },
      "pin": {
       "home": 0.3466,
@@ -2645,9 +2645,9 @@
       "away": 0.3738
      },
      "edge": {
-      "home": -0.0097,
+      "home": -0.0198,
       "draw": -0.0156,
-      "away": -0.0129
+      "away": -0.0028
      },
      "tok": {
       "home": "35839971473275386390045558950883132565739174521103253253364139884944027477769",
@@ -2668,8 +2668,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.145,
-        "away": 0.855
+        "home": 0.15,
+        "away": 0.85
        },
        "pin": {},
        "edge": {},
@@ -3152,8 +3152,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.475,
-        "under": 0.525
+        "over": 0.465,
+        "under": 0.535
        },
        "pin": {},
        "edge": {},
@@ -3246,14 +3246,14 @@
       "away": 0.295
      },
      "pin": {
-      "home": 0.4427,
-      "draw": 0.2599,
-      "away": 0.2974
+      "home": 0.443,
+      "draw": 0.2594,
+      "away": 0.2976
      },
      "edge": {
-      "home": -0.0147,
-      "draw": -0.0148,
-      "away": -0.008
+      "home": -0.0143,
+      "draw": -0.0153,
+      "away": -0.0078
      },
      "tok": {
       "home": "56748883738411195638783302468800046018682085678154028884750677411157391405845",
@@ -3369,7 +3369,7 @@
      "start": "2026-11-30T19:30:00Z",
      "ligue": "la-liga-2",
      "pm": {
-      "home": 0.62,
+      "home": 0.625,
       "draw": 0.215,
       "away": 0.165
      },
@@ -3606,8 +3606,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.385,
-        "away": 0.615
+        "home": 0.335,
+        "away": 0.665
        },
        "pin": {},
        "edge": {},
@@ -3930,14 +3930,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T06:33:55Z",
+  "pinnfeed": "2026-11-30T06:43:55Z",
   "oddsapi": "2026-11-30T03:44:55Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T06:33:55Z",
+ "combo_try": "2026-11-30T06:43:55Z",
  "lab": {
   "open": [
    {
@@ -4220,8 +4220,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T06:33:55Z",
-  "last_totals": "2026-11-30T06:12:55Z",
+  "last_watch": "2026-11-30T06:43:55Z",
+  "last_totals": "2026-11-30T06:42:55Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
