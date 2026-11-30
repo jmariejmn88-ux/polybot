@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-30 00:51:45 UTC_
+_Mis à jour : 2026-11-30 00:52:45 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 71.82 $ |
-| Engagé (paris en cours) | 1.47 $ |
+| Capital disponible | 69.82 $ |
+| Engagé (paris en cours) | 3.47 $ |
 | **Valeur totale** | **73.29 $ (-26.7 %)** |
 | Paris réglés | 67 |
 | Taux de réussite | 31 % |
@@ -33,13 +33,11 @@ _Mis à jour : 2026-11-30 00:51:45 UTC_
 | 2026-11-29 04:05 | Bitcoin Up or Down - November 28, 11:00PM-11:15PM ET | Down | 0.41 | ❌ | -2.13 $ |
 | 2026-11-29 03:55 | Ethereum Up or Down - November 28, 10:45PM-11:00PM ET | Down | 0.21 | ❌ | -2.00 $ |
 | 2026-11-30 00:50 | Ethereum Up or Down - November 29, 7:45PM-8:00PM ET | Up | 0.28 | ⏳ | — |
+| 2026-11-30 00:52 | Bitcoin Up or Down - November 29, 7:45PM-8:00PM ET | Down | 0.32 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-30 00:46:44 UTC  — exécution — MODE : PAPER
-2026-11-30 00:46:44 UTC  BTC : 796s restantes, hors plage d'entrée
-2026-11-30 00:46:44 UTC  ETH : 796s restantes, hors plage d'entrée
 2026-11-30 00:47:44 UTC  — exécution — MODE : PAPER
 2026-11-30 00:47:44 UTC  BTC : 736s restantes, hors plage d'entrée
 2026-11-30 00:47:44 UTC  ETH : 736s restantes, hors plage d'entrée
@@ -57,4 +55,7 @@ _Mis à jour : 2026-11-30 00:51:45 UTC_
 2026-11-30 00:51:44 UTC  ❌ PERDU Ethereum Up or Down - November 29, 7:30PM-7:45PM ET [Down] P&L -2.00 $ → capital 71.82 $
 2026-11-30 00:51:45 UTC  BTC ouverture 59,982.52 spot 60,014.36 σ/min 0.092% → P(Up) modèle 0.56 (brut 0.58, marché 0.55) | pas d'avantage suffisant (+0.009 sur Down à 0.41)
 2026-11-30 00:51:45 UTC  ETH : déjà positionné sur cette fenêtre
+2026-11-30 00:52:44 UTC  — exécution — MODE : PAPER
+2026-11-30 00:52:45 UTC  BTC ouverture 59,982.52 spot 60,041.45 σ/min 0.092% → P(Up) modèle 0.60 (brut 0.66, marché 0.55) | 🟢 ACHAT fictif 5.97 parts Down à 0.32 (coût 2.00 $, avantage +0.062, Kelly ¼ suggère 1.67 $) | baleines x1.44, funding typical
+2026-11-30 00:52:45 UTC  ETH : déjà positionné sur cette fenêtre
 ```
