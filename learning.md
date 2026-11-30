@@ -50,3 +50,14 @@ Le bot ajoute ici un bilan chiffré chaque lundi. Toi, tu écris la leçon en un
 - Paris au hasard aux mêmes moments : médiane 106 $, mais de 19 $ à 204 $ selon la chance → énorme variabilité.
 - Toujours le favori : 100 $ → 56,59 $.
 - Lecture : résultat encourageant mais fragile (porté par quelques paris « longshot » gagnants). À confirmer en simulation en direct.
+
+### Semaine 2026-W49 (bilan automatique)
+
+- Paris réglés : 61 — réussite 33 %
+- Gain net : -18.82 $ — ROI -13.5 % par dollar misé
+- Capital : 81.18 $
+  - BTC : 28 paris, -8.86 $
+  - ETH : 33 paris, -9.96 $
+  - Côté Up : 30 paris, réussite 37 %
+  - Côté Down : 31 paris, réussite 29 %
+- Leçon de la semaine : _à compléter (une seule règle, un seul changement testé)_
