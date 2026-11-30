@@ -644,12 +644,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 156
+  "2026-11-30": 159
  },
  "log": [
-  "2026-11-29T11:47:52Z foot : 192 matchs Polymarket, 838 Pinnacle, 151 appari\u00e9s, 24 pistes",
-  "2026-11-29T11:57:52Z foot : 192 matchs Polymarket, 837 Pinnacle, 151 appari\u00e9s, 21 pistes",
-  "2026-11-29T12:07:51Z foot : 191 matchs Polymarket, 813 Pinnacle, 150 appari\u00e9s, 20 pistes",
   "2026-11-29T12:17:51Z foot : 181 matchs Polymarket, 817 Pinnacle, 145 appari\u00e9s, 25 pistes",
   "2026-11-29T12:27:52Z foot : 181 matchs Polymarket, 817 Pinnacle, 145 appari\u00e9s, 24 pistes",
   "2026-11-29T12:33:24Z PERDU PSIS Semarang vs. PSGC Ciamis / PSIS Semarang \u2014 NON : -1.30 $ \u2192 bankroll 83.33 $",
@@ -846,14 +843,17 @@
   "2026-11-30T08:34:09Z ignor\u00e9 (avantage 28% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
   "2026-11-30T08:44:05Z foot : 85 matchs Polymarket, 715 Pinnacle, 64 appari\u00e9s, 22 pistes",
   "2026-11-30T08:44:08Z ignor\u00e9 (avantage 29% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
-  "2026-11-30T08:44:08Z ignor\u00e9 (avantage 27% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
+  "2026-11-30T08:44:08Z ignor\u00e9 (avantage 27% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
+  "2026-11-30T08:54:30Z foot : 85 matchs Polymarket, 715 Pinnacle, 64 appari\u00e9s, 23 pistes",
+  "2026-11-30T08:54:33Z ignor\u00e9 (avantage 28% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
+  "2026-11-30T08:54:34Z ignor\u00e9 (avantage 27% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
  ],
- "last_scan": "2026-11-30T08:43:55Z",
+ "last_scan": "2026-11-30T08:54:16Z",
  "odds_remaining": 470,
  "odds_used": 30,
  "watch": {
   "foot": {
-   "at": "2026-11-30T08:44:05Z",
+   "at": "2026-11-30T08:54:30Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1010,14 +1010,14 @@
       "away": 0.1
      },
      "pin": {
-      "home": 0.706,
-      "draw": 0.1769,
-      "away": 0.1171
+      "home": 0.7057,
+      "draw": 0.1766,
+      "away": 0.1177
      },
      "edge": {
-      "home": -0.0387,
-      "draw": -0.0053,
-      "away": 0.0125
+      "home": -0.039,
+      "draw": -0.0056,
+      "away": 0.0132
      },
      "tok": {
       "home": "8625468508518639508461745004266025444807850967456300227213832299345202650977",
@@ -1042,12 +1042,12 @@
         "away": 0.515
        },
        "pin": {
-        "home": 0.4782,
-        "away": 0.5218
+        "home": 0.4798,
+        "away": 0.5202
        },
        "edge": {
-        "home": -0.0193,
-        "away": -0.0057
+        "home": -0.0177,
+        "away": -0.0073
        },
        "mid": "7138402",
        "tok": {
@@ -1080,7 +1080,7 @@
      "ligue": "soccer-nlc",
      "pm": {
       "home": 0.28,
-      "draw": 0.2,
+      "draw": 0.205,
       "away": 0.595
      },
      "pin": {},
@@ -1104,8 +1104,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.335,
-        "away": 0.665
+        "home": 0.34,
+        "away": 0.66
        },
        "pin": {},
        "edge": {},
@@ -1118,8 +1118,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.55,
-        "under": 0.45
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {},
        "edge": {},
@@ -1178,8 +1178,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.55,
-        "under": 0.45
+        "over": 0.555,
+        "under": 0.445
        },
        "pin": {},
        "edge": {},
@@ -1444,14 +1444,14 @@
       "away": 0.515
      },
      "pin": {
-      "home": 0.2341,
-      "draw": 0.2497,
-      "away": 0.5162
+      "home": 0.2401,
+      "draw": 0.2519,
+      "away": 0.508
      },
      "edge": {
-      "home": 0.0003,
-      "draw": -0.0148,
-      "away": -0.0113
+      "home": 0.0063,
+      "draw": -0.0126,
+      "away": -0.0195
      },
      "tok": {
       "home": "39926714433619626432033937845382338805282751578620877690937144014459019361346",
@@ -1486,8 +1486,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.605,
-        "under": 0.395
+        "over": 0.615,
+        "under": 0.385
        },
        "pin": {},
        "edge": {},
@@ -1654,14 +1654,14 @@
       "away": 0.675
      },
      "pin": {
-      "home": 0.1233,
-      "draw": 0.212,
-      "away": 0.6647
+      "home": 0.1234,
+      "draw": 0.2123,
+      "away": 0.6643
      },
      "edge": {
-      "home": 0.0032,
-      "draw": -0.0012,
-      "away": -0.0212
+      "home": 0.0033,
+      "draw": -0.0008,
+      "away": -0.0216
      },
      "tok": {
       "home": "76272992338131049269503837472065230348665283316565080133411470524058681527889",
@@ -1700,12 +1700,12 @@
         "under": 0.515
        },
        "pin": {
-        "over": 0.4874,
-        "under": 0.5126
+        "over": 0.4884,
+        "under": 0.5116
        },
        "edge": {
-        "over": -0.0101,
-        "under": -0.0149
+        "over": -0.0091,
+        "under": -0.0159
        },
        "mid": "7283755",
        "tok": {
@@ -1860,7 +1860,7 @@
      "ligue": "Italy - Serie C Group B",
      "pm": {
       "home": 0.515,
-      "draw": 0.255,
+      "draw": 0.26,
       "away": 0.23
      },
      "pin": {
@@ -1870,7 +1870,7 @@
      },
      "edge": {
       "home": -0.0199,
-      "draw": -0.0044,
+      "draw": -0.0095,
       "away": -0.0065
      },
      "tok": {
@@ -1906,8 +1906,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {},
        "edge": {},
@@ -1974,8 +1974,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.575,
-        "under": 0.425
+        "over": 0.58,
+        "under": 0.42
        },
        "pin": {},
        "edge": {},
@@ -2064,7 +2064,7 @@
      "ligue": "uefa-womens-world-cup-qualification",
      "pm": {
       "home": 0.0345,
-      "draw": 0.075,
+      "draw": 0.085,
       "away": 0.89
      },
      "pin": {},
@@ -2259,7 +2259,7 @@
      "pm": {
       "home": 0.42,
       "draw": 0.275,
-      "away": 0.3
+      "away": 0.32
      },
      "pin": {
       "home": 0.4054,
@@ -2269,7 +2269,7 @@
      "edge": {
       "home": -0.0267,
       "draw": -0.0075,
-      "away": 0.0066
+      "away": -0.0138
      },
      "tok": {
       "home": "96323950691584920224629546141970477404082999919400276241772996012183222264727",
@@ -2290,8 +2290,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.44,
-        "away": 0.56
+        "home": 0.42,
+        "away": 0.58
        },
        "pin": {},
        "edge": {},
@@ -2438,8 +2438,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.345,
-        "away": 0.655
+        "home": 0.34,
+        "away": 0.66
        },
        "pin": {},
        "edge": {},
@@ -2498,8 +2498,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.345,
-        "away": 0.655
+        "home": 0.32,
+        "away": 0.68
        },
        "pin": {},
        "edge": {},
@@ -2512,8 +2512,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.635,
-        "under": 0.365
+        "over": 0.64,
+        "under": 0.36
        },
        "pin": {},
        "edge": {},
@@ -2566,8 +2566,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.32,
-        "away": 0.68
+        "home": 0.375,
+        "away": 0.625
        },
        "pin": {},
        "edge": {},
@@ -2640,8 +2640,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.485,
-        "away": 0.515
+        "home": 0.475,
+        "away": 0.525
        },
        "pin": {},
        "edge": {},
@@ -2916,8 +2916,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.35,
+        "away": 0.65
        },
        "pin": {},
        "edge": {},
@@ -3132,8 +3132,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.335,
-        "away": 0.665
+        "home": 0.35,
+        "away": 0.65
        },
        "pin": {},
        "edge": {},
@@ -3451,7 +3451,7 @@
      "start": "2026-12-01T19:15:00Z",
      "ligue": "uefa-womens-world-cup-qualification",
      "pm": {
-      "home": 0.245,
+      "home": 0.27,
       "draw": 0.205,
       "away": 0.67
      },
@@ -3544,8 +3544,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.255,
-        "away": 0.745
+        "home": 0.245,
+        "away": 0.755
        },
        "pin": {},
        "edge": {},
@@ -3680,8 +3680,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.21,
+        "away": 0.79
        },
        "pin": {},
        "edge": {},
@@ -4044,8 +4044,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.235,
-        "away": 0.765
+        "home": 0.22,
+        "away": 0.78
        },
        "pin": {},
        "edge": {},
@@ -4359,7 +4359,7 @@
      "pm": {
       "home": 0.135,
       "draw": 0.215,
-      "away": 0.635
+      "away": 0.64
      },
      "pin": {
       "home": 0.1623,
@@ -4369,7 +4369,7 @@
      "edge": {
       "home": 0.0214,
       "draw": 0.0041,
-      "away": -0.0364
+      "away": -0.0414
      },
      "tok": {
       "home": "68439165794761723441189141090235969462666219629434906763471640640752205970454",
@@ -4450,8 +4450,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.225,
-        "away": 0.775
+        "home": 0.22,
+        "away": 0.78
        },
        "pin": {},
        "edge": {},
@@ -4518,8 +4518,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.23,
-        "away": 0.77
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -4689,7 +4689,7 @@
      "start": "2026-12-01T19:45:00Z",
      "ligue": "England - League 1",
      "pm": {
-      "home": 0.37,
+      "home": 0.365,
       "draw": 0.245,
       "away": 0.415
      },
@@ -4699,7 +4699,7 @@
       "away": 0.391
      },
      "edge": {
-      "home": -0.0162,
+      "home": -0.0112,
       "draw": -0.0106,
       "away": -0.0362
      },
@@ -4722,8 +4722,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.19,
-        "away": 0.81
+        "home": 0.185,
+        "away": 0.815
        },
        "pin": {},
        "edge": {},
@@ -4864,8 +4864,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.12,
-        "away": 0.88
+        "home": 0.125,
+        "away": 0.875
        },
        "pin": {},
        "edge": {},
@@ -5043,7 +5043,7 @@
      "pm": {
       "home": 0.67,
       "draw": 0.2,
-      "away": 0.13
+      "away": 0.125
      },
      "pin": {
       "home": 0.6583,
@@ -5053,7 +5053,7 @@
      "edge": {
       "home": -0.0227,
       "draw": -0.0116,
-      "away": 0.0096
+      "away": 0.0148
      },
      "tok": {
       "home": "114307538890612787727943846003200167764454257256050215887053182540971494870248",
@@ -5393,9 +5393,9 @@
      "start": "2026-12-01T16:30:00Z",
      "ligue": "Bulgaria - First League",
      "pm": {
-      "home": 0.0955,
-      "draw": 0.55,
-      "away": 0.385
+      "home": 0.0915,
+      "draw": 0.545,
+      "away": 0.39
      },
      "pin": {
       "home": 0.0969,
@@ -5403,9 +5403,9 @@
       "away": 0.699
      },
      "edge": {
-      "home": -0.0029,
-      "draw": -0.3583,
-      "away": 0.3022
+      "home": 0.0013,
+      "draw": -0.3533,
+      "away": 0.2971
      },
      "tok": {
       "home": "46519968744609997803376686856751626127658451227183290575657928255693512548536",
@@ -5655,9 +5655,9 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "romania-1",
      "pm": {
-      "home": 0.51,
+      "home": 0.515,
       "draw": 0.265,
-      "away": 0.23
+      "away": 0.225
      },
      "pin": {},
      "edge": {},
@@ -5694,8 +5694,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.455,
-        "under": 0.545
+        "over": 0.465,
+        "under": 0.535
        },
        "pin": {},
        "edge": {},
@@ -5816,8 +5816,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.24,
-        "away": 0.76
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -5830,8 +5830,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.62,
-        "under": 0.38
+        "over": 0.615,
+        "under": 0.385
        },
        "pin": {},
        "edge": {},
@@ -5853,7 +5853,7 @@
      "pm": {
       "home": 0.595,
       "draw": 0.205,
-      "away": 0.205
+      "away": 0.195
      },
      "pin": {},
      "edge": {},
@@ -5876,8 +5876,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.36,
-        "away": 0.64
+        "home": 0.37,
+        "away": 0.63
        },
        "pin": {},
        "edge": {},
@@ -5950,8 +5950,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.555,
-        "under": 0.445
+        "over": 0.56,
+        "under": 0.44
        },
        "pin": {},
        "edge": {},
@@ -6262,7 +6262,7 @@
      "ligue": "Italy - Cup",
      "pm": {
       "home": 0.785,
-      "draw": 0.135,
+      "draw": 0.14,
       "away": 0.07
      },
      "pin": {
@@ -6272,7 +6272,7 @@
      },
      "edge": {
       "home": -0.0227,
-      "draw": 0.0024,
+      "draw": -0.0028,
       "away": 0.0127
      },
      "tok": {
@@ -6354,8 +6354,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.35,
-        "away": 0.65
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -6824,7 +6824,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T08:43:55Z",
+  "pinnfeed": "2026-11-30T08:54:16Z",
   "oddsapi": "2026-11-30T06:44:55Z"
  },
  "combo_bankroll": 98.0,
@@ -7219,7 +7219,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T08:43:55Z",
+  "last_watch": "2026-11-30T08:54:16Z",
   "last_totals": "2026-11-30T08:42:55Z",
   "bilan": {
    "laliga_outsiders": {
