@@ -622,10 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 60
+  "2026-11-30": 63
  },
  "log": [
-  "2026-11-28T22:33:54Z GAGN\u00c9 US Castanet vs. Pau FC / Pau FC \u2014 NON : +3.53 $ \u2192 bankroll 81.63 $",
   "2026-11-28T22:36:28Z foot : 253 matchs Polymarket, 794 Pinnacle, 205 appari\u00e9s, 35 pistes",
   "2026-11-28T22:46:33Z foot : 250 matchs Polymarket, 796 Pinnacle, 202 appari\u00e9s, 37 pistes",
   "2026-11-28T22:56:30Z foot : 251 matchs Polymarket, 796 Pinnacle, 202 appari\u00e9s, 37 pistes",
@@ -824,14 +823,15 @@
   "2026-11-30T02:53:51Z foot : 27 matchs Polymarket, 682 Pinnacle, 18 appari\u00e9s, 3 pistes",
   "2026-11-30T03:03:50Z foot : 29 matchs Polymarket, 681 Pinnacle, 18 appari\u00e9s, 4 pistes",
   "2026-11-30T03:14:00Z foot : 29 matchs Polymarket, 687 Pinnacle, 18 appari\u00e9s, 3 pistes",
-  "2026-11-30T03:24:01Z foot : 29 matchs Polymarket, 686 Pinnacle, 18 appari\u00e9s, 3 pistes"
+  "2026-11-30T03:24:01Z foot : 29 matchs Polymarket, 686 Pinnacle, 18 appari\u00e9s, 3 pistes",
+  "2026-11-30T03:34:01Z foot : 29 matchs Polymarket, 687 Pinnacle, 18 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-11-30T03:23:55Z",
+ "last_scan": "2026-11-30T03:33:55Z",
  "odds_remaining": 472,
  "odds_used": 28,
  "watch": {
   "foot": {
-   "at": "2026-11-30T03:24:01Z",
+   "at": "2026-11-30T03:34:01Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1113,7 +1113,7 @@
      "start": "2026-11-30T15:00:00Z",
      "ligue": "bulgaria-parva-liga-2026",
      "pm": {
-      "home": 0.0595,
+      "home": 0.065,
       "draw": 0.42,
       "away": 0.555
      },
@@ -1152,8 +1152,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.45,
-        "under": 0.55
+        "over": 0.455,
+        "under": 0.545
        },
        "pin": {},
        "edge": {},
@@ -1490,8 +1490,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.2,
-        "away": 0.8
+        "home": 0.205,
+        "away": 0.795
        },
        "pin": {},
        "edge": {},
@@ -1663,7 +1663,7 @@
      "pm": {
       "home": 0.0345,
       "draw": 0.1,
-      "away": 0.83
+      "away": 0.835
      },
      "pin": {},
      "edge": {},
@@ -2022,8 +2022,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.315,
+        "away": 0.685
        },
        "pin": {},
        "edge": {},
@@ -2057,19 +2057,19 @@
      "start": "2026-11-30T16:00:00Z",
      "ligue": "Turkey - Super League",
      "pm": {
-      "home": 0.275,
-      "draw": 0.24,
+      "home": 0.265,
+      "draw": 0.245,
       "away": 0.495
      },
      "pin": {
-      "home": 0.2703,
-      "draw": 0.2412,
-      "away": 0.4885
+      "home": 0.2691,
+      "draw": 0.2396,
+      "away": 0.4913
      },
      "edge": {
-      "home": -0.0146,
-      "draw": -0.0079,
-      "away": -0.019
+      "home": -0.0056,
+      "draw": -0.0146,
+      "away": -0.0162
      },
      "tok": {
       "home": "11140695578480562880250059269702669756613121413911583343179890738127183981201",
@@ -2600,8 +2600,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.365,
+        "away": 0.635
        },
        "pin": {},
        "edge": {},
@@ -2926,14 +2926,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T03:23:55Z",
+  "pinnfeed": "2026-11-30T03:33:55Z",
   "oddsapi": "2026-11-30T00:44:44Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T03:23:55Z",
+ "combo_try": "2026-11-30T03:33:55Z",
  "lab": {
   "open": [
    {
@@ -3216,7 +3216,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T03:23:55Z",
+  "last_watch": "2026-11-30T03:33:55Z",
   "last_totals": "2026-11-30T03:12:55Z",
   "bilan": {
    "laliga_outsiders": {
