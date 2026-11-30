@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T11:42:16Z
+Mis à jour : 2026-11-30T11:44:33Z
 
-- Bankroll disponible : **94.72 $** (départ 100 $)
-- En jeu : 3 pari(s), 6.12 $
+- Bankroll disponible : **92.72 $** (départ 100 $)
+- En jeu : 4 pari(s), 8.12 $
 - Réglés : 26 (gagnés 9, perdus 17)
 - Résultat réel : **+0.83 $** (ROI +1.6%)
 - Résultat « attendu » selon Pinnacle : +7.91 $
@@ -17,6 +17,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
 | Persiku Kudus vs. PSMS Medan (2026-11-30T08:30) | PSMS Medan — NON | 0.21 | 26% | 1.09 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia (2026-11-30T15:00) | PFC Levski Sofia — OUI | 0.54 | 70% | 2.76 $ |
+| CD Extremadura vs. Real Betis Balompié (2026-12-01T20:00) | Real Betis Balompié — NON | 0.26 | 30% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -38,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 | Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 207 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 210 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 469 / 500
