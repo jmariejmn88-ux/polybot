@@ -1,6 +1,6 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 78.9961,
+  "bankroll": 76.6595,
   "created": "2026-11-24 18:46:36 UTC",
   "open": [
     {
@@ -35,6 +35,39 @@
       },
       "reason": "modèle 0.55 vs prix 0.42 → avantage +0.116",
       "opened_at": "2026-11-30 00:06:47 UTC"
+    },
+    {
+      "slug": "btc-updown-15m-1795996800",
+      "title": "Bitcoin Up or Down - November 29, 7:00PM-7:15PM ET",
+      "asset": "btc",
+      "side": "Down",
+      "price": 0.45,
+      "shares": 5.0,
+      "cost": 2.3366,
+      "model_p": 0.5459,
+      "edge": 0.0786,
+      "model_raw": 0.4018,
+      "secs_left": 316,
+      "spot": 59968.63,
+      "open_price": 59938.91,
+      "sigma_min": 0.00093,
+      "fee": 0.0866,
+      "mode": "PAPER",
+      "kelly_f": 0.1476,
+      "kelly_stake": 2.91,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 1.31,
+        "whale_net24_usd": -101831030,
+        "whale_buyshare24": 0.442,
+        "funding": 4.988528319959956e-05,
+        "funding_pct": 50,
+        "funding_band": "typical",
+        "oi_pct": 25,
+        "oi_band": "bottom 25%"
+      },
+      "reason": "modèle 0.55 vs prix 0.45 → avantage +0.079",
+      "opened_at": "2026-11-30 00:09:45 UTC"
     }
   ],
   "closed": [
@@ -2234,15 +2267,6 @@
     }
   ],
   "log": [
-    "2026-11-29 21:41:44 UTC  — exécution — MODE : PAPER",
-    "2026-11-29 21:41:44 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-11-29 21:42:44 UTC  — exécution — MODE : PAPER",
-    "2026-11-29 21:42:44 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-11-29 21:43:44 UTC  — exécution — MODE : PAPER",
-    "2026-11-29 21:43:44 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-11-29 21:44:44 UTC  — exécution — MODE : PAPER",
-    "2026-11-29 21:44:44 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-11-29 21:45:44 UTC  — exécution — MODE : PAPER",
     "2026-11-29 21:45:44 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-11-29 21:46:44 UTC  — exécution — MODE : PAPER",
     "2026-11-29 21:46:44 UTC  ⏸ nombre max de paris du jour atteint",
@@ -2533,7 +2557,16 @@
     "2026-11-30 00:05:45 UTC  ETH ouverture 1,654.49 spot 1,654.00 σ/min 0.110% → P(Up) modèle 0.37 (brut 0.46, marché 0.28) | pas d'avantage suffisant (+0.004 sur Down à 0.61)",
     "2026-11-30 00:06:44 UTC  — exécution — MODE : PAPER",
     "2026-11-30 00:06:45 UTC  BTC ouverture 59,939.50 spot 59,954.49 σ/min 0.096% → P(Up) modèle 0.42 (brut 0.54, marché 0.31) | pas d'avantage suffisant (+0.049 sur Down à 0.51)",
-    "2026-11-30 00:06:47 UTC  ETH ouverture 1,654.49 spot 1,656.01 σ/min 0.111% → P(Up) modèle 0.45 (brut 0.62, marché 0.28) | 🟢 ACHAT fictif 5.00 parts Down à 0.42 (coût 2.19 $, avantage +0.116, Kelly ¼ suggère 4.19 $) | baleines x0.87, funding typical"
+    "2026-11-30 00:06:47 UTC  ETH ouverture 1,654.49 spot 1,656.01 σ/min 0.111% → P(Up) modèle 0.45 (brut 0.62, marché 0.28) | 🟢 ACHAT fictif 5.00 parts Down à 0.42 (coût 2.19 $, avantage +0.116, Kelly ¼ suggère 4.19 $) | baleines x0.87, funding typical",
+    "2026-11-30 00:07:44 UTC  — exécution — MODE : PAPER",
+    "2026-11-30 00:07:45 UTC  BTC ouverture 59,939.50 spot 59,895.79 σ/min 0.096% → P(Up) modèle 0.35 (brut 0.38, marché 0.31) | pas d'avantage suffisant (-0.009 sur Up à 0.34)",
+    "2026-11-30 00:07:45 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-11-30 00:08:44 UTC  — exécution — MODE : PAPER",
+    "2026-11-30 00:08:45 UTC  BTC ouverture 59,938.91 spot 59,948.25 σ/min 0.095% → P(Up) modèle 0.42 (brut 0.53, marché 0.31) | pas d'avantage suffisant (+0.024 sur Down à 0.54)",
+    "2026-11-30 00:08:45 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-11-30 00:09:44 UTC  — exécution — MODE : PAPER",
+    "2026-11-30 00:09:45 UTC  BTC ouverture 59,938.91 spot 59,968.63 σ/min 0.093% → P(Up) modèle 0.45 (brut 0.60, marché 0.31) | 🟢 ACHAT fictif 5.00 parts Down à 0.45 (coût 2.34 $, avantage +0.079, Kelly ¼ suggère 2.91 $) | baleines x1.31, funding typical",
+    "2026-11-30 00:09:45 UTC  ETH : déjà positionné sur cette fenêtre"
   ],
   "halted": false,
   "last_report": "2026-11-29",
