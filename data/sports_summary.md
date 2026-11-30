@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T14:12:16Z
+Mis à jour : 2026-11-30T14:17:16Z
 
 - Bankroll disponible : **89.51 $** (départ 100 $)
-- En jeu : 5 pari(s), 11.32 $
-- Réglés : 26 (gagnés 9, perdus 17)
-- Résultat réel : **+0.83 $** (ROI +1.6%)
-- Résultat « attendu » selon Pinnacle : +7.91 $
+- En jeu : 4 pari(s), 10.23 $
+- Réglés : 27 (gagnés 9, perdus 18)
+- Résultat réel : **-0.26 $** (ROI -0.5%)
+- Résultat « attendu » selon Pinnacle : +8.12 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,7 +15,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | FK Zemun vs. FK Radnicki 1923 Kragujevac (2026-11-28T13:00) | FK Radnicki 1923 Kragujevac — OUI | 0.44 | 49% | 2.26 $ |
-| Persiku Kudus vs. PSMS Medan (2026-11-30T08:30) | PSMS Medan — NON | 0.21 | 26% | 1.09 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia (2026-11-30T15:00) | PFC Levski Sofia — OUI | 0.54 | 70% | 2.76 $ |
 | CD Extremadura vs. Real Betis Balompié (2026-12-01T20:00) | Real Betis Balompié — NON | 0.26 | 30% | 2.00 $ |
 | Poland vs. Ireland (2026-12-01T17:00) | Ireland — NON | 0.63 | 68% | 3.21 $ |
@@ -24,6 +23,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Persiku Kudus vs. PSMS Medan | PSMS Medan — NON | perdu | -1.09 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
@@ -38,7 +38,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
-| Stranraer FC vs. Clachnacuddin FC | Stranraer FC — NON | gagné | +3.70 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 252 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 255 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 468 / 500
