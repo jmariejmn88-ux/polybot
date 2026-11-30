@@ -622,10 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 48
+  "2026-11-30": 51
  },
  "log": [
-  "2026-11-28T22:06:12Z foot : 253 matchs Polymarket, 792 Pinnacle, 205 appari\u00e9s, 38 pistes",
   "2026-11-28T22:16:17Z foot : 253 matchs Polymarket, 794 Pinnacle, 205 appari\u00e9s, 35 pistes",
   "2026-11-28T22:26:30Z foot : 253 matchs Polymarket, 794 Pinnacle, 205 appari\u00e9s, 35 pistes",
   "2026-11-28T22:28:54Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Palermo FC vs. Benevento Calcio -1.00 $",
@@ -824,14 +823,15 @@
   "2026-11-30T02:11:51Z foot : 28 matchs Polymarket, 678 Pinnacle, 19 appari\u00e9s, 3 pistes",
   "2026-11-30T02:21:50Z foot : 28 matchs Polymarket, 680 Pinnacle, 19 appari\u00e9s, 3 pistes",
   "2026-11-30T02:32:51Z foot : 28 matchs Polymarket, 682 Pinnacle, 19 appari\u00e9s, 3 pistes",
-  "2026-11-30T02:42:51Z foot : 28 matchs Polymarket, 682 Pinnacle, 19 appari\u00e9s, 3 pistes"
+  "2026-11-30T02:42:51Z foot : 28 matchs Polymarket, 682 Pinnacle, 19 appari\u00e9s, 3 pistes",
+  "2026-11-30T02:53:51Z foot : 27 matchs Polymarket, 682 Pinnacle, 18 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-11-30T02:42:45Z",
+ "last_scan": "2026-11-30T02:53:44Z",
  "odds_remaining": 472,
  "odds_used": 28,
  "watch": {
   "foot": {
-   "at": "2026-11-30T02:42:51Z",
+   "at": "2026-11-30T02:53:51Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1115,7 +1115,7 @@
      "pm": {
       "home": 0.077,
       "draw": 0.445,
-      "away": 0.505
+      "away": 0.515
      },
      "pin": {},
      "edge": {},
@@ -1348,8 +1348,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0335,
-        "away": 0.9665
+        "home": 0.033,
+        "away": 0.967
        },
        "pin": {},
        "edge": {},
@@ -1870,74 +1870,6 @@
      }
     },
     {
-     "slug": "mex-caz-leo-2026-11-29",
-     "match": "CF Cruz Azul vs. Club Le\u00f3n FC",
-     "t1": "CF Cruz Azul",
-     "t2": "Club Le\u00f3n FC",
-     "start": "2026-11-30T03:00:00Z",
-     "ligue": "Mexico - Liga MX",
-     "pm": {
-      "home": 0.535,
-      "draw": 0.245,
-      "away": 0.225
-     },
-     "pin": {
-      "home": 0.5239,
-      "draw": 0.25,
-      "away": 0.2261
-     },
-     "edge": {
-      "home": -0.0235,
-      "draw": -0.0042,
-      "away": -0.0076
-     },
-     "tok": {
-      "home": "29631871160673242399457042602585077161904920457343676311265591795562296181479",
-      "draw": "30003110521874421521205692161564583594973566076861135222906605135869587035799",
-      "away": "114719467040225901279666655841254827386393686304104103021077987637471266329937"
-     },
-     "mid": {
-      "home": "7362727",
-      "draw": "7362728",
-      "away": "7362729"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.29,
-        "away": 0.71
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7440785",
-       "tok": {
-        "home": "24957887922054774593104950661817999723607163161468692422991743987101823899798",
-        "away": "16462860766446131538471171919244474374251510667710284833618942026505196113471"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7440797",
-       "tok": {
-        "over": "4831779460748493215381160675311418586985269592827796815542183589056759709104",
-        "under": "55726071457955477904335769660444890199551101843791378082264217037274803471900"
-       }
-      }
-     }
-    },
-    {
      "slug": "mar1-irt-hua-2026-11-30",
      "match": "IR Tanger vs. HUS Agadir",
      "t1": "IR Tanger",
@@ -1945,8 +1877,8 @@
      "start": "2026-11-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.425,
-      "draw": 0.315,
+      "home": 0.42,
+      "draw": 0.31,
       "away": 0.28
      },
      "pin": {},
@@ -1970,8 +1902,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.325,
+        "away": 0.675
        },
        "pin": {},
        "edge": {},
@@ -2006,8 +1938,8 @@
      "ligue": "Turkey - Super League",
      "pm": {
       "home": 0.265,
-      "draw": 0.24,
-      "away": 0.505
+      "draw": 0.245,
+      "away": 0.495
      },
      "pin": {
       "home": 0.2703,
@@ -2016,8 +1948,8 @@
      },
      "edge": {
       "home": -0.0044,
-      "draw": -0.0079,
-      "away": -0.029
+      "draw": -0.0131,
+      "away": -0.019
      },
      "tok": {
       "home": "11140695578480562880250059269702669756613121413911583343179890738127183981201",
@@ -2098,8 +2030,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.35,
-        "away": 0.65
+        "home": 0.32,
+        "away": 0.68
        },
        "pin": {},
        "edge": {},
@@ -2133,7 +2065,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "romania-1",
      "pm": {
-      "home": 0.555,
+      "home": 0.55,
       "draw": 0.26,
       "away": 0.185
      },
@@ -2193,7 +2125,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "Denmark - Superliga",
      "pm": {
-      "home": 0.255,
+      "home": 0.26,
       "draw": 0.225,
       "away": 0.525
      },
@@ -2203,7 +2135,7 @@
       "away": 0.5127
      },
      "edge": {
-      "home": -0.003,
+      "home": -0.0081,
       "draw": -0.0078,
       "away": -0.0248
      },
@@ -2525,7 +2457,7 @@
      "pm": {
       "home": 0.385,
       "draw": 0.305,
-      "away": 0.335
+      "away": 0.33
      },
      "pin": {},
      "edge": {},
@@ -2548,8 +2480,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -2874,14 +2806,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T02:42:45Z",
+  "pinnfeed": "2026-11-30T02:53:44Z",
   "oddsapi": "2026-11-30T00:44:44Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T02:42:45Z",
+ "combo_try": "2026-11-30T02:53:44Z",
  "lab": {
   "open": [
    {
@@ -3164,7 +3096,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T02:42:45Z",
+  "last_watch": "2026-11-30T02:53:44Z",
   "last_totals": "2026-11-30T02:42:54Z",
   "bilan": {
    "laliga_outsiders": {

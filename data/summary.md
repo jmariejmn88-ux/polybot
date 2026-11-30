@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-11-30 02:48:44 UTC_
+_Mis à jour : 2026-11-30 02:53:44 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,16 +36,6 @@ _Mis à jour : 2026-11-30 02:48:44 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-11-30 02:39:44 UTC  — exécution — MODE : PAPER
-2026-11-30 02:39:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
-2026-11-30 02:40:44 UTC  — exécution — MODE : PAPER
-2026-11-30 02:40:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
-2026-11-30 02:41:44 UTC  — exécution — MODE : PAPER
-2026-11-30 02:41:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
-2026-11-30 02:42:44 UTC  — exécution — MODE : PAPER
-2026-11-30 02:42:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
-2026-11-30 02:43:44 UTC  — exécution — MODE : PAPER
-2026-11-30 02:43:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
 2026-11-30 02:44:44 UTC  — exécution — MODE : PAPER
 2026-11-30 02:44:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
 2026-11-30 02:45:44 UTC  — exécution — MODE : PAPER
@@ -56,4 +46,14 @@ _Mis à jour : 2026-11-30 02:48:44 UTC_
 2026-11-30 02:47:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
 2026-11-30 02:48:44 UTC  — exécution — MODE : PAPER
 2026-11-30 02:48:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 02:49:44 UTC  — exécution — MODE : PAPER
+2026-11-30 02:49:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 02:50:44 UTC  — exécution — MODE : PAPER
+2026-11-30 02:50:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 02:51:44 UTC  — exécution — MODE : PAPER
+2026-11-30 02:51:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 02:52:44 UTC  — exécution — MODE : PAPER
+2026-11-30 02:52:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
+2026-11-30 02:53:44 UTC  — exécution — MODE : PAPER
+2026-11-30 02:53:44 UTC  ⏸ perte du jour -11.59 $ ≥ limite : pause jusqu'à demain
 ```
