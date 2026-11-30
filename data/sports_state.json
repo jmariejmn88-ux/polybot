@@ -622,12 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 84
+  "2026-11-30": 87
  },
  "log": [
-  "2026-11-29T00:17:31Z foot : 247 matchs Polymarket, 808 Pinnacle, 199 appari\u00e9s, 34 pistes",
-  "2026-11-29T00:27:33Z foot : 247 matchs Polymarket, 808 Pinnacle, 199 appari\u00e9s, 35 pistes",
-  "2026-11-29T00:37:30Z foot : 247 matchs Polymarket, 809 Pinnacle, 199 appari\u00e9s, 39 pistes",
   "2026-11-29T00:43:55Z nba : 11 matchs Polymarket, 4 Pinnacle, 3 appari\u00e9s, 1 pistes",
   "2026-11-29T00:48:28Z foot : 241 matchs Polymarket, 812 Pinnacle, 194 appari\u00e9s, 33 pistes",
   "2026-11-29T00:58:31Z foot : 241 matchs Polymarket, 812 Pinnacle, 194 appari\u00e9s, 35 pistes",
@@ -824,14 +821,17 @@
   "2026-11-30T04:34:03Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
   "2026-11-30T04:44:01Z foot : 31 matchs Polymarket, 693 Pinnacle, 20 appari\u00e9s, 6 pistes",
   "2026-11-30T04:44:02Z ignor\u00e9 (avantage 21% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
-  "2026-11-30T04:44:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
+  "2026-11-30T04:44:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI",
+  "2026-11-30T04:54:02Z foot : 31 matchs Polymarket, 693 Pinnacle, 20 appari\u00e9s, 6 pistes",
+  "2026-11-30T04:54:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / Draw (FC Dunav Ruse vs. PFC CSKA Sofia) \u2014 NON",
+  "2026-11-30T04:54:02Z ignor\u00e9 (avantage 22% suspect) : FC Dunav Ruse vs. PFC CSKA Sofia / PFC CSKA Sofia \u2014 OUI"
  ],
- "last_scan": "2026-11-30T04:43:55Z",
+ "last_scan": "2026-11-30T04:53:55Z",
  "odds_remaining": 471,
  "odds_used": 29,
  "watch": {
   "foot": {
-   "at": "2026-11-30T04:44:01Z",
+   "at": "2026-11-30T04:54:02Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1024,8 +1024,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.54,
-        "under": 0.46
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {},
        "edge": {},
@@ -1113,9 +1113,9 @@
      "start": "2026-11-30T15:00:00Z",
      "ligue": "bulgaria-parva-liga-2026",
      "pm": {
-      "home": 0.03,
-      "draw": 0.5,
-      "away": 0.51
+      "home": 0.0295,
+      "draw": 0.515,
+      "away": 0.5
      },
      "pin": {},
      "edge": {},
@@ -1138,8 +1138,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.329,
-        "away": 0.671
+        "home": 0.3285,
+        "away": 0.6715
        },
        "pin": {},
        "edge": {},
@@ -1595,7 +1595,7 @@
      "pm": {
       "home": 0.61,
       "draw": 0.225,
-      "away": 0.165
+      "away": 0.17
      },
      "pin": {
       "home": 0.595,
@@ -1605,7 +1605,7 @@
      "edge": {
       "home": -0.0269,
       "draw": -0.0095,
-      "away": 0.0089
+      "away": 0.0037
      },
      "tok": {
       "home": "57228353948403908073068695262574323646376730239725329357407908921301427883217",
@@ -1997,9 +1997,9 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "Poland - Ekstraklasa",
      "pm": {
-      "home": 0.445,
+      "home": 0.45,
       "draw": 0.275,
-      "away": 0.275
+      "away": 0.28
      },
      "pin": {
       "home": 0.4462,
@@ -2007,9 +2007,9 @@
       "away": 0.2813
      },
      "edge": {
-      "home": -0.0112,
+      "home": -0.0162,
       "draw": -0.0124,
-      "away": -0.0037
+      "away": -0.0088
      },
      "tok": {
       "home": "17966441195054324837065524842654897079508078302513856440252037357563044845032",
@@ -2071,7 +2071,7 @@
      "start": "2026-12-01T16:30:00Z",
      "ligue": "Bulgaria - First League",
      "pm": {
-      "home": 0.0685,
+      "home": 0.0575,
       "draw": 0.515,
       "away": 0.435
      },
@@ -2081,7 +2081,7 @@
       "away": 0.6772
      },
      "edge": {
-      "home": -0.0016,
+      "home": 0.0098,
       "draw": -0.2747,
       "away": 0.2299
      },
@@ -2124,8 +2124,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.57,
-        "under": 0.43
+        "over": 0.555,
+        "under": 0.445
        },
        "pin": {},
        "edge": {},
@@ -2145,9 +2145,9 @@
      "start": "2026-11-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.43,
+      "home": 0.42,
       "draw": 0.315,
-      "away": 0.27
+      "away": 0.275
      },
      "pin": {},
      "edge": {},
@@ -2333,7 +2333,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "romania-1",
      "pm": {
-      "home": 0.555,
+      "home": 0.55,
       "draw": 0.26,
       "away": 0.19
      },
@@ -2393,7 +2393,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "Denmark - Superliga",
      "pm": {
-      "home": 0.255,
+      "home": 0.26,
       "draw": 0.225,
       "away": 0.525
      },
@@ -2403,7 +2403,7 @@
       "away": 0.5127
      },
      "edge": {
-      "home": -0.003,
+      "home": -0.0081,
       "draw": -0.0078,
       "away": -0.0248
      },
@@ -2529,7 +2529,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "norway-eliteserien",
      "pm": {
-      "home": 0.585,
+      "home": 0.595,
       "draw": 0.205,
       "away": 0.195
      },
@@ -2748,8 +2748,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.355,
-        "away": 0.645
+        "home": 0.315,
+        "away": 0.685
        },
        "pin": {},
        "edge": {},
@@ -3072,14 +3072,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T04:43:55Z",
+  "pinnfeed": "2026-11-30T04:53:55Z",
   "oddsapi": "2026-11-30T03:44:55Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T04:43:55Z",
+ "combo_try": "2026-11-30T04:53:55Z",
  "lab": {
   "open": [
    {
@@ -3362,7 +3362,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T04:43:55Z",
+  "last_watch": "2026-11-30T04:53:55Z",
   "last_totals": "2026-11-30T04:42:55Z",
   "bilan": {
    "laliga_outsiders": {
