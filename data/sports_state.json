@@ -622,10 +622,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-11-30": 15
+  "2026-11-30": 18
  },
  "log": [
-  "2026-11-28T20:45:16Z foot : 261 matchs Polymarket, 811 Pinnacle, 212 appari\u00e9s, 40 pistes",
   "2026-11-28T20:55:17Z foot : 253 matchs Polymarket, 811 Pinnacle, 205 appari\u00e9s, 38 pistes",
   "2026-11-28T21:05:23Z foot : 252 matchs Polymarket, 795 Pinnacle, 206 appari\u00e9s, 38 pistes",
   "2026-11-28T21:15:16Z foot : 252 matchs Polymarket, 799 Pinnacle, 206 appari\u00e9s, 33 pistes",
@@ -824,14 +823,15 @@
   "2026-11-30T00:29:50Z foot : 29 matchs Polymarket, 675 Pinnacle, 20 appari\u00e9s, 3 pistes",
   "2026-11-30T00:39:51Z foot : 29 matchs Polymarket, 674 Pinnacle, 20 appari\u00e9s, 3 pistes",
   "2026-11-30T00:44:45Z nba : 6 matchs Polymarket, 6 Pinnacle, 2 appari\u00e9s, 0 pistes",
-  "2026-11-30T00:49:51Z foot : 29 matchs Polymarket, 676 Pinnacle, 20 appari\u00e9s, 3 pistes"
+  "2026-11-30T00:49:51Z foot : 29 matchs Polymarket, 676 Pinnacle, 20 appari\u00e9s, 3 pistes",
+  "2026-11-30T00:59:51Z foot : 28 matchs Polymarket, 676 Pinnacle, 19 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-11-30T00:49:44Z",
+ "last_scan": "2026-11-30T00:59:44Z",
  "odds_remaining": 472,
  "odds_used": 28,
  "watch": {
   "foot": {
-   "at": "2026-11-30T00:49:51Z",
+   "at": "2026-11-30T00:59:51Z",
    "games": [
     {
      "slug": "isp-neu-pun-2026-11-30",
@@ -1024,8 +1024,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {},
        "edge": {},
@@ -1152,8 +1152,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.445,
-        "under": 0.555
+        "over": 0.44,
+        "under": 0.56
        },
        "pin": {},
        "edge": {},
@@ -1422,8 +1422,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.62,
-        "away": 0.38
+        "home": 0.625,
+        "away": 0.375
        },
        "pin": {},
        "edge": {},
@@ -1457,19 +1457,19 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.355,
+      "home": 0.365,
       "draw": 0.245,
-      "away": 0.425
+      "away": 0.405
      },
      "pin": {
-      "home": 0.3491,
-      "draw": 0.2419,
-      "away": 0.409
+      "home": 0.3747,
+      "draw": 0.2385,
+      "away": 0.3868
      },
      "edge": {
-      "home": -0.0174,
-      "draw": -0.0124,
-      "away": -0.0282
+      "home": -0.0019,
+      "draw": -0.0157,
+      "away": -0.0302
      },
      "tok": {
       "home": "75566347307352293379466812768053099034670158633097906337428643379929114811561",
@@ -1490,8 +1490,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.18,
-        "away": 0.82
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -1558,8 +1558,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.28,
-        "away": 0.72
+        "home": 0.29,
+        "away": 0.71
        },
        "pin": {},
        "edge": {},
@@ -1870,74 +1870,6 @@
      }
     },
     {
-     "slug": "mex-gua-pac-2026-11-29",
-     "match": "CD Guadalajara vs. CF Pachuca",
-     "t1": "CD Guadalajara",
-     "t2": "CF Pachuca",
-     "start": "2026-11-30T01:07:00Z",
-     "ligue": "Mexico - Liga MX",
-     "pm": {
-      "home": 0.605,
-      "draw": 0.225,
-      "away": 0.165
-     },
-     "pin": {
-      "home": 0.6086,
-      "draw": 0.2306,
-      "away": 0.1608
-     },
-     "edge": {
-      "home": -0.0084,
-      "draw": -0.0031,
-      "away": -0.0111
-     },
-     "tok": {
-      "home": "8951508205304278129428925260217219377460872008987687227626073203065427441747",
-      "draw": "103953611951710556667560352380363989008821364197883273610506733914637053107770",
-      "away": "7923660417260424371934102733558007239813539866311817341369177286284133181235"
-     },
-     "mid": {
-      "home": "7361810",
-      "draw": "7361811",
-      "away": "7361812"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.355,
-        "away": 0.645
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7439235",
-       "tok": {
-        "home": "72019789356470191887267295028843557165386677955402920264420785989934564054102",
-        "away": "41921543031731350649457133285184303734363737632494417407675761002816711680343"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7439247",
-       "tok": {
-        "over": "68603825813026111507159518822096934981106102729474849816462005028633999264608",
-        "under": "4332724346899301868123305555269525757614757927534095275449537915121430646178"
-       }
-      }
-     }
-    },
-    {
      "slug": "mex-caz-leo-2026-11-29",
      "match": "CF Cruz Azul vs. Club Le\u00f3n FC",
      "t1": "CF Cruz Azul",
@@ -1945,19 +1877,19 @@
      "start": "2026-11-30T03:00:00Z",
      "ligue": "Mexico - Liga MX",
      "pm": {
-      "home": 0.525,
+      "home": 0.53,
       "draw": 0.245,
       "away": 0.23
      },
      "pin": {
-      "home": 0.5204,
-      "draw": 0.2478,
-      "away": 0.2318
+      "home": 0.5203,
+      "draw": 0.249,
+      "away": 0.2307
      },
      "edge": {
-      "home": -0.0171,
-      "draw": -0.0064,
-      "away": -0.007
+      "home": -0.0222,
+      "draw": -0.0052,
+      "away": -0.0082
      },
      "tok": {
       "home": "29631871160673242399457042602585077161904920457343676311265591795562296181479",
@@ -2014,7 +1946,7 @@
      "ligue": "morocco-1",
      "pm": {
       "home": 0.425,
-      "draw": 0.31,
+      "draw": 0.315,
       "away": 0.275
      },
      "pin": {},
@@ -2038,8 +1970,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.325,
+        "away": 0.675
        },
        "pin": {},
        "edge": {},
@@ -2201,7 +2133,7 @@
      "start": "2026-11-30T18:00:00Z",
      "ligue": "romania-1",
      "pm": {
-      "home": 0.56,
+      "home": 0.545,
       "draw": 0.26,
       "away": 0.185
      },
@@ -2399,7 +2331,7 @@
      "pm": {
       "home": 0.585,
       "draw": 0.215,
-      "away": 0.195
+      "away": 0.205
      },
      "pin": {},
      "edge": {},
@@ -2422,8 +2354,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.365,
-        "away": 0.635
+        "home": 0.36,
+        "away": 0.64
        },
        "pin": {},
        "edge": {},
@@ -2591,7 +2523,7 @@
      "start": "2026-11-30T12:00:00Z",
      "ligue": "idn2-games",
      "pm": {
-      "home": 0.345,
+      "home": 0.35,
       "draw": 0.255,
       "away": 0.31
      },
@@ -2616,8 +2548,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.44,
-        "away": 0.56
+        "home": 0.375,
+        "away": 0.625
        },
        "pin": {},
        "edge": {},
@@ -2942,14 +2874,14 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-11-30T00:49:44Z",
+  "pinnfeed": "2026-11-30T00:59:44Z",
   "oddsapi": "2026-11-30T00:44:44Z"
  },
  "combo_bankroll": 100.0,
  "combo_start": 100.0,
  "combos_open": [],
  "combos_closed": [],
- "combo_try": "2026-11-30T00:49:44Z",
+ "combo_try": "2026-11-30T00:59:44Z",
  "lab": {
   "open": [
    {
@@ -3232,7 +3164,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-11-30T00:49:44Z",
+  "last_watch": "2026-11-30T00:59:44Z",
   "last_totals": "2026-11-30T00:42:44Z",
   "bilan": {
    "laliga_outsiders": {
