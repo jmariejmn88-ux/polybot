@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T14:29:16Z
+Mis à jour : 2026-11-30T14:34:35Z
 
 - Bankroll disponible : **89.51 $** (départ 100 $)
 - En jeu : 4 pari(s), 10.23 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 258 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 261 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 468 / 500
