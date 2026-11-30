@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-11-30T15:44:47Z
+Mis à jour : 2026-11-30T15:50:35Z
 
 - Bankroll disponible : **89.51 $** (départ 100 $)
 - En jeu : 4 pari(s), 10.23 $
@@ -40,4 +40,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Emmen vs. Helmond Sport | FC Emmen — OUI | perdu | -2.19 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 282 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 468 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 467 / 500
