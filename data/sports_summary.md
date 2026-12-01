@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-01T13:23:10Z
+Mis à jour : 2026-12-01T13:25:38Z
 
-- Bankroll disponible : **91.67 $** (départ 100 $)
-- En jeu : 5 pari(s), 10.80 $
+- Bankroll disponible : **89.67 $** (départ 100 $)
+- En jeu : 6 pari(s), 12.80 $
 - Réglés : 28 (gagnés 10, perdus 18)
 - Résultat réel : **+2.48 $** (ROI +4.4%)
 - Résultat « attendu » selon Pinnacle : +8.31 $
@@ -19,6 +19,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Poland vs. Ireland (2026-12-01T17:00) | Ireland — NON | 0.63 | 68% | 3.21 $ |
 | NAC Breda vs. SC Genemuiden (2026-12-01T19:00) | NAC Breda — NON | 0.16 | 20% | 0.83 $ |
 | Slovenia vs. Netherlands (2026-12-01T15:00) | Netherlands — NON | 0.20 | 24% | 2.00 $ |
+| CD Numancia vs. Athletic Club (2026-12-01T20:00) | Athletic Club — NON | 0.28 | 32% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -40,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 | US Feurs vs. FC Annecy | US Feurs — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 240 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 243 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 495 / 500
