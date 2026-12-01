@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-01T20:10:35Z
+Mis à jour : 2026-12-01T20:15:50Z
 
 - Bankroll disponible : **86.02 $** (départ 100 $)
 - En jeu : 6 pari(s), 14.45 $
@@ -41,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
 | FCSB vs. FK Csíkszereda Miercurea Ciuc | FCSB — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 363 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 366 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 493 / 500
