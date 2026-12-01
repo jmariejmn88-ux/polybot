@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-01T21:23:35Z
+Mis à jour : 2026-12-01T21:25:47Z
 
-- Bankroll disponible : **86.02 $** (départ 100 $)
-- En jeu : 5 pari(s), 11.25 $
+- Bankroll disponible : **85.19 $** (départ 100 $)
+- En jeu : 6 pari(s), 12.08 $
 - Réglés : 30 (gagnés 10, perdus 20)
 - Résultat réel : **-2.73 $** (ROI -4.4%)
 - Résultat « attendu » selon Pinnacle : +8.84 $
@@ -19,6 +19,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NAC Breda vs. SC Genemuiden (2026-12-01T19:00) | NAC Breda — NON | 0.16 | 20% | 0.83 $ |
 | CD Numancia vs. Athletic Club (2026-12-01T20:00) | Athletic Club — NON | 0.28 | 32% | 2.00 $ |
 | Ballymena United vs. Larne FC (2026-12-01T19:45) | Draw (Ballymena United vs. Larne FC) — NON | 0.72 | 76% | 3.65 $ |
+| SC Heerenveen vs. De Treffers (2026-12-02T17:45) | SC Heerenveen — NON | 0.16 | 21% | 0.83 $ |
 
 ## 15 derniers résultats
 
@@ -40,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo | Rs Berkane — NON | perdu | -2.00 $ |
 | US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 384 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 387 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 493 / 500
