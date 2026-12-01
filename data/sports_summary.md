@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-01T20:54:35Z
+Mis à jour : 2026-12-01T21:00:35Z
 
 - Bankroll disponible : **86.02 $** (départ 100 $)
 - En jeu : 5 pari(s), 11.25 $
@@ -40,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo | Rs Berkane — NON | perdu | -2.00 $ |
 | US Castanet vs. Pau FC | Pau FC — NON | gagné | +3.53 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 375 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 378 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 493 / 500
