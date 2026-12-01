@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-01 01:01:47 UTC_
+_Mis à jour : 2026-12-01 01:06:48 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 61.36 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **63.36 $ (-36.6 %)** |
-| Paris réglés | 74 |
-| Taux de réussite | 30 % |
-| Gain net cumulé | -36.64 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **61.36 $ (-38.6 %)** |
+| Paris réglés | 75 |
+| Taux de réussite | 29 % |
+| Gain net cumulé | -38.64 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-01 00:53 | Bitcoin Up or Down - November 30, 7:45PM-8:00PM ET | Down | 0.24 | ❌ | -2.00 $ |
 | 2026-12-01 00:52 | Ethereum Up or Down - November 30, 7:45PM-8:00PM ET | Down | 0.43 | ❌ | -2.24 $ |
 | 2026-12-01 00:20 | Ethereum Up or Down - November 30, 7:15PM-7:30PM ET | Up | 0.25 | ❌ | -2.00 $ |
 | 2026-12-01 00:20 | Bitcoin Up or Down - November 30, 7:15PM-7:30PM ET | Up | 0.25 | ❌ | -2.00 $ |
@@ -31,30 +32,28 @@ _Mis à jour : 2026-12-01 01:01:47 UTC_
 | 2026-11-30 00:09 | Bitcoin Up or Down - November 29, 7:00PM-7:15PM ET | Down | 0.45 | ❌ | -2.34 $ |
 | 2026-11-30 00:06 | Ethereum Up or Down - November 29, 7:00PM-7:15PM ET | Down | 0.42 | ❌ | -2.19 $ |
 | 2026-11-29 05:37 | Ethereum Up or Down - November 29, 12:30AM-12:45AM ET | Down | 0.60 | ❌ | -3.08 $ |
-| 2026-11-29 05:37 | Bitcoin Up or Down - November 29, 12:30AM-12:45AM ET | Down | 0.57 | ❌ | -2.94 $ |
-| 2026-12-01 00:53 | Bitcoin Up or Down - November 30, 7:45PM-8:00PM ET | Down | 0.24 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-01 00:55:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-01 00:56:47 UTC  — exécution — MODE : PAPER
-2026-12-01 00:56:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-01 00:56:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-01 00:57:47 UTC  — exécution — MODE : PAPER
-2026-12-01 00:57:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-01 00:57:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-01 00:58:47 UTC  — exécution — MODE : PAPER
-2026-12-01 00:58:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-01 00:58:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-01 00:59:47 UTC  — exécution — MODE : PAPER
-2026-12-01 00:59:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-01 00:59:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-01 01:00:47 UTC  — exécution — MODE : PAPER
-2026-12-01 01:00:47 UTC  BTC : 853s restantes, hors plage d'entrée
-2026-12-01 01:00:47 UTC  ETH : 853s restantes, hors plage d'entrée
 2026-12-01 01:01:47 UTC  — exécution — MODE : PAPER
 2026-12-01 01:01:47 UTC  ❌ PERDU Ethereum Up or Down - November 30, 7:45PM-8:00PM ET [Down] P&L -2.24 $ → capital 61.36 $
 2026-12-01 01:01:47 UTC  BTC : 793s restantes, hors plage d'entrée
 2026-12-01 01:01:47 UTC  ETH : 793s restantes, hors plage d'entrée
+2026-12-01 01:02:47 UTC  — exécution — MODE : PAPER
+2026-12-01 01:02:47 UTC  BTC : 733s restantes, hors plage d'entrée
+2026-12-01 01:02:47 UTC  ETH : 733s restantes, hors plage d'entrée
+2026-12-01 01:03:47 UTC  — exécution — MODE : PAPER
+2026-12-01 01:03:47 UTC  BTC : 673s restantes, hors plage d'entrée
+2026-12-01 01:03:47 UTC  ETH : 673s restantes, hors plage d'entrée
+2026-12-01 01:04:47 UTC  — exécution — MODE : PAPER
+2026-12-01 01:04:47 UTC  BTC : 613s restantes, hors plage d'entrée
+2026-12-01 01:04:47 UTC  ETH : 613s restantes, hors plage d'entrée
+2026-12-01 01:05:47 UTC  — exécution — MODE : PAPER
+2026-12-01 01:05:47 UTC  BTC ouverture 59,449.56 spot 59,318.96 σ/min 0.074% → P(Up) modèle 0.15 (brut 0.16, marché 0.14) | pas d'avantage suffisant (-0.023 sur Down à 0.87)
+2026-12-01 01:05:48 UTC  ETH ouverture 1,660.43 spot 1,658.16 σ/min 0.071% → P(Up) modèle 0.23 (brut 0.26, marché 0.20) | pas d'avantage suffisant (-0.061 sur Down à 0.82)
+2026-12-01 01:06:47 UTC  — exécution — MODE : PAPER
+2026-12-01 01:06:47 UTC  ❌ PERDU Bitcoin Up or Down - November 30, 7:45PM-8:00PM ET [Down] P&L -2.00 $ → capital 61.36 $
+2026-12-01 01:06:47 UTC  BTC ouverture 59,449.56 spot 59,325.97 σ/min 0.074% → P(Up) modèle 0.14 (brut 0.15, marché 0.14) | pas d'avantage suffisant (-0.041 sur Down à 0.89)
+2026-12-01 01:06:48 UTC  ETH ouverture 1,660.43 spot 1,658.16 σ/min 0.071% → P(Up) modèle 0.21 (brut 0.24, marché 0.17) | pas d'avantage suffisant (-0.046 sur Down à 0.83)
 ```
