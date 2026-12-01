@@ -2755,14 +2755,6 @@
     }
   ],
   "log": [
-    "2026-12-01 00:10:47 UTC  BTC ouverture 59,531.18 spot 59,380.22 σ/min 0.081% → P(Up) modèle 0.06 (brut 0.05, marché 0.07) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-01 00:10:48 UTC  ETH ouverture 1,662.97 spot 1,658.08 σ/min 0.084% → P(Up) modèle 0.06 (brut 0.03, marché 0.10) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-01 00:11:47 UTC  — exécution — MODE : PAPER",
-    "2026-12-01 00:11:47 UTC  BTC ouverture 59,531.18 spot 59,400.48 σ/min 0.081% → P(Up) modèle 0.06 (brut 0.04, marché 0.07) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-01 00:11:48 UTC  ETH ouverture 1,662.97 spot 1,658.66 σ/min 0.084% → P(Up) modèle 0.02 (brut 0.03, marché 0.01) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-01 00:12:47 UTC  — exécution — MODE : PAPER",
-    "2026-12-01 00:12:47 UTC  BTC ouverture 59,531.18 spot 59,442.71 σ/min 0.081% → P(Up) modèle 0.07 (brut 0.07, marché 0.07) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-01 00:12:48 UTC  ETH ouverture 1,663.05 spot 1,659.52 σ/min 0.084% → P(Up) modèle 0.02 (brut 0.03, marché 0.01) | pas d'avantage suffisant (aucun prix)",
     "2026-12-01 00:13:47 UTC  — exécution — MODE : PAPER",
     "2026-12-01 00:13:47 UTC  BTC : 73s restantes, hors plage d'entrée",
     "2026-12-01 00:13:47 UTC  ETH : 73s restantes, hors plage d'entrée",
@@ -3054,7 +3046,15 @@
     "2026-12-01 02:03:47 UTC  — exécution — MODE : PAPER",
     "2026-12-01 02:03:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain",
     "2026-12-01 02:04:47 UTC  — exécution — MODE : PAPER",
-    "2026-12-01 02:04:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain"
+    "2026-12-01 02:04:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-01 02:05:47 UTC  — exécution — MODE : PAPER",
+    "2026-12-01 02:05:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-01 02:06:47 UTC  — exécution — MODE : PAPER",
+    "2026-12-01 02:06:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-01 02:07:47 UTC  — exécution — MODE : PAPER",
+    "2026-12-01 02:07:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-01 02:08:47 UTC  — exécution — MODE : PAPER",
+    "2026-12-01 02:08:47 UTC  ⏸ perte du jour -11.02 $ ≥ limite : pause jusqu'à demain"
   ],
   "halted": false,
   "last_report": "2026-11-30",
