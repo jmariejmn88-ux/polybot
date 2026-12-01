@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-01T23:22:35Z
+Mis à jour : 2026-12-01T23:28:35Z
 
 - Bankroll disponible : **85.19 $** (départ 100 $)
 - En jeu : 5 pari(s), 11.25 $
@@ -40,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Vannes OC vs. US Concarneau | US Concarneau — NON | perdu | -2.00 $ |
 | Rs Berkane vs. Colombe Sportive Du Dja Et Lobo | Rs Berkane — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 420 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 423 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 492 / 500
