@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T14:07:08Z
+Mis à jour : 2026-12-02T14:12:28Z
 
 - Bankroll disponible : **81.19 $** (départ 100 $)
 - En jeu : 4 pari(s), 8.48 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 252 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 255 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 487 / 500
