@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-02 01:46:47 UTC_
+_Mis à jour : 2026-12-02 01:52:48 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 68.19 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 65.95 $ |
+| Engagé (paris en cours) | 2.24 $ |
 | **Valeur totale** | **68.19 $ (-31.8 %)** |
 | Paris réglés | 85 |
 | Taux de réussite | 32 % |
@@ -32,28 +32,29 @@ _Mis à jour : 2026-12-02 01:46:47 UTC_
 | 2026-12-01 00:20 | Ethereum Up or Down - November 30, 7:15PM-7:30PM ET | Up | 0.25 | ❌ | -2.00 $ |
 | 2026-12-01 00:20 | Bitcoin Up or Down - November 30, 7:15PM-7:30PM ET | Up | 0.25 | ❌ | -2.00 $ |
 | 2026-11-30 01:09 | Bitcoin Up or Down - November 29, 8:00PM-8:15PM ET | Down | 0.52 | ❌ | -2.69 $ |
+| 2026-12-02 01:52 | Bitcoin Up or Down - December 1, 8:45PM-9:00PM ET | Up | 0.43 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-02 01:41:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:41:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-02 01:41:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-02 01:42:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:42:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-02 01:42:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-02 01:43:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:43:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-02 01:43:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-02 01:44:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:44:47 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-02 01:44:47 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-02 01:45:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:45:47 UTC  BTC : 853s restantes, hors plage d'entrée
-2026-12-02 01:45:47 UTC  ETH : 853s restantes, hors plage d'entrée
-2026-12-02 01:46:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:46:47 UTC  ❌ PERDU Bitcoin Up or Down - December 1, 8:30PM-8:45PM ET [Up] P&L -2.13 $ → capital 63.15 $
-2026-12-02 01:46:47 UTC  ✅ GAGNÉ Ethereum Up or Down - December 1, 8:30PM-8:45PM ET [Up] P&L +3.04 $ → capital 68.19 $
 2026-12-02 01:46:47 UTC  BTC : 793s restantes, hors plage d'entrée
 2026-12-02 01:46:47 UTC  ETH : 793s restantes, hors plage d'entrée
+2026-12-02 01:47:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:47:47 UTC  BTC : 733s restantes, hors plage d'entrée
+2026-12-02 01:47:47 UTC  ETH : 733s restantes, hors plage d'entrée
+2026-12-02 01:48:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:48:47 UTC  BTC : 673s restantes, hors plage d'entrée
+2026-12-02 01:48:47 UTC  ETH : 673s restantes, hors plage d'entrée
+2026-12-02 01:49:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:49:47 UTC  BTC : 613s restantes, hors plage d'entrée
+2026-12-02 01:49:47 UTC  ETH : 613s restantes, hors plage d'entrée
+2026-12-02 01:50:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:50:47 UTC  BTC ouverture 59,700.44 spot 59,685.28 σ/min 0.061% → P(Up) modèle 0.53 (brut 0.44, marché 0.61) | pas d'avantage suffisant (+0.052 sur Up à 0.46)
+2026-12-02 01:50:47 UTC  ETH ouverture 1,660.26 spot 1,660.61 σ/min 0.067% → P(Up) modèle 0.63 (brut 0.54, marché 0.72) | pas d'avantage suffisant (+0.015 sur Up à 0.60)
+2026-12-02 01:51:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:51:47 UTC  BTC ouverture 59,700.44 spot 59,683.55 σ/min 0.061% → P(Up) modèle 0.52 (brut 0.43, marché 0.61) | pas d'avantage suffisant (+0.016 sur Up à 0.49)
+2026-12-02 01:51:47 UTC  ETH ouverture 1,660.26 spot 1,660.61 σ/min 0.067% → P(Up) modèle 0.63 (brut 0.55, marché 0.72) | pas d'avantage suffisant (+0.026 sur Up à 0.59)
+2026-12-02 01:52:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:52:47 UTC  BTC ouverture 59,700.44 spot 59,688.42 σ/min 0.061% → P(Up) modèle 0.53 (brut 0.45, marché 0.61) | 🟢 ACHAT fictif 5.00 parts Up à 0.43 (coût 2.24 $, avantage +0.085, Kelly ¼ suggère 2.61 $) | baleines x2.52, funding bottom 25%
+2026-12-02 01:52:48 UTC  ETH ouverture 1,660.26 spot 1,660.47 σ/min 0.066% → P(Up) modèle 0.62 (brut 0.53, marché 0.72) | pas d'avantage suffisant (+0.058 sur Up à 0.55)
 ```
