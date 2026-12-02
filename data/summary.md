@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-02 04:24:47 UTC_
+_Mis à jour : 2026-12-02 04:29:47 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,16 +36,6 @@ _Mis à jour : 2026-12-02 04:24:47 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-02 04:15:47 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-02 04:16:47 UTC  — exécution — MODE : PAPER
-2026-12-02 04:16:47 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-02 04:17:47 UTC  — exécution — MODE : PAPER
-2026-12-02 04:17:47 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-02 04:18:47 UTC  — exécution — MODE : PAPER
-2026-12-02 04:18:47 UTC  ❌ PERDU Bitcoin Up or Down - December 1, 11:00PM-11:15PM ET [Down] P&L -2.00 $ → capital 56.09 $
-2026-12-02 04:18:47 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-02 04:19:47 UTC  — exécution — MODE : PAPER
-2026-12-02 04:19:47 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-02 04:20:47 UTC  — exécution — MODE : PAPER
 2026-12-02 04:20:47 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-02 04:21:47 UTC  — exécution — MODE : PAPER
@@ -56,4 +46,14 @@ _Mis à jour : 2026-12-02 04:24:47 UTC_
 2026-12-02 04:23:47 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-02 04:24:47 UTC  — exécution — MODE : PAPER
 2026-12-02 04:24:47 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-02 04:25:47 UTC  — exécution — MODE : PAPER
+2026-12-02 04:25:47 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-02 04:26:47 UTC  — exécution — MODE : PAPER
+2026-12-02 04:26:47 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-02 04:27:47 UTC  — exécution — MODE : PAPER
+2026-12-02 04:27:47 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-02 04:28:47 UTC  — exécution — MODE : PAPER
+2026-12-02 04:28:47 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-02 04:29:47 UTC  — exécution — MODE : PAPER
+2026-12-02 04:29:47 UTC  ⏸ nombre max de paris du jour atteint
 ```
