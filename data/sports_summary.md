@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T07:37:58Z
+Mis à jour : 2026-12-02T07:40:58Z
 
 - Bankroll disponible : **85.19 $** (départ 100 $)
-- En jeu : 3 pari(s), 7.25 $
-- Réglés : 33 (gagnés 10, perdus 23)
-- Résultat réel : **-7.56 $** (ROI -11.4%)
-- Résultat « attendu » selon Pinnacle : +9.46 $
+- En jeu : 2 pari(s), 4.48 $
+- Réglés : 34 (gagnés 10, perdus 24)
+- Résultat réel : **-10.33 $** (ROI -14.9%)
+- Résultat « attendu » selon Pinnacle : +10.19 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| FK Septemvri Sofia vs. PFC Levski Sofia (2026-11-30T15:00) | PFC Levski Sofia — OUI | 0.54 | 70% | 2.76 $ |
 | Ballymena United vs. Larne FC (2026-12-01T19:45) | Draw (Ballymena United vs. Larne FC) — NON | 0.72 | 76% | 3.65 $ |
 | SC Heerenveen vs. De Treffers (2026-12-02T17:45) | SC Heerenveen — NON | 0.16 | 21% | 0.83 $ |
 
@@ -22,6 +21,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
 | CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 | CD Extremadura vs. Real Betis Balompié | Real Betis Balompié — NON | perdu | -2.00 $ |
 | NAC Breda vs. SC Genemuiden | NAC Breda — NON | perdu | -0.83 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Çorum FK vs. Kocaelispor | Çorum FK — NON | gagné | +2.29 $ |
 | PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
-| Club Guabirá vs. FC Universitario | Club Guabirá — NON | gagné | +2.84 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 135 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 138 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 489 / 500
