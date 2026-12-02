@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-02": 350
+  "2026-12-02": 351
  },
  "log": [
-  "2026-12-01T17:45:36Z foot : 133 matchs Polymarket, 768 Pinnacle, 113 appari\u00e9s, 36 pistes",
   "2026-12-01T17:55:38Z foot : 133 matchs Polymarket, 771 Pinnacle, 113 appari\u00e9s, 35 pistes",
   "2026-12-01T17:55:42Z PARI foot Ballymena United vs. Larne FC / Draw (Ballymena United vs. Larne FC) \u2014 NON @ 0.720 (Pinnacle 76.1%, avantage +3.1%) mise 3.65 $",
   "2026-12-01T18:05:37Z foot : 133 matchs Polymarket, 767 Pinnacle, 112 appari\u00e9s, 37 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-02T22:08:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-02T22:18:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-02T22:23:20Z PERDU SC Heerenveen vs. De Treffers / SC Heerenveen \u2014 NON : -0.83 $ \u2192 bankroll 80.77 $",
-  "2026-12-02T22:28:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-02T22:28:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-02T22:38:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-02T22:28:20Z",
+ "last_scan": "2026-12-02T22:38:20Z",
  "odds_remaining": 484,
  "odds_used": 16,
  "watch": {
@@ -7255,7 +7255,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-02T22:28:20Z",
+  "pinnfeed": "2026-12-02T22:38:20Z",
   "oddsapi": "2026-12-02T21:48:20Z"
  },
  "combo_bankroll": 97.0,
@@ -7426,7 +7426,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-02T22:28:20Z",
+ "combo_try": "2026-12-02T22:38:20Z",
  "lab": {
   "open": [
    {
@@ -7751,7 +7751,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-02T22:28:20Z",
+  "last_watch": "2026-12-02T22:38:20Z",
   "last_totals": "2026-12-02T22:23:20Z",
   "bilan": {
    "laliga_outsiders": {
