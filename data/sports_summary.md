@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T06:41:47Z
+Mis à jour : 2026-12-02T06:46:50Z
 
 - Bankroll disponible : **85.19 $** (départ 100 $)
 - En jeu : 3 pari(s), 7.25 $
@@ -39,4 +39,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club Guabirá vs. FC Universitario | Club Guabirá — NON | gagné | +2.84 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 120 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 490 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 489 / 500
