@@ -25,28 +25,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179616034435",
-   "sport": "foot",
-   "ligue": "Netherlands - Cup",
-   "match": "SC Heerenveen vs. De Treffers",
-   "evt": "nlc-hee-det-2026-12-02",
-   "coup_envoi": "2026-12-02T17:45:00Z",
-   "selection": "SC Heerenveen \u2014 NON",
-   "token": "19042483834921481078028526248579093800675353257130997348778853629830918164187",
-   "marche": "7174346",
-   "prix": 0.16,
-   "cout_part": 0.1667,
-   "parts": 5.0,
-   "mise": 0.8336,
-   "proba_pinnacle": 0.2102,
-   "avantage": 0.0434,
-   "kelly": 0.013,
-   "ouvert_le": "2026-12-01T21:25:44Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179621828537",
    "sport": "foot",
    "ligue": "AFC - Champions League 2",
@@ -861,13 +839,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-02T21:35:20Z"
+  },
+  {
+   "id": "S179616034435",
+   "sport": "foot",
+   "ligue": "Netherlands - Cup",
+   "match": "SC Heerenveen vs. De Treffers",
+   "evt": "nlc-hee-det-2026-12-02",
+   "coup_envoi": "2026-12-02T17:45:00Z",
+   "selection": "SC Heerenveen \u2014 NON",
+   "token": "19042483834921481078028526248579093800675353257130997348778853629830918164187",
+   "marche": "7174346",
+   "prix": 0.16,
+   "cout_part": 0.1667,
+   "parts": 5.0,
+   "mise": 0.8336,
+   "proba_pinnacle": 0.2102,
+   "avantage": 0.0434,
+   "kelly": 0.013,
+   "ouvert_le": "2026-12-01T21:25:44Z",
+   "statut": "perdu",
+   "gain": -0.8336,
+   "regle_le": "2026-12-02T22:23:20Z"
   }
  ],
  "pinn_calls": {
   "2026-12-02": 349
  },
  "log": [
-  "2026-12-01T17:25:38Z foot : 140 matchs Polymarket, 771 Pinnacle, 119 appari\u00e9s, 36 pistes",
   "2026-12-01T17:35:39Z foot : 137 matchs Polymarket, 770 Pinnacle, 116 appari\u00e9s, 38 pistes",
   "2026-12-01T17:45:36Z foot : 133 matchs Polymarket, 768 Pinnacle, 113 appari\u00e9s, 36 pistes",
   "2026-12-01T17:55:38Z foot : 133 matchs Polymarket, 771 Pinnacle, 113 appari\u00e9s, 35 pistes",
@@ -1066,7 +1065,8 @@
   "2026-12-02T21:48:22Z nba : 11 matchs Polymarket, 11 Pinnacle, 11 appari\u00e9s, 0 pistes",
   "2026-12-02T21:58:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-02T22:08:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-02T22:18:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-02T22:18:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-02T22:23:20Z PERDU SC Heerenveen vs. De Treffers / SC Heerenveen \u2014 NON : -0.83 $ \u2192 bankroll 80.77 $"
  ],
  "last_scan": "2026-12-02T22:18:20Z",
  "odds_remaining": 484,
@@ -8030,7 +8030,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-02T22:18:20Z",
-  "last_totals": "2026-12-02T21:53:20Z",
+  "last_totals": "2026-12-02T22:23:20Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
