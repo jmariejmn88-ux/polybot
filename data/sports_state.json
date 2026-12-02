@@ -25,28 +25,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179613153033",
-   "sport": "foot",
-   "ligue": "Spain - Copa del Rey",
-   "match": "CD Numancia vs. Athletic Club",
-   "evt": "cdr-cd19-ath-2026-12-01",
-   "coup_envoi": "2026-12-01T20:00:00Z",
-   "selection": "Athletic Club \u2014 NON",
-   "token": "74138871593711356081424543075869219566012996040207796330829866732006196831191",
-   "marche": "7319560",
-   "prix": 0.28,
-   "cout_part": 0.2901,
-   "parts": 6.8946,
-   "mise": 2.0,
-   "proba_pinnacle": 0.3218,
-   "avantage": 0.0317,
-   "kelly": 0.0112,
-   "ouvert_le": "2026-12-01T13:25:30Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179614774234",
    "sport": "foot",
    "ligue": "Northern Ireland - Premiership",
@@ -795,13 +773,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-01T23:56:35Z"
+  },
+  {
+   "id": "S179613153033",
+   "sport": "foot",
+   "ligue": "Spain - Copa del Rey",
+   "match": "CD Numancia vs. Athletic Club",
+   "evt": "cdr-cd19-ath-2026-12-01",
+   "coup_envoi": "2026-12-01T20:00:00Z",
+   "selection": "Athletic Club \u2014 NON",
+   "token": "74138871593711356081424543075869219566012996040207796330829866732006196831191",
+   "marche": "7319560",
+   "prix": 0.28,
+   "cout_part": 0.2901,
+   "parts": 6.8946,
+   "mise": 2.0,
+   "proba_pinnacle": 0.3218,
+   "avantage": 0.0317,
+   "kelly": 0.0112,
+   "ouvert_le": "2026-12-01T13:25:30Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-02T00:03:35Z"
   }
  ],
  "pinn_calls": {
   "2026-12-01": 432
  },
  "log": [
-  "2026-11-30T18:34:44Z foot : 85 matchs Polymarket, 754 Pinnacle, 68 appari\u00e9s, 26 pistes",
   "2026-11-30T18:44:43Z foot : 85 matchs Polymarket, 755 Pinnacle, 68 appari\u00e9s, 25 pistes",
   "2026-11-30T18:45:36Z nba : 7 matchs Polymarket, 7 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-11-30T18:54:44Z foot : 85 matchs Polymarket, 756 Pinnacle, 68 appari\u00e9s, 24 pistes",
@@ -1000,7 +999,8 @@
   "2026-12-01T23:35:44Z foot : 84 matchs Polymarket, 726 Pinnacle, 72 appari\u00e9s, 19 pistes",
   "2026-12-01T23:45:45Z foot : 84 matchs Polymarket, 725 Pinnacle, 72 appari\u00e9s, 18 pistes",
   "2026-12-01T23:55:44Z foot : 84 matchs Polymarket, 726 Pinnacle, 72 appari\u00e9s, 16 pistes",
-  "2026-12-01T23:56:35Z PERDU CD Extremadura vs. Real Betis Balompi\u00e9 / Real Betis Balompi\u00e9 \u2014 NON : -2.00 $ \u2192 bankroll 85.19 $"
+  "2026-12-01T23:56:35Z PERDU CD Extremadura vs. Real Betis Balompi\u00e9 / Real Betis Balompi\u00e9 \u2014 NON : -2.00 $ \u2192 bankroll 85.19 $",
+  "2026-12-02T00:03:35Z PERDU CD Numancia vs. Athletic Club / Athletic Club \u2014 NON : -2.00 $ \u2192 bankroll 85.19 $"
  ],
  "last_scan": "2026-12-01T23:55:35Z",
  "odds_remaining": 492,
