@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T15:47:08Z
+Mis à jour : 2026-12-02T15:53:08Z
 
 - Bankroll disponible : **81.19 $** (départ 100 $)
 - En jeu : 4 pari(s), 8.48 $
@@ -40,4 +40,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 282 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 487 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 486 / 500
