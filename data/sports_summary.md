@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T10:33:58Z
+Mis à jour : 2026-12-02T10:40:16Z
 
-- Bankroll disponible : **85.19 $** (départ 100 $)
-- En jeu : 2 pari(s), 4.48 $
+- Bankroll disponible : **83.19 $** (départ 100 $)
+- En jeu : 3 pari(s), 6.48 $
 - Réglés : 34 (gagnés 10, perdus 24)
 - Résultat réel : **-10.33 $** (ROI -14.9%)
 - Résultat « attendu » selon Pinnacle : +10.19 $
@@ -16,6 +16,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | Ballymena United vs. Larne FC (2026-12-01T19:45) | Draw (Ballymena United vs. Larne FC) — NON | 0.72 | 76% | 3.65 $ |
 | SC Heerenveen vs. De Treffers (2026-12-02T17:45) | SC Heerenveen — NON | 0.16 | 21% | 0.83 $ |
+| APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis (2026-12-02T17:00) | APS Atrómitos Athinón — NON | 0.09 | 13% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -37,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 | CA Nacional Potosí vs. CD Oriente Petrolero | CA Nacional Potosí — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 189 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 192 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 488 / 500
