@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-02T21:35:20Z
+Mis à jour : 2026-12-02T21:41:20Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 4 pari(s), 6.90 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Çorum FK vs. Kocaelispor | Çorum FK — NON | gagné | +2.29 $ |
 | PSIS Semarang vs. PSGC Ciamis | PSIS Semarang — NON | perdu | -1.30 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 344 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 345 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 485 / 500
