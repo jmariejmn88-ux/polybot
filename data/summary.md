@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-02 01:27:47 UTC_
+_Mis à jour : 2026-12-02 01:33:47 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,24 +36,24 @@ _Mis à jour : 2026-12-02 01:27:47 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-02 01:21:47 UTC  BTC ouverture 59,615.23 spot 59,688.59 σ/min 0.062% → P(Up) modèle 0.74 (brut 0.76, marché 0.71) | pas d'avantage suffisant (-0.109 sur Up à 0.84)
-2026-12-02 01:21:47 UTC  ETH ouverture 1,657.49 spot 1,659.87 σ/min 0.069% → P(Up) modèle 0.79 (brut 0.77, marché 0.81) | pas d'avantage suffisant (-0.067 sur Up à 0.85)
-2026-12-02 01:22:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:22:47 UTC  BTC ouverture 59,615.23 spot 59,682.69 σ/min 0.062% → P(Up) modèle 0.74 (brut 0.76, marché 0.71) | pas d'avantage suffisant (-0.101 sur Up à 0.83)
-2026-12-02 01:22:48 UTC  ETH ouverture 1,657.49 spot 1,659.29 σ/min 0.069% → P(Up) modèle 0.77 (brut 0.73, marché 0.81) | pas d'avantage suffisant (-0.012 sur Up à 0.77)
-2026-12-02 01:23:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:23:47 UTC  BTC ouverture 59,615.23 spot 59,717.68 σ/min 0.062% → P(Up) modèle 0.80 (brut 0.88, marché 0.71) | pas d'avantage suffisant (-0.127 sur Up à 0.92)
-2026-12-02 01:23:47 UTC  ETH ouverture 1,657.49 spot 1,660.05 σ/min 0.069% → P(Up) modèle 0.82 (brut 0.83, marché 0.81) | pas d'avantage suffisant (-0.059 sur Up à 0.87)
-2026-12-02 01:24:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:24:47 UTC  BTC ouverture 59,615.23 spot 59,705.25 σ/min 0.061% → P(Up) modèle 0.80 (brut 0.88, marché 0.71) | pas d'avantage suffisant (-0.120 sur Up à 0.91)
-2026-12-02 01:24:47 UTC  ETH ouverture 1,657.49 spot 1,659.80 σ/min 0.069% → P(Up) modèle 0.82 (brut 0.83, marché 0.81) | pas d'avantage suffisant (-0.049 sur Up à 0.86)
-2026-12-02 01:25:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:25:47 UTC  BTC ouverture 59,615.23 spot 59,674.53 σ/min 0.060% → P(Up) modèle 0.84 (brut 0.81, marché 0.88) | pas d'avantage suffisant (-0.036 sur Up à 0.87)
-2026-12-02 01:25:47 UTC  ETH ouverture 1,657.49 spot 1,658.89 σ/min 0.068% → P(Up) modèle 0.78 (brut 0.74, marché 0.81) | pas d'avantage suffisant (-0.009 sur Down à 0.22)
-2026-12-02 01:26:47 UTC  — exécution — MODE : PAPER
-2026-12-02 01:26:47 UTC  BTC ouverture 59,615.23 spot 59,666.36 σ/min 0.061% → P(Up) modèle 0.84 (brut 0.81, marché 0.88) | pas d'avantage suffisant (-0.053 sur Up à 0.89)
-2026-12-02 01:26:47 UTC  ETH ouverture 1,657.49 spot 1,658.61 σ/min 0.068% → P(Up) modèle 0.73 (brut 0.73, marché 0.73) | pas d'avantage suffisant (-0.097 sur Up à 0.82)
-2026-12-02 01:27:47 UTC  — exécution — MODE : PAPER
 2026-12-02 01:27:47 UTC  BTC ouverture 59,615.23 spot 59,694.86 σ/min 0.061% → P(Up) modèle 0.92 (brut 0.96, marché 0.88) | pas d'avantage suffisant (aucun prix)
 2026-12-02 01:27:47 UTC  ETH ouverture 1,657.49 spot 1,659.34 σ/min 0.068% → P(Up) modèle 0.82 (brut 0.91, marché 0.73) | pas d'avantage suffisant (aucun prix)
+2026-12-02 01:28:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:28:47 UTC  BTC : 73s restantes, hors plage d'entrée
+2026-12-02 01:28:47 UTC  ETH : 73s restantes, hors plage d'entrée
+2026-12-02 01:29:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:29:47 UTC  BTC : 13s restantes, hors plage d'entrée
+2026-12-02 01:29:47 UTC  ETH : 13s restantes, hors plage d'entrée
+2026-12-02 01:30:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:30:47 UTC  BTC : 853s restantes, hors plage d'entrée
+2026-12-02 01:30:47 UTC  ETH : 853s restantes, hors plage d'entrée
+2026-12-02 01:31:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:31:47 UTC  BTC : 793s restantes, hors plage d'entrée
+2026-12-02 01:31:47 UTC  ETH : 793s restantes, hors plage d'entrée
+2026-12-02 01:32:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:32:47 UTC  BTC : 733s restantes, hors plage d'entrée
+2026-12-02 01:32:47 UTC  ETH : 733s restantes, hors plage d'entrée
+2026-12-02 01:33:47 UTC  — exécution — MODE : PAPER
+2026-12-02 01:33:47 UTC  BTC : 673s restantes, hors plage d'entrée
+2026-12-02 01:33:47 UTC  ETH : 673s restantes, hors plage d'entrée
 ```
