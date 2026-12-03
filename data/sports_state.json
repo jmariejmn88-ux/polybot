@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 181
+  "2026-12-03": 182
  },
  "log": [
-  "2026-12-02T12:00:11Z foot : 107 matchs Polymarket, 777 Pinnacle, 91 appari\u00e9s, 26 pistes",
   "2026-12-02T12:10:10Z foot : 107 matchs Polymarket, 770 Pinnacle, 90 appari\u00e9s, 28 pistes",
   "2026-12-02T12:20:10Z foot : 107 matchs Polymarket, 773 Pinnacle, 92 appari\u00e9s, 32 pistes",
   "2026-12-02T12:30:15Z foot : 107 matchs Polymarket, 772 Pinnacle, 92 appari\u00e9s, 31 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T17:50:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T18:00:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T18:10:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T18:20:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T18:20:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T18:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T18:20:14Z",
+ "last_scan": "2026-12-03T18:30:14Z",
  "odds_remaining": 478,
  "odds_used": 22,
  "watch": {
@@ -2651,74 +2651,6 @@
        "tok": {
         "over": "100444114206066522368441350012488795629443733569262167859100319610025400973880",
         "under": "93150889530433952580960665004492748656265299724190530910885780751042972385594"
-       }
-      }
-     }
-    },
-    {
-     "slug": "qat1-ahl-sad-2026-12-03",
-     "match": "Al Ahli Doha SC vs. Al Sadd SC",
-     "t1": "Al Ahli Doha SC",
-     "t2": "Al Sadd SC",
-     "start": "2026-12-03T15:30:00Z",
-     "ligue": "Qatar - Stars League",
-     "pm": {
-      "home": 0.175,
-      "draw": 0.185,
-      "away": 0.645
-     },
-     "pin": {
-      "home": 0.1779,
-      "draw": 0.1855,
-      "away": 0.6366
-     },
-     "edge": {
-      "home": -0.0043,
-      "draw": -0.007,
-      "away": -0.0199
-     },
-     "tok": {
-      "home": "77320520236000779659004231394574861570824329683710041328354465554612897022474",
-      "draw": "104797109416853984472011324415746226648286259385764883426904207807920885563113",
-      "away": "67956519671306867789889455353169290382843289289176386166671943322791226008467"
-     },
-     "mid": {
-      "home": "7429432",
-      "draw": "7429433",
-      "away": "7429434"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.07,
-        "away": 0.93
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7430750",
-       "tok": {
-        "home": "42096442427784986574220118893375403376749410097217717746251145517856709034682",
-        "away": "8051864923212326607819433264445967410565642763248246127843396428916574875526"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.77,
-        "under": 0.23
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7430762",
-       "tok": {
-        "over": "49596845713148466782415099934093592004894263454623868160698886133789674151339",
-        "under": "2770110003410754573256743340448881145861155318158089163753933329083644011753"
        }
       }
      }
@@ -4574,7 +4506,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T18:20:14Z",
+  "pinnfeed": "2026-12-03T18:30:14Z",
   "oddsapi": "2026-12-03T15:49:00Z"
  },
  "combo_bankroll": 97.0,
@@ -4745,7 +4677,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T18:20:14Z",
+ "combo_try": "2026-12-03T18:30:14Z",
  "lab": {
   "open": [
    {
@@ -5091,7 +5023,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T18:20:14Z",
+  "last_watch": "2026-12-03T18:30:14Z",
   "last_totals": "2026-12-03T18:24:14Z",
   "bilan": {
    "laliga_outsiders": {
