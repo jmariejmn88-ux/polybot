@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 188
+  "2026-12-03": 189
  },
  "log": [
-  "2026-12-02T13:10:22Z foot : 112 matchs Polymarket, 761 Pinnacle, 96 appari\u00e9s, 37 pistes",
   "2026-12-02T13:20:20Z foot : 112 matchs Polymarket, 766 Pinnacle, 96 appari\u00e9s, 30 pistes",
   "2026-12-02T13:31:22Z foot : 112 matchs Polymarket, 760 Pinnacle, 96 appari\u00e9s, 31 pistes",
   "2026-12-02T13:31:25Z PARI foot Shanghai Shenhua FC vs. PKR Svay Rieng / Shanghai Shenhua FC \u2014 NON @ 0.350 (Pinnacle 40.1%, avantage +3.9%) mise 2.00 $",
@@ -1066,9 +1065,10 @@
   "2026-12-03T19:00:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:10:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:20:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T19:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T19:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T19:40:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T19:30:14Z",
+ "last_scan": "2026-12-03T19:40:14Z",
  "odds_remaining": 477,
  "odds_used": 23,
  "watch": {
@@ -4438,7 +4438,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T19:30:14Z",
+  "pinnfeed": "2026-12-03T19:40:14Z",
   "oddsapi": "2026-12-03T18:49:14Z"
  },
  "combo_bankroll": 97.0,
@@ -4609,7 +4609,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T19:30:14Z",
+ "combo_try": "2026-12-03T19:40:14Z",
  "lab": {
   "open": [
    {
@@ -4955,7 +4955,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T19:30:14Z",
+  "last_watch": "2026-12-03T19:40:14Z",
   "last_totals": "2026-12-03T19:24:14Z",
   "bilan": {
    "laliga_outsiders": {
