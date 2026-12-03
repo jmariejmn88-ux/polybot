@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 172
+  "2026-12-03": 173
  },
  "log": [
-  "2026-12-02T10:40:11Z foot : 110 matchs Polymarket, 778 Pinnacle, 91 appari\u00e9s, 33 pistes",
   "2026-12-02T10:40:13Z PARI foot APS Atr\u00f3mitos Athin\u00f3n vs. AS N\u00e9stos Chryso\u00fapolis / APS Atr\u00f3mitos Athin\u00f3n \u2014 NON @ 0.090 (Pinnacle 12.7%, avantage +3.3%) mise 2.00 $",
   "2026-12-02T10:50:10Z foot : 108 matchs Polymarket, 778 Pinnacle, 88 appari\u00e9s, 30 pistes",
   "2026-12-02T11:00:13Z foot : 108 matchs Polymarket, 778 Pinnacle, 88 appari\u00e9s, 27 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T16:20:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T16:30:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T16:40:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T16:50:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T16:50:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T17:00:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T16:50:00Z",
+ "last_scan": "2026-12-03T17:00:00Z",
  "odds_remaining": 478,
  "odds_used": 22,
  "watch": {
@@ -4784,7 +4784,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T16:50:00Z",
+  "pinnfeed": "2026-12-03T17:00:00Z",
   "oddsapi": "2026-12-03T15:49:00Z"
  },
  "combo_bankroll": 97.0,
@@ -4955,7 +4955,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T16:50:00Z",
+ "combo_try": "2026-12-03T17:00:00Z",
  "lab": {
   "open": [
    {
@@ -5301,7 +5301,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T16:50:00Z",
+  "last_watch": "2026-12-03T17:00:00Z",
   "last_totals": "2026-12-03T16:54:00Z",
   "bilan": {
    "laliga_outsiders": {
