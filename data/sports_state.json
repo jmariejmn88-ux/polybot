@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 106
+  "2026-12-03": 107
  },
  "log": [
-  "2026-12-02T00:05:47Z foot : 84 matchs Polymarket, 725 Pinnacle, 72 appari\u00e9s, 18 pistes",
   "2026-12-02T00:16:45Z foot : 84 matchs Polymarket, 725 Pinnacle, 72 appari\u00e9s, 15 pistes",
   "2026-12-02T00:26:44Z foot : 84 matchs Polymarket, 725 Pinnacle, 72 appari\u00e9s, 15 pistes",
   "2026-12-02T00:36:46Z foot : 84 matchs Polymarket, 724 Pinnacle, 72 appari\u00e9s, 15 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T05:28:41Z foot : 63 matchs Polymarket, 709 Pinnacle, 54 appari\u00e9s, 25 pistes",
   "2026-12-03T05:38:42Z foot : 67 matchs Polymarket, 709 Pinnacle, 58 appari\u00e9s, 28 pistes",
   "2026-12-03T05:48:42Z foot : 67 matchs Polymarket, 709 Pinnacle, 58 appari\u00e9s, 28 pistes",
-  "2026-12-03T05:53:34Z LABO Serie B \u2013 moins de 2,5 buts : Pisa SC vs. UC Sampdoria / Moins de 2,5 buts @ 0.530 (Pinnacle 52%, \u00e9cart -2.7%)"
+  "2026-12-03T05:53:34Z LABO Serie B \u2013 moins de 2,5 buts : Pisa SC vs. UC Sampdoria / Moins de 2,5 buts @ 0.530 (Pinnacle 52%, \u00e9cart -2.7%)",
+  "2026-12-03T05:58:47Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T05:48:33Z",
+ "last_scan": "2026-12-03T05:58:46Z",
  "odds_remaining": 482,
  "odds_used": 18,
  "watch": {
@@ -5684,7 +5684,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T05:48:33Z",
+  "pinnfeed": "2026-12-03T05:58:46Z",
   "oddsapi": "2026-12-03T03:48:33Z"
  },
  "combo_bankroll": 97.0,
@@ -5855,7 +5855,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T05:48:33Z",
+ "combo_try": "2026-12-03T05:58:46Z",
  "lab": {
   "open": [
    {
@@ -6201,7 +6201,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T05:48:33Z",
+  "last_watch": "2026-12-03T05:58:46Z",
   "last_totals": "2026-12-03T05:53:33Z",
   "bilan": {
    "laliga_outsiders": {
