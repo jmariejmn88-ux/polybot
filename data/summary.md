@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-03 00:46:33 UTC_
+_Mis à jour : 2026-12-03 00:50:34 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 51.61 $ |
-| Engagé (paris en cours) | 2.49 $ |
-| **Valeur totale** | **54.09 $ (-45.9 %)** |
-| Paris réglés | 97 |
-| Taux de réussite | 30 % |
-| Gain net cumulé | -45.91 $ |
+| Capital disponible | 56.61 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **56.61 $ (-43.4 %)** |
+| Paris réglés | 98 |
+| Taux de réussite | 31 % |
+| Gain net cumulé | -43.39 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-03 00:37 | Bitcoin Up or Down - December 2, 7:30PM-7:45PM ET | Up | 0.48 | ✅ | +2.51 $ |
 | 2026-12-03 00:39 | Ethereum Up or Down - December 2, 7:30PM-7:45PM ET | Down | 0.23 | ❌ | -2.00 $ |
 | 2026-12-02 04:05 | Bitcoin Up or Down - December 1, 11:00PM-11:15PM ET | Down | 0.30 | ❌ | -2.00 $ |
 | 2026-12-02 03:51 | Bitcoin Up or Down - December 1, 10:45PM-11:00PM ET | Down | 0.37 | ❌ | -2.00 $ |
@@ -31,25 +32,10 @@ _Mis à jour : 2026-12-03 00:46:33 UTC_
 | 2026-12-02 01:52 | Bitcoin Up or Down - December 1, 8:45PM-9:00PM ET | Up | 0.43 | ❌ | -2.24 $ |
 | 2026-12-02 01:37 | Ethereum Up or Down - December 1, 8:30PM-8:45PM ET | Up | 0.38 | ✅ | +3.04 $ |
 | 2026-12-02 01:37 | Bitcoin Up or Down - December 1, 8:30PM-8:45PM ET | Up | 0.41 | ❌ | -2.13 $ |
-| 2026-12-02 00:50 | Bitcoin Up or Down - December 1, 7:45PM-8:00PM ET | Up | 0.25 | ✅ | +5.60 $ |
-| 2026-12-03 00:37 | Bitcoin Up or Down - December 2, 7:30PM-7:45PM ET | Up | 0.48 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-03 00:40:33 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-03 00:41:32 UTC  — exécution — MODE : PAPER
-2026-12-03 00:41:33 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-03 00:41:33 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-03 00:42:32 UTC  — exécution — MODE : PAPER
-2026-12-03 00:42:33 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-03 00:42:33 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-03 00:43:32 UTC  — exécution — MODE : PAPER
-2026-12-03 00:43:33 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-03 00:43:33 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-03 00:44:32 UTC  — exécution — MODE : PAPER
-2026-12-03 00:44:33 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-03 00:44:33 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-03 00:45:32 UTC  — exécution — MODE : PAPER
 2026-12-03 00:45:33 UTC  BTC : 867s restantes, hors plage d'entrée
 2026-12-03 00:45:33 UTC  ETH : 867s restantes, hors plage d'entrée
@@ -57,4 +43,17 @@ _Mis à jour : 2026-12-03 00:46:33 UTC_
 2026-12-03 00:46:33 UTC  ❌ PERDU Ethereum Up or Down - December 2, 7:30PM-7:45PM ET [Down] P&L -2.00 $ → capital 51.61 $
 2026-12-03 00:46:33 UTC  BTC : 807s restantes, hors plage d'entrée
 2026-12-03 00:46:33 UTC  ETH : 807s restantes, hors plage d'entrée
+2026-12-03 00:47:32 UTC  — exécution — MODE : PAPER
+2026-12-03 00:47:33 UTC  BTC : 747s restantes, hors plage d'entrée
+2026-12-03 00:47:33 UTC  ETH : 747s restantes, hors plage d'entrée
+2026-12-03 00:48:32 UTC  — exécution — MODE : PAPER
+2026-12-03 00:48:33 UTC  BTC : 687s restantes, hors plage d'entrée
+2026-12-03 00:48:33 UTC  ETH : 687s restantes, hors plage d'entrée
+2026-12-03 00:49:32 UTC  — exécution — MODE : PAPER
+2026-12-03 00:49:33 UTC  BTC : 627s restantes, hors plage d'entrée
+2026-12-03 00:49:33 UTC  ETH : 627s restantes, hors plage d'entrée
+2026-12-03 00:50:32 UTC  — exécution — MODE : PAPER
+2026-12-03 00:50:33 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 2, 7:30PM-7:45PM ET [Up] P&L +2.51 $ → capital 56.61 $
+2026-12-03 00:50:33 UTC  BTC ouverture 59,168.11 spot 59,152.66 σ/min 0.055% → P(Up) modèle 0.50 (brut 0.44, marché 0.56) | pas d'avantage suffisant (+0.054 sur Up à 0.43)
+2026-12-03 00:50:34 UTC  ETH ouverture 1,655.41 spot 1,655.86 σ/min 0.067% → P(Up) modèle 0.58 (brut 0.55, marché 0.60) | pas d'avantage suffisant (-0.020 sur Up à 0.58)
 ```
