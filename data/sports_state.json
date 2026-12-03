@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 166
+  "2026-12-03": 167
  },
  "log": [
-  "2026-12-02T09:46:59Z nba : 11 matchs Polymarket, 3 Pinnacle, 3 appari\u00e9s, 0 pistes",
   "2026-12-02T09:50:11Z foot : 105 matchs Polymarket, 786 Pinnacle, 87 appari\u00e9s, 19 pistes",
   "2026-12-02T10:00:15Z foot : 105 matchs Polymarket, 786 Pinnacle, 87 appari\u00e9s, 21 pistes",
   "2026-12-02T10:10:10Z foot : 105 matchs Polymarket, 780 Pinnacle, 87 appari\u00e9s, 24 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T15:30:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T15:40:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T15:49:01Z nba : 3 matchs Polymarket, 3 Pinnacle, 3 appari\u00e9s, 0 pistes",
-  "2026-12-03T15:50:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T15:50:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T16:00:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T15:50:00Z",
+ "last_scan": "2026-12-03T16:00:00Z",
  "odds_remaining": 478,
  "odds_used": 22,
  "watch": {
@@ -3472,80 +3472,6 @@
      }
     },
     {
-     "slug": "qat1-shm-ara-2026-12-03",
-     "match": "Al-Shamal vs. Al Arabi Doha SC",
-     "t1": "Al-Shamal",
-     "t2": "Al Arabi Doha SC",
-     "start": "2026-12-03T13:00:00Z",
-     "ligue": "Qatar - Stars League",
-     "pm": {
-      "home": 0.485,
-      "draw": 0.235,
-      "away": 0.285
-     },
-     "pin": {
-      "home": 0.4828,
-      "draw": 0.2309,
-      "away": 0.2862
-     },
-     "edge": {
-      "home": -0.0146,
-      "draw": -0.0131,
-      "away": -0.0089
-     },
-     "tok": {
-      "home": "38347292342172560309648374494398828649876664455136562466420597798655122101178",
-      "draw": "106189221226092003887682826538731284368544894104885904804065831149164900342293",
-      "away": "54264061264268226865327290611038982996593269860844607263868356212383364944362"
-     },
-     "mid": {
-      "home": "7460670",
-      "draw": "7460671",
-      "away": "7460672"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.285,
-        "away": 0.715
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7461970",
-       "tok": {
-        "home": "7405177018211723389150505679506685730764192839200736962893249663667535686504",
-        "away": "23040124031001449598029086543823496433297063506637016784454557746983260667112"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.48,
-        "under": 0.52
-       },
-       "pin": {
-        "over": 0.4823,
-        "under": 0.5177
-       },
-       "edge": {
-        "over": -0.0102,
-        "under": -0.0148
-       },
-       "mid": "7461983",
-       "tok": {
-        "over": "87733772655492557084455328813370015371826494772521369396381077006555955108794",
-        "under": "82993276016263730279165357807654945336532238447362664975037386470698185939062"
-       }
-      }
-     }
-    },
-    {
      "slug": "bol1-aur-idp-2026-12-03",
      "match": "Club Aurora vs. Club Independiente Petrolero",
      "t1": "Club Aurora",
@@ -4858,7 +4784,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T15:50:00Z",
+  "pinnfeed": "2026-12-03T16:00:00Z",
   "oddsapi": "2026-12-03T15:49:00Z"
  },
  "combo_bankroll": 97.0,
@@ -5029,7 +4955,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T15:50:00Z",
+ "combo_try": "2026-12-03T16:00:00Z",
  "lab": {
   "open": [
    {
@@ -5375,7 +5301,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T15:50:00Z",
+  "last_watch": "2026-12-03T16:00:00Z",
   "last_totals": "2026-12-03T15:54:00Z",
   "bilan": {
    "laliga_outsiders": {
