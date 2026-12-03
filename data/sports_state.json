@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 142
+  "2026-12-03": 143
  },
  "log": [
-  "2026-12-02T05:59:57Z foot : 94 matchs Polymarket, 758 Pinnacle, 80 appari\u00e9s, 16 pistes",
   "2026-12-02T06:09:57Z foot : 97 matchs Polymarket, 761 Pinnacle, 83 appari\u00e9s, 23 pistes",
   "2026-12-02T06:19:57Z foot : 97 matchs Polymarket, 761 Pinnacle, 83 appari\u00e9s, 25 pistes",
   "2026-12-02T06:29:56Z foot : 97 matchs Polymarket, 761 Pinnacle, 83 appari\u00e9s, 21 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T11:19:47Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T11:29:47Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T11:39:47Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T11:50:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T11:50:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T12:00:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T11:50:00Z",
+ "last_scan": "2026-12-03T12:00:00Z",
  "odds_remaining": 480,
  "odds_used": 20,
  "watch": {
@@ -4594,66 +4594,6 @@
      }
     },
     {
-     "slug": "uzb1-pak-sog-2026-12-03",
-     "match": "Pakhtakor vs. PFC Sogdiana",
-     "t1": "Pakhtakor",
-     "t2": "PFC Sogdiana",
-     "start": "2026-12-03T09:00:00Z",
-     "ligue": "uzb1-games",
-     "pm": {
-      "home": 0.62,
-      "draw": 0.215,
-      "away": 0.175
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "94393903860860168074643986324841841069323621573188780171830948691734351847555",
-      "draw": "112429971081530848552193810566882748091272060838378235262135949475210312406002",
-      "away": "79629049371522610992821338089545828506411759304225866406942830871665990808208"
-     },
-     "mid": {
-      "home": "7529473",
-      "draw": "7529474",
-      "away": "7529475"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.37,
-        "away": 0.63
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7529801",
-       "tok": {
-        "home": "114356630727264742103116184264616653968728670339417891902305600185145071976381",
-        "away": "34728476217202667915302135942551567533255268577934866138145162965796712162640"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.625,
-        "under": 0.375
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7529813",
-       "tok": {
-        "over": "114467405865972824297682248037174266973569420556121140964507275175058614915534",
-        "under": "36585606950319466479279810713550899472774591477136572519993364520999591675924"
-       }
-      }
-     }
-    },
-    {
      "slug": "aze1-zir-sbh-2026-12-04",
      "match": "Zira FK vs. Sabah Masazir",
      "t1": "Zira FK",
@@ -5754,7 +5694,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T11:50:00Z",
+  "pinnfeed": "2026-12-03T12:00:00Z",
   "oddsapi": "2026-12-03T09:48:46Z"
  },
  "combo_bankroll": 97.0,
@@ -5925,7 +5865,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T11:50:00Z",
+ "combo_try": "2026-12-03T12:00:00Z",
  "lab": {
   "open": [
    {
@@ -6271,7 +6211,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T11:50:00Z",
+  "last_watch": "2026-12-03T12:00:00Z",
   "last_totals": "2026-12-03T11:54:00Z",
   "bilan": {
    "laliga_outsiders": {
