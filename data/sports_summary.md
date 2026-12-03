@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-03T20:54:14Z
+Mis à jour : 2026-12-03T21:00:17Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 2 pari(s), 4.07 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 | Qarabag FK vs. Sumqayit FK | Sumqayit FK — OUI | perdu | -0.47 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 196 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 197 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 477 / 500
