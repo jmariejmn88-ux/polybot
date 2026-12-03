@@ -23,28 +23,6 @@
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
-  },
-  {
-   "id": "S179623484038",
-   "sport": "foot",
-   "ligue": "Spain - Copa del Rey",
-   "match": "CD Atl\u00e9tico Paso vs. Sevilla FC",
-   "evt": "cdr-cd1-sev-2026-12-03",
-   "coup_envoi": "2026-12-03T18:00:00Z",
-   "selection": "CD Atl\u00e9tico Paso \u2014 OUI",
-   "token": "49604259823349428060612219283397112003263999945365849711696447327746986050583",
-   "marche": "7319619",
-   "prix": 0.08,
-   "cout_part": 0.0837,
-   "parts": 5.0,
-   "mise": 0.4184,
-   "proba_pinnacle": 0.1186,
-   "avantage": 0.035,
-   "kelly": 0.0095,
-   "ouvert_le": "2026-12-02T18:07:20Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
   }
  ],
  "closed": [
@@ -861,14 +839,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-03T13:58:00Z"
+  },
+  {
+   "id": "S179623484038",
+   "sport": "foot",
+   "ligue": "Spain - Copa del Rey",
+   "match": "CD Atl\u00e9tico Paso vs. Sevilla FC",
+   "evt": "cdr-cd1-sev-2026-12-03",
+   "coup_envoi": "2026-12-03T18:00:00Z",
+   "selection": "CD Atl\u00e9tico Paso \u2014 OUI",
+   "token": "49604259823349428060612219283397112003263999945365849711696447327746986050583",
+   "marche": "7319619",
+   "prix": 0.08,
+   "cout_part": 0.0837,
+   "parts": 5.0,
+   "mise": 0.4184,
+   "proba_pinnacle": 0.1186,
+   "avantage": 0.035,
+   "kelly": 0.0095,
+   "ouvert_le": "2026-12-02T18:07:20Z",
+   "statut": "perdu",
+   "gain": -0.4184,
+   "regle_le": "2026-12-03T22:00:14Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 202
+  "2026-12-03": 203
  },
  "log": [
-  "2026-12-02T15:33:25Z foot : 112 matchs Polymarket, 755 Pinnacle, 97 appari\u00e9s, 23 pistes",
-  "2026-12-02T15:43:21Z foot : 112 matchs Polymarket, 758 Pinnacle, 97 appari\u00e9s, 24 pistes",
   "2026-12-02T15:48:09Z nba : 11 matchs Polymarket, 11 Pinnacle, 11 appari\u00e9s, 0 pistes",
   "2026-12-02T15:54:21Z foot : 112 matchs Polymarket, 758 Pinnacle, 97 appari\u00e9s, 25 pistes",
   "2026-12-02T16:05:22Z foot : 112 matchs Polymarket, 754 Pinnacle, 97 appari\u00e9s, 25 pistes",
@@ -1066,83 +1064,17 @@
   "2026-12-03T21:30:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T21:40:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T21:49:15Z nba : 3 matchs Polymarket, 3 Pinnacle, 3 appari\u00e9s, 0 pistes",
-  "2026-12-03T21:50:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T21:50:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T22:00:14Z PERDU CD Atl\u00e9tico Paso vs. Sevilla FC / CD Atl\u00e9tico Paso \u2014 OUI : -0.42 $ \u2192 bankroll 80.77 $",
+  "2026-12-03T22:00:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T21:50:14Z",
+ "last_scan": "2026-12-03T22:00:14Z",
  "odds_remaining": 476,
  "odds_used": 24,
  "watch": {
   "foot": {
    "at": "2026-12-03T05:48:42Z",
    "games": [
-    {
-     "slug": "nlc-rjc-rv-2026-12-03",
-     "match": "Roda JC Kerkrade vs. RKAV Volendam",
-     "t1": "Roda JC Kerkrade",
-     "t2": "RKAV Volendam",
-     "start": "2026-12-03T19:00:00Z",
-     "ligue": "Netherlands - Cup",
-     "pm": {
-      "home": 0.665,
-      "draw": 0.19,
-      "away": 0.145
-     },
-     "pin": {
-      "home": 0.6515,
-      "draw": 0.1939,
-      "away": 0.1546
-     },
-     "edge": {
-      "home": -0.0246,
-      "draw": -0.0038,
-      "away": 0.0034
-     },
-     "tok": {
-      "home": "100806285669209771390314089944311066018743523596773232794619057808155748576504",
-      "draw": "111660595649122205722817822570554784065792921467414715539171228203127669955086",
-      "away": "34755772909600252580408437055557272028130033275680730478564497880323038735332"
-     },
-     "mid": {
-      "home": "7199060",
-      "draw": "7199061",
-      "away": "7199062"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.445,
-        "away": 0.555
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7220033",
-       "tok": {
-        "home": "6743430352730085449866664860253812935339147029047807064383174440797773808133",
-        "away": "57136768836309412365134699410688917823243187720809087932598558553952835889577"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.63,
-        "under": 0.37
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7220045",
-       "tok": {
-        "over": "104316515821532058924981270667306450036215903499031487075491112524648196257742",
-        "under": "15906090016919121685004432267671931559180102044542700433625032342057575484078"
-       }
-      }
-     }
-    },
     {
      "slug": "nlc-aja-fcd-2026-12-03",
      "match": "AFC Ajax vs. FC Den Bosch",
@@ -2441,80 +2373,6 @@
        "tok": {
         "over": "58328797253450506098720567710149690469274515632237779041602763613896127536711",
         "under": "81223869608882383618713039764034195796596882771354596649540760970747730142553"
-       }
-      }
-     }
-    },
-    {
-     "slug": "bol1-ant-gvs-2026-12-03",
-     "match": "CD San Antonio Bulo Bulo vs. GV CD San Jos\u00e9",
-     "t1": "CD San Antonio Bulo Bulo",
-     "t2": "GV CD San Jos\u00e9",
-     "start": "2026-12-03T19:00:00Z",
-     "ligue": "Bolivia - Primera Division",
-     "pm": {
-      "home": 0.56,
-      "draw": 0.21,
-      "away": 0.245
-     },
-     "pin": {
-      "home": 0.5443,
-      "draw": 0.2086,
-      "away": 0.2471
-     },
-     "edge": {
-      "home": -0.0281,
-      "draw": -0.0097,
-      "away": -0.0071
-     },
-     "tok": {
-      "home": "52789416657102892142841991216933480553184471120827265418397405753373515377203",
-      "draw": "30597554091534027245572958808457986780054115362902757192423727266881422074789",
-      "away": "109220674525096149923011630219630211029409039411321578182556327731884427983136"
-     },
-     "mid": {
-      "home": "7457718",
-      "draw": "7457720",
-      "away": "7457722"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.345,
-        "away": 0.655
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7475340",
-       "tok": {
-        "home": "46617825894901647305981971343573123830276049153978330718700090452509189136329",
-        "away": "41547731065004977393703032046272535925874308959315347853020846362418792063387"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.475,
-        "under": 0.525
-       },
-       "pin": {
-        "over": 0.4723,
-        "under": 0.5277
-       },
-       "edge": {
-        "over": -0.0152,
-        "under": -0.0098
-       },
-       "mid": "7475353",
-       "tok": {
-        "over": "45912701636084182021371599242794816870059507299683687993962651704943568517067",
-        "under": "109358158720541717119104924152578904780791254066611222696483831580979982741893"
        }
       }
      }
@@ -3966,7 +3824,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T21:50:14Z",
+  "pinnfeed": "2026-12-03T22:00:14Z",
   "oddsapi": "2026-12-03T21:49:14Z"
  },
  "combo_bankroll": 97.0,
@@ -4137,7 +3995,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T21:50:14Z",
+ "combo_try": "2026-12-03T22:00:14Z",
  "lab": {
   "open": [
    {
@@ -4483,7 +4341,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T21:50:14Z",
+  "last_watch": "2026-12-03T22:00:14Z",
   "last_totals": "2026-12-03T21:54:14Z",
   "bilan": {
    "laliga_outsiders": {
