@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-03 03:34:33 UTC_
+_Mis à jour : 2026-12-03 03:40:33 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-03 03:34:33 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-03 03:26:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:26:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:27:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:27:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:28:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:28:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:29:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:29:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:30:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:30:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:31:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:31:33 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-03 03:32:33 UTC  — exécution — MODE : PAPER
 2026-12-03 03:32:33 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-03 03:33:33 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-03 03:34:33 UTC_
 2026-12-03 03:34:33 UTC  — exécution — MODE : PAPER
 2026-12-03 03:34:33 UTC  ✅ GAGNÉ Ethereum Up or Down - December 2, 10:15PM-10:30PM ET [Down] P&L +5.05 $ → capital 59.02 $
 2026-12-03 03:34:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:35:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:35:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:36:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:36:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:37:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:37:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:38:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:38:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:39:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:39:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:40:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:40:33 UTC  ⏸ nombre max de paris du jour atteint
 ```
