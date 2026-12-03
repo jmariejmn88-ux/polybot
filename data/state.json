@@ -1,8 +1,42 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 55.9685,
+  "bankroll": 53.9685,
   "created": "2026-11-24 18:46:36 UTC",
-  "open": [],
+  "open": [
+    {
+      "slug": "btc-updown-15m-1796267700",
+      "title": "Bitcoin Up or Down - December 2, 10:15PM-10:30PM ET",
+      "asset": "btc",
+      "side": "Up",
+      "price": 0.36,
+      "shares": 5.3173,
+      "cost": 2.0,
+      "model_p": 0.4709,
+      "edge": 0.0947,
+      "model_raw": 0.3767,
+      "secs_left": 567,
+      "spot": 59298.46,
+      "open_price": 59325.86,
+      "sigma_min": 0.000496,
+      "fee": 0.0858,
+      "mode": "PAPER",
+      "kelly_f": 0.1518,
+      "kelly_stake": 2.12,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 1.38,
+        "whale_net24_usd": -102795155,
+        "whale_buyshare24": 0.448,
+        "funding": 4.714447344707178e-05,
+        "funding_pct": 50,
+        "funding_band": "typical",
+        "oi_pct": 50,
+        "oi_band": "typical"
+      },
+      "reason": "modèle 0.47 vs prix 0.36 → avantage +0.095",
+      "opened_at": "2026-12-03 03:20:33 UTC"
+    }
+  ],
   "closed": [
     {
       "slug": "eth-updown-15m-1795560300",
@@ -4161,12 +4195,6 @@
     }
   ],
   "log": [
-    "2026-12-03 01:42:33 UTC  ETH : déjà positionné sur cette fenêtre",
-    "2026-12-03 01:43:32 UTC  — exécution — MODE : PAPER",
-    "2026-12-03 01:43:33 UTC  BTC : 87s restantes, hors plage d'entrée",
-    "2026-12-03 01:43:33 UTC  ETH : déjà positionné sur cette fenêtre",
-    "2026-12-03 01:44:32 UTC  — exécution — MODE : PAPER",
-    "2026-12-03 01:44:33 UTC  BTC : 27s restantes, hors plage d'entrée",
     "2026-12-03 01:44:33 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-03 01:45:32 UTC  — exécution — MODE : PAPER",
     "2026-12-03 01:45:33 UTC  BTC : 867s restantes, hors plage d'entrée",
@@ -4460,7 +4488,13 @@
     "2026-12-03 03:18:33 UTC  ❌ PERDU Ethereum Up or Down - December 2, 10:00PM-10:15PM ET [Down] P&L -2.03 $ → capital 55.97 $",
     "2026-12-03 03:18:33 UTC  ❌ PERDU Bitcoin Up or Down - December 2, 10:00PM-10:15PM ET [Down] P&L -2.00 $ → capital 55.97 $",
     "2026-12-03 03:18:33 UTC  BTC : 687s restantes, hors plage d'entrée",
-    "2026-12-03 03:18:33 UTC  ETH : 687s restantes, hors plage d'entrée"
+    "2026-12-03 03:18:33 UTC  ETH : 687s restantes, hors plage d'entrée",
+    "2026-12-03 03:19:33 UTC  — exécution — MODE : PAPER",
+    "2026-12-03 03:19:33 UTC  BTC : 627s restantes, hors plage d'entrée",
+    "2026-12-03 03:19:33 UTC  ETH : 627s restantes, hors plage d'entrée",
+    "2026-12-03 03:20:33 UTC  — exécution — MODE : PAPER",
+    "2026-12-03 03:20:33 UTC  BTC ouverture 59,325.86 spot 59,298.46 σ/min 0.050% → P(Up) modèle 0.47 (brut 0.38, marché 0.56) | 🟢 ACHAT fictif 5.32 parts Up à 0.36 (coût 2.00 $, avantage +0.095, Kelly ¼ suggère 2.12 $) | baleines x1.38, funding typical",
+    "2026-12-03 03:20:34 UTC  ETH ouverture 1,659.91 spot 1,659.19 σ/min 0.054% → P(Up) modèle 0.33 (brut 0.39, marché 0.27) | pas d'avantage suffisant (-0.004 sur Down à 0.66)"
   ],
   "halted": false,
   "last_report": "2026-12-02",
