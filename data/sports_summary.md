@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-03T10:38:46Z
+Mis à jour : 2026-12-03T10:44:47Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 3 pari(s), 6.07 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Qarabag FK vs. Sumqayit FK | Sumqayit FK — OUI | perdu | -0.47 $ |
 | Çorum FK vs. Kocaelispor | Çorum FK — NON | gagné | +2.29 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 134 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 135 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 480 / 500
