@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-03T13:54:00Z
+Mis à jour : 2026-12-03T13:58:00Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
-- En jeu : 3 pari(s), 6.07 $
-- Réglés : 36 (gagnés 10, perdus 26)
-- Résultat réel : **-13.16 $** (ROI -18.3%)
-- Résultat « attendu » selon Pinnacle : +11.10 $
+- En jeu : 2 pari(s), 4.07 $
+- Réglés : 37 (gagnés 10, perdus 27)
+- Résultat réel : **-15.16 $** (ROI -20.5%)
+- Résultat « attendu » selon Pinnacle : +11.32 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,13 +15,13 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | Ballymena United vs. Larne FC (2026-12-01T19:45) | Draw (Ballymena United vs. Larne FC) — NON | 0.72 | 76% | 3.65 $ |
-| Shanghai Shenhua FC vs. PKR Svay Rieng (2026-12-03T10:00) | Shanghai Shenhua FC — NON | 0.35 | 40% | 2.00 $ |
 | CD Atlético Paso vs. Sevilla FC (2026-12-03T18:00) | CD Atlético Paso — OUI | 0.08 | 12% | 0.42 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 | APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 | Qarabag FK vs. Sumqayit FK | Sumqayit FK — OUI | perdu | -0.47 $ |
-| Çorum FK vs. Kocaelispor | Çorum FK — NON | gagné | +2.29 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 154 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 479 / 500
