@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 193
+  "2026-12-03": 194
  },
  "log": [
-  "2026-12-02T13:52:22Z foot : 112 matchs Polymarket, 760 Pinnacle, 95 appari\u00e9s, 30 pistes",
   "2026-12-02T14:02:24Z foot : 112 matchs Polymarket, 757 Pinnacle, 95 appari\u00e9s, 27 pistes",
   "2026-12-02T14:12:21Z foot : 112 matchs Polymarket, 758 Pinnacle, 95 appari\u00e9s, 29 pistes",
   "2026-12-02T14:22:23Z foot : 112 matchs Polymarket, 757 Pinnacle, 95 appari\u00e9s, 26 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T19:50:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T20:00:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T20:10:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T20:20:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T20:20:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T20:30:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T20:20:14Z",
+ "last_scan": "2026-12-03T20:30:14Z",
  "odds_remaining": 477,
  "odds_used": 23,
  "watch": {
@@ -2724,66 +2724,6 @@
      }
     },
     {
-     "slug": "spl-hil-dir-2026-12-03",
-     "match": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
-     "t1": "Al Hilal Saudi Club",
-     "t2": "Al Diraiyah Saudi Club",
-     "start": "2026-12-03T17:30:00Z",
-     "ligue": "saudi-professional-league",
-     "pm": {
-      "home": 0.825,
-      "draw": 0.115,
-      "away": 0.065
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "101117943399709637015189925947242229834640986860667990989610696137606808571276",
-      "draw": "18561406744328030275741748803998049167330527357591048011949111891573339298613",
-      "away": "89341830928394897555544228350443102161411507221475618095796262352373695704203"
-     },
-     "mid": {
-      "home": "7456212",
-      "draw": "7456213",
-      "away": "7456214"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.615,
-        "away": 0.385
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7466642",
-       "tok": {
-        "home": "59199858679157482926270922808000906301894322170358816924163734679610228060386",
-        "away": "56945538274817074654867010971961573783923123387735333183015351275821639935759"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.715,
-        "under": 0.285
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7466654",
-       "tok": {
-        "over": "15854792992217426018064440001819308930570072450887058864443538008869639065568",
-        "under": "81394208115271448577979654387704301599283665453229177924761517727000801785721"
-       }
-      }
-     }
-    },
-    {
      "slug": "bol1-ant-gvs-2026-12-03",
      "match": "CD San Antonio Bulo Bulo vs. GV CD San Jos\u00e9",
      "t1": "CD San Antonio Bulo Bulo",
@@ -4304,7 +4244,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T20:20:14Z",
+  "pinnfeed": "2026-12-03T20:30:14Z",
   "oddsapi": "2026-12-03T18:49:14Z"
  },
  "combo_bankroll": 97.0,
@@ -4475,7 +4415,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T20:20:14Z",
+ "combo_try": "2026-12-03T20:30:14Z",
  "lab": {
   "open": [
    {
@@ -4821,7 +4761,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T20:20:14Z",
+  "last_watch": "2026-12-03T20:30:14Z",
   "last_totals": "2026-12-03T20:24:14Z",
   "bilan": {
    "laliga_outsiders": {
