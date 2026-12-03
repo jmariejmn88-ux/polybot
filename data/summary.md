@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-03 02:04:33 UTC_
+_Mis à jour : 2026-12-03 02:05:34 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 56.91 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 53.93 $ |
+| Engagé (paris en cours) | 2.99 $ |
 | **Valeur totale** | **56.91 $ (-43.1 %)** |
 | Paris réglés | 106 |
 | Taux de réussite | 31 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-03 02:04:33 UTC_
 | 2026-12-02 03:51 | Ethereum Up or Down - December 1, 10:45PM-11:00PM ET | Down | 0.35 | ❌ | -2.00 $ |
 | 2026-12-02 03:38 | Bitcoin Up or Down - December 1, 10:30PM-10:45PM ET | Down | 0.72 | ❌ | -3.67 $ |
 | 2026-12-02 03:24 | Ethereum Up or Down - December 1, 10:15PM-10:30PM ET | Up | 0.22 | ❌ | -2.00 $ |
+| 2026-12-03 02:05 | Bitcoin Up or Down - December 2, 9:00PM-9:15PM ET | Up | 0.58 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-03 01:59:32 UTC  — exécution — MODE : PAPER
-2026-12-03 01:59:33 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-03 01:59:33 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-03 02:00:32 UTC  — exécution — MODE : PAPER
 2026-12-03 02:00:33 UTC  BTC : 867s restantes, hors plage d'entrée
 2026-12-03 02:00:33 UTC  ETH : 867s restantes, hors plage d'entrée
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-03 02:04:33 UTC_
 2026-12-03 02:04:33 UTC  ❌ PERDU Ethereum Up or Down - December 2, 8:45PM-9:00PM ET [Down] P&L -2.34 $ → capital 56.91 $
 2026-12-03 02:04:33 UTC  BTC : 627s restantes, hors plage d'entrée
 2026-12-03 02:04:33 UTC  ETH : 627s restantes, hors plage d'entrée
+2026-12-03 02:05:32 UTC  — exécution — MODE : PAPER
+2026-12-03 02:05:34 UTC  BTC ouverture 59,454.02 spot 59,474.98 σ/min 0.051% → P(Up) modèle 0.67 (brut 0.59, marché 0.76) | 🟢 ACHAT fictif 5.00 parts Up à 0.58 (coût 2.99 $, avantage +0.076, Kelly ¼ suggère 2.70 $) | baleines x1.41, funding typical
+2026-12-03 02:05:34 UTC  ETH ouverture 1,665.56 spot 1,665.47 σ/min 0.054% → P(Up) modèle 0.55 (brut 0.49, marché 0.62) | pas d'avantage suffisant (+0.026 sur Up à 0.51)
 ```
