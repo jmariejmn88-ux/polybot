@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 176
+  "2026-12-03": 177
  },
  "log": [
-  "2026-12-02T11:10:11Z foot : 109 matchs Polymarket, 769 Pinnacle, 89 appari\u00e9s, 28 pistes",
   "2026-12-02T11:20:13Z foot : 109 matchs Polymarket, 773 Pinnacle, 89 appari\u00e9s, 24 pistes",
   "2026-12-02T11:30:15Z foot : 109 matchs Polymarket, 771 Pinnacle, 89 appari\u00e9s, 24 pistes",
   "2026-12-02T11:40:10Z foot : 109 matchs Polymarket, 771 Pinnacle, 89 appari\u00e9s, 24 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T17:00:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:10:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:20:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T17:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T17:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T17:40:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T17:30:14Z",
+ "last_scan": "2026-12-03T17:40:14Z",
  "odds_remaining": 478,
  "odds_used": 22,
  "watch": {
@@ -2934,148 +2934,6 @@
      }
     },
     {
-     "slug": "spl-sha-ett-2026-12-03",
-     "match": "Al Shabab Saudi Club vs. Al Ettifaq Saudi Club",
-     "t1": "Al Shabab Saudi Club",
-     "t2": "Al Ettifaq Saudi Club",
-     "start": "2026-12-03T14:40:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.515,
-      "draw": 0.235,
-      "away": 0.255
-     },
-     "pin": {
-      "home": 0.5152,
-      "draw": 0.2304,
-      "away": 0.2544
-     },
-     "edge": {
-      "home": -0.0123,
-      "draw": -0.0136,
-      "away": -0.0101
-     },
-     "tok": {
-      "home": "31790435881515912956530253767145368200490352431245974308289603619489668276691",
-      "draw": "72680359356386017666140743435125922809988460569058846643749696890877644726736",
-      "away": "113958973449812811424260864095237674000765155722741651817540858699137010801366"
-     },
-     "mid": {
-      "home": "7452878",
-      "draw": "7452879",
-      "away": "7452880"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.285,
-        "away": 0.715
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7466752",
-       "tok": {
-        "home": "24915999462950682831540657206221618319963550959552081801145081960917098404047",
-        "away": "80533078681060162555785323385213227512885502360025331887750380546288344853643"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.625,
-        "under": 0.375
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7466764",
-       "tok": {
-        "over": "36956846646384129274366122941197541753439941462425467285610316659880039775726",
-        "under": "40892389727486942638643508239922350234172258399690516086924798492727383639268"
-       }
-      }
-     }
-    },
-    {
-     "slug": "spl-taa-abh-2026-12-03",
-     "match": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-     "t1": "Al Taawoun Saudi Club",
-     "t2": "Abha Saudi Club",
-     "start": "2026-12-03T14:45:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.535,
-      "draw": 0.255,
-      "away": 0.205
-     },
-     "pin": {
-      "home": 0.5289,
-      "draw": 0.2512,
-      "away": 0.2199
-     },
-     "edge": {
-      "home": -0.0185,
-      "draw": -0.0133,
-      "away": 0.0067
-     },
-     "tok": {
-      "home": "92110102763790154010354286063259622477861999903609024322903230523981511515520",
-      "draw": "69710333341917065913301546437725328654352995985370033659175034749754040338853",
-      "away": "12883943935077672175360784396810555694279558485062823390778444234437579941308"
-     },
-     "mid": {
-      "home": "7452881",
-      "draw": "7452882",
-      "away": "7452883"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.285,
-        "away": 0.715
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7466698",
-       "tok": {
-        "home": "45016463801962927899686506196523729816374945178602886665913986074668843505947",
-        "away": "48567364094146857419606646840368539334015104260379433940450572061113042689308"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.49,
-        "under": 0.51
-       },
-       "pin": {
-        "over": 0.4911,
-        "under": 0.5089
-       },
-       "edge": {
-        "over": -0.0114,
-        "under": -0.0136
-       },
-       "mid": "7466718",
-       "tok": {
-        "over": "21580680332776398891708206128810972069124930402001887238930059168614218396369",
-        "under": "38099160347342729836544284144431837200574927521072862219579259959354284358286"
-       }
-      }
-     }
-    },
-    {
      "slug": "spl-hil-dir-2026-12-03",
      "match": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
      "t1": "Al Hilal Saudi Club",
@@ -4784,7 +4642,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T17:30:14Z",
+  "pinnfeed": "2026-12-03T17:40:14Z",
   "oddsapi": "2026-12-03T15:49:00Z"
  },
  "combo_bankroll": 97.0,
@@ -4955,7 +4813,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T17:30:14Z",
+ "combo_try": "2026-12-03T17:40:14Z",
  "lab": {
   "open": [
    {
@@ -5301,7 +5159,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T17:30:14Z",
+  "last_watch": "2026-12-03T17:40:14Z",
   "last_totals": "2026-12-03T17:24:00Z",
   "bilan": {
    "laliga_outsiders": {
