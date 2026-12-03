@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-03 03:33:33 UTC_
+_Mis à jour : 2026-12-03 03:34:33 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 51.97 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **53.97 $ (-46.0 %)** |
-| Paris réglés | 115 |
-| Taux de réussite | 31 % |
-| Gain net cumulé | -46.03 $ |
+| Capital disponible | 59.02 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **59.02 $ (-41.0 %)** |
+| Paris réglés | 116 |
+| Taux de réussite | 32 % |
+| Gain net cumulé | -40.98 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-03 03:21 | Ethereum Up or Down - December 2, 10:15PM-10:30PM ET | Down | 0.27 | ✅ | +5.05 $ |
 | 2026-12-03 03:20 | Bitcoin Up or Down - December 2, 10:15PM-10:30PM ET | Up | 0.36 | ❌ | -2.00 $ |
 | 2026-12-03 03:07 | Bitcoin Up or Down - December 2, 10:00PM-10:15PM ET | Down | 0.31 | ❌ | -2.00 $ |
 | 2026-12-03 03:06 | Ethereum Up or Down - December 2, 10:00PM-10:15PM ET | Down | 0.39 | ❌ | -2.03 $ |
@@ -31,15 +32,10 @@ _Mis à jour : 2026-12-03 03:33:33 UTC_
 | 2026-12-03 01:35 | Ethereum Up or Down - December 2, 8:30PM-8:45PM ET | Up | 0.50 | ✅ | +2.41 $ |
 | 2026-12-03 01:20 | Ethereum Up or Down - December 2, 8:15PM-8:30PM ET | Down | 0.25 | ❌ | -2.00 $ |
 | 2026-12-03 01:11 | Ethereum Up or Down - December 2, 8:00PM-8:15PM ET | Up | 0.74 | ❌ | -3.77 $ |
-| 2026-12-03 01:05 | Bitcoin Up or Down - December 2, 8:00PM-8:15PM ET | Down | 0.20 | ✅ | +7.47 $ |
-| 2026-12-03 03:21 | Ethereum Up or Down - December 2, 10:15PM-10:30PM ET | Down | 0.27 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-03 03:24:33 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-03 03:25:33 UTC  — exécution — MODE : PAPER
-2026-12-03 03:25:33 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-03 03:26:33 UTC  — exécution — MODE : PAPER
 2026-12-03 03:26:33 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-03 03:27:33 UTC  — exécution — MODE : PAPER
@@ -57,4 +53,7 @@ _Mis à jour : 2026-12-03 03:33:33 UTC_
 2026-12-03 03:33:33 UTC  — exécution — MODE : PAPER
 2026-12-03 03:33:33 UTC  ❌ PERDU Bitcoin Up or Down - December 2, 10:15PM-10:30PM ET [Up] P&L -2.00 $ → capital 51.97 $
 2026-12-03 03:33:33 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-03 03:34:33 UTC  — exécution — MODE : PAPER
+2026-12-03 03:34:33 UTC  ✅ GAGNÉ Ethereum Up or Down - December 2, 10:15PM-10:30PM ET [Down] P&L +5.05 $ → capital 59.02 $
+2026-12-03 03:34:33 UTC  ⏸ nombre max de paris du jour atteint
 ```
