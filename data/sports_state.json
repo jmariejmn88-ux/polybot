@@ -864,10 +864,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-03": 190
+  "2026-12-03": 191
  },
  "log": [
-  "2026-12-02T13:31:22Z foot : 112 matchs Polymarket, 760 Pinnacle, 96 appari\u00e9s, 31 pistes",
   "2026-12-02T13:31:25Z PARI foot Shanghai Shenhua FC vs. PKR Svay Rieng / Shanghai Shenhua FC \u2014 NON @ 0.350 (Pinnacle 40.1%, avantage +3.9%) mise 2.00 $",
   "2026-12-02T13:41:21Z foot : 112 matchs Polymarket, 760 Pinnacle, 95 appari\u00e9s, 31 pistes",
   "2026-12-02T13:52:22Z foot : 112 matchs Polymarket, 760 Pinnacle, 95 appari\u00e9s, 30 pistes",
@@ -1066,9 +1065,10 @@
   "2026-12-03T19:20:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:40:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-03T19:50:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-03T19:50:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-03T20:00:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-03T19:50:14Z",
+ "last_scan": "2026-12-03T20:00:14Z",
  "odds_remaining": 477,
  "odds_used": 23,
  "watch": {
@@ -1897,80 +1897,6 @@
        "tok": {
         "over": "114573751588974094692368426916025253887758772409002258282864367897016520227283",
         "under": "7108068598712986309692436133724087346515474430416919117072274811285817321488"
-       }
-      }
-     }
-    },
-    {
-     "slug": "hr1-rij-din-2026-12-03",
-     "match": "HNK Rijeka vs. GNK Dinamo Zagreb",
-     "t1": "HNK Rijeka",
-     "t2": "GNK Dinamo Zagreb",
-     "start": "2026-12-03T17:00:00Z",
-     "ligue": "Croatia - HNL",
-     "pm": {
-      "home": 0.275,
-      "draw": 0.275,
-      "away": 0.465
-     },
-     "pin": {
-      "home": 0.2638,
-      "draw": 0.2759,
-      "away": 0.4603
-     },
-     "edge": {
-      "home": -0.0212,
-      "draw": -0.009,
-      "away": -0.0171
-     },
-     "tok": {
-      "home": "85443425044297037814594300780439673869548053760775413177150304978514747137464",
-      "draw": "109470790413705017303155280730395385552653300076864663251149837175375546391964",
-      "away": "3869990778144649825479071896857059926808127683271756175045775007920121787481"
-     },
-     "mid": {
-      "home": "7374784",
-      "draw": "7374785",
-      "away": "7374786"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.1,
-        "away": 0.9
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7393190",
-       "tok": {
-        "home": "6685779284177617543450090150219070239116037721275035703714677011240276605994",
-        "away": "55943120565126338996086958223828875161576438393418267862258149459913285533952"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.515,
-        "under": 0.485
-       },
-       "pin": {
-        "over": 0.5177,
-        "under": 0.4823
-       },
-       "edge": {
-        "over": -0.0098,
-        "under": -0.0152
-       },
-       "mid": "7393202",
-       "tok": {
-        "over": "84787891989008674942627415187326976820683817650916562521368312521442684625225",
-        "under": "16299430973607087823565699431665530572672546485522968784894036302883402191733"
        }
       }
      }
@@ -4378,7 +4304,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-03T19:50:14Z",
+  "pinnfeed": "2026-12-03T20:00:14Z",
   "oddsapi": "2026-12-03T18:49:14Z"
  },
  "combo_bankroll": 97.0,
@@ -4549,7 +4475,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-03T19:50:14Z",
+ "combo_try": "2026-12-03T20:00:14Z",
  "lab": {
   "open": [
    {
@@ -4895,7 +4821,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-03T19:50:14Z",
+  "last_watch": "2026-12-03T20:00:14Z",
   "last_totals": "2026-12-03T19:54:14Z",
   "bilan": {
    "laliga_outsiders": {
