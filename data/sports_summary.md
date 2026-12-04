@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-04T01:49:27Z
+Mis à jour : 2026-12-04T01:55:27Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 1 pari(s), 3.65 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 34 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 37 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 475 / 500
