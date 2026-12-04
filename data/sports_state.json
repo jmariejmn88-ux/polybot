@@ -863,10 +863,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-04": 255
+  "2026-12-04": 256
  },
  "log": [
-  "2026-12-03T11:50:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T12:00:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T12:10:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T12:20:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1065,9 +1064,10 @@
   "2026-12-04T17:35:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:45:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:55:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-04T18:05:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-04T18:05:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-04T18:15:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-04T18:05:04Z",
+ "last_scan": "2026-12-04T18:15:04Z",
  "odds_remaining": 470,
  "odds_used": 30,
  "watch": {
@@ -11815,80 +11815,6 @@
      }
     },
     {
-     "slug": "spl-ahl-fai-2026-12-04",
-     "match": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
-     "t1": "Al Ahli Saudi Club",
-     "t2": "Al Faisaly Saudi Club",
-     "start": "2026-12-04T15:15:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.795,
-      "draw": 0.135,
-      "away": 0.075
-     },
-     "pin": {
-      "home": 0.7775,
-      "draw": 0.1295,
-      "away": 0.093
-     },
-     "edge": {
-      "home": -0.0257,
-      "draw": -0.0113,
-      "away": 0.0145
-     },
-     "tok": {
-      "home": "83171994868297520034037800942734263010651964869129483307610985117754194552532",
-      "draw": "3606605828467340383301381724452007745947560921121022647817467661576927267342",
-      "away": "37783733207043497266368046549567062331742176218993497851048460808731038340557"
-     },
-     "mid": {
-      "home": "7476676",
-      "draw": "7476677",
-      "away": "7476678"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.575,
-        "away": 0.425
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7491283",
-       "tok": {
-        "home": "28484215188597810990799424478550596660850962293778552697146839380443369138237",
-        "away": "66283941920818663695648435745696166075838677283080631374412965724576247471740"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.485,
-        "under": 0.515
-       },
-       "pin": {
-        "over": 0.4956,
-        "under": 0.5044
-       },
-       "edge": {
-        "over": -0.0019,
-        "under": -0.0231
-       },
-       "mid": "7491296",
-       "tok": {
-        "over": "52757315957910806781775318838719275335568741788699465927851144868901637800195",
-        "under": "69218159039931268299238242680616207229423044978508796306333389701555803446936"
-       }
-      }
-     }
-    },
-    {
      "slug": "bul-pcs-ses-2026-12-05",
      "match": "PFC CSKA Sofia vs. FK Septemvri Sofia",
      "t1": "PFC CSKA Sofia",
@@ -20365,7 +20291,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-04T18:05:04Z",
+  "pinnfeed": "2026-12-04T18:15:04Z",
   "oddsapi": "2026-12-04T15:49:50Z"
  },
  "combo_bankroll": 97.0,
@@ -20536,7 +20462,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-04T18:05:04Z",
+ "combo_try": "2026-12-04T18:15:04Z",
  "lab": {
   "open": [
    {
@@ -20987,7 +20913,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-04T18:05:04Z",
+  "last_watch": "2026-12-04T18:15:04Z",
   "last_totals": "2026-12-04T17:57:04Z",
   "bilan": {
    "laliga_outsiders": {
