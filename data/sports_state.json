@@ -863,10 +863,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-04": 285
+  "2026-12-04": 286
  },
  "log": [
-  "2026-12-03T16:40:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T16:50:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:00:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:10:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1065,9 +1064,10 @@
   "2026-12-04T22:35:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T22:45:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T22:55:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-04T23:05:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-04T23:05:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-04T23:15:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-04T23:05:15Z",
+ "last_scan": "2026-12-04T23:15:15Z",
  "odds_remaining": 468,
  "odds_used": 32,
  "watch": {
@@ -2446,74 +2446,6 @@
        "tok": {
         "over": "78470500992280045789399833615610189897001080066814819995303867945348166686428",
         "under": "91101382367993789353492237801972336239559232072998346798749611929082772533348"
-       }
-      }
-     }
-    },
-    {
-     "slug": "por-spo-csm-2026-12-04",
-     "match": "Sporting CP vs. CS Mar\u00edtimo",
-     "t1": "Sporting CP",
-     "t2": "CS Mar\u00edtimo",
-     "start": "2026-12-04T20:15:00Z",
-     "ligue": "Portugal - Primeira Liga",
-     "pm": {
-      "home": 0.845,
-      "draw": 0.105,
-      "away": 0.0445
-     },
-     "pin": {
-      "home": 0.8288,
-      "draw": 0.1155,
-      "away": 0.0558
-     },
-     "edge": {
-      "home": -0.0228,
-      "draw": 0.0058,
-      "away": 0.0091
-     },
-     "tok": {
-      "home": "23259372564779157636573095615416334345626674655877007940311755870340557643110",
-      "draw": "48329765038161511554790142520340785915094344995843637965083073551223764257638",
-      "away": "35018133765437524860286615113193260541150398338464237678572647246563842224861"
-     },
-     "mid": {
-      "home": "7379875",
-      "draw": "7379876",
-      "away": "7379877"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.625,
-        "away": 0.375
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7389688",
-       "tok": {
-        "home": "102446841171485824351147233096904857087320337783007066386903906739993685038150",
-        "away": "59086979402186697776335824571800944313420749617696289769943958499305818630578"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.635,
-        "under": 0.365
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7389700",
-       "tok": {
-        "over": "5451711349407839729130938143336134258219570433625357300537435051934323982585",
-        "under": "60563513843100614568283620349101654463624596642125835758752543791228668187305"
        }
       }
      }
@@ -17107,7 +17039,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-04T23:05:15Z",
+  "pinnfeed": "2026-12-04T23:15:15Z",
   "oddsapi": "2026-12-04T21:50:04Z"
  },
  "combo_bankroll": 97.0,
@@ -17278,7 +17210,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-04T23:05:15Z",
+ "combo_try": "2026-12-04T23:15:15Z",
  "lab": {
   "open": [
    {
@@ -17729,7 +17661,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-04T23:05:15Z",
+  "last_watch": "2026-12-04T23:15:15Z",
   "last_totals": "2026-12-04T22:57:15Z",
   "bilan": {
    "laliga_outsiders": {
