@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-04 22:09:04 UTC_
+_Mis à jour : 2026-12-04 22:12:04 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,12 +36,6 @@ _Mis à jour : 2026-12-04 22:09:04 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-04 22:00:04 UTC  — exécution — MODE : PAPER
-2026-12-04 22:00:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
-2026-12-04 22:01:04 UTC  — exécution — MODE : PAPER
-2026-12-04 22:01:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
-2026-12-04 22:02:04 UTC  — exécution — MODE : PAPER
-2026-12-04 22:02:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
 2026-12-04 22:03:04 UTC  — exécution — MODE : PAPER
 2026-12-04 22:03:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
 2026-12-04 22:04:04 UTC  — exécution — MODE : PAPER
@@ -56,4 +50,10 @@ _Mis à jour : 2026-12-04 22:09:04 UTC_
 2026-12-04 22:08:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
 2026-12-04 22:09:04 UTC  — exécution — MODE : PAPER
 2026-12-04 22:09:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
+2026-12-04 22:10:04 UTC  — exécution — MODE : PAPER
+2026-12-04 22:10:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
+2026-12-04 22:11:04 UTC  — exécution — MODE : PAPER
+2026-12-04 22:11:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
+2026-12-04 22:12:04 UTC  — exécution — MODE : PAPER
+2026-12-04 22:12:04 UTC  ⏸ perte du jour -10.00 $ ≥ limite : pause jusqu'à demain
 ```
