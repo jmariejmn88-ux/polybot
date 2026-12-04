@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-04T18:45:06Z
+Mis à jour : 2026-12-04T18:51:04Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 0 pari(s), 0.00 $
@@ -31,4 +31,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 259 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 470 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 469 / 500
