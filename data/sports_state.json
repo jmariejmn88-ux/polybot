@@ -866,7 +866,6 @@
   "2026-12-04": 287
  },
  "log": [
-  "2026-12-03T17:00:00Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:10:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:20:01Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T17:30:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1065,7 +1064,8 @@
   "2026-12-04T22:55:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T23:05:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T23:15:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-04T23:25:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-04T23:25:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-04T23:27:15Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Pisa SC vs. UC Sampdoria +0.84 $"
  ],
  "last_scan": "2026-12-04T23:25:15Z",
  "odds_remaining": 468,
@@ -9947,80 +9947,6 @@
      }
     },
     {
-     "slug": "par1-oli-ssl-2026-12-04",
-     "match": "Club Olimpia vs. Sportivo San Lorenzo",
-     "t1": "Club Olimpia",
-     "t2": "Sportivo San Lorenzo",
-     "start": "2026-12-04T20:30:00Z",
-     "ligue": "Paraguay - Division Profesional",
-     "pm": {
-      "home": 0.815,
-      "draw": 0.12,
-      "away": 0.065
-     },
-     "pin": {
-      "home": 0.7912,
-      "draw": 0.1307,
-      "away": 0.0781
-     },
-     "edge": {
-      "home": -0.0313,
-      "draw": 0.0054,
-      "away": 0.0101
-     },
-     "tok": {
-      "home": "79977644225618406981909166167821281937574446504619046013400299815472823277215",
-      "draw": "56243165172942765805027502356751884928223128522711783751607338091626567508621",
-      "away": "112412571142317677561189369210359016142052458887275855835936980878280880300506"
-     },
-     "mid": {
-      "home": "7476150",
-      "draw": "7476151",
-      "away": "7476152"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.615,
-        "away": 0.385
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7476446",
-       "tok": {
-        "home": "33905174703921441166327350333940423290738357753366133206403558173392029729323",
-        "away": "76853179192415894405137587981894093413198931548470513961754260341309586404291"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.485,
-        "under": 0.515
-       },
-       "pin": {
-        "over": 0.4847,
-        "under": 0.5153
-       },
-       "edge": {
-        "over": -0.0128,
-        "under": -0.0122
-       },
-       "mid": "7476459",
-       "tok": {
-        "over": "75951686965048820359012324712626588544487742603221950956953902815730392341367",
-        "under": "33686657142466924002817664266099767358925758088195106845731513795784879759359"
-       }
-      }
-     }
-    },
-    {
      "slug": "bul-pcs-ses-2026-12-05",
      "match": "PFC CSKA Sofia vs. FK Septemvri Sofia",
      "t1": "PFC CSKA Sofia",
@@ -17214,27 +17140,6 @@
  "lab": {
   "open": [
    {
-    "id": "L16",
-    "strategie": "serieb_under25",
-    "slug": "itsb-pis-sam-2026-12-04-more-markets",
-    "match": "Pisa SC vs. UC Sampdoria",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-04T19:30:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "38388190395405659386938629050674127866957633059724108208368086485268412446755",
-    "marche": "7490364",
-    "prix": 0.53,
-    "cout_part": 0.5425,
-    "parts": 1.8435,
-    "mise": 1.0,
-    "proba_pinnacle": 0.5154,
-    "ecart_pinnacle": -0.0271,
-    "ouvert_le": "2026-12-03T05:53:34Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L17",
     "strategie": "serieb_under25",
     "slug": "itsb-ces-car-2026-12-05-more-markets",
@@ -17655,6 +17560,27 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-02T22:49:20Z"
+   },
+   {
+    "id": "L16",
+    "strategie": "serieb_under25",
+    "slug": "itsb-pis-sam-2026-12-04-more-markets",
+    "match": "Pisa SC vs. UC Sampdoria",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-04T19:30:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "38388190395405659386938629050674127866957633059724108208368086485268412446755",
+    "marche": "7490364",
+    "prix": 0.53,
+    "cout_part": 0.5425,
+    "parts": 1.8435,
+    "mise": 1.0,
+    "proba_pinnacle": 0.5154,
+    "ecart_pinnacle": -0.0271,
+    "ouvert_le": "2026-12-03T05:53:34Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.8435,
+    "regle_le": "2026-12-04T23:27:15Z"
    }
   ],
   "strategies": {
@@ -17662,7 +17588,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-04T23:25:15Z",
-  "last_totals": "2026-12-04T22:57:15Z",
+  "last_totals": "2026-12-04T23:27:15Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -17675,9 +17601,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 16,
-    "regles": 10,
-    "gagnes": 4,
-    "gain": -2.41,
+    "regles": 11,
+    "gagnes": 5,
+    "gain": -1.56,
     "ecart_moyen": -0.0229
    }
   }
