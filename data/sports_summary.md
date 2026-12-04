@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-04T00:46:27Z
+Mis à jour : 2026-12-04T00:49:30Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
 - En jeu : 1 pari(s), 3.65 $
@@ -37,4 +37,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 16 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 476 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 475 / 500
