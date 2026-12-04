@@ -1,25 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-04T07:00:39Z
+Mis à jour : 2026-12-04T07:06:39Z
 
 - Bankroll disponible : **80.77 $** (départ 100 $)
-- En jeu : 1 pari(s), 3.65 $
-- Réglés : 38 (gagnés 10, perdus 28)
-- Résultat réel : **-15.58 $** (ROI -20.9%)
-- Résultat « attendu » selon Pinnacle : +11.50 $
+- En jeu : 0 pari(s), 0.00 $
+- Réglés : 39 (gagnés 10, perdus 29)
+- Résultat réel : **-19.23 $** (ROI -24.6%)
+- Résultat « attendu » selon Pinnacle : +11.65 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
-
-## Paris en cours
-
-| Match | Sélection | Prix | Pinnacle | Mise |
-|---|---|---|---|---|
-| Ballymena United vs. Larne FC (2026-12-01T19:45) | Draw (Ballymena United vs. Larne FC) — NON | 0.72 | 76% | 3.65 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Ballymena United vs. Larne FC | Draw (Ballymena United vs. Larne FC) — NON | perdu | -3.65 $ |
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
@@ -34,7 +29,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Persiku Kudus vs. PSMS Medan | PSMS Medan — NON | perdu | -1.09 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
-| Ravenna FC 1913 vs. SEF Torres Sassari | Ravenna FC 1913 — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 129 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 132 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 473 / 500
