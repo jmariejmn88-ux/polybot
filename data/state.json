@@ -5160,14 +5160,6 @@
     }
   ],
   "log": [
-    "2026-12-05 06:24:24 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 06:24:24 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-05 06:25:24 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 06:25:24 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-05 06:26:24 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 06:26:24 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-05 06:27:24 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 06:27:24 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 06:28:54 UTC  — exécution — MODE : PAPER",
     "2026-12-05 06:28:54 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 06:29:54 UTC  — exécution — MODE : PAPER",
@@ -5459,7 +5451,15 @@
     "2026-12-05 08:59:28 UTC  — exécution — MODE : PAPER",
     "2026-12-05 08:59:28 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 09:00:28 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 09:00:28 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-05 09:00:28 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 09:01:28 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 09:01:28 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 09:02:28 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 09:02:28 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 09:03:28 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 09:03:28 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 09:04:28 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 09:04:28 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-04",
