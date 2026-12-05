@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 260
+  "2026-12-05": 261
  },
  "log": [
-  "2026-12-04T09:25:15Z foot : 296 matchs Polymarket, 1031 Pinnacle, 274 appari\u00e9s, 61 pistes",
   "2026-12-04T09:35:13Z foot : 298 matchs Polymarket, 1025 Pinnacle, 276 appari\u00e9s, 62 pistes",
   "2026-12-04T09:45:15Z foot : 298 matchs Polymarket, 1026 Pinnacle, 276 appari\u00e9s, 60 pistes",
   "2026-12-04T09:49:39Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
@@ -1154,9 +1153,10 @@
   "2026-12-05T14:36:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T14:46:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T14:56:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T15:06:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T15:06:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T15:16:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T15:06:30Z",
+ "last_scan": "2026-12-05T15:16:30Z",
  "odds_remaining": 463,
  "odds_used": 37,
  "watch": {
@@ -15686,134 +15686,6 @@
      }
     },
     {
-     "slug": "spl-fay-fat-2026-12-05",
-     "match": "Al Fayha Saudi Club vs. Al Fateh Saudi Club",
-     "t1": "Al Fayha Saudi Club",
-     "t2": "Al Fateh Saudi Club",
-     "start": "2026-12-05T12:15:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.395,
-      "draw": 0.265,
-      "away": 0.335
-     },
-     "pin": {
-      "home": 0.3981,
-      "draw": 0.2654,
-      "away": 0.3365
-     },
-     "edge": {
-      "home": -0.0088,
-      "draw": -0.0093,
-      "away": -0.0097
-     },
-     "tok": {
-      "home": "63328513241847720327234126101783636980272847698191040851543665669094940863774",
-      "draw": "31674278001266172096054272032852152531167529566975936548926254654248708210533",
-      "away": "71727954145521789701361133486072381241874659922491568528368857737685386681139"
-     },
-     "mid": {
-      "home": "7500677",
-      "draw": "7500678",
-      "away": "7500679"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.19,
-        "away": 0.81
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7519699",
-       "tok": {
-        "home": "53784099796005794354379707906987949253683425327186830372239823392706731950934",
-        "away": "66957575353896576939373017888531645732552930884738813076774405074175128134069"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.545,
-        "under": 0.455
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7519711",
-       "tok": {
-        "over": "43225774266908705932030374600163058271193940879011778018041934934909728155792",
-        "under": "7452637190374131676922219691435452213312139994814371897500254743056391566208"
-       }
-      }
-     }
-    },
-    {
-     "slug": "rus-rod-csk-2026-12-05",
-     "match": "FK Rodina Moskva vs. PFK CSKA Moskva",
-     "t1": "FK Rodina Moskva",
-     "t2": "PFK CSKA Moskva",
-     "start": "2026-12-05T12:15:00Z",
-     "ligue": "russian-premier-league",
-     "pm": {
-      "home": 0.22,
-      "draw": 0.23,
-      "away": 0.555
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "914113111710292505870381534294592168661893171350156115200808832941323851684",
-      "draw": "107221816177480409569590830822657877857122229232045047016378719845784401806773",
-      "away": "20683267955862081883216367734112701957244010262008779430083456132062714044415"
-     },
-     "mid": {
-      "home": "7500847",
-      "draw": "7500848",
-      "away": "7500849"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.115,
-        "away": 0.885
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7519374",
-       "tok": {
-        "home": "9759921148197493603812800934488435744595997374331928711846543282639396452622",
-        "away": "106322630435776964318416426908707150968530549596064767262225942326409158506114"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.625,
-        "under": 0.375
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7519386",
-       "tok": {
-        "over": "67318534833177611590220880532601045037210641896398482178869963340069765136328",
-        "under": "109235392068122900462318559451136170282380420558509476583705034506572060022179"
-       }
-      }
-     }
-    },
-    {
      "slug": "elc-bri-swa-2026-12-05",
      "match": "Bristol City FC vs. Swansea City AFC",
      "t1": "Bristol City FC",
@@ -27009,7 +26881,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T15:06:30Z",
+  "pinnfeed": "2026-12-05T15:16:30Z",
   "oddsapi": "2026-12-05T12:51:30Z"
  },
  "combo_bankroll": 95.0,
@@ -27862,7 +27734,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T15:06:30Z",
+  "last_watch": "2026-12-05T15:16:30Z",
   "last_totals": "2026-12-05T15:07:30Z",
   "bilan": {
    "laliga_outsiders": {
