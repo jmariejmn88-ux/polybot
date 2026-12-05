@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-05T02:57:15Z
+Mis à jour : 2026-12-05T03:02:14Z
 
-- Bankroll disponible : **77.81 $** (départ 100 $)
-- En jeu : 1 pari(s), 2.96 $
+- Bankroll disponible : **75.20 $** (départ 100 $)
+- En jeu : 2 pari(s), 5.57 $
 - Réglés : 39 (gagnés 10, perdus 29)
 - Résultat réel : **-19.23 $** (ROI -24.6%)
 - Résultat « attendu » selon Pinnacle : +11.65 $
@@ -15,6 +15,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade (2026-12-06T12:00) | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | 0.58 | 69% | 2.96 $ |
+| Manta FC vs. Mushuc Runa SC (2026-12-05T19:00) | Mushuc Runa SC — NON | 0.51 | 56% | 2.61 $ |
 
 ## 15 derniers résultats
 
@@ -36,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 70 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 74 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 467 / 500
