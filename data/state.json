@@ -5160,14 +5160,6 @@
     }
   ],
   "log": [
-    "2026-12-05 03:07:16 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:07:16 UTC  ETH : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:08:16 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:08:16 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:08:16 UTC  ETH : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:09:16 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:09:16 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:09:16 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-05 03:10:16 UTC  — exécution — MODE : PAPER",
     "2026-12-05 03:10:16 UTC  BTC : déjà positionné sur cette fenêtre",
     "2026-12-05 03:10:16 UTC  ETH : déjà positionné sur cette fenêtre",
@@ -5459,7 +5451,15 @@
     "2026-12-05 05:29:59 UTC  — exécution — MODE : PAPER",
     "2026-12-05 05:29:59 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 05:30:59 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 05:30:59 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-05 05:30:59 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:31:59 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:31:59 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:32:59 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:32:59 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:33:59 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:33:59 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:34:59 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:34:59 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-04",
