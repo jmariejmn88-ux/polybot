@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-05T23:44:54Z
+Mis à jour : 2026-12-05T23:50:54Z
 
 - Bankroll disponible : **70.04 $** (départ 100 $)
 - En jeu : 2 pari(s), 6.12 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Zemun vs. FK Radnicki 1923 Kragujevac | FK Radnicki 1923 Kragujevac — OUI | gagné | +2.74 $ |
 | Persiku Kudus vs. PSMS Medan | PSMS Medan — NON | perdu | -1.09 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 311 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 312 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 460 / 500

@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 311
+  "2026-12-05": 312
  },
  "log": [
-  "2026-12-04T18:55:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T19:05:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T19:15:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T19:25:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T23:16:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T23:26:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T23:36:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T23:38:54Z PERDU Manta FC vs. Mushuc Runa SC / Mushuc Runa SC \u2014 NON : -2.61 $ \u2192 bankroll 70.04 $"
+  "2026-12-05T23:38:54Z PERDU Manta FC vs. Mushuc Runa SC / Mushuc Runa SC \u2014 NON : -2.61 $ \u2192 bankroll 70.04 $",
+  "2026-12-05T23:46:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T23:36:54Z",
+ "last_scan": "2026-12-05T23:46:54Z",
  "odds_remaining": 460,
  "odds_used": 40,
  "watch": {
@@ -13621,7 +13621,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T23:36:54Z",
+  "pinnfeed": "2026-12-05T23:46:54Z",
   "oddsapi": "2026-12-05T21:51:54Z"
  },
  "combo_bankroll": 95.0,
@@ -14474,7 +14474,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T23:36:54Z",
+  "last_watch": "2026-12-05T23:46:54Z",
   "last_totals": "2026-12-05T23:37:54Z",
   "bilan": {
    "laliga_outsiders": {
