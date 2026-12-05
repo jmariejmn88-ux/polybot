@@ -933,7 +933,6 @@
   "2026-12-05": 163
  },
  "log": [
-  "2026-12-04T00:51:40Z foot : 107 matchs Polymarket, 929 Pinnacle, 102 appari\u00e9s, 20 pistes",
   "2026-12-04T01:01:43Z foot : 120 matchs Polymarket, 930 Pinnacle, 114 appari\u00e9s, 20 pistes",
   "2026-12-04T01:11:43Z foot : 120 matchs Polymarket, 930 Pinnacle, 114 appari\u00e9s, 19 pistes",
   "2026-12-04T01:21:42Z foot : 120 matchs Polymarket, 933 Pinnacle, 114 appari\u00e9s, 19 pistes",
@@ -1132,11 +1131,12 @@
   "2026-12-05T06:18:11Z PARI foot Norway vs. Wales / Norway \u2014 NON @ 0.190 (Pinnacle 22.8%, avantage +3.0%) mise 2.00 $",
   "2026-12-05T06:28:39Z foot : 378 matchs Polymarket, 1218 Pinnacle, 341 appari\u00e9s, 52 pistes",
   "2026-12-05T06:39:05Z foot : 381 matchs Polymarket, 1218 Pinnacle, 344 appari\u00e9s, 51 pistes",
-  "2026-12-05T06:49:32Z foot : 384 matchs Polymarket, 1218 Pinnacle, 347 appari\u00e9s, 52 pistes"
+  "2026-12-05T06:49:32Z foot : 384 matchs Polymarket, 1218 Pinnacle, 347 appari\u00e9s, 52 pistes",
+  "2026-12-05T06:50:47Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-05T06:48:19Z",
- "odds_remaining": 466,
- "odds_used": 34,
+ "last_scan": "2026-12-05T06:50:46Z",
+ "odds_remaining": 465,
+ "odds_used": 35,
  "watch": {
   "foot": {
    "at": "2026-12-05T06:49:32Z",
@@ -27155,70 +27155,8 @@
    ]
   },
   "nba": {
-   "at": "2026-12-05T03:50:22Z",
+   "at": "2026-12-05T06:50:47Z",
    "games": [
-    {
-     "slug": "nba-bos-det-2026-12-05",
-     "match": "Celtics vs. Pistons",
-     "t1": "Celtics",
-     "t2": "Pistons",
-     "start": "2026-12-06T00:30:00Z",
-     "ligue": "NBA",
-     "pm": {
-      "home": 0.625,
-      "away": 0.375
-     },
-     "pin": {
-      "home": 0.6204,
-      "away": 0.3796
-     },
-     "edge": {
-      "home": -0.0163,
-      "away": -0.0072
-     },
-     "tok": {
-      "home": "25201549920961783670375065063327363664267235317630761150457244645366960037524",
-      "away": "100689942680746154302475773008581824288966532002013033670318599134393340534137"
-     },
-     "mid": {
-      "home": "7412595",
-      "away": "7412595"
-     },
-     "rate": {
-      "home": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.605,
-        "away": 0.395
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7413190",
-       "tok": {
-        "home": "72430100687299234016189445617675250988622612427279680933674249264274045018767",
-        "away": "97820676974151688939374387592460248392216950381472725930711633737248294951845"
-       }
-      },
-      "total": {
-       "line": 176.5,
-       "pm": {
-        "over": 0.97,
-        "under": 0.03
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7413268",
-       "tok": {
-        "over": "33873360526185863213052954591153886322030164387020023104764229101500941570322",
-        "under": "18150163791359589857302223374020290742593145797619420263108804236065809280929"
-       }
-      }
-     }
-    },
     {
      "slug": "nba-mem-por-2026-12-05",
      "match": "Grizzlies vs. Trail Blazers",
@@ -27231,12 +27169,12 @@
       "away": 0.605
      },
      "pin": {
-      "home": 0.3995,
-      "away": 0.6005
+      "home": 0.397,
+      "away": 0.603
      },
      "edge": {
-      "home": -0.0074,
-      "away": -0.0165
+      "home": -0.0099,
+      "away": -0.014
      },
      "tok": {
       "home": "105357367018688163534064993601026067469903232743861309726869258154901471096506",
@@ -27254,8 +27192,8 @@
       "spread": {
        "line": 1.5,
        "pm": {
-        "home": 0.415,
-        "away": 0.585
+        "home": 0.42,
+        "away": 0.58
        },
        "pin": {},
        "edge": {},
@@ -27268,8 +27206,8 @@
       "total": {
        "line": 198.5,
        "pm": {
-        "over": 0.925,
-        "under": 0.075
+        "over": 0.935,
+        "under": 0.065
        },
        "pin": {},
        "edge": {},
@@ -27286,7 +27224,7 @@
  },
  "last_scan_src": {
   "pinnfeed": "2026-12-05T06:48:19Z",
-  "oddsapi": "2026-12-05T03:50:22Z"
+  "oddsapi": "2026-12-05T06:50:46Z"
  },
  "combo_bankroll": 97.0,
  "combo_start": 100.0,
@@ -27456,7 +27394,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-05T06:48:19Z",
+ "combo_try": "2026-12-05T06:50:46Z",
  "lab": {
   "open": [
    {
@@ -28012,7 +27950,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T06:48:19Z",
+  "last_watch": "2026-12-05T06:50:46Z",
   "last_totals": "2026-12-05T06:31:54Z",
   "bilan": {
    "laliga_outsiders": {
