@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-05T01:47:15Z
+Mis à jour : 2026-12-05T01:52:16Z
 
 - Bankroll disponible : **77.81 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.96 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 | SR Saint-Dié Kellermann vs. FC Sochaux-Montbéliard | FC Sochaux-Montbéliard — NON | gagné | +3.24 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 41 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 45 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 467 / 500
