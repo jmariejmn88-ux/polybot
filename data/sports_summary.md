@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-05T21:50:54Z
+Mis à jour : 2026-12-05T21:56:55Z
 
 - Bankroll disponible : **70.04 $** (départ 100 $)
 - En jeu : 3 pari(s), 8.73 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Persiku Kudus vs. PSMS Medan | PSMS Medan — NON | perdu | -1.09 $ |
 | FC Limonest Saint-Didier vs. Hauts Lyonnais | Hauts Lyonnais — NON | gagné | +2.14 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 300 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 461 / 500
+PinnFeed (foot) — requêtes aujourd'hui : 301 / 1 000
+The Odds API (nba) — crédits restants ce mois-ci : 460 / 500

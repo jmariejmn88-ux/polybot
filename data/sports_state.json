@@ -952,11 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 300
+  "2026-12-05": 301
  },
  "log": [
-  "2026-12-04T16:45:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-04T16:55:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:05:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:15:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:25:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,11 +1152,13 @@
   "2026-12-05T21:16:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T21:26:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T21:36:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T21:46:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T21:46:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T21:51:54Z nba : 2 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
+  "2026-12-05T21:56:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T21:46:54Z",
- "odds_remaining": 461,
- "odds_used": 39,
+ "last_scan": "2026-12-05T21:56:54Z",
+ "odds_remaining": 460,
+ "odds_used": 40,
  "watch": {
   "foot": {
    "at": "2026-12-05T09:37:02Z",
@@ -14891,7 +14891,7 @@
    ]
   },
   "nba": {
-   "at": "2026-12-05T18:51:45Z",
+   "at": "2026-12-05T21:51:54Z",
    "games": [
     {
      "slug": "nba-mem-por-2026-12-05",
@@ -14901,16 +14901,16 @@
      "start": "2026-12-06T03:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.365,
-      "away": 0.635
+      "home": 0.395,
+      "away": 0.605
      },
      "pin": {
-      "home": 0.3675,
-      "away": 0.6325
+      "home": 0.3942,
+      "away": 0.6058
      },
      "edge": {
-      "home": -0.009,
-      "away": -0.0141
+      "home": -0.0128,
+      "away": -0.0111
      },
      "tok": {
       "home": "105357367018688163534064993601026067469903232743861309726869258154901471096506",
@@ -14928,8 +14928,8 @@
       "spread": {
        "line": 1.5,
        "pm": {
-        "home": 0.395,
-        "away": 0.605
+        "home": 0.415,
+        "away": 0.585
        },
        "pin": {},
        "edge": {},
@@ -14954,13 +14954,69 @@
        }
       }
      }
+    },
+    {
+     "slug": "nba-phx-hou-2026-12-06",
+     "match": "Suns vs. Rockets",
+     "t1": "Suns",
+     "t2": "Rockets",
+     "start": "2026-12-06T20:30:00Z",
+     "ligue": "nba-2026",
+     "pm": {
+      "home": 0.22,
+      "away": 0.78
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "69713093124852433776008061600561515732354496389819209717566525599989587844100",
+      "away": "107318608463548109835570117423859588396303903239086770872878254727602063440395"
+     },
+     "mid": {
+      "home": "7415540",
+      "away": "7415540"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": 1.5,
+       "pm": {
+        "home": 0.27,
+        "away": 0.73
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7585531",
+       "tok": {
+        "home": "9778985431550713590558570065871827152487396216277188494500846920130414437897",
+        "away": "74127518611007517250639610121672915980630337734636158526737784861323914960991"
+       }
+      },
+      "total": {
+       "line": 190.5,
+       "pm": {
+        "over": 0.5,
+        "under": 0.5
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7585560",
+       "tok": {
+        "over": "95334388824372206707974421582221128811753333340036213230746846933607010475130",
+        "under": "4012782081591687904265471327616210098308640763060485404827516195757679325328"
+       }
+      }
+     }
     }
    ]
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T21:46:54Z",
-  "oddsapi": "2026-12-05T18:51:43Z"
+  "pinnfeed": "2026-12-05T21:56:54Z",
+  "oddsapi": "2026-12-05T21:51:54Z"
  },
  "combo_bankroll": 95.0,
  "combo_start": 100.0,
@@ -15812,7 +15868,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T21:46:54Z",
+  "last_watch": "2026-12-05T21:56:54Z",
   "last_totals": "2026-12-05T21:37:54Z",
   "bilan": {
    "laliga_outsiders": {
