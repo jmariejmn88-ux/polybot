@@ -5160,14 +5160,6 @@
     }
   ],
   "log": [
-    "2026-12-05 03:20:16 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:20:17 UTC  BTC ouverture 44,050.60 spot 44,063.77 σ/min 0.323% → P(Up) modèle 0.39 (brut 0.51, marché 0.28) | pas d'avantage suffisant (+0.039 sur Down à 0.55)",
-    "2026-12-05 03:20:18 UTC  ETH ouverture 1,383.74 spot 1,385.01 σ/min 0.269% → P(Up) modèle 0.42 (brut 0.54, marché 0.30) | 🟢 ACHAT fictif 5.00 parts Down à 0.49 (coût 2.54 $, avantage +0.068, Kelly ¼ suggère 1.79 $) | baleines x4.37, funding typical",
-    "2026-12-05 03:21:16 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:21:17 UTC  BTC ouverture 44,050.60 spot 44,086.83 σ/min 0.323% → P(Up) modèle 0.57 (brut 0.54, marché 0.60) | 🟢 ACHAT fictif 5.00 parts Up à 0.48 (coût 2.49 $, avantage +0.070, Kelly ¼ suggère 1.74 $) | baleines x5.77, funding record low",
-    "2026-12-05 03:21:17 UTC  ETH : déjà positionné sur cette fenêtre",
-    "2026-12-05 03:22:18 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:22:18 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 03:23:18 UTC  — exécution — MODE : PAPER",
     "2026-12-05 03:23:18 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 03:24:18 UTC  — exécution — MODE : PAPER",
@@ -5459,7 +5451,15 @@
     "2026-12-05 05:50:55 UTC  — exécution — MODE : PAPER",
     "2026-12-05 05:50:55 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 05:51:55 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 05:51:55 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-05 05:51:55 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:52:55 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:52:55 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:53:55 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:53:55 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:54:55 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:54:55 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:55:55 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:55:55 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-04",
