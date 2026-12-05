@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 293
+  "2026-12-05": 294
  },
  "log": [
-  "2026-12-04T15:44:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T15:49:51Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-04T15:54:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T16:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T20:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T20:18:43Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Calcio Padova vs. L.R. Vicenza +0.81 $",
   "2026-12-05T20:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T20:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T20:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T20:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T20:36:43Z",
+ "last_scan": "2026-12-05T20:46:43Z",
  "odds_remaining": 461,
  "odds_used": 39,
  "watch": {
@@ -9236,80 +9236,6 @@
      }
     },
     {
-     "slug": "ere-spa-nec-2026-12-05",
-     "match": "Sparta Rotterdam vs. NEC",
-     "t1": "Sparta Rotterdam",
-     "t2": "NEC",
-     "start": "2026-12-05T17:45:00Z",
-     "ligue": "Netherlands - Eredivisie",
-     "pm": {
-      "home": 0.345,
-      "draw": 0.235,
-      "away": 0.435
-     },
-     "pin": {
-      "home": 0.3478,
-      "draw": 0.2339,
-      "away": 0.4183
-     },
-     "edge": {
-      "home": -0.0085,
-      "draw": -0.0101,
-      "away": -0.029
-     },
-     "tok": {
-      "home": "72737738860395310232442056047725046211080704903689199328364742982371185260528",
-      "draw": "60594649943266991482199251644654227964212523558610058173853260212724310222469",
-      "away": "28796201721093526954516141122464099686641773893260787703119138042886595291910"
-     },
-     "mid": {
-      "home": "7510988",
-      "draw": "7510989",
-      "away": "7510990"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.175,
-        "away": 0.825
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7581396",
-       "tok": {
-        "home": "825457164847183139874768740070104910449413199741151892038674604406589095936",
-        "away": "825457164847183139874768740070104910449413199741151892038674604406589095937"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.505,
-        "under": 0.495
-       },
-       "pin": {
-        "over": 0.5,
-        "under": 0.5
-       },
-       "edge": {
-        "over": -0.0175,
-        "under": -0.0075
-       },
-       "mid": "7581409",
-       "tok": {
-        "over": "644465927796632469915744708211996829456023527470344782690403523064122834944",
-        "under": "644465927796632469915744708211996829456023527470344782690403523064122834945"
-       }
-      }
-     }
-    },
-    {
      "slug": "rou1-fcc-fcr-2026-12-05",
      "match": "FC CFR 1907 Cluj vs. FC Rapid 1923",
      "t1": "FC CFR 1907 Cluj",
@@ -15445,7 +15371,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T20:36:43Z",
+  "pinnfeed": "2026-12-05T20:46:43Z",
   "oddsapi": "2026-12-05T18:51:43Z"
  },
  "combo_bankroll": 95.0,
@@ -16298,7 +16224,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T20:36:43Z",
+  "last_watch": "2026-12-05T20:46:43Z",
   "last_totals": "2026-12-05T20:37:43Z",
   "bilan": {
    "laliga_outsiders": {
