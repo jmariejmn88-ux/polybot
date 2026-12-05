@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-05 12:44:30 UTC_
+_Mis à jour : 2026-12-05 12:50:30 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-05 12:44:30 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-05 12:35:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:35:30 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-05 12:36:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:36:30 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-05 12:37:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:37:30 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-05 12:38:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:38:30 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-05 12:39:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:39:30 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-05 12:40:30 UTC  — exécution — MODE : PAPER
-2026-12-05 12:40:30 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-05 12:41:30 UTC  — exécution — MODE : PAPER
 2026-12-05 12:41:30 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-05 12:42:30 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-05 12:44:30 UTC_
 2026-12-05 12:43:30 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-05 12:44:30 UTC  — exécution — MODE : PAPER
 2026-12-05 12:44:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:45:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:45:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:46:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:46:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:47:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:47:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:48:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:48:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:49:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:49:30 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-05 12:50:30 UTC  — exécution — MODE : PAPER
+2026-12-05 12:50:30 UTC  ⏸ nombre max de paris du jour atteint
 ```
