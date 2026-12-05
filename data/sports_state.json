@@ -889,7 +889,6 @@
   "2026-12-05": 21
  },
  "log": [
-  "2026-12-03T18:50:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:00:15Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:10:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-03T19:20:14Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1088,11 +1087,12 @@
   "2026-12-05T00:27:17Z LABO Serie B \u2013 moins de 2,5 buts : US Cremonese vs. US Catanzaro 1929 / Moins de 2,5 buts @ 0.490 (Pinnacle 48%, \u00e9cart -2.6%)",
   "2026-12-05T00:27:17Z LABO Serie B \u2013 moins de 2,5 buts : US Avellino 1912 vs. FC S\u00fcdtirol / Moins de 2,5 buts @ 0.520 (Pinnacle 51%, \u00e9cart -2.6%)",
   "2026-12-05T00:37:57Z foot : 288 matchs Polymarket, 1033 Pinnacle, 268 appari\u00e9s, 34 pistes",
-  "2026-12-05T00:47:56Z foot : 288 matchs Polymarket, 1038 Pinnacle, 268 appari\u00e9s, 33 pistes"
+  "2026-12-05T00:47:56Z foot : 288 matchs Polymarket, 1038 Pinnacle, 268 appari\u00e9s, 33 pistes",
+  "2026-12-05T00:50:17Z nba : 2 matchs Polymarket, 4 Pinnacle, 2 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-05T00:47:15Z",
- "odds_remaining": 468,
- "odds_used": 32,
+ "last_scan": "2026-12-05T00:50:16Z",
+ "odds_remaining": 467,
+ "odds_used": 33,
  "watch": {
   "foot": {
    "at": "2026-12-05T00:47:56Z",
@@ -20810,8 +20810,70 @@
    ]
   },
   "nba": {
-   "at": "2026-12-04T21:50:05Z",
+   "at": "2026-12-05T00:50:17Z",
    "games": [
+    {
+     "slug": "nba-bos-det-2026-12-05",
+     "match": "Celtics vs. Pistons",
+     "t1": "Celtics",
+     "t2": "Pistons",
+     "start": "2026-12-06T00:30:00Z",
+     "ligue": "NBA",
+     "pm": {
+      "home": 0.625,
+      "away": 0.375
+     },
+     "pin": {
+      "home": 0.6118,
+      "away": 0.3882
+     },
+     "edge": {
+      "home": -0.0249,
+      "away": 0.0015
+     },
+     "tok": {
+      "home": "25201549920961783670375065063327363664267235317630761150457244645366960037524",
+      "away": "100689942680746154302475773008581824288966532002013033670318599134393340534137"
+     },
+     "mid": {
+      "home": "7412595",
+      "away": "7412595"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.605,
+        "away": 0.395
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7413190",
+       "tok": {
+        "home": "72430100687299234016189445617675250988622612427279680933674249264274045018767",
+        "away": "97820676974151688939374387592460248392216950381472725930711633737248294951845"
+       }
+      },
+      "total": {
+       "line": 176.5,
+       "pm": {
+        "over": 0.935,
+        "under": 0.065
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7413268",
+       "tok": {
+        "over": "33873360526185863213052954591153886322030164387020023104764229101500941570322",
+        "under": "18150163791359589857302223374020290742593145797619420263108804236065809280929"
+       }
+      }
+     }
+    },
     {
      "slug": "nba-sas-dal-2026-12-04",
      "match": "Spurs vs. Mavericks",
@@ -20824,12 +20886,12 @@
       "away": 0.255
      },
      "pin": {
-      "home": 0.7391,
-      "away": 0.2609
+      "home": 0.7396,
+      "away": 0.2604
      },
      "edge": {
-      "home": -0.0154,
-      "away": -0.0036
+      "home": -0.0149,
+      "away": -0.0041
      },
      "tok": {
       "home": "55798759804166358404699052607431904626880766676245544548316889878912386909033",
@@ -20861,8 +20923,8 @@
       "total": {
        "line": 195.5,
        "pm": {
-        "over": 0.961,
-        "under": 0.039
+        "over": 0.9635,
+        "under": 0.0365
        },
        "pin": {},
        "edge": {},
@@ -20879,7 +20941,7 @@
  },
  "last_scan_src": {
   "pinnfeed": "2026-12-05T00:47:15Z",
-  "oddsapi": "2026-12-04T21:50:04Z"
+  "oddsapi": "2026-12-05T00:50:16Z"
  },
  "combo_bankroll": 97.0,
  "combo_start": 100.0,
@@ -21049,7 +21111,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-05T00:47:15Z",
+ "combo_try": "2026-12-05T00:50:16Z",
  "lab": {
   "open": [
    {
@@ -21542,7 +21604,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T00:47:15Z",
+  "last_watch": "2026-12-05T00:50:16Z",
   "last_totals": "2026-12-05T00:27:16Z",
   "bilan": {
    "laliga_outsiders": {
