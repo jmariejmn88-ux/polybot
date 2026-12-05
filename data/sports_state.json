@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 274
+  "2026-12-05": 275
  },
  "log": [
-  "2026-12-04T11:44:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T11:54:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T12:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T12:15:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T16:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T17:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T17:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T17:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T17:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T17:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T17:26:43Z",
+ "last_scan": "2026-12-05T17:36:43Z",
  "odds_remaining": 462,
  "odds_used": 38,
  "watch": {
@@ -13610,80 +13610,6 @@
      }
     },
     {
-     "slug": "spl-riy-haz-2026-12-05",
-     "match": "Al Riyadh Saudi Club vs. Al Hazem SC",
-     "t1": "Al Riyadh Saudi Club",
-     "t2": "Al Hazem SC",
-     "start": "2026-12-05T14:40:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.435,
-      "draw": 0.285,
-      "away": 0.305
-     },
-     "pin": {
-      "home": 0.4265,
-      "draw": 0.273,
-      "away": 0.3005
-     },
-     "edge": {
-      "home": -0.0207,
-      "draw": -0.0222,
-      "away": -0.0151
-     },
-     "tok": {
-      "home": "108215722500353400500095499952011113938970445932593333803282692916859355284936",
-      "draw": "55149253194408129452130511387989695379930871620028361732822235859586526029068",
-      "away": "76973210229734708326360296087316985739822611749088906652367481532285217399335"
-     },
-     "mid": {
-      "home": "7503865",
-      "draw": "7503866",
-      "away": "7503868"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.21,
-        "away": 0.79
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7519622",
-       "tok": {
-        "home": "76450097203908311283815907706117301161945968827578681645314886055414226652296",
-        "away": "49539012732961133533503568600940496366193832681884077578569474394583156197595"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {
-        "over": 0.5208,
-        "under": 0.4792
-       },
-       "edge": {
-        "over": -0.0167,
-        "under": -0.0083
-       },
-       "mid": "7519634",
-       "tok": {
-        "over": "86806696167619362421596922578140496751079128321326789213646116166094019512172",
-        "under": "91552484419972726040830037181475804991214830370490686008544569707105999351086"
-       }
-      }
-     }
-    },
-    {
      "slug": "elc-cha-bir-2026-12-05",
      "match": "Charlton Athletic FC vs. Birmingham City FC",
      "t1": "Charlton Athletic FC",
@@ -23273,7 +23199,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T17:26:43Z",
+  "pinnfeed": "2026-12-05T17:36:43Z",
   "oddsapi": "2026-12-05T15:51:43Z"
  },
  "combo_bankroll": 95.0,
@@ -24126,8 +24052,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T17:26:43Z",
-  "last_totals": "2026-12-05T17:07:43Z",
+  "last_watch": "2026-12-05T17:36:43Z",
+  "last_totals": "2026-12-05T17:37:43Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
