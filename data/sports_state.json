@@ -47,28 +47,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179645149141",
-   "sport": "foot",
-   "ligue": "FIFA - World Cup Qualifiers Europe Women",
-   "match": "Norway vs. Wales",
-   "evt": "wwcquefa-nor-wal-2026-12-05",
-   "coup_envoi": "2026-12-05T16:00:00Z",
-   "selection": "Norway \u2014 NON",
-   "token": "82717879353419886373255772616388009745496453266054111049973202460748898754893",
-   "marche": "7423974",
-   "prix": 0.19,
-   "cout_part": 0.1977,
-   "parts": 10.1166,
-   "mise": 2.0,
-   "proba_pinnacle": 0.228,
-   "avantage": 0.0303,
-   "kelly": 0.0094,
-   "ouvert_le": "2026-12-05T06:18:11Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179645966042",
    "sport": "foot",
    "ligue": "Croatia - HNL",
@@ -949,13 +927,34 @@
    "statut": "perdu",
    "gain": -3.6504,
    "regle_le": "2026-12-04T07:06:39Z"
+  },
+  {
+   "id": "S179645149141",
+   "sport": "foot",
+   "ligue": "FIFA - World Cup Qualifiers Europe Women",
+   "match": "Norway vs. Wales",
+   "evt": "wwcquefa-nor-wal-2026-12-05",
+   "coup_envoi": "2026-12-05T16:00:00Z",
+   "selection": "Norway \u2014 NON",
+   "token": "82717879353419886373255772616388009745496453266054111049973202460748898754893",
+   "marche": "7423974",
+   "prix": 0.19,
+   "cout_part": 0.1977,
+   "parts": 10.1166,
+   "mise": 2.0,
+   "proba_pinnacle": 0.228,
+   "avantage": 0.0303,
+   "kelly": 0.0094,
+   "ouvert_le": "2026-12-05T06:18:11Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-05T19:53:43Z"
   }
  ],
  "pinn_calls": {
   "2026-12-05": 288
  },
  "log": [
-  "2026-12-04T14:34:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T14:44:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T14:54:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T15:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,7 +1153,8 @@
   "2026-12-05T19:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T19:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T19:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T19:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T19:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T19:53:43Z PERDU Norway vs. Wales / Norway \u2014 NON : -2.00 $ \u2192 bankroll 70.04 $"
  ],
  "last_scan": "2026-12-05T19:46:43Z",
  "odds_remaining": 461,
