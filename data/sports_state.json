@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 290
+  "2026-12-05": 291
  },
  "log": [
-  "2026-12-04T15:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T15:14:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T15:24:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T15:34:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,83 +1153,16 @@
   "2026-12-05T19:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T19:53:43Z PERDU Norway vs. Wales / Norway \u2014 NON : -2.00 $ \u2192 bankroll 70.04 $",
   "2026-12-05T19:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T20:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T20:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T20:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T20:06:43Z",
+ "last_scan": "2026-12-05T20:16:43Z",
  "odds_remaining": 461,
  "odds_used": 39,
  "watch": {
   "foot": {
    "at": "2026-12-05T09:37:02Z",
    "games": [
-    {
-     "slug": "efa-dov-lei-2026-12-05",
-     "match": "Dover Athletic FC vs. Leicester City FC",
-     "t1": "Dover Athletic FC",
-     "t2": "Leicester City FC",
-     "start": "2026-12-05T17:15:00Z",
-     "ligue": "England - FA Cup",
-     "pm": {
-      "home": 0.065,
-      "draw": 0.11,
-      "away": 0.825
-     },
-     "pin": {
-      "home": 0.0752,
-      "draw": 0.1165,
-      "away": 0.8083
-     },
-     "edge": {
-      "home": 0.0072,
-      "draw": 0.0016,
-      "away": -0.0239
-     },
-     "tok": {
-      "home": "10268968907701991773582144789990594528352390390163522884540703291676132408090",
-      "draw": "31407667928267052291700938423401619080971967055138594465831370028957411795117",
-      "away": "13547387194839258117959181141277858846843268677426178600737140191920991285413"
-     },
-     "mid": {
-      "home": "7236389",
-      "draw": "7236390",
-      "away": "7236391"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.0165,
-        "away": 0.9835
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7238009",
-       "tok": {
-        "home": "23454765339412126721359021170518584055027325904246585102821584114009162134355",
-        "away": "97875082649995566933906823169095629506521933237073445532479257275417502276010"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.735,
-        "under": 0.265
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7238027",
-       "tok": {
-        "over": "79553351817773191846941125650668926886943796799670258986999886497135370712977",
-        "under": "111765726797246038543645455334091981700312485885377548134444220859924356441083"
-       }
-      }
-     }
-    },
     {
      "slug": "efa-bar5-kid-2026-12-05",
      "match": "Barrow AFC vs. Kidderminster Harriers FC",
@@ -15991,7 +15923,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T20:06:43Z",
+  "pinnfeed": "2026-12-05T20:16:43Z",
   "oddsapi": "2026-12-05T18:51:43Z"
  },
  "combo_bankroll": 95.0,
@@ -16844,7 +16776,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T20:06:43Z",
+  "last_watch": "2026-12-05T20:16:43Z",
   "last_totals": "2026-12-05T20:07:43Z",
   "bilan": {
    "laliga_outsiders": {
