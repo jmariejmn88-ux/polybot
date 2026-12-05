@@ -5160,14 +5160,6 @@
     }
   ],
   "log": [
-    "2026-12-05 02:41:15 UTC  BTC ouverture 44,103.87 spot 43,585.15 σ/min 0.340% → P(Up) modèle 0.08 (brut 0.03, marché 0.12) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-05 02:41:16 UTC  ETH ouverture 1,395.28 spot 1,371.64 σ/min 0.271% → P(Up) modèle 0.02 (brut 0.03, marché 0.01) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-05 02:42:15 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 02:42:15 UTC  BTC ouverture 44,103.87 spot 43,442.91 σ/min 0.349% → P(Up) modèle 0.08 (brut 0.03, marché 0.12) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-05 02:42:16 UTC  ETH ouverture 1,395.28 spot 1,368.52 σ/min 0.281% → P(Up) modèle 0.02 (brut 0.03, marché 0.01) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-05 02:43:15 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 02:43:15 UTC  BTC : 105s restantes, hors plage d'entrée",
-    "2026-12-05 02:43:15 UTC  ETH : 105s restantes, hors plage d'entrée",
     "2026-12-05 02:44:15 UTC  — exécution — MODE : PAPER",
     "2026-12-05 02:44:15 UTC  BTC : 45s restantes, hors plage d'entrée",
     "2026-12-05 02:44:15 UTC  ETH : 45s restantes, hors plage d'entrée",
@@ -5459,7 +5451,15 @@
     "2026-12-05 04:48:19 UTC  — exécution — MODE : PAPER",
     "2026-12-05 04:48:19 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 04:49:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 04:49:19 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-05 04:49:19 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 04:50:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 04:50:19 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 04:51:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 04:51:19 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 04:52:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 04:52:19 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 04:53:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 04:53:19 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-04",
