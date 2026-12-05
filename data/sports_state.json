@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 233
+  "2026-12-05": 234
  },
  "log": [
-  "2026-12-04T05:02:11Z foot : 256 matchs Polymarket, 962 Pinnacle, 240 appari\u00e9s, 45 pistes",
   "2026-12-04T05:12:12Z foot : 256 matchs Polymarket, 962 Pinnacle, 240 appari\u00e9s, 45 pistes",
   "2026-12-04T05:22:10Z foot : 257 matchs Polymarket, 972 Pinnacle, 241 appari\u00e9s, 49 pistes",
   "2026-12-04T05:32:12Z foot : 264 matchs Polymarket, 973 Pinnacle, 246 appari\u00e9s, 47 pistes",
@@ -1154,9 +1153,10 @@
   "2026-12-05T10:26:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T10:36:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T10:36:31Z COMBO 2 matchs : CDT Real Oruro + Baniyas Club \u2014 cote 6.44, pr\u00e9diction 18%, prix 0.155, avantage +14%, mise 1.00 $",
-  "2026-12-05T10:36:32Z COMBO 3 matchs : CDT Real Oruro + Baniyas Club + Trail Blazers \u2014 cote 10.36, pr\u00e9diction 11%, prix 0.097, avantage +13%, mise 1.00 $"
+  "2026-12-05T10:36:32Z COMBO 3 matchs : CDT Real Oruro + Baniyas Club + Trail Blazers \u2014 cote 10.36, pr\u00e9diction 11%, prix 0.097, avantage +13%, mise 1.00 $",
+  "2026-12-05T10:46:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T10:36:30Z",
+ "last_scan": "2026-12-05T10:46:30Z",
  "odds_remaining": 464,
  "odds_used": 36,
  "watch": {
@@ -28193,7 +28193,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T10:36:30Z",
+  "pinnfeed": "2026-12-05T10:46:30Z",
   "oddsapi": "2026-12-05T09:51:30Z"
  },
  "combo_bankroll": 95.0,
@@ -29046,7 +29046,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T10:36:30Z",
+  "last_watch": "2026-12-05T10:46:30Z",
   "last_totals": "2026-12-05T10:37:30Z",
   "bilan": {
    "laliga_outsiders": {
