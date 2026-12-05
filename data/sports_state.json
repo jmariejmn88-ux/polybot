@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 277
+  "2026-12-05": 278
  },
  "log": [
-  "2026-12-04T12:44:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T12:49:51Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-04T12:54:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T13:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T17:53:43Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Cesena FC vs. Carrarese Calcio +0.75 $",
   "2026-12-05T17:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T17:57:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Modena FC 2018 vs. SS Arezzo -1.00 $",
-  "2026-12-05T17:59:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Mantova 1911 vs. Ascoli Calcio 1898 FC -1.00 $"
+  "2026-12-05T17:59:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Mantova 1911 vs. Ascoli Calcio 1898 FC -1.00 $",
+  "2026-12-05T18:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T17:56:43Z",
+ "last_scan": "2026-12-05T18:06:43Z",
  "odds_remaining": 462,
  "odds_used": 38,
  "watch": {
@@ -3597,74 +3597,6 @@
        "tok": {
         "over": "21611351264968544070269803198798031939670723477017414157627301733951380260767",
         "under": "17486229071400234197677359364757970316220301181521540564306115652439884912807"
-       }
-      }
-     }
-    },
-    {
-     "slug": "wwcquefa-aus-swi-2026-12-05",
-     "match": "Austria vs. Switzerland",
-     "t1": "Austria",
-     "t2": "Switzerland",
-     "start": "2026-12-05T15:10:00Z",
-     "ligue": "FIFA - World Cup Qualifiers Europe Women",
-     "pm": {
-      "home": 0.355,
-      "draw": 0.295,
-      "away": 0.355
-     },
-     "pin": {
-      "home": 0.3541,
-      "draw": 0.2917,
-      "away": 0.3541
-     },
-     "edge": {
-      "home": -0.0123,
-      "draw": -0.0137,
-      "away": -0.0123
-     },
-     "tok": {
-      "home": "67953766070979652589569346641696605717219959591467270693040377414343233205824",
-      "draw": "2351146743182299082401050429364956264803991620055802930120649170880180527983",
-      "away": "21302737565511149322077909278528089449683749549603750180505752624635596307481"
-     },
-     "mid": {
-      "home": "7422497",
-      "draw": "7422498",
-      "away": "7422499"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.15,
-        "away": 0.85
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7444003",
-       "tok": {
-        "home": "37030360792482049037129142797144208868695397387950635457762866714846952458933",
-        "away": "69676013112606179062967057189617548383298383822443078729353538585542670698354"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.435,
-        "under": 0.565
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7444015",
-       "tok": {
-        "over": "48577202561721438317271117778498299548520836821270756827355039521675869430737",
-        "under": "58694539478885204877057567544472705605612773201279807513979842792505276231106"
        }
       }
      }
@@ -18687,7 +18619,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T17:56:43Z",
+  "pinnfeed": "2026-12-05T18:06:43Z",
   "oddsapi": "2026-12-05T15:51:43Z"
  },
  "combo_bankroll": 95.0,
@@ -19540,8 +19472,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T17:56:43Z",
-  "last_totals": "2026-12-05T17:37:43Z",
+  "last_watch": "2026-12-05T18:06:43Z",
+  "last_totals": "2026-12-05T18:07:43Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
