@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 302
+  "2026-12-05": 303
  },
  "log": [
-  "2026-12-04T17:15:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:25:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:35:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T17:45:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T21:46:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T21:51:54Z nba : 2 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-05T21:56:55Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T22:06:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T22:06:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T22:16:54Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T22:06:54Z",
+ "last_scan": "2026-12-05T22:16:54Z",
  "odds_remaining": 460,
  "odds_used": 40,
  "watch": {
@@ -7497,74 +7497,6 @@
        "tok": {
         "over": "89644541076262039328545258058009885899455761229098801093499220592869951703326",
         "under": "66597351793591454890814877696725533780320261122013724563548174766458504091407"
-       }
-      }
-     }
-    },
-    {
-     "slug": "pol-kat-leg-2026-12-05",
-     "match": "GKS Katowice vs. Legia Warszawa",
-     "t1": "GKS Katowice",
-     "t2": "Legia Warszawa",
-     "start": "2026-12-05T19:15:00Z",
-     "ligue": "Poland - Ekstraklasa",
-     "pm": {
-      "home": 0.355,
-      "draw": 0.275,
-      "away": 0.375
-     },
-     "pin": {
-      "home": 0.3523,
-      "draw": 0.2806,
-      "away": 0.367
-     },
-     "edge": {
-      "home": -0.0141,
-      "draw": -0.0043,
-      "away": -0.0197
-     },
-     "tok": {
-      "home": "89355766041502781598273436015060939040965477974776457310325382649163858832513",
-      "draw": "8085944244703324366815370174486731448905608237155581050046042795933869067778",
-      "away": "4593659698162659846030072226907033141529888840588550308131819209517294301260"
-     },
-     "mid": {
-      "home": "7460802",
-      "draw": "7460803",
-      "away": "7460804"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.16,
-        "away": 0.84
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7462358",
-       "tok": {
-        "home": "34197044227389533174312133183853000822678278014028233268459882681831775436527",
-        "away": "51088913220311973008306718502172428770868518422294419065193606175539369912091"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.545,
-        "under": 0.455
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7462370",
-       "tok": {
-        "over": "98530694289937641471580969972773630709876834076250948328979037224186687839877",
-        "under": "59062297983791095383158486068082161289723111436566079757000448424130630732686"
        }
       }
      }
@@ -14881,7 +14813,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T22:06:54Z",
+  "pinnfeed": "2026-12-05T22:16:54Z",
   "oddsapi": "2026-12-05T21:51:54Z"
  },
  "combo_bankroll": 95.0,
@@ -15734,7 +15666,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T22:06:54Z",
+  "last_watch": "2026-12-05T22:16:54Z",
   "last_totals": "2026-12-05T22:07:54Z",
   "bilan": {
    "laliga_outsiders": {
