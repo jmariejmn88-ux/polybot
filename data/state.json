@@ -5160,14 +5160,6 @@
     }
   ],
   "log": [
-    "2026-12-05 03:01:15 UTC  ❌ PERDU Bitcoin Up or Down - December 4, 9:45PM-10:00PM ET [Down] P&L -2.00 $ → capital 47.64 $",
-    "2026-12-05 03:01:15 UTC  BTC : 825s restantes, hors plage d'entrée",
-    "2026-12-05 03:01:15 UTC  ETH : 825s restantes, hors plage d'entrée",
-    "2026-12-05 03:02:16 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 03:02:16 UTC  ❌ PERDU Ethereum Up or Down - December 4, 9:45PM-10:00PM ET [Down] P&L -2.00 $ → capital 47.64 $",
-    "2026-12-05 03:02:16 UTC  BTC : 764s restantes, hors plage d'entrée",
-    "2026-12-05 03:02:16 UTC  ETH : 764s restantes, hors plage d'entrée",
-    "2026-12-05 03:03:16 UTC  — exécution — MODE : PAPER",
     "2026-12-05 03:03:16 UTC  BTC : 704s restantes, hors plage d'entrée",
     "2026-12-05 03:03:16 UTC  ETH : 704s restantes, hors plage d'entrée",
     "2026-12-05 03:04:16 UTC  — exécution — MODE : PAPER",
@@ -5459,7 +5451,15 @@
     "2026-12-05 05:19:35 UTC  — exécution — MODE : PAPER",
     "2026-12-05 05:19:35 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-05 05:20:35 UTC  — exécution — MODE : PAPER",
-    "2026-12-05 05:20:35 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-05 05:20:35 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:21:35 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:21:35 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:22:35 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:22:35 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:23:35 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:23:35 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-05 05:24:35 UTC  — exécution — MODE : PAPER",
+    "2026-12-05 05:24:35 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-04",
