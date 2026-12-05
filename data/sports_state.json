@@ -952,10 +952,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-05": 269
+  "2026-12-05": 270
  },
  "log": [
-  "2026-12-04T10:54:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T11:04:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T11:14:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T11:24:51Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1154,9 +1153,10 @@
   "2026-12-05T16:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T16:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T16:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T16:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-05T16:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-05T16:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-05T16:36:43Z",
+ "last_scan": "2026-12-05T16:46:43Z",
  "odds_remaining": 462,
  "odds_used": 38,
  "watch": {
@@ -14226,80 +14226,6 @@
      }
     },
     {
-     "slug": "pol-cra-wlo-2026-12-05",
-     "match": "KS Cracovia Krakow vs. Widzew Lodz",
-     "t1": "KS Cracovia Krakow",
-     "t2": "Widzew Lodz",
-     "start": "2026-12-05T13:45:00Z",
-     "ligue": "Poland - Ekstraklasa",
-     "pm": {
-      "home": 0.405,
-      "draw": 0.275,
-      "away": 0.32
-     },
-     "pin": {
-      "home": 0.4056,
-      "draw": 0.2727,
-      "away": 0.3217
-     },
-     "edge": {
-      "home": -0.0115,
-      "draw": -0.0123,
-      "away": -0.0091
-     },
-     "tok": {
-      "home": "79605924923240930352612995360522991960152305585663545887258654770266384055906",
-      "draw": "105938193980066977688829653378870663148580549906670545292334435507841921287824",
-      "away": "20186483190455191133228136098333513209575140315814509570802010984392744429631"
-     },
-     "mid": {
-      "home": "7487382",
-      "draw": "7487385",
-      "away": "7487387"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.19,
-        "away": 0.81
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7488605",
-       "tok": {
-        "home": "111351562962124662102043198989611530495082705915860246122086849784654829853917",
-        "away": "68966628337075785252464323966966533006953003608528326164597969340279204082976"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.535,
-        "under": 0.465
-       },
-       "pin": {
-        "over": 0.5279,
-        "under": 0.4721
-       },
-       "edge": {
-        "over": -0.0195,
-        "under": -0.0053
-       },
-       "mid": "7488617",
-       "tok": {
-        "over": "107974317803166649102010824783378951297933303198003203356984402168533380907727",
-        "under": "67222544017613780024089355120162854290835493029463907115218446270705821935399"
-       }
-      }
-     }
-    },
-    {
      "slug": "itsb-mod-are-2026-12-05",
      "match": "Modena FC 2018 vs. SS Arezzo",
      "t1": "Modena FC 2018",
@@ -24797,7 +24723,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-05T16:36:43Z",
+  "pinnfeed": "2026-12-05T16:46:43Z",
   "oddsapi": "2026-12-05T15:51:43Z"
  },
  "combo_bankroll": 95.0,
@@ -25650,7 +25576,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-05T16:36:43Z",
+  "last_watch": "2026-12-05T16:46:43Z",
   "last_totals": "2026-12-05T16:37:43Z",
   "bilan": {
    "laliga_outsiders": {
