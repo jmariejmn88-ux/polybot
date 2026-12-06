@@ -5712,12 +5712,6 @@
     }
   ],
   "log": [
-    "2026-12-06 01:19:54 UTC  ETH : 606s restantes, hors plage d'entrée",
-    "2026-12-06 01:20:54 UTC  — exécution — MODE : PAPER",
-    "2026-12-06 01:20:54 UTC  BTC ouverture 43,168.46 spot 43,525.07 σ/min 0.159% → P(Up) modèle 0.92 (brut 0.96, marché 0.89) | pas d'avantage suffisant (-0.020 sur Up à 0.94)",
-    "2026-12-06 01:20:55 UTC  ETH ouverture 1,336.55 spot 1,348.51 σ/min 0.143% → P(Up) modèle 0.95 (brut 0.97, marché 0.93) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-06 01:21:54 UTC  — exécution — MODE : PAPER",
-    "2026-12-06 01:21:54 UTC  BTC ouverture 43,168.46 spot 43,370.65 σ/min 0.162% → P(Up) modèle 0.87 (brut 0.85, marché 0.89) | pas d'avantage suffisant (+0.002 sur Up à 0.86)",
     "2026-12-06 01:21:55 UTC  ETH ouverture 1,336.55 spot 1,344.90 σ/min 0.145% → P(Up) modèle 0.94 (brut 0.94, marché 0.93) | pas d'avantage suffisant (-0.008 sur Up à 0.94)",
     "2026-12-06 01:22:54 UTC  — exécution — MODE : PAPER",
     "2026-12-06 01:22:54 UTC  BTC ouverture 43,168.46 spot 43,430.01 σ/min 0.160% → P(Up) modèle 0.91 (brut 0.93, marché 0.89) | pas d'avantage suffisant (-0.036 sur Up à 0.94)",
@@ -6011,7 +6005,13 @@
     "2026-12-06 02:55:54 UTC  ETH ouverture 1,364.14 spot 1,368.88 σ/min 0.150% → P(Up) modèle 0.92 (brut 0.89, marché 0.95) | pas d'avantage suffisant (aucun prix)",
     "2026-12-06 02:56:54 UTC  — exécution — MODE : PAPER",
     "2026-12-06 02:56:54 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-06 02:56:54 UTC  ETH ouverture 1,364.14 spot 1,367.51 σ/min 0.150% → P(Up) modèle 0.90 (brut 0.85, marché 0.95) | pas d'avantage suffisant (aucun prix)"
+    "2026-12-06 02:56:54 UTC  ETH ouverture 1,364.14 spot 1,367.51 σ/min 0.150% → P(Up) modèle 0.90 (brut 0.85, marché 0.95) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-06 02:57:54 UTC  — exécution — MODE : PAPER",
+    "2026-12-06 02:57:54 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-06 02:57:54 UTC  ETH ouverture 1,364.14 spot 1,368.04 σ/min 0.149% → P(Up) modèle 0.95 (brut 0.94, marché 0.95) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-06 02:58:54 UTC  — exécution — MODE : PAPER",
+    "2026-12-06 02:58:54 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-06 02:58:54 UTC  ETH : 66s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-05",
