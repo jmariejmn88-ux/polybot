@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-06 03:41:05 UTC_
+_Mis à jour : 2026-12-06 03:46:05 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 82.25 $ |
-| Engagé (paris en cours) | 4.00 $ |
-| **Valeur totale** | **86.25 $ (-13.7 %)** |
-| Paris réglés | 157 |
-| Taux de réussite | 36 % |
-| Gain net cumulé | -13.75 $ |
+| Engagé (paris en cours) | 2.00 $ |
+| **Valeur totale** | **84.25 $ (-15.7 %)** |
+| Paris réglés | 158 |
+| Taux de réussite | 35 % |
+| Gain net cumulé | -15.75 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-06 03:35 | Bitcoin Up or Down - December 5, 10:30PM-10:45PM ET | Up | 0.23 | ❌ | -2.00 $ |
 | 2026-12-06 03:05 | Ethereum Up or Down - December 5, 10:00PM-10:15PM ET | Down | 0.34 | ❌ | -2.00 $ |
 | 2026-12-06 02:50 | Bitcoin Up or Down - December 5, 9:45PM-10:00PM ET | Down | 0.27 | ✅ | +5.05 $ |
 | 2026-12-06 02:22 | Bitcoin Up or Down - December 5, 9:15PM-9:30PM ET | Down | 0.66 | ✅ | +1.62 $ |
@@ -31,31 +32,29 @@ _Mis à jour : 2026-12-06 03:41:05 UTC_
 | 2026-12-06 01:05 | Bitcoin Up or Down - December 5, 8:00PM-8:15PM ET | Up | 0.36 | ✅ | +3.32 $ |
 | 2026-12-06 00:37 | Ethereum Up or Down - December 5, 7:30PM-7:45PM ET | Up | 0.43 | ✅ | +2.76 $ |
 | 2026-12-06 00:37 | Bitcoin Up or Down - December 5, 7:30PM-7:45PM ET | Up | 0.27 | ✅ | +5.05 $ |
-| 2026-12-06 00:22 | Bitcoin Up or Down - December 5, 7:15PM-7:30PM ET | Up | 0.40 | ✅ | +2.92 $ |
-| 2026-12-06 03:35 | Bitcoin Up or Down - December 5, 10:30PM-10:45PM ET | Up | 0.23 | ⏳ | — |
 | 2026-12-06 03:35 | Ethereum Up or Down - December 5, 10:30PM-10:45PM ET | Up | 0.29 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-06 03:35:06 UTC  BTC ouverture 44,374.19 spot 44,242.25 σ/min 0.147% → P(Up) modèle 0.42 (brut 0.25, marché 0.59) | 🟢 ACHAT fictif 8.25 parts Up à 0.23 (coût 2.00 $, avantage +0.181, Kelly ¼ suggère 5.15 $) | baleines x4.4, funding bottom 5%
-2026-12-06 03:35:08 UTC  ETH ouverture 1,398.75 spot 1,395.40 σ/min 0.160% → P(Up) modèle 0.44 (brut 0.31, marché 0.57) | 🟢 ACHAT fictif 6.57 parts Up à 0.29 (coût 2.00 $, avantage +0.136, Kelly ¼ suggère 4.11 $) | baleines x2.76, funding bottom 5%
-2026-12-06 03:36:05 UTC  — exécution — MODE : PAPER
-2026-12-06 03:36:05 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-06 03:36:05 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-06 03:37:05 UTC  — exécution — MODE : PAPER
-2026-12-06 03:37:05 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-06 03:37:05 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-06 03:38:05 UTC  — exécution — MODE : PAPER
-2026-12-06 03:38:05 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-06 03:38:05 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-06 03:39:05 UTC  — exécution — MODE : PAPER
-2026-12-06 03:39:05 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-06 03:39:05 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-06 03:40:05 UTC  — exécution — MODE : PAPER
-2026-12-06 03:40:05 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-06 03:40:05 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-06 03:41:05 UTC  — exécution — MODE : PAPER
 2026-12-06 03:41:05 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-06 03:41:05 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-06 03:42:05 UTC  — exécution — MODE : PAPER
+2026-12-06 03:42:05 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-06 03:42:05 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-06 03:43:05 UTC  — exécution — MODE : PAPER
+2026-12-06 03:43:05 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-06 03:43:05 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-06 03:44:05 UTC  — exécution — MODE : PAPER
+2026-12-06 03:44:05 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-06 03:44:05 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-06 03:45:05 UTC  — exécution — MODE : PAPER
+2026-12-06 03:45:05 UTC  BTC : 895s restantes, hors plage d'entrée
+2026-12-06 03:45:05 UTC  ETH : 895s restantes, hors plage d'entrée
+2026-12-06 03:46:05 UTC  — exécution — MODE : PAPER
+2026-12-06 03:46:05 UTC  ❌ PERDU Bitcoin Up or Down - December 5, 10:30PM-10:45PM ET [Up] P&L -2.00 $ → capital 82.25 $
+2026-12-06 03:46:05 UTC  BTC : 835s restantes, hors plage d'entrée
+2026-12-06 03:46:05 UTC  ETH : 835s restantes, hors plage d'entrée
 ```
