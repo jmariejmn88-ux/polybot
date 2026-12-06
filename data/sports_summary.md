@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-06T17:18:31Z
+Mis à jour : 2026-12-06T17:24:31Z
 
 - Bankroll disponible : **69.12 $** (départ 100 $)
 - En jeu : 3 pari(s), 8.73 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Slovenia vs. Netherlands | Netherlands — NON | perdu | -2.00 $ |
 | FK Zemun vs. FK Radnicki 1923 Kragujevac | FK Radnicki 1923 Kragujevac — OUI | gagné | +2.74 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 207 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 208 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 454 / 500
