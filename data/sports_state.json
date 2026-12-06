@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 181
+  "2026-12-06": 182
  },
  "log": [
-  "2026-12-05T07:52:24Z foot : 389 matchs Polymarket, 1216 Pinnacle, 352 appari\u00e9s, 51 pistes",
   "2026-12-05T08:02:53Z foot : 395 matchs Polymarket, 1214 Pinnacle, 354 appari\u00e9s, 50 pistes",
   "2026-12-05T08:03:04Z LABO La Liga \u2013 outsiders cote 5 \u00e0 9 : Club Atl\u00e9tico de Madrid vs. Real Betis Balompi\u00e9 / Real Betis Balompi\u00e9 gagne @ 0.190 (Pinnacle 19%, \u00e9cart -1.2%)",
   "2026-12-05T08:13:23Z foot : 395 matchs Polymarket, 1214 Pinnacle, 354 appari\u00e9s, 49 pistes",
@@ -1198,9 +1197,10 @@
   "2026-12-06T12:32:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T12:42:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T12:52:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T12:52:17Z nba : 7 matchs Polymarket, 7 Pinnacle, 7 appari\u00e9s, 0 pistes"
+  "2026-12-06T12:52:17Z nba : 7 matchs Polymarket, 7 Pinnacle, 7 appari\u00e9s, 0 pistes",
+  "2026-12-06T13:02:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T12:52:15Z",
+ "last_scan": "2026-12-06T13:02:15Z",
  "odds_remaining": 455,
  "odds_used": 45,
  "watch": {
@@ -16674,7 +16674,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T12:52:15Z",
+  "pinnfeed": "2026-12-06T13:02:15Z",
   "oddsapi": "2026-12-06T12:52:15Z"
  },
  "combo_bankroll": 95.0,
@@ -16949,7 +16949,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T12:52:15Z",
+ "combo_try": "2026-12-06T13:02:15Z",
  "lab": {
   "open": [
    {
@@ -17547,7 +17547,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T12:52:15Z",
+  "last_watch": "2026-12-06T13:02:15Z",
   "last_totals": "2026-12-06T12:43:15Z",
   "bilan": {
    "laliga_outsiders": {
