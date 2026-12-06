@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 225
+  "2026-12-06": 226
  },
  "log": [
-  "2026-12-05T15:36:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T15:46:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T15:51:44Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-05T15:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1198,9 +1197,10 @@
   "2026-12-06T19:52:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T19:58:31Z GAGN\u00c9 OFI Crete vs. POT Iraklis / OFI Crete \u2014 OUI : +2.39 $ \u2192 bankroll 74.12 $",
   "2026-12-06T20:02:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T20:12:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T20:12:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T20:22:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T20:12:31Z",
+ "last_scan": "2026-12-06T20:22:44Z",
  "odds_remaining": 453,
  "odds_used": 47,
  "watch": {
@@ -7524,7 +7524,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T20:12:31Z",
+  "pinnfeed": "2026-12-06T20:22:44Z",
   "oddsapi": "2026-12-06T18:52:31Z"
  },
  "combo_bankroll": 95.0,
@@ -7799,7 +7799,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T20:12:31Z",
+ "combo_try": "2026-12-06T20:22:44Z",
  "lab": {
   "open": [
    {
@@ -8397,7 +8397,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T20:12:31Z",
+  "last_watch": "2026-12-06T20:22:44Z",
   "last_totals": "2026-12-06T20:13:31Z",
   "bilan": {
    "laliga_outsiders": {
