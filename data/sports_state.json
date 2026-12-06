@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 237
+  "2026-12-06": 238
  },
  "log": [
-  "2026-12-05T17:53:43Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Cesena FC vs. Carrarese Calcio +0.75 $",
   "2026-12-05T17:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T17:57:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Modena FC 2018 vs. SS Arezzo -1.00 $",
   "2026-12-05T17:59:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Mantova 1911 vs. Ascoli Calcio 1898 FC -1.00 $",
@@ -1198,9 +1197,10 @@
   "2026-12-06T21:43:46Z LABO Serie B \u2013 moins de 2,5 buts : Benevento Calcio vs. Calcio Padova / Moins de 2,5 buts @ 0.470 (pas de cote Pinnacle)",
   "2026-12-06T21:52:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T21:52:46Z nba : 5 matchs Polymarket, 6 Pinnacle, 5 appari\u00e9s, 1 pistes",
-  "2026-12-06T22:02:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T22:02:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T22:12:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T22:02:44Z",
+ "last_scan": "2026-12-06T22:12:44Z",
  "odds_remaining": 452,
  "odds_used": 48,
  "watch": {
@@ -5976,7 +5976,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T22:02:44Z",
+  "pinnfeed": "2026-12-06T22:12:44Z",
   "oddsapi": "2026-12-06T21:52:44Z"
  },
  "combo_bankroll": 95.0,
@@ -6251,7 +6251,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T22:02:44Z",
+ "combo_try": "2026-12-06T22:12:44Z",
  "lab": {
   "open": [
    {
@@ -6870,8 +6870,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T22:02:44Z",
-  "last_totals": "2026-12-06T21:43:44Z",
+  "last_watch": "2026-12-06T22:12:44Z",
+  "last_totals": "2026-12-06T22:13:44Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
