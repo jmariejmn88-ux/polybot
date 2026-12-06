@@ -1,5 +1,5 @@
 {
- "bankroll": 64.1204,
+ "bankroll": 69.1204,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -42,28 +42,6 @@
    "avantage": 0.1276,
    "kelly": 0.0866,
    "ouvert_le": "2026-12-05T08:34:20Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179651750143",
-   "sport": "foot",
-   "ligue": "Serbia - Super Liga",
-   "match": "FK Mladost Lucani vs. FK Zemun",
-   "evt": "srb-mla-zem-2026-12-06",
-   "coup_envoi": "2026-12-06T14:00:00Z",
-   "selection": "Draw (FK Mladost Lucani vs. FK Zemun) \u2014 NON",
-   "token": "920052230668318980208771315858254481601482372961236568041602446850263089409",
-   "marche": "7555783",
-   "prix": 0.65,
-   "cout_part": 0.6614,
-   "parts": 5.0,
-   "mise": 3.3069,
-   "proba_pinnacle": 0.7092,
-   "avantage": 0.0479,
-   "kelly": 0.0353,
-   "ouvert_le": "2026-12-06T00:38:21Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -993,16 +971,34 @@
    "statut": "perdu",
    "gain": -2.6125,
    "regle_le": "2026-12-05T23:38:54Z"
+  },
+  {
+   "id": "S179651750143",
+   "sport": "foot",
+   "ligue": "Serbia - Super Liga",
+   "match": "FK Mladost Lucani vs. FK Zemun",
+   "evt": "srb-mla-zem-2026-12-06",
+   "coup_envoi": "2026-12-06T14:00:00Z",
+   "selection": "Draw (FK Mladost Lucani vs. FK Zemun) \u2014 NON",
+   "token": "920052230668318980208771315858254481601482372961236568041602446850263089409",
+   "marche": "7555783",
+   "prix": 0.65,
+   "cout_part": 0.6614,
+   "parts": 5.0,
+   "mise": 3.3069,
+   "proba_pinnacle": 0.7092,
+   "avantage": 0.0479,
+   "kelly": 0.0353,
+   "ouvert_le": "2026-12-06T00:38:21Z",
+   "statut": "gagn\u00e9",
+   "gain": 1.6931,
+   "regle_le": "2026-12-06T16:36:31Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 202
+  "2026-12-06": 203
  },
  "log": [
-  "2026-12-05T10:46:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T10:56:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T11:06:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-05T11:16:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T11:26:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T11:36:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T11:46:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1198,9 +1194,13 @@
   "2026-12-06T15:52:33Z nba : 7 matchs Polymarket, 7 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-06T16:02:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T16:12:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T16:22:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T16:22:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T16:31:31Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : US Cremonese vs. US Catanzaro 1929 +0.99 $",
+  "2026-12-06T16:32:32Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T16:36:31Z GAGN\u00c9 FK Mladost Lucani vs. FK Zemun / Draw (FK Mladost Lucani vs. FK Zemun) \u2014 NON : +1.69 $ \u2192 bankroll 69.12 $",
+  "2026-12-06T16:36:31Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : US Avellino 1912 vs. FC S\u00fcdtirol +0.88 $"
  ],
- "last_scan": "2026-12-06T16:22:31Z",
+ "last_scan": "2026-12-06T16:32:31Z",
  "odds_remaining": 454,
  "odds_used": 46,
  "watch": {
@@ -12584,7 +12584,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T16:22:31Z",
+  "pinnfeed": "2026-12-06T16:32:31Z",
   "oddsapi": "2026-12-06T15:52:31Z"
  },
  "combo_bankroll": 95.0,
@@ -12859,51 +12859,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T16:22:31Z",
+ "combo_try": "2026-12-06T16:32:31Z",
  "lab": {
   "open": [
-   {
-    "id": "L22",
-    "strategie": "serieb_under25",
-    "slug": "itsb-cre-cat-2026-12-06-more-markets",
-    "match": "US Cremonese vs. US Catanzaro 1929",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-06T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "616502331396912020003716756370182147739909990145519814970010861832962572289",
-    "marche": "7546508",
-    "prix": 0.49,
-    "cout_part": 0.5025,
-    "parts": 1.9901,
-    "mise": 1.0,
-    "proba_pinnacle": 0.477,
-    "ecart_pinnacle": -0.0255,
-    "ouvert_le": "2026-12-05T00:27:17Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
-    "id": "L23",
-    "strategie": "serieb_under25",
-    "slug": "itsb-ave-sud-2026-12-06-more-markets",
-    "match": "US Avellino 1912 vs. FC S\u00fcdtirol",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-06T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "866297762072794097374353199520916998969115562550085219854537901269294514177",
-    "marche": "7546545",
-    "prix": 0.52,
-    "cout_part": 0.5325,
-    "parts": 1.878,
-    "mise": 1.0,
-    "proba_pinnacle": 0.5067,
-    "ecart_pinnacle": -0.0258,
-    "ouvert_le": "2026-12-05T00:27:17Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L24",
     "strategie": "serieb_under25",
@@ -13451,13 +13409,55 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-05T22:30:54Z"
+   },
+   {
+    "id": "L22",
+    "strategie": "serieb_under25",
+    "slug": "itsb-cre-cat-2026-12-06-more-markets",
+    "match": "US Cremonese vs. US Catanzaro 1929",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-06T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "616502331396912020003716756370182147739909990145519814970010861832962572289",
+    "marche": "7546508",
+    "prix": 0.49,
+    "cout_part": 0.5025,
+    "parts": 1.9901,
+    "mise": 1.0,
+    "proba_pinnacle": 0.477,
+    "ecart_pinnacle": -0.0255,
+    "ouvert_le": "2026-12-05T00:27:17Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.9901,
+    "regle_le": "2026-12-06T16:31:31Z"
+   },
+   {
+    "id": "L23",
+    "strategie": "serieb_under25",
+    "slug": "itsb-ave-sud-2026-12-06-more-markets",
+    "match": "US Avellino 1912 vs. FC S\u00fcdtirol",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-06T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "866297762072794097374353199520916998969115562550085219854537901269294514177",
+    "marche": "7546545",
+    "prix": 0.52,
+    "cout_part": 0.5325,
+    "parts": 1.878,
+    "mise": 1.0,
+    "proba_pinnacle": 0.5067,
+    "ecart_pinnacle": -0.0258,
+    "ouvert_le": "2026-12-05T00:27:17Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.878,
+    "regle_le": "2026-12-06T16:36:31Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T16:22:31Z",
+  "last_watch": "2026-12-06T16:32:31Z",
   "last_totals": "2026-12-06T16:13:31Z",
   "bilan": {
    "laliga_outsiders": {
@@ -13471,9 +13471,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 20,
-    "regles": 16,
-    "gagnes": 7,
-    "gain": -3.01,
+    "regles": 18,
+    "gagnes": 9,
+    "gain": -1.14,
     "ecart_moyen": -0.024
    }
   }
