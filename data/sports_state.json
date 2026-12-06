@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 221
+  "2026-12-06": 222
  },
  "log": [
-  "2026-12-05T14:46:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T14:56:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T15:06:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T15:16:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1198,9 +1197,10 @@
   "2026-12-06T19:11:31Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Hellas Verona FC vs. Palermo FC -1.00 $",
   "2026-12-06T19:12:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T19:22:32Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T19:32:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T19:32:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T19:42:32Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T19:32:31Z",
+ "last_scan": "2026-12-06T19:42:31Z",
  "odds_remaining": 453,
  "odds_used": 47,
  "watch": {
@@ -8144,7 +8144,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T19:32:31Z",
+  "pinnfeed": "2026-12-06T19:42:31Z",
   "oddsapi": "2026-12-06T18:52:31Z"
  },
  "combo_bankroll": 95.0,
@@ -8419,7 +8419,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T19:32:31Z",
+ "combo_try": "2026-12-06T19:42:31Z",
  "lab": {
   "open": [
    {
@@ -9017,7 +9017,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T19:32:31Z",
+  "last_watch": "2026-12-06T19:42:31Z",
   "last_totals": "2026-12-06T19:13:31Z",
   "bilan": {
    "laliga_outsiders": {
