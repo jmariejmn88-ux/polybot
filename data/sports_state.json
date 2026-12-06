@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 239
+  "2026-12-06": 240
  },
  "log": [
-  "2026-12-05T17:59:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Mantova 1911 vs. Ascoli Calcio 1898 FC -1.00 $",
   "2026-12-05T18:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T18:16:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T18:26:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1198,9 +1197,10 @@
   "2026-12-06T22:02:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T22:12:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T22:20:44Z LABO GAGN\u00c9 La Liga \u2013 outsiders cote 5 \u00e0 9 : Club Atl\u00e9tico de Madrid vs. Real Betis Balompi\u00e9 +4.06 $",
-  "2026-12-06T22:22:45Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T22:22:45Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T22:32:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T22:22:44Z",
+ "last_scan": "2026-12-06T22:32:44Z",
  "odds_remaining": 452,
  "odds_used": 48,
  "watch": {
@@ -5516,74 +5516,6 @@
      }
     },
     {
-     "slug": "es3-pon-uni-2026-12-06",
-     "match": "Pontevedra CF vs. Unionistas de Salamanca CF",
-     "t1": "Pontevedra CF",
-     "t2": "Unionistas de Salamanca CF",
-     "start": "2026-12-06T19:30:00Z",
-     "ligue": "Spain - Primera Federacion",
-     "pm": {
-      "home": 0.51,
-      "draw": 0.28,
-      "away": 0.205
-     },
-     "pin": {
-      "home": 0.5005,
-      "draw": 0.2869,
-      "away": 0.2127
-     },
-     "edge": {
-      "home": -0.022,
-      "draw": -0.0032,
-      "away": -0.0005
-     },
-     "tok": {
-      "home": "1130224888534060784170008802953884784240442419062059982920828942893394690048",
-      "draw": "1130224888534060784170008802953884784240442419062059982920828942893394690304",
-      "away": "1130224888534060784170008802953884784240442419062059982920828942893394690560"
-     },
-     "mid": {
-      "home": "7618769",
-      "draw": "7618770",
-      "away": "7618771"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.265,
-        "away": 0.735
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7619351",
-       "tok": {
-        "home": "747942458123521268188842515153177349363817147491347405256305895990934634496",
-        "away": "747942458123521268188842515153177349363817147491347405256305895990934634497"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.445,
-        "under": 0.555
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7619363",
-       "tok": {
-        "over": "755639491585674451825124460630780265302310131434377290330665922197513568256",
-        "under": "755639491585674451825124460630780265302310131434377290330665922197513568257"
-       }
-      }
-     }
-    },
-    {
      "slug": "aze1-pfk-qar-2026-12-07",
      "match": "Araz Nakhchivan PFK vs. Qarabag FK",
      "t1": "Araz Nakhchivan PFK",
@@ -5976,7 +5908,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T22:22:44Z",
+  "pinnfeed": "2026-12-06T22:32:44Z",
   "oddsapi": "2026-12-06T21:52:44Z"
  },
  "combo_bankroll": 95.0,
@@ -6251,7 +6183,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T22:22:44Z",
+ "combo_try": "2026-12-06T22:32:44Z",
  "lab": {
   "open": [
    {
@@ -6870,7 +6802,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T22:22:44Z",
+  "last_watch": "2026-12-06T22:32:44Z",
   "last_totals": "2026-12-06T22:13:44Z",
   "bilan": {
    "laliga_outsiders": {
