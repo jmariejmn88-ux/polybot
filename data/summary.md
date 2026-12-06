@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-06 00:21:56 UTC_
+_Mis à jour : 2026-12-06 00:22:54 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 50.10 $ |
-| Engagé (paris en cours) | 2.13 $ |
+| Capital disponible | 48.01 $ |
+| Engagé (paris en cours) | 4.22 $ |
 | **Valeur totale** | **52.23 $ (-47.8 %)** |
 | Paris réglés | 141 |
 | Taux de réussite | 31 % |
@@ -33,13 +33,11 @@ _Mis à jour : 2026-12-06 00:21:56 UTC_
 | 2026-12-05 01:20 | Ethereum Up or Down - December 4, 8:15PM-8:30PM ET | Down | 0.37 | ✅ | +3.18 $ |
 | 2026-12-05 01:09 | Ethereum Up or Down - December 4, 8:00PM-8:15PM ET | Down | 0.33 | ✅ | +3.79 $ |
 | 2026-12-06 00:21 | Ethereum Up or Down - December 5, 7:15PM-7:30PM ET | Down | 0.41 | ⏳ | — |
+| 2026-12-06 00:22 | Bitcoin Up or Down - December 5, 7:15PM-7:30PM ET | Up | 0.40 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-06 00:15:54 UTC  BTC : 846s restantes, hors plage d'entrée
-2026-12-06 00:15:54 UTC  ETH : 846s restantes, hors plage d'entrée
-2026-12-06 00:16:54 UTC  — exécution — MODE : PAPER
 2026-12-06 00:16:54 UTC  BTC : 786s restantes, hors plage d'entrée
 2026-12-06 00:16:54 UTC  ETH : 786s restantes, hors plage d'entrée
 2026-12-06 00:17:54 UTC  — exécution — MODE : PAPER
@@ -57,4 +55,7 @@ _Mis à jour : 2026-12-06 00:21:56 UTC_
 2026-12-06 00:21:54 UTC  — exécution — MODE : PAPER
 2026-12-06 00:21:54 UTC  BTC ouverture 43,155.73 spot 43,173.27 σ/min 0.144% → P(Up) modèle 0.60 (brut 0.54, marché 0.66) | pas d'avantage suffisant (-0.009 sur Up à 0.59)
 2026-12-06 00:21:56 UTC  ETH ouverture 1,334.14 spot 1,335.06 σ/min 0.131% → P(Up) modèle 0.49 (brut 0.58, marché 0.41) | 🟢 ACHAT fictif 5.00 parts Down à 0.41 (coût 2.13 $, avantage +0.082, Kelly ¼ suggère 1.88 $) | baleines x3.09, funding bottom 5%
+2026-12-06 00:22:54 UTC  — exécution — MODE : PAPER
+2026-12-06 00:22:54 UTC  BTC ouverture 43,155.73 spot 43,116.91 σ/min 0.145% → P(Up) modèle 0.53 (brut 0.40, marché 0.66) | 🟢 ACHAT fictif 5.00 parts Up à 0.40 (coût 2.08 $, avantage +0.112, Kelly ¼ suggère 2.41 $) | baleines x4.99, funding bottom 5%
+2026-12-06 00:22:54 UTC  ETH : déjà positionné sur cette fenêtre
 ```
