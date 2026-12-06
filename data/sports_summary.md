@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-06T19:58:31Z
+Mis à jour : 2026-12-06T20:04:31Z
 
 - Bankroll disponible : **74.12 $** (départ 100 $)
 - En jeu : 2 pari(s), 6.12 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Poland vs. Ireland | Ireland — NON | perdu | -3.21 $ |
 | Slovenia vs. Netherlands | Netherlands — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 223 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 224 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 453 / 500
