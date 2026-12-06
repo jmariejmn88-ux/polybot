@@ -977,8 +977,6 @@
   "2026-12-06": 21
  },
  "log": [
-  "2026-12-04T20:45:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-04T20:55:04Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T21:05:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T21:15:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-04T21:25:05Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1176,7 +1174,9 @@
   "2026-12-06T00:49:19Z foot : 212 matchs Polymarket, 792 Pinnacle, 188 appari\u00e9s, 32 pistes",
   "2026-12-06T00:51:55Z nba : 7 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-06T00:59:18Z foot : 212 matchs Polymarket, 792 Pinnacle, 188 appari\u00e9s, 30 pistes",
-  "2026-12-06T01:09:17Z foot : 212 matchs Polymarket, 789 Pinnacle, 188 appari\u00e9s, 31 pistes"
+  "2026-12-06T01:09:17Z foot : 212 matchs Polymarket, 789 Pinnacle, 188 appari\u00e9s, 31 pistes",
+  "2026-12-06T01:16:54Z COMBO PERDU (1/2 bons) : -1.00 $ \u2192 cagnotte combos 95.00 $",
+  "2026-12-06T01:16:54Z COMBO PERDU (1/3 bons) : -1.00 $ \u2192 cagnotte combos 95.00 $"
  ],
  "last_scan": "2026-12-06T01:08:54Z",
  "odds_remaining": 459,
@@ -16068,112 +16068,7 @@
  },
  "combo_bankroll": 95.0,
  "combo_start": 100.0,
- "combos_open": [
-  {
-   "id": "C4",
-   "n": 2,
-   "prix": 0.1553,
-   "cote": 6.44,
-   "prediction": 0.177,
-   "ev": 0.14,
-   "mise": 1.0,
-   "parts": 6.4398,
-   "gain_potentiel": 5.44,
-   "ouvert_le": "2026-12-05T10:36:31Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "bol1-oru-tom-2026-12-05",
-     "match": "CDT Real Oruro vs. CD Real Tomayapo",
-     "ligue": "Bolivia - Primera Division",
-     "start": "2026-12-05T19:30:00Z",
-     "role": "home",
-     "pick": "CDT Real Oruro",
-     "type": "victoire",
-     "token": "89096429594123813298324616258581298460670606031133901771587870285034540495504",
-     "marche": "7513777",
-     "prix": 0.29,
-     "proba": 0.3615,
-     "resultat": null
-    },
-    {
-     "slug": "uae1-ald-bny-2026-12-05",
-     "match": "Al Dhafra SSC vs. Baniyas Club",
-     "ligue": "UAE - Pro League",
-     "start": "2026-12-05T15:25:00Z",
-     "role": "away",
-     "pick": "Baniyas Club",
-     "type": "victoire",
-     "token": "73755817191612406514212874447981781672202105686383040519327861630386907344842",
-     "marche": "7428912",
-     "prix": 0.48,
-     "proba": 0.4897,
-     "resultat": 1.0
-    }
-   ]
-  },
-  {
-   "id": "C5",
-   "n": 3,
-   "prix": 0.0966,
-   "cote": 10.36,
-   "prediction": 0.1087,
-   "ev": 0.1261,
-   "mise": 1.0,
-   "parts": 10.3552,
-   "gain_potentiel": 9.36,
-   "ouvert_le": "2026-12-05T10:36:32Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "bol1-oru-tom-2026-12-05",
-     "match": "CDT Real Oruro vs. CD Real Tomayapo",
-     "ligue": "Bolivia - Primera Division",
-     "start": "2026-12-05T19:30:00Z",
-     "role": "home",
-     "pick": "CDT Real Oruro",
-     "type": "victoire",
-     "token": "89096429594123813298324616258581298460670606031133901771587870285034540495504",
-     "marche": "7513777",
-     "prix": 0.29,
-     "proba": 0.3615,
-     "resultat": null
-    },
-    {
-     "slug": "uae1-ald-bny-2026-12-05",
-     "match": "Al Dhafra SSC vs. Baniyas Club",
-     "ligue": "UAE - Pro League",
-     "start": "2026-12-05T15:25:00Z",
-     "role": "away",
-     "pick": "Baniyas Club",
-     "type": "victoire",
-     "token": "73755817191612406514212874447981781672202105686383040519327861630386907344842",
-     "marche": "7428912",
-     "prix": 0.48,
-     "proba": 0.4897,
-     "resultat": 1.0
-    },
-    {
-     "slug": "nba-mem-por-2026-12-05",
-     "match": "Grizzlies vs. Trail Blazers",
-     "ligue": "NBA",
-     "start": "2026-12-06T03:00:00Z",
-     "role": "away",
-     "pick": "Trail Blazers",
-     "type": "victoire",
-     "token": "28424079929743714412440983777166203104021852341743412803087455266211368554939",
-     "marche": "7413116",
-     "prix": 0.61,
-     "proba": 0.6143,
-     "resultat": null
-    }
-   ]
-  }
- ],
+ "combos_open": [],
  "combos_closed": [
   {
    "id": "C3",
@@ -16335,6 +16230,110 @@
      "prix": 0.57,
      "proba": 0.5789,
      "resultat": 1.0
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "n": 2,
+   "prix": 0.1553,
+   "cote": 6.44,
+   "prediction": 0.177,
+   "ev": 0.14,
+   "mise": 1.0,
+   "parts": 6.4398,
+   "gain_potentiel": 5.44,
+   "ouvert_le": "2026-12-05T10:36:31Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-06T01:16:54Z",
+   "legs": [
+    {
+     "slug": "bol1-oru-tom-2026-12-05",
+     "match": "CDT Real Oruro vs. CD Real Tomayapo",
+     "ligue": "Bolivia - Primera Division",
+     "start": "2026-12-05T19:30:00Z",
+     "role": "home",
+     "pick": "CDT Real Oruro",
+     "type": "victoire",
+     "token": "89096429594123813298324616258581298460670606031133901771587870285034540495504",
+     "marche": "7513777",
+     "prix": 0.29,
+     "proba": 0.3615,
+     "resultat": 0.0
+    },
+    {
+     "slug": "uae1-ald-bny-2026-12-05",
+     "match": "Al Dhafra SSC vs. Baniyas Club",
+     "ligue": "UAE - Pro League",
+     "start": "2026-12-05T15:25:00Z",
+     "role": "away",
+     "pick": "Baniyas Club",
+     "type": "victoire",
+     "token": "73755817191612406514212874447981781672202105686383040519327861630386907344842",
+     "marche": "7428912",
+     "prix": 0.48,
+     "proba": 0.4897,
+     "resultat": 1.0
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "n": 3,
+   "prix": 0.0966,
+   "cote": 10.36,
+   "prediction": 0.1087,
+   "ev": 0.1261,
+   "mise": 1.0,
+   "parts": 10.3552,
+   "gain_potentiel": 9.36,
+   "ouvert_le": "2026-12-05T10:36:32Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-06T01:16:54Z",
+   "legs": [
+    {
+     "slug": "bol1-oru-tom-2026-12-05",
+     "match": "CDT Real Oruro vs. CD Real Tomayapo",
+     "ligue": "Bolivia - Primera Division",
+     "start": "2026-12-05T19:30:00Z",
+     "role": "home",
+     "pick": "CDT Real Oruro",
+     "type": "victoire",
+     "token": "89096429594123813298324616258581298460670606031133901771587870285034540495504",
+     "marche": "7513777",
+     "prix": 0.29,
+     "proba": 0.3615,
+     "resultat": 0.0
+    },
+    {
+     "slug": "uae1-ald-bny-2026-12-05",
+     "match": "Al Dhafra SSC vs. Baniyas Club",
+     "ligue": "UAE - Pro League",
+     "start": "2026-12-05T15:25:00Z",
+     "role": "away",
+     "pick": "Baniyas Club",
+     "type": "victoire",
+     "token": "73755817191612406514212874447981781672202105686383040519327861630386907344842",
+     "marche": "7428912",
+     "prix": 0.48,
+     "proba": 0.4897,
+     "resultat": 1.0
+    },
+    {
+     "slug": "nba-mem-por-2026-12-05",
+     "match": "Grizzlies vs. Trail Blazers",
+     "ligue": "NBA",
+     "start": "2026-12-06T03:00:00Z",
+     "role": "away",
+     "pick": "Trail Blazers",
+     "type": "victoire",
+     "token": "28424079929743714412440983777166203104021852341743412803087455266211368554939",
+     "marche": "7413116",
+     "prix": 0.61,
+     "proba": 0.6143,
+     "resultat": null
     }
    ]
   }
