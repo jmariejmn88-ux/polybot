@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 160
+  "2026-12-06": 161
  },
  "log": [
-  "2026-12-05T04:23:23Z foot : 361 matchs Polymarket, 1169 Pinnacle, 332 appari\u00e9s, 43 pistes",
   "2026-12-05T04:30:37Z LABO Serie B \u2013 moins de 2,5 buts : Virtus Entella vs. Empoli FC / Moins de 2,5 buts @ 0.550 (Pinnacle 53%, \u00e9cart -3.0%)",
   "2026-12-05T04:33:43Z foot : 372 matchs Polymarket, 1172 Pinnacle, 343 appari\u00e9s, 46 pistes",
   "2026-12-05T04:44:05Z foot : 372 matchs Polymarket, 1184 Pinnacle, 343 appari\u00e9s, 50 pistes",
@@ -1198,9 +1197,10 @@
   "2026-12-06T08:52:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T09:02:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T09:12:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T09:22:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T09:22:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T09:32:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T09:22:15Z",
+ "last_scan": "2026-12-06T09:32:15Z",
  "odds_remaining": 457,
  "odds_used": 43,
  "watch": {
@@ -16742,7 +16742,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T09:22:15Z",
+  "pinnfeed": "2026-12-06T09:32:15Z",
   "oddsapi": "2026-12-06T06:52:05Z"
  },
  "combo_bankroll": 95.0,
@@ -17017,7 +17017,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T09:22:15Z",
+ "combo_try": "2026-12-06T09:32:15Z",
  "lab": {
   "open": [
    {
@@ -17615,7 +17615,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T09:22:15Z",
+  "last_watch": "2026-12-06T09:32:15Z",
   "last_totals": "2026-12-06T09:13:15Z",
   "bilan": {
    "laliga_outsiders": {
