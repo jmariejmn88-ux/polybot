@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-06 01:04:54 UTC_
+_Mis à jour : 2026-12-06 01:05:55 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 60.83 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 58.83 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **60.83 $ (-39.2 %)** |
 | Paris réglés | 145 |
 | Taux de réussite | 32 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-06 01:04:54 UTC_
 | 2026-12-05 02:05 | Bitcoin Up or Down - December 4, 9:00PM-9:15PM ET | Down | 0.35 | ❌ | -2.00 $ |
 | 2026-12-05 01:52 | Ethereum Up or Down - December 4, 8:45PM-9:00PM ET | Up | 0.44 | ❌ | -2.29 $ |
 | 2026-12-05 01:39 | Bitcoin Up or Down - December 4, 8:30PM-8:45PM ET | Up | 0.41 | ❌ | -2.13 $ |
+| 2026-12-06 01:05 | Bitcoin Up or Down - December 5, 8:00PM-8:15PM ET | Up | 0.36 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-06 00:58:54 UTC  BTC : 66s restantes, hors plage d'entrée
-2026-12-06 00:58:54 UTC  ETH : 66s restantes, hors plage d'entrée
-2026-12-06 00:59:54 UTC  — exécution — MODE : PAPER
 2026-12-06 00:59:54 UTC  BTC : 6s restantes, hors plage d'entrée
 2026-12-06 00:59:54 UTC  ETH : 6s restantes, hors plage d'entrée
 2026-12-06 01:00:54 UTC  — exécution — MODE : PAPER
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-06 01:04:54 UTC_
 2026-12-06 01:04:54 UTC  — exécution — MODE : PAPER
 2026-12-06 01:04:54 UTC  BTC : 606s restantes, hors plage d'entrée
 2026-12-06 01:04:54 UTC  ETH : 606s restantes, hors plage d'entrée
+2026-12-06 01:05:54 UTC  — exécution — MODE : PAPER
+2026-12-06 01:05:55 UTC  BTC ouverture 43,061.38 spot 43,002.00 σ/min 0.135% → P(Up) modèle 0.51 (brut 0.36, marché 0.67) | 🟢 ACHAT fictif 5.32 parts Up à 0.36 (coût 2.00 $, avantage +0.137, Kelly ¼ suggère 3.35 $) | baleines x4.99, funding bottom 5%
+2026-12-06 01:05:55 UTC  ETH ouverture 1,331.86 spot 1,332.24 σ/min 0.119% → P(Up) modèle 0.57 (brut 0.53, marché 0.60) | pas d'avantage suffisant (+0.032 sur Up à 0.52)
 ```
