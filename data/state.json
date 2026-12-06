@@ -5900,10 +5900,6 @@
     }
   ],
   "log": [
-    "2026-12-06 05:31:05 UTC  — exécution — MODE : PAPER",
-    "2026-12-06 05:31:05 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-06 05:32:05 UTC  — exécution — MODE : PAPER",
-    "2026-12-06 05:32:05 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-06 05:33:05 UTC  — exécution — MODE : PAPER",
     "2026-12-06 05:33:05 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-06 05:34:05 UTC  — exécution — MODE : PAPER",
@@ -6199,7 +6195,11 @@
     "2026-12-06 07:59:05 UTC  — exécution — MODE : PAPER",
     "2026-12-06 07:59:05 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-06 08:00:05 UTC  — exécution — MODE : PAPER",
-    "2026-12-06 08:00:05 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-06 08:00:05 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-06 08:01:05 UTC  — exécution — MODE : PAPER",
+    "2026-12-06 08:01:05 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-06 08:02:05 UTC  — exécution — MODE : PAPER",
+    "2026-12-06 08:02:05 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-05",
