@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-06T19:54:31Z
+Mis à jour : 2026-12-06T19:58:31Z
 
-- Bankroll disponible : **69.12 $** (départ 100 $)
-- En jeu : 3 pari(s), 8.73 $
-- Réglés : 42 (gagnés 11, perdus 31)
-- Résultat réel : **-22.15 $** (ROI -25.8%)
-- Résultat « attendu » selon Pinnacle : +12.39 $
+- Bankroll disponible : **74.12 $** (départ 100 $)
+- En jeu : 2 pari(s), 6.12 $
+- Réglés : 43 (gagnés 12, perdus 31)
+- Résultat réel : **-19.76 $** (ROI -22.3%)
+- Résultat « attendu » selon Pinnacle : +12.62 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,12 +16,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade (2026-12-06T12:00) | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | 0.58 | 69% | 2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split (2026-12-05T17:00) | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | 0.62 | 76% | 3.16 $ |
-| OFI Crete vs. POT Iraklis (2026-12-06T16:00) | OFI Crete — OUI | 0.51 | 57% | 2.61 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 | Norway vs. Wales | Norway — NON | perdu | -2.00 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NAC Breda vs. SC Genemuiden | NAC Breda — NON | perdu | -0.83 $ |
 | Poland vs. Ireland | Ireland — NON | perdu | -3.21 $ |
 | Slovenia vs. Netherlands | Netherlands — NON | perdu | -2.00 $ |
-| FK Zemun vs. FK Radnicki 1923 Kragujevac | FK Radnicki 1923 Kragujevac — OUI | gagné | +2.74 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 223 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 453 / 500
