@@ -996,10 +996,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-06": 185
+  "2026-12-06": 186
  },
  "log": [
-  "2026-12-05T08:23:49Z foot : 394 matchs Polymarket, 1214 Pinnacle, 353 appari\u00e9s, 53 pistes",
   "2026-12-05T08:34:18Z foot : 395 matchs Polymarket, 1210 Pinnacle, 354 appari\u00e9s, 63 pistes",
   "2026-12-05T08:34:20Z PARI foot NK Slaven Belupo vs. HNK Hajduk Split / Draw (NK Slaven Belupo vs. HNK Hajduk Split) \u2014 NON @ 0.620 (Pinnacle 75.9%, avantage +12.8%) mise 3.16 $",
   "2026-12-05T08:44:46Z foot : 395 matchs Polymarket, 1209 Pinnacle, 353 appari\u00e9s, 61 pistes",
@@ -1198,9 +1197,10 @@
   "2026-12-06T13:02:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T13:12:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T13:22:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T13:32:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T13:32:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T13:42:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-06T13:32:15Z",
+ "last_scan": "2026-12-06T13:42:15Z",
  "odds_remaining": 455,
  "odds_used": 45,
  "watch": {
@@ -16342,7 +16342,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-06T13:32:15Z",
+  "pinnfeed": "2026-12-06T13:42:15Z",
   "oddsapi": "2026-12-06T12:52:15Z"
  },
  "combo_bankroll": 95.0,
@@ -16617,7 +16617,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-06T13:32:15Z",
+ "combo_try": "2026-12-06T13:42:15Z",
  "lab": {
   "open": [
    {
@@ -17215,8 +17215,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-06T13:32:15Z",
-  "last_totals": "2026-12-06T13:13:15Z",
+  "last_watch": "2026-12-06T13:42:15Z",
+  "last_totals": "2026-12-06T13:43:15Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
