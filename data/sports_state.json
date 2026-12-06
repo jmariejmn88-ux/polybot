@@ -999,7 +999,6 @@
   "2026-12-06": 238
  },
  "log": [
-  "2026-12-05T17:56:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-05T17:57:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Modena FC 2018 vs. SS Arezzo -1.00 $",
   "2026-12-05T17:59:43Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Mantova 1911 vs. Ascoli Calcio 1898 FC -1.00 $",
   "2026-12-05T18:06:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1198,7 +1197,8 @@
   "2026-12-06T21:52:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T21:52:46Z nba : 5 matchs Polymarket, 6 Pinnacle, 5 appari\u00e9s, 1 pistes",
   "2026-12-06T22:02:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T22:12:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-06T22:12:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-06T22:20:44Z LABO GAGN\u00c9 La Liga \u2013 outsiders cote 5 \u00e0 9 : Club Atl\u00e9tico de Madrid vs. Real Betis Balompi\u00e9 +4.06 $"
  ],
  "last_scan": "2026-12-06T22:12:44Z",
  "odds_remaining": 452,
@@ -6255,27 +6255,6 @@
  "lab": {
   "open": [
    {
-    "id": "L27",
-    "strategie": "laliga_outsiders",
-    "slug": "lal-mad-bet-2026-12-06",
-    "match": "Club Atl\u00e9tico de Madrid vs. Real Betis Balompi\u00e9",
-    "ligue": "Spain - La Liga",
-    "coup_envoi": "2026-12-06T20:00:00Z",
-    "selection": "Real Betis Balompi\u00e9 gagne",
-    "token": "21474443892125392893377609064111280480642243819366306664212235514314835631772",
-    "marche": "7430555",
-    "prix": 0.19,
-    "cout_part": 0.1977,
-    "parts": 5.0583,
-    "mise": 1.0,
-    "proba_pinnacle": 0.1855,
-    "ecart_pinnacle": -0.0122,
-    "ouvert_le": "2026-12-05T08:03:04Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L28",
     "strategie": "laliga_outsiders",
     "slug": "lal-sev-mala-2026-12-07",
@@ -6864,6 +6843,27 @@
     "statut": "gagn\u00e9",
     "gain": 0.7782,
     "regle_le": "2026-12-06T21:21:44Z"
+   },
+   {
+    "id": "L27",
+    "strategie": "laliga_outsiders",
+    "slug": "lal-mad-bet-2026-12-06",
+    "match": "Club Atl\u00e9tico de Madrid vs. Real Betis Balompi\u00e9",
+    "ligue": "Spain - La Liga",
+    "coup_envoi": "2026-12-06T20:00:00Z",
+    "selection": "Real Betis Balompi\u00e9 gagne",
+    "token": "21474443892125392893377609064111280480642243819366306664212235514314835631772",
+    "marche": "7430555",
+    "prix": 0.19,
+    "cout_part": 0.1977,
+    "parts": 5.0583,
+    "mise": 1.0,
+    "proba_pinnacle": 0.1855,
+    "ecart_pinnacle": -0.0122,
+    "ouvert_le": "2026-12-05T08:03:04Z",
+    "statut": "gagn\u00e9",
+    "gain": 4.0583,
+    "regle_le": "2026-12-06T22:20:44Z"
    }
   ],
   "strategies": {
@@ -6876,9 +6876,9 @@
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
     "paris": 8,
-    "regles": 6,
-    "gagnes": 1,
-    "gain": -0.66,
+    "regles": 7,
+    "gagnes": 2,
+    "gain": 3.4,
     "ecart_moyen": -0.0025
    },
    "serieb_under25": {
