@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-07": 234
+  "2026-12-07": 235
  },
  "log": [
-  "2026-12-06T17:42:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T17:52:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T18:02:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T18:12:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-07T22:39:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T22:49:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T22:59:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T23:09:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-07T23:09:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-07T23:19:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-07T23:09:12Z",
+ "last_scan": "2026-12-07T23:19:12Z",
  "odds_remaining": 444,
  "odds_used": 56,
  "watch": {
@@ -1367,74 +1367,6 @@
        "tok": {
         "over": "67101151381761731472300460168962282298018878986509363337785209064959913635680",
         "under": "57826068316084727145423199794758309577770206216427835833809187973112238255534"
-       }
-      }
-     }
-    },
-    {
-     "slug": "por-alv-mor-2026-12-07",
-     "match": "FC Alverca vs. Moreirense FC",
-     "t1": "FC Alverca",
-     "t2": "Moreirense FC",
-     "start": "2026-12-07T20:15:00Z",
-     "ligue": "Portugal - Primeira Liga",
-     "pm": {
-      "home": 0.515,
-      "draw": 0.275,
-      "away": 0.205
-     },
-     "pin": {
-      "home": 0.5108,
-      "draw": 0.2781,
-      "away": 0.211
-     },
-     "edge": {
-      "home": -0.0167,
-      "draw": -0.0068,
-      "away": -0.0021
-     },
-     "tok": {
-      "home": "89570029191600407337431628079854667885393364987278728120648611875372993782453",
-      "draw": "57051483010098987377603258929489602920884112016253279978640669101686800021577",
-      "away": "76294857653096106052646348448340228055450340197424851400922793906433145350916"
-     },
-     "mid": {
-      "home": "7458599",
-      "draw": "7458600",
-      "away": "7458601"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.265,
-        "away": 0.735
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7472645",
-       "tok": {
-        "home": "64525463803403926229918481053957540980914222503225290786460930519056550476865",
-        "away": "77473983472834473554828788127883895140069277647631180528509077652596372800825"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.435,
-        "under": 0.565
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7472657",
-       "tok": {
-        "over": "73556133764899567737782275373918556949988901103869532937006260206995929026540",
-        "under": "97540859563640555426842004911018027708001592823762943492261023073572427381931"
        }
       }
      }
@@ -3092,7 +3024,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-07T23:09:12Z",
+  "pinnfeed": "2026-12-07T23:19:12Z",
   "oddsapi": "2026-12-07T21:54:12Z"
  },
  "combo_bankroll": 95.0,
@@ -3367,7 +3299,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-07T23:09:12Z",
+ "combo_try": "2026-12-07T23:19:12Z",
  "lab": {
   "open": [
    {
@@ -4070,8 +4002,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-07T23:09:12Z",
-  "last_totals": "2026-12-07T22:49:15Z",
+  "last_watch": "2026-12-07T23:19:12Z",
+  "last_totals": "2026-12-07T23:19:15Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
