@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-07": 199
+  "2026-12-07": 200
  },
  "log": [
-  "2026-12-06T12:22:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T12:32:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T12:42:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T12:52:16Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-07T16:47:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T16:57:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T17:07:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T17:17:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-07T17:17:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-07T17:27:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-07T17:17:22Z",
+ "last_scan": "2026-12-07T17:27:22Z",
  "odds_remaining": 446,
  "odds_used": 54,
  "watch": {
@@ -5476,7 +5476,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-07T17:17:22Z",
+  "pinnfeed": "2026-12-07T17:27:22Z",
   "oddsapi": "2026-12-07T15:53:22Z"
  },
  "combo_bankroll": 95.0,
@@ -5751,7 +5751,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-07T17:17:22Z",
+ "combo_try": "2026-12-07T17:27:22Z",
  "lab": {
   "open": [
    {
@@ -6454,7 +6454,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-07T17:17:22Z",
+  "last_watch": "2026-12-07T17:27:22Z",
   "last_totals": "2026-12-07T17:18:22Z",
   "bilan": {
    "laliga_outsiders": {
