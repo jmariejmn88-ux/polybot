@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-07T11:15:09Z
+Mis à jour : 2026-12-07T11:17:11Z
 
 - Bankroll disponible : **72.12 $** (départ 100 $)
-- En jeu : 3 pari(s), 8.12 $
-- Réglés : 43 (gagnés 12, perdus 31)
-- Résultat réel : **-19.76 $** (ROI -22.3%)
-- Résultat « attendu » selon Pinnacle : +12.62 $
+- En jeu : 2 pari(s), 6.12 $
+- Réglés : 44 (gagnés 12, perdus 32)
+- Résultat réel : **-21.76 $** (ROI -24.0%)
+- Résultat « attendu » selon Pinnacle : +13.57 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,12 +16,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade (2026-12-06T12:00) | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | 0.58 | 69% | 2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split (2026-12-05T17:00) | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | 0.62 | 76% | 3.16 $ |
-| Persiku Kudus vs. Sumsel United (2026-12-07T08:30) | Persiku Kudus — OUI | 0.11 | 17% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Extremadura vs. Real Betis Balompié | Real Betis Balompié — NON | perdu | -2.00 $ |
 | NAC Breda vs. SC Genemuiden | NAC Breda — NON | perdu | -0.83 $ |
 | Poland vs. Ireland | Ireland — NON | perdu | -3.21 $ |
-| Slovenia vs. Netherlands | Netherlands — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 162 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 163 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 448 / 500
