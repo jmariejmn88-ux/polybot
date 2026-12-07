@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-07 01:58:44 UTC_
+_Mis à jour : 2026-12-07 01:59:44 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,9 +38,6 @@ _Mis à jour : 2026-12-07 01:58:44 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-07 01:52:45 UTC  BTC ouverture 46,142.06 spot 46,259.48 σ/min 0.121% → P(Up) modèle 0.71 (brut 0.79, marché 0.62) | 🟢 ACHAT fictif 9.47 parts Down à 0.20 (coût 2.00 $, avantage +0.080, Kelly ¼ suggère 2.27 $) | baleines x2.43, funding bottom 5%
-2026-12-07 01:52:45 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-07 01:53:44 UTC  — exécution — MODE : PAPER
 2026-12-07 01:53:44 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-07 01:53:44 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-07 01:54:44 UTC  — exécution — MODE : PAPER
@@ -58,4 +55,7 @@ _Mis à jour : 2026-12-07 01:58:44 UTC_
 2026-12-07 01:58:44 UTC  — exécution — MODE : PAPER
 2026-12-07 01:58:44 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-07 01:58:44 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-07 01:59:44 UTC  — exécution — MODE : PAPER
+2026-12-07 01:59:44 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-07 01:59:44 UTC  ETH : déjà positionné sur cette fenêtre
 ```
