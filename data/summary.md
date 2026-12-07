@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-07 01:20:45 UTC_
+_Mis à jour : 2026-12-07 01:22:45 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 86.18 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 83.35 $ |
+| Engagé (paris en cours) | 2.84 $ |
 | **Valeur totale** | **86.18 $ (-13.8 %)** |
 | Paris réglés | 171 |
 | Taux de réussite | 36 % |
@@ -32,16 +32,11 @@ _Mis à jour : 2026-12-07 01:20:45 UTC_
 | 2026-12-06 03:35 | Ethereum Up or Down - December 5, 10:30PM-10:45PM ET | Up | 0.29 | ❌ | -2.00 $ |
 | 2026-12-06 03:35 | Bitcoin Up or Down - December 5, 10:30PM-10:45PM ET | Up | 0.23 | ❌ | -2.00 $ |
 | 2026-12-06 03:05 | Ethereum Up or Down - December 5, 10:00PM-10:15PM ET | Down | 0.34 | ❌ | -2.00 $ |
+| 2026-12-07 01:22 | Bitcoin Up or Down - December 6, 8:15PM-8:30PM ET | Up | 0.55 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-07 01:15:44 UTC  — exécution — MODE : PAPER
-2026-12-07 01:15:44 UTC  BTC : 856s restantes, hors plage d'entrée
-2026-12-07 01:15:44 UTC  ETH : 856s restantes, hors plage d'entrée
-2026-12-07 01:16:44 UTC  — exécution — MODE : PAPER
-2026-12-07 01:16:44 UTC  BTC : 796s restantes, hors plage d'entrée
-2026-12-07 01:16:44 UTC  ETH : 796s restantes, hors plage d'entrée
 2026-12-07 01:17:44 UTC  — exécution — MODE : PAPER
 2026-12-07 01:17:44 UTC  ✅ GAGNÉ Ethereum Up or Down - December 6, 8:00PM-8:15PM ET [Down] P&L +0.92 $ → capital 81.18 $
 2026-12-07 01:17:44 UTC  BTC : 736s restantes, hors plage d'entrée
@@ -56,4 +51,10 @@ _Mis à jour : 2026-12-07 01:20:45 UTC_
 2026-12-07 01:20:44 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 6, 8:00PM-8:15PM ET [Down] P&L +1.23 $ → capital 86.18 $
 2026-12-07 01:20:44 UTC  BTC ouverture 46,057.69 spot 46,190.00 σ/min 0.121% → P(Up) modèle 0.74 (brut 0.79, marché 0.69) | pas d'avantage suffisant (+0.041 sur Down à 0.21)
 2026-12-07 01:20:45 UTC  ETH ouverture 1,426.08 spot 1,431.63 σ/min 0.121% → P(Up) modèle 0.80 (brut 0.86, marché 0.74) | pas d'avantage suffisant (-0.036 sur Up à 0.83)
+2026-12-07 01:21:44 UTC  — exécution — MODE : PAPER
+2026-12-07 01:21:44 UTC  BTC ouverture 46,057.69 spot 46,181.34 σ/min 0.120% → P(Up) modèle 0.80 (brut 0.79, marché 0.81) | pas d'avantage suffisant (+0.011 sur Up à 0.78)
+2026-12-07 01:21:45 UTC  ETH ouverture 1,426.08 spot 1,431.32 σ/min 0.121% → P(Up) modèle 0.85 (brut 0.86, marché 0.83) | pas d'avantage suffisant (-0.010 sur Up à 0.85)
+2026-12-07 01:22:44 UTC  — exécution — MODE : PAPER
+2026-12-07 01:22:45 UTC  BTC ouverture 46,057.69 spot 46,075.38 σ/min 0.122% → P(Up) modèle 0.68 (brut 0.55, marché 0.81) | 🟢 ACHAT fictif 5.00 parts Up à 0.55 (coût 2.84 $, avantage +0.115, Kelly ¼ suggère 5.70 $) | baleines x2.43, funding bottom 5%
+2026-12-07 01:22:45 UTC  ETH ouverture 1,426.08 spot 1,428.42 σ/min 0.122% → P(Up) modèle 0.77 (brut 0.70, marché 0.83) | pas d'avantage suffisant (+0.043 sur Up à 0.71)
 ```
