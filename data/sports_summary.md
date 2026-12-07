@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-06T23:56:44Z
+Mis à jour : 2026-12-07T00:03:01Z
 
-- Bankroll disponible : **74.12 $** (départ 100 $)
-- En jeu : 2 pari(s), 6.12 $
+- Bankroll disponible : **72.12 $** (départ 100 $)
+- En jeu : 3 pari(s), 8.12 $
 - Réglés : 43 (gagnés 12, perdus 31)
 - Résultat réel : **-19.76 $** (ROI -22.3%)
 - Résultat « attendu » selon Pinnacle : +12.62 $
@@ -16,6 +16,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade (2026-12-06T12:00) | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | 0.58 | 69% | 2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split (2026-12-05T17:00) | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | 0.62 | 76% | 3.16 $ |
+| Persiku Kudus vs. Sumsel United (2026-12-07T08:30) | Persiku Kudus — OUI | 0.11 | 17% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -37,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Poland vs. Ireland | Ireland — NON | perdu | -3.21 $ |
 | Slovenia vs. Netherlands | Netherlands — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 248 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 3 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 452 / 500
