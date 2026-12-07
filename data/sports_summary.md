@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-07T21:25:12Z
+Mis à jour : 2026-12-07T21:31:12Z
 
 - Bankroll disponible : **72.12 $** (départ 100 $)
 - En jeu : 2 pari(s), 6.12 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NAC Breda vs. SC Genemuiden | NAC Breda — NON | perdu | -0.83 $ |
 | Poland vs. Ireland | Ireland — NON | perdu | -3.21 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 223 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 224 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 445 / 500
