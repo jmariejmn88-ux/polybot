@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-07": 230
+  "2026-12-07": 231
  },
  "log": [
-  "2026-12-06T17:12:32Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T17:22:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T17:30:31Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Athletic Club vs. Real Madrid CF -1.00 $",
   "2026-12-06T17:32:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-07T22:09:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T22:16:12Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Sevilla FC vs. M\u00e1laga CF -1.00 $",
   "2026-12-07T22:19:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T22:29:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-07T22:29:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-07T22:39:13Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-07T22:29:12Z",
+ "last_scan": "2026-12-07T22:39:12Z",
  "odds_remaining": 444,
  "odds_used": 56,
  "watch": {
@@ -3512,7 +3512,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-07T22:29:12Z",
+  "pinnfeed": "2026-12-07T22:39:12Z",
   "oddsapi": "2026-12-07T21:54:12Z"
  },
  "combo_bankroll": 95.0,
@@ -3787,7 +3787,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-07T22:29:12Z",
+ "combo_try": "2026-12-07T22:39:12Z",
  "lab": {
   "open": [
    {
@@ -4490,7 +4490,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-07T22:29:12Z",
+  "last_watch": "2026-12-07T22:39:12Z",
   "last_totals": "2026-12-07T22:19:15Z",
   "bilan": {
    "laliga_outsiders": {
