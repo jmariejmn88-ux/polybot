@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-07": 153
+  "2026-12-07": 154
  },
  "log": [
-  "2026-12-06T04:41:46Z foot : 219 matchs Polymarket, 913 Pinnacle, 195 appari\u00e9s, 21 pistes",
   "2026-12-06T04:51:38Z foot : 208 matchs Polymarket, 925 Pinnacle, 184 appari\u00e9s, 22 pistes",
   "2026-12-06T05:01:39Z foot : 213 matchs Polymarket, 908 Pinnacle, 188 appari\u00e9s, 17 pistes",
   "2026-12-06T05:11:39Z foot : 214 matchs Polymarket, 908 Pinnacle, 188 appari\u00e9s, 22 pistes",
@@ -1220,9 +1219,10 @@
   "2026-12-07T09:07:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T09:17:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T09:27:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T09:37:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-07T09:37:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-07T09:47:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-07T09:37:09Z",
+ "last_scan": "2026-12-07T09:47:09Z",
  "odds_remaining": 449,
  "odds_used": 51,
  "watch": {
@@ -6248,7 +6248,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-07T09:37:09Z",
+  "pinnfeed": "2026-12-07T09:47:09Z",
   "oddsapi": "2026-12-07T06:52:56Z"
  },
  "combo_bankroll": 95.0,
@@ -6523,7 +6523,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-07T09:37:09Z",
+ "combo_try": "2026-12-07T09:47:09Z",
  "lab": {
   "open": [
    {
@@ -7226,8 +7226,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-07T09:37:09Z",
-  "last_totals": "2026-12-07T09:18:09Z",
+  "last_watch": "2026-12-07T09:47:09Z",
+  "last_totals": "2026-12-07T09:48:09Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
