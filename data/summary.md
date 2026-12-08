@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-08 03:19:33 UTC_
+_Mis à jour : 2026-12-08 03:20:34 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 78.93 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 76.93 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **78.93 $ (-21.1 %)** |
 | Paris réglés | 196 |
 | Taux de réussite | 37 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-08 03:19:33 UTC_
 | 2026-12-08 00:21 | Ethereum Up or Down - December 7, 7:15PM-7:30PM ET | Up | 0.20 | ❌ | -2.00 $ |
 | 2026-12-08 00:08 | Ethereum Up or Down - December 7, 7:00PM-7:15PM ET | Up | 0.52 | ✅ | +2.31 $ |
 | 2026-12-08 00:09 | Bitcoin Up or Down - December 7, 7:00PM-7:15PM ET | Down | 0.29 | ❌ | -2.00 $ |
+| 2026-12-08 03:20 | Bitcoin Up or Down - December 7, 10:15PM-10:30PM ET | Down | 0.25 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-08 03:13:33 UTC  BTC : 87s restantes, hors plage d'entrée
-2026-12-08 03:13:33 UTC  ETH : 87s restantes, hors plage d'entrée
-2026-12-08 03:14:33 UTC  — exécution — MODE : PAPER
 2026-12-08 03:14:33 UTC  BTC : 27s restantes, hors plage d'entrée
 2026-12-08 03:14:33 UTC  ETH : 27s restantes, hors plage d'entrée
 2026-12-08 03:15:33 UTC  — exécution — MODE : PAPER
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-08 03:19:33 UTC_
 2026-12-08 03:19:33 UTC  — exécution — MODE : PAPER
 2026-12-08 03:19:33 UTC  BTC : 627s restantes, hors plage d'entrée
 2026-12-08 03:19:33 UTC  ETH : 627s restantes, hors plage d'entrée
+2026-12-08 03:20:33 UTC  — exécution — MODE : PAPER
+2026-12-08 03:20:34 UTC  BTC ouverture 46,674.58 spot 46,802.41 σ/min 0.116% → P(Up) modèle 0.60 (brut 0.79, marché 0.41) | 🟢 ACHAT fictif 7.60 parts Down à 0.25 (coût 2.00 $, avantage +0.141, Kelly ¼ suggère 3.77 $) | baleines x2.1, funding bottom 5%
+2026-12-08 03:20:34 UTC  ETH ouverture 1,428.26 spot 1,432.57 σ/min 0.102% → P(Up) modèle 0.84 (brut 0.84, marché 0.84) | pas d'avantage suffisant (+0.049 sur Up à 0.78)
 ```
