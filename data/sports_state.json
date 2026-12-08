@@ -1018,11 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 168
+  "2026-12-08": 169
  },
  "log": [
-  "2026-12-07T08:07:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T08:17:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T08:27:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T08:37:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T08:47:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1218,11 @@
   "2026-12-08T13:58:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T14:08:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T14:18:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T14:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T14:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T14:38:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T14:39:01Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Benevento Calcio vs. Calcio Padova -1.00 $"
  ],
- "last_scan": "2026-12-08T14:28:01Z",
+ "last_scan": "2026-12-08T14:38:01Z",
  "odds_remaining": 439,
  "odds_used": 61,
  "watch": {
@@ -6525,7 +6525,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T14:28:01Z",
+  "pinnfeed": "2026-12-08T14:38:01Z",
   "oddsapi": "2026-12-08T12:55:01Z"
  },
  "combo_bankroll": 95.0,
@@ -6800,30 +6800,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T14:28:01Z",
+ "combo_try": "2026-12-08T14:38:01Z",
  "lab": {
   "open": [
-   {
-    "id": "L29",
-    "strategie": "serieb_under25",
-    "slug": "itsb-ben-pad-2026-12-08-more-markets",
-    "match": "Benevento Calcio vs. Calcio Padova",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-08T11:30:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "455589014721486058026657350422654867751121021834830534603125436518242451457",
-    "marche": "7588603",
-    "prix": 0.47,
-    "cout_part": 0.4825,
-    "parts": 2.0727,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-06T21:43:46Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L30",
     "strategie": "serieb_under25",
@@ -7602,13 +7581,34 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-07T22:16:12Z"
+   },
+   {
+    "id": "L29",
+    "strategie": "serieb_under25",
+    "slug": "itsb-ben-pad-2026-12-08-more-markets",
+    "match": "Benevento Calcio vs. Calcio Padova",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-08T11:30:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "455589014721486058026657350422654867751121021834830534603125436518242451457",
+    "marche": "7588603",
+    "prix": 0.47,
+    "cout_part": 0.4825,
+    "parts": 2.0727,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-06T21:43:46Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-08T14:39:01Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T14:28:01Z",
+  "last_watch": "2026-12-08T14:38:01Z",
   "last_totals": "2026-12-08T14:24:01Z",
   "bilan": {
    "laliga_outsiders": {
@@ -7622,9 +7622,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 30,
-    "regles": 20,
+    "regles": 21,
     "gagnes": 10,
-    "gain": -1.36,
+    "gain": -2.36,
     "ecart_moyen": -0.0246
    }
   }
