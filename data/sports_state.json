@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 196
+  "2026-12-08": 197
  },
  "log": [
-  "2026-12-07T13:17:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T13:27:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T13:37:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T13:47:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-08T18:48:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T18:55:26Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 0 pistes",
   "2026-12-08T18:58:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T19:08:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T19:08:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T19:18:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T19:08:25Z",
+ "last_scan": "2026-12-08T19:18:25Z",
  "odds_remaining": 437,
  "odds_used": 63,
  "watch": {
@@ -2937,80 +2937,6 @@
        "tok": {
         "over": "871607166399005879972105627003600433935108898963006069062235662302016700416",
         "under": "871607166399005879972105627003600433935108898963006069062235662302016700417"
-       }
-      }
-     }
-    },
-    {
-     "slug": "itsb-asc-sta-2026-12-08",
-     "match": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
-     "t1": "Ascoli Calcio 1898 FC",
-     "t2": "SS Juve Stabia",
-     "start": "2026-12-08T16:15:00Z",
-     "ligue": "Italy - Serie B",
-     "pm": {
-      "home": 0.535,
-      "draw": 0.255,
-      "away": 0.215
-     },
-     "pin": {
-      "home": 0.5246,
-      "draw": 0.2577,
-      "away": 0.2177
-     },
-     "edge": {
-      "home": -0.0229,
-      "draw": -0.0068,
-      "away": -0.0057
-     },
-     "tok": {
-      "home": "933033935627533842643263324123465288054095347649803569300516394746049986560",
-      "draw": "933033935627533842643263324123465288054095347649803569300516394746049986816",
-      "away": "933033935627533842643263324123465288054095347649803569300516394746049987072"
-     },
-     "mid": {
-      "home": "7579710",
-      "draw": "7579712",
-      "away": "7579713"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.285,
-        "away": 0.715
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7588186",
-       "tok": {
-        "home": "644498447684709048581846491441116902867390207276366754567185437113532284928",
-        "away": "644498447684709048581846491441116902867390207276366754567185437113532284929"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.515,
-        "under": 0.485
-       },
-       "pin": {
-        "over": 0.5216,
-        "under": 0.4784
-       },
-       "edge": {
-        "over": -0.0059,
-        "under": -0.0191
-       },
-       "mid": "7588210",
-       "tok": {
-        "over": "654968048789265869887742304573623902526795929251715215493396442593796030464",
-        "under": "654968048789265869887742304573623902526795929251715215493396442593796030465"
        }
       }
      }
@@ -5815,7 +5741,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T19:08:25Z",
+  "pinnfeed": "2026-12-08T19:18:25Z",
   "oddsapi": "2026-12-08T18:55:25Z"
  },
  "combo_bankroll": 95.0,
@@ -6090,7 +6016,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T19:08:25Z",
+ "combo_try": "2026-12-08T19:18:25Z",
  "lab": {
   "open": [
    {
@@ -6898,7 +6824,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T19:08:25Z",
+  "last_watch": "2026-12-08T19:18:25Z",
   "last_totals": "2026-12-08T18:54:25Z",
   "bilan": {
    "laliga_outsiders": {
