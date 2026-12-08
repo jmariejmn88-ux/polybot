@@ -1018,12 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 180
+  "2026-12-08": 181
  },
  "log": [
-  "2026-12-07T10:17:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T10:27:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T10:37:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T10:47:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T10:57:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T11:07:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1217,12 @@
   "2026-12-08T15:58:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T16:08:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T16:18:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T16:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T16:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T16:38:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T16:39:01Z LABO PERDU Serie B \u2013 moins de 2,5 buts : L.R. Vicenza vs. Mantova 1911 -1.00 $",
+  "2026-12-08T16:39:01Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Carrarese Calcio vs. Pisa SC +0.88 $"
  ],
- "last_scan": "2026-12-08T16:28:01Z",
+ "last_scan": "2026-12-08T16:38:01Z",
  "odds_remaining": 438,
  "odds_used": 62,
  "watch": {
@@ -6383,7 +6383,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T16:28:01Z",
+  "pinnfeed": "2026-12-08T16:38:01Z",
   "oddsapi": "2026-12-08T15:55:01Z"
  },
  "combo_bankroll": 95.0,
@@ -6658,51 +6658,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T16:28:01Z",
+ "combo_try": "2026-12-08T16:38:01Z",
  "lab": {
   "open": [
-   {
-    "id": "L30",
-    "strategie": "serieb_under25",
-    "slug": "itsb-vic-man-2026-12-08-more-markets",
-    "match": "L.R. Vicenza vs. Mantova 1911",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-08T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "685006790201682862281600220307053100070515673705712998596945511183630204929",
-    "marche": "7588336",
-    "prix": 0.5,
-    "cout_part": 0.5125,
-    "parts": 1.9512,
-    "mise": 1.0,
-    "proba_pinnacle": 0.4823,
-    "ecart_pinnacle": -0.0302,
-    "ouvert_le": "2026-12-07T00:13:46Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
-    "id": "L31",
-    "strategie": "serieb_under25",
-    "slug": "itsb-car-pis-2026-12-08-more-markets",
-    "match": "Carrarese Calcio vs. Pisa SC",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-08T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "809097739979942730882671379226185388794704637991345848300728700236424282113",
-    "marche": "7588496",
-    "prix": 0.52,
-    "cout_part": 0.5325,
-    "parts": 1.878,
-    "mise": 1.0,
-    "proba_pinnacle": 0.5141,
-    "ecart_pinnacle": -0.0184,
-    "ouvert_le": "2026-12-07T00:13:47Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L32",
     "strategie": "serieb_under25",
@@ -7460,13 +7418,55 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-08T14:39:01Z"
+   },
+   {
+    "id": "L30",
+    "strategie": "serieb_under25",
+    "slug": "itsb-vic-man-2026-12-08-more-markets",
+    "match": "L.R. Vicenza vs. Mantova 1911",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-08T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "685006790201682862281600220307053100070515673705712998596945511183630204929",
+    "marche": "7588336",
+    "prix": 0.5,
+    "cout_part": 0.5125,
+    "parts": 1.9512,
+    "mise": 1.0,
+    "proba_pinnacle": 0.4823,
+    "ecart_pinnacle": -0.0302,
+    "ouvert_le": "2026-12-07T00:13:46Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-08T16:39:01Z"
+   },
+   {
+    "id": "L31",
+    "strategie": "serieb_under25",
+    "slug": "itsb-car-pis-2026-12-08-more-markets",
+    "match": "Carrarese Calcio vs. Pisa SC",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-08T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "809097739979942730882671379226185388794704637991345848300728700236424282113",
+    "marche": "7588496",
+    "prix": 0.52,
+    "cout_part": 0.5325,
+    "parts": 1.878,
+    "mise": 1.0,
+    "proba_pinnacle": 0.5141,
+    "ecart_pinnacle": -0.0184,
+    "ouvert_le": "2026-12-07T00:13:47Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.878,
+    "regle_le": "2026-12-08T16:39:01Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T16:28:01Z",
+  "last_watch": "2026-12-08T16:38:01Z",
   "last_totals": "2026-12-08T16:24:01Z",
   "bilan": {
    "laliga_outsiders": {
@@ -7480,9 +7480,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 30,
-    "regles": 21,
-    "gagnes": 10,
-    "gain": -2.36,
+    "regles": 23,
+    "gagnes": 11,
+    "gain": -2.48,
     "ecart_moyen": -0.0246
    }
   }
