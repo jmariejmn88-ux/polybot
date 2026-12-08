@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 207
+  "2026-12-08": 208
  },
  "log": [
-  "2026-12-07T15:17:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T15:27:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T15:37:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T15:47:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-08T20:38:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T20:48:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T20:58:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T21:06:25Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : UC Sampdoria vs. Modena FC 2018 +0.84 $"
+  "2026-12-08T21:06:25Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : UC Sampdoria vs. Modena FC 2018 +0.84 $",
+  "2026-12-08T21:08:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T20:58:25Z",
+ "last_scan": "2026-12-08T21:08:25Z",
  "odds_remaining": 437,
  "odds_used": 63,
  "watch": {
@@ -5395,7 +5395,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T20:58:25Z",
+  "pinnfeed": "2026-12-08T21:08:25Z",
   "oddsapi": "2026-12-08T18:55:25Z"
  },
  "combo_bankroll": 95.0,
@@ -5670,7 +5670,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T20:58:25Z",
+ "combo_try": "2026-12-08T21:08:25Z",
  "lab": {
   "open": [
    {
@@ -6478,7 +6478,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T20:58:25Z",
+  "last_watch": "2026-12-08T21:08:25Z",
   "last_totals": "2026-12-08T20:54:25Z",
   "bilan": {
    "laliga_outsiders": {
