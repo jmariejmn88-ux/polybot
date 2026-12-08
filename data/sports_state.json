@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 181
+  "2026-12-08": 182
  },
  "log": [
-  "2026-12-07T10:47:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T10:57:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T11:07:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T11:17:09Z PERDU Persiku Kudus vs. Sumsel United / Persiku Kudus \u2014 OUI : -2.00 $ \u2192 bankroll 72.12 $",
@@ -1220,9 +1219,10 @@
   "2026-12-08T16:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T16:38:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T16:39:01Z LABO PERDU Serie B \u2013 moins de 2,5 buts : L.R. Vicenza vs. Mantova 1911 -1.00 $",
-  "2026-12-08T16:39:01Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Carrarese Calcio vs. Pisa SC +0.88 $"
+  "2026-12-08T16:39:01Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Carrarese Calcio vs. Pisa SC +0.88 $",
+  "2026-12-08T16:48:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T16:38:01Z",
+ "last_scan": "2026-12-08T16:48:01Z",
  "odds_remaining": 438,
  "odds_used": 62,
  "watch": {
@@ -6383,7 +6383,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T16:38:01Z",
+  "pinnfeed": "2026-12-08T16:48:01Z",
   "oddsapi": "2026-12-08T15:55:01Z"
  },
  "combo_bankroll": 95.0,
@@ -6658,7 +6658,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T16:38:01Z",
+ "combo_try": "2026-12-08T16:48:01Z",
  "lab": {
   "open": [
    {
@@ -7466,7 +7466,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T16:38:01Z",
+  "last_watch": "2026-12-08T16:48:01Z",
   "last_totals": "2026-12-08T16:24:01Z",
   "bilan": {
    "laliga_outsiders": {
