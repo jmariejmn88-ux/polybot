@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-08T18:16:01Z
+Mis à jour : 2026-12-08T18:19:01Z
 
 - Bankroll disponible : **72.12 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.96 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Extremadura vs. Real Betis Balompié | Real Betis Balompié — NON | perdu | -2.00 $ |
 | NAC Breda vs. SC Genemuiden | NAC Breda — NON | perdu | -0.83 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 190 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 191 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 438 / 500
