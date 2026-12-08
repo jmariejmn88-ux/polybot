@@ -1018,13 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 94
+  "2026-12-08": 95
  },
  "log": [
-  "2026-12-06T22:52:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T23:02:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T23:12:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-06T23:22:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T23:32:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T23:42:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T23:52:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,7 +1216,11 @@
   "2026-12-08T04:47:46Z foot : 74 matchs Polymarket, 672 Pinnacle, 68 appari\u00e9s, 12 pistes",
   "2026-12-08T04:57:44Z foot : 74 matchs Polymarket, 672 Pinnacle, 68 appari\u00e9s, 13 pistes",
   "2026-12-08T05:07:44Z foot : 75 matchs Polymarket, 674 Pinnacle, 68 appari\u00e9s, 12 pistes",
-  "2026-12-08T05:17:45Z foot : 75 matchs Polymarket, 677 Pinnacle, 68 appari\u00e9s, 13 pistes"
+  "2026-12-08T05:17:45Z foot : 75 matchs Polymarket, 677 Pinnacle, 68 appari\u00e9s, 13 pistes",
+  "2026-12-08T05:23:36Z LABO Serie B \u2013 moins de 2,5 buts : Empoli FC vs. FC S\u00fcdtirol / Moins de 2,5 buts @ 0.560 (pas de cote Pinnacle)",
+  "2026-12-08T05:23:36Z LABO Serie B \u2013 moins de 2,5 buts : SS Arezzo vs. Cesena FC / Moins de 2,5 buts @ 0.550 (pas de cote Pinnacle)",
+  "2026-12-08T05:23:36Z LABO Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. Virtus Entella / Moins de 2,5 buts @ 0.550 (Pinnacle 53%, \u00e9cart -3.2%)",
+  "2026-12-08T05:23:36Z LABO Serie B \u2013 moins de 2,5 buts : Palermo FC vs. US Cremonese / Moins de 2,5 buts @ 0.460 (pas de cote Pinnacle)"
  ],
  "last_scan": "2026-12-08T05:17:33Z",
  "odds_remaining": 442,
@@ -6888,6 +6888,90 @@
     "statut": "ouvert",
     "gain": "",
     "regle_le": ""
+   },
+   {
+    "id": "L35",
+    "strategie": "serieb_under25",
+    "slug": "itsb-emp-sud-2026-12-09-more-markets",
+    "match": "Empoli FC vs. FC S\u00fcdtirol",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-09T19:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "569605177148870503172935090046938104045599460286083210212195531312615915521",
+    "marche": "7619892",
+    "prix": 0.56,
+    "cout_part": 0.5723,
+    "parts": 1.7473,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-08T05:23:36Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   },
+   {
+    "id": "L36",
+    "strategie": "serieb_under25",
+    "slug": "itsb-are-ces-2026-12-09-more-markets",
+    "match": "SS Arezzo vs. Cesena FC",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-09T19:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "568997026569650464054005574481115745413023849352397556946246777731222077441",
+    "marche": "7619929",
+    "prix": 0.55,
+    "cout_part": 0.5624,
+    "parts": 1.7782,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-08T05:23:36Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   },
+   {
+    "id": "L37",
+    "strategie": "serieb_under25",
+    "slug": "itsb-cat-ent-2026-12-09-more-markets",
+    "match": "US Catanzaro 1929 vs. Virtus Entella",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-09T19:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "897684650100751642040278966049077645003833640528727938761911892771700998145",
+    "marche": "7619966",
+    "prix": 0.55,
+    "cout_part": 0.5624,
+    "parts": 1.7782,
+    "mise": 1.0,
+    "proba_pinnacle": 0.5304,
+    "ecart_pinnacle": -0.032,
+    "ouvert_le": "2026-12-08T05:23:36Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   },
+   {
+    "id": "L38",
+    "strategie": "serieb_under25",
+    "slug": "itsb-pal-cre-2026-12-09-more-markets",
+    "match": "Palermo FC vs. US Cremonese",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-09T19:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "858434008933073130673150568707349656622037048478852628962496827161663504385",
+    "marche": "7620026",
+    "prix": 0.46,
+    "cout_part": 0.4724,
+    "parts": 2.1168,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-08T05:23:36Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
    }
   ],
   "closed": [
@@ -7485,7 +7569,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-08T05:17:33Z",
-  "last_totals": "2026-12-08T04:53:33Z",
+  "last_totals": "2026-12-08T05:23:33Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -7497,11 +7581,11 @@
    },
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
-    "paris": 26,
+    "paris": 30,
     "regles": 20,
     "gagnes": 10,
     "gain": -1.36,
-    "ecart_moyen": -0.0242
+    "ecart_moyen": -0.0246
    }
   }
  }
