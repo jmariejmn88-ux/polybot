@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 203
+  "2026-12-08": 204
  },
  "log": [
-  "2026-12-07T14:27:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T14:37:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T14:47:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T14:57:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-08T19:48:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T19:58:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T20:08:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T20:18:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T20:18:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T20:28:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T20:18:25Z",
+ "last_scan": "2026-12-08T20:28:25Z",
  "odds_remaining": 437,
  "odds_used": 63,
  "watch": {
@@ -2869,74 +2869,6 @@
        "tok": {
         "over": "7911626300868328247861702718766784834095722998060273705886130436756690387425",
         "under": "74619422665165518913133508257299480724924864636834939019401169971997038435556"
-       }
-      }
-     }
-    },
-    {
-     "slug": "saf1-siw-dur-2026-12-08",
-     "match": "Siwelele FC vs. Durban City FC 2024",
-     "t1": "Siwelele FC",
-     "t2": "Durban City FC 2024",
-     "start": "2026-12-08T17:30:00Z",
-     "ligue": "South Africa - PSL",
-     "pm": {
-      "home": 0.37,
-      "draw": 0.355,
-      "away": 0.285
-     },
-     "pin": {
-      "home": 0.3551,
-      "draw": 0.375,
-      "away": 0.2699
-     },
-     "edge": {
-      "home": -0.0266,
-      "draw": 0.0086,
-      "away": -0.0253
-     },
-     "tok": {
-      "home": "1162316829157486072988345437908774681170682665250046860137043705251323969536",
-      "draw": "1162316829157486072988345437908774681170682665250046860137043705251323969792",
-      "away": "1162316829157486072988345437908774681170682665250046860137043705251323970048"
-     },
-     "mid": {
-      "home": "7574875",
-      "draw": "7574876",
-      "away": "7574877"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.155,
-        "away": 0.845
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7575684",
-       "tok": {
-        "home": "816580518762917061406876352996986995412597932939242363291969823998855872512",
-        "away": "816580518762917061406876352996986995412597932939242363291969823998855872513"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.355,
-        "under": 0.645
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7575697",
-       "tok": {
-        "over": "871607166399005879972105627003600433935108898963006069062235662302016700416",
-        "under": "871607166399005879972105627003600433935108898963006069062235662302016700417"
        }
       }
      }
@@ -5741,7 +5673,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T20:18:25Z",
+  "pinnfeed": "2026-12-08T20:28:25Z",
   "oddsapi": "2026-12-08T18:55:25Z"
  },
  "combo_bankroll": 95.0,
@@ -6016,7 +5948,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T20:18:25Z",
+ "combo_try": "2026-12-08T20:28:25Z",
  "lab": {
   "open": [
    {
@@ -6824,7 +6756,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T20:18:25Z",
+  "last_watch": "2026-12-08T20:28:25Z",
   "last_totals": "2026-12-08T20:24:25Z",
   "bilan": {
    "laliga_outsiders": {
