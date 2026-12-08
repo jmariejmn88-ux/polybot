@@ -1018,10 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 209
+  "2026-12-08": 210
  },
  "log": [
-  "2026-12-07T15:37:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T15:47:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T15:53:23Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes",
   "2026-12-07T15:57:23Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1219,10 @@
   "2026-12-08T20:58:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T21:06:25Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : UC Sampdoria vs. Modena FC 2018 +0.84 $",
   "2026-12-08T21:08:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T21:18:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T21:18:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T21:28:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T21:18:25Z",
+ "last_scan": "2026-12-08T21:28:25Z",
  "odds_remaining": 437,
  "odds_used": 63,
  "watch": {
@@ -2727,74 +2727,6 @@
        "tok": {
         "over": "7911626300868328247861702718766784834095722998060273705886130436756690387425",
         "under": "74619422665165518913133508257299480724924864636834939019401169971997038435556"
-       }
-      }
-     }
-    },
-    {
-     "slug": "itsb-sam-mod-2026-12-08",
-     "match": "UC Sampdoria vs. Modena FC 2018",
-     "t1": "UC Sampdoria",
-     "t2": "Modena FC 2018",
-     "start": "2026-12-08T18:30:00Z",
-     "ligue": "Italy - Serie B",
-     "pm": {
-      "home": 0.255,
-      "draw": 0.305,
-      "away": 0.445
-     },
-     "pin": {
-      "home": 0.2599,
-      "draw": 0.2893,
-      "away": 0.4508
-     },
-     "edge": {
-      "home": -0.0046,
-      "draw": -0.0263,
-      "away": -0.0065
-     },
-     "tok": {
-      "home": "918372973996998979355799569522657655805831568357714836532835185487226339328",
-      "draw": "918372973996998979355799569522657655805831568357714836532835185487226339584",
-      "away": "918372973996998979355799569522657655805831568357714836532835185487226339840"
-     },
-     "mid": {
-      "home": "7583086",
-      "draw": "7583087",
-      "away": "7583088"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.095,
-        "away": 0.905
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7588093",
-       "tok": {
-        "home": "799148720348645130233630623138946570853285201890274366264276253825321402368",
-        "away": "799148720348645130233630623138946570853285201890274366264276253825321402369"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.465,
-        "under": 0.535
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7588116",
-       "tok": {
-        "over": "652258100041805391472872556666792589653509175624748743016368972328486305792",
-        "under": "652258100041805391472872556666792589653509175624748743016368972328486305793"
        }
       }
      }
@@ -5327,7 +5259,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T21:18:25Z",
+  "pinnfeed": "2026-12-08T21:28:25Z",
   "oddsapi": "2026-12-08T18:55:25Z"
  },
  "combo_bankroll": 95.0,
@@ -5602,7 +5534,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T21:18:25Z",
+ "combo_try": "2026-12-08T21:28:25Z",
  "lab": {
   "open": [
    {
@@ -6410,7 +6342,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T21:18:25Z",
+  "last_watch": "2026-12-08T21:28:25Z",
   "last_totals": "2026-12-08T21:24:25Z",
   "bilan": {
    "laliga_outsiders": {
