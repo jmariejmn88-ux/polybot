@@ -1018,11 +1018,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-08": 193
+  "2026-12-08": 194
  },
  "log": [
-  "2026-12-07T12:37:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-07T12:47:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T12:53:10Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes",
   "2026-12-07T12:57:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-07T13:07:10Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,9 +1218,11 @@
   "2026-12-08T18:08:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T18:18:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T18:28:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T18:38:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-08T18:38:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-08T18:47:25Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Ascoli Calcio 1898 FC vs. SS Juve Stabia -1.00 $",
+  "2026-12-08T18:48:26Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-08T18:38:25Z",
+ "last_scan": "2026-12-08T18:48:25Z",
  "odds_remaining": 438,
  "odds_used": 62,
  "watch": {
@@ -6025,7 +6025,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-08T18:38:25Z",
+  "pinnfeed": "2026-12-08T18:48:25Z",
   "oddsapi": "2026-12-08T15:55:01Z"
  },
  "combo_bankroll": 95.0,
@@ -6300,30 +6300,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T18:38:25Z",
+ "combo_try": "2026-12-08T18:48:25Z",
  "lab": {
   "open": [
-   {
-    "id": "L32",
-    "strategie": "serieb_under25",
-    "slug": "itsb-asc-sta-2026-12-08-more-markets",
-    "match": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-08T16:15:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "654968048789265869887742304573623902526795929251715215493396442593796030465",
-    "marche": "7588210",
-    "prix": 0.48,
-    "cout_part": 0.4925,
-    "parts": 2.0305,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-07T02:16:12Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L33",
     "strategie": "serieb_under25",
@@ -7102,13 +7081,34 @@
     "statut": "gagn\u00e9",
     "gain": 0.878,
     "regle_le": "2026-12-08T16:39:01Z"
+   },
+   {
+    "id": "L32",
+    "strategie": "serieb_under25",
+    "slug": "itsb-asc-sta-2026-12-08-more-markets",
+    "match": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-08T16:15:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "654968048789265869887742304573623902526795929251715215493396442593796030465",
+    "marche": "7588210",
+    "prix": 0.48,
+    "cout_part": 0.4925,
+    "parts": 2.0305,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-07T02:16:12Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-08T18:47:25Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T18:38:25Z",
+  "last_watch": "2026-12-08T18:48:25Z",
   "last_totals": "2026-12-08T18:24:25Z",
   "bilan": {
    "laliga_outsiders": {
@@ -7122,9 +7122,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 30,
-    "regles": 23,
+    "regles": 24,
     "gagnes": 11,
-    "gain": -2.48,
+    "gain": -3.48,
     "ecart_moyen": -0.0246
    }
   }
