@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-08 00:15:12 UTC_
+_Mis à jour : 2026-12-08 00:19:12 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 82.33 $ |
-| Engagé (paris en cours) | 4.69 $ |
-| **Valeur totale** | **87.02 $ (-13.0 %)** |
-| Paris réglés | 181 |
+| Engagé (paris en cours) | 2.69 $ |
+| **Valeur totale** | **85.02 $ (-15.0 %)** |
+| Paris réglés | 182 |
 | Taux de réussite | 37 % |
-| Gain net cumulé | -12.98 $ |
+| Gain net cumulé | -14.98 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-08 00:09 | Bitcoin Up or Down - December 7, 7:00PM-7:15PM ET | Down | 0.29 | ❌ | -2.00 $ |
 | 2026-12-07 02:37 | Bitcoin Up or Down - December 6, 9:30PM-9:45PM ET | Down | 0.49 | ✅ | +2.46 $ |
 | 2026-12-07 02:35 | Ethereum Up or Down - December 6, 9:30PM-9:45PM ET | Down | 0.53 | ❌ | -2.74 $ |
 | 2026-12-07 02:24 | Ethereum Up or Down - December 6, 9:15PM-9:30PM ET | Up | 0.48 | ✅ | +2.51 $ |
@@ -31,26 +32,11 @@ _Mis à jour : 2026-12-08 00:15:12 UTC_
 | 2026-12-07 01:11 | Ethereum Up or Down - December 6, 8:00PM-8:15PM ET | Down | 0.80 | ✅ | +0.92 $ |
 | 2026-12-07 00:52 | Bitcoin Up or Down - December 6, 7:45PM-8:00PM ET | Down | 0.62 | ✅ | +1.82 $ |
 | 2026-12-07 00:52 | Ethereum Up or Down - December 6, 7:45PM-8:00PM ET | Down | 0.21 | ✅ | +7.02 $ |
-| 2026-12-07 00:40 | Bitcoin Up or Down - December 6, 7:30PM-7:45PM ET | Up | 0.57 | ✅ | +2.06 $ |
 | 2026-12-08 00:08 | Ethereum Up or Down - December 7, 7:00PM-7:15PM ET | Up | 0.52 | ⏳ | — |
-| 2026-12-08 00:09 | Bitcoin Up or Down - December 7, 7:00PM-7:15PM ET | Down | 0.29 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-08 00:09:14 UTC  BTC ouverture 47,450.72 spot 47,524.03 σ/min 0.098% → P(Up) modèle 0.62 (brut 0.76, marché 0.48) | 🟢 ACHAT fictif 6.57 parts Down à 0.29 (coût 2.00 $, avantage +0.075, Kelly ¼ suggère 2.27 $) | baleines x2.2, funding bottom 5%
-2026-12-08 00:09:14 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-08 00:10:12 UTC  — exécution — MODE : PAPER
-2026-12-08 00:10:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-08 00:10:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-08 00:11:12 UTC  — exécution — MODE : PAPER
-2026-12-08 00:11:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-08 00:11:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-08 00:12:12 UTC  — exécution — MODE : PAPER
-2026-12-08 00:12:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-08 00:12:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-08 00:13:12 UTC  — exécution — MODE : PAPER
-2026-12-08 00:13:12 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-08 00:13:12 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-08 00:14:12 UTC  — exécution — MODE : PAPER
 2026-12-08 00:14:12 UTC  BTC : déjà positionné sur cette fenêtre
@@ -58,4 +44,17 @@ _Mis à jour : 2026-12-08 00:15:12 UTC_
 2026-12-08 00:15:12 UTC  — exécution — MODE : PAPER
 2026-12-08 00:15:12 UTC  BTC : 888s restantes, hors plage d'entrée
 2026-12-08 00:15:12 UTC  ETH : 888s restantes, hors plage d'entrée
+2026-12-08 00:16:12 UTC  — exécution — MODE : PAPER
+2026-12-08 00:16:12 UTC  BTC : 828s restantes, hors plage d'entrée
+2026-12-08 00:16:12 UTC  ETH : 828s restantes, hors plage d'entrée
+2026-12-08 00:17:12 UTC  — exécution — MODE : PAPER
+2026-12-08 00:17:12 UTC  BTC : 768s restantes, hors plage d'entrée
+2026-12-08 00:17:12 UTC  ETH : 768s restantes, hors plage d'entrée
+2026-12-08 00:18:12 UTC  — exécution — MODE : PAPER
+2026-12-08 00:18:12 UTC  BTC : 708s restantes, hors plage d'entrée
+2026-12-08 00:18:12 UTC  ETH : 708s restantes, hors plage d'entrée
+2026-12-08 00:19:12 UTC  — exécution — MODE : PAPER
+2026-12-08 00:19:12 UTC  ❌ PERDU Bitcoin Up or Down - December 7, 7:00PM-7:15PM ET [Down] P&L -2.00 $ → capital 82.33 $
+2026-12-08 00:19:12 UTC  BTC : 648s restantes, hors plage d'entrée
+2026-12-08 00:19:12 UTC  ETH : 648s restantes, hors plage d'entrée
 ```
