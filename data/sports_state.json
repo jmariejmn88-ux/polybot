@@ -1021,7 +1021,6 @@
   "2026-12-08": 66
  },
  "log": [
-  "2026-12-06T21:42:45Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-06T21:43:45Z LABO Serie B : cotes Pinnacle indisponibles (PinnFeed : trop de requ\u00eates (429))",
   "2026-12-06T21:43:46Z LABO Serie B \u2013 moins de 2,5 buts : Benevento Calcio vs. Calcio Padova / Moins de 2,5 buts @ 0.470 (pas de cote Pinnacle)",
   "2026-12-06T21:52:44Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1220,11 +1219,12 @@
   "2026-12-08T03:16:44Z foot : 74 matchs Polymarket, 663 Pinnacle, 68 appari\u00e9s, 10 pistes",
   "2026-12-08T03:26:45Z foot : 74 matchs Polymarket, 663 Pinnacle, 68 appari\u00e9s, 14 pistes",
   "2026-12-08T03:37:42Z foot : 74 matchs Polymarket, 666 Pinnacle, 68 appari\u00e9s, 13 pistes",
-  "2026-12-08T03:47:43Z foot : 74 matchs Polymarket, 666 Pinnacle, 68 appari\u00e9s, 11 pistes"
+  "2026-12-08T03:47:43Z foot : 74 matchs Polymarket, 666 Pinnacle, 68 appari\u00e9s, 11 pistes",
+  "2026-12-08T03:54:33Z nba : 2 matchs Polymarket, 3 Pinnacle, 2 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-08T03:47:33Z",
- "odds_remaining": 443,
- "odds_used": 57,
+ "last_scan": "2026-12-08T03:54:33Z",
+ "odds_remaining": 442,
+ "odds_used": 58,
  "watch": {
   "foot": {
    "at": "2026-12-08T03:47:43Z",
@@ -6300,7 +6300,7 @@
    ]
   },
   "nba": {
-   "at": "2026-12-08T00:54:14Z",
+   "at": "2026-12-08T03:54:33Z",
    "games": [
     {
      "slug": "nba-bos-atl-2026-12-08",
@@ -6310,16 +6310,16 @@
      "start": "2026-12-09T00:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.625,
-      "away": 0.375
+      "home": 0.645,
+      "away": 0.355
      },
      "pin": {
-      "home": 0.6256,
-      "away": 0.3744
+      "home": 0.6502,
+      "away": 0.3498
      },
      "edge": {
-      "home": -0.0111,
-      "away": -0.0123
+      "home": -0.0062,
+      "away": -0.0167
      },
      "tok": {
       "home": "621235203309740459932991957388947120811228304931791657858166675588062904320",
@@ -6337,8 +6337,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.595,
-        "away": 0.405
+        "home": 0.625,
+        "away": 0.375
        },
        "pin": {},
        "edge": {},
@@ -6351,8 +6351,8 @@
       "total": {
        "line": 180.5,
        "pm": {
-        "over": 0.967,
-        "under": 0.033
+        "over": 0.9645,
+        "under": 0.0355
        },
        "pin": {},
        "edge": {},
@@ -6363,13 +6363,75 @@
        }
       }
      }
+    },
+    {
+     "slug": "nba-sas-mem-2026-12-08",
+     "match": "Spurs vs. Grizzlies",
+     "t1": "Spurs",
+     "t2": "Grizzlies",
+     "start": "2026-12-09T02:30:00Z",
+     "ligue": "NBA",
+     "pm": {
+      "home": 0.755,
+      "away": 0.245
+     },
+     "pin": {
+      "home": 0.7471,
+      "away": 0.2529
+     },
+     "edge": {
+      "home": -0.0172,
+      "away": -0.0013
+     },
+     "tok": {
+      "home": "770565515097376804376960993388940791748335569969820716268893470647740530688",
+      "away": "770565515097376804376960993388940791748335569969820716268893470647740530689"
+     },
+     "mid": {
+      "home": "7627136",
+      "away": "7627136"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.72,
+        "away": 0.28
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7627205",
+       "tok": {
+        "home": "853039826580686404376712427550519749949729990712059500285068760369021845504",
+        "away": "853039826580686404376712427550519749949729990712059500285068760369021845505"
+       }
+      },
+      "total": {
+       "line": 188.5,
+       "pm": {
+        "over": 0.9615,
+        "under": 0.0385
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7627236",
+       "tok": {
+        "over": "726321432404030396799607881513775773723616874766260126415646226190446886912",
+        "under": "726321432404030396799607881513775773723616874766260126415646226190446886913"
+       }
+      }
+     }
     }
    ]
   }
  },
  "last_scan_src": {
   "pinnfeed": "2026-12-08T03:47:33Z",
-  "oddsapi": "2026-12-08T00:54:13Z"
+  "oddsapi": "2026-12-08T03:54:33Z"
  },
  "combo_bankroll": 95.0,
  "combo_start": 100.0,
@@ -6643,7 +6705,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-08T03:47:33Z",
+ "combo_try": "2026-12-08T03:54:33Z",
  "lab": {
   "open": [
    {
@@ -7346,8 +7408,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-08T03:47:33Z",
-  "last_totals": "2026-12-08T03:23:33Z",
+  "last_watch": "2026-12-08T03:54:33Z",
+  "last_totals": "2026-12-08T03:53:33Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
