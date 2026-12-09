@@ -1,6 +1,6 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 71.2545,
+  "bankroll": 69.2545,
   "created": "2026-11-24 18:46:36 UTC",
   "open": [
     {
@@ -35,6 +35,39 @@
       },
       "reason": "modèle 0.31 vs prix 0.22 → avantage +0.078",
       "opened_at": "2026-12-09 02:53:38 UTC"
+    },
+    {
+      "slug": "eth-updown-15m-1796784300",
+      "title": "Ethereum Up or Down - December 8, 9:45PM-10:00PM ET",
+      "asset": "eth",
+      "side": "Up",
+      "price": 0.35,
+      "shares": 5.4656,
+      "cost": 2.0,
+      "model_p": 0.5164,
+      "edge": 0.1505,
+      "model_raw": 0.1728,
+      "secs_left": 202,
+      "spot": 1413.81,
+      "open_price": 1415.705,
+      "sigma_min": 0.000865,
+      "fee": 0.087,
+      "mode": "PAPER",
+      "kelly_f": 0.2373,
+      "kelly_stake": 4.23,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 1.12,
+        "whale_net24_usd": 1195726,
+        "whale_buyshare24": 0.503,
+        "funding": -1.5039087981508527e-05,
+        "funding_pct": 5,
+        "funding_band": "bottom 5%",
+        "oi_pct": 5,
+        "oi_band": "record low"
+      },
+      "reason": "modèle 0.52 vs prix 0.35 → avantage +0.150",
+      "opened_at": "2026-12-09 02:56:39 UTC"
     }
   ],
   "closed": [
@@ -7636,15 +7669,6 @@
     }
   ],
   "log": [
-    "2026-12-09 01:15:38 UTC  ETH : 862s restantes, hors plage d'entrée",
-    "2026-12-09 01:16:38 UTC  — exécution — MODE : PAPER",
-    "2026-12-09 01:16:38 UTC  BTC : 802s restantes, hors plage d'entrée",
-    "2026-12-09 01:16:38 UTC  ETH : 802s restantes, hors plage d'entrée",
-    "2026-12-09 01:17:38 UTC  — exécution — MODE : PAPER",
-    "2026-12-09 01:17:38 UTC  BTC : 742s restantes, hors plage d'entrée",
-    "2026-12-09 01:17:38 UTC  ETH : 742s restantes, hors plage d'entrée",
-    "2026-12-09 01:18:38 UTC  — exécution — MODE : PAPER",
-    "2026-12-09 01:18:38 UTC  ❌ PERDU Ethereum Up or Down - December 8, 8:00PM-8:15PM ET [Up] P&L -2.00 $ → capital 69.45 $",
     "2026-12-09 01:18:38 UTC  BTC : 682s restantes, hors plage d'entrée",
     "2026-12-09 01:18:38 UTC  ETH : 682s restantes, hors plage d'entrée",
     "2026-12-09 01:19:38 UTC  — exécution — MODE : PAPER",
@@ -7935,7 +7959,16 @@
     "2026-12-09 02:52:39 UTC  ETH ouverture 1,415.70 spot 1,418.03 σ/min 0.084% → P(Up) modèle 0.77 (brut 0.77, marché 0.78) | pas d'avantage suffisant (-0.123 sur Up à 0.89)",
     "2026-12-09 02:53:38 UTC  — exécution — MODE : PAPER",
     "2026-12-09 02:53:38 UTC  BTC ouverture 47,098.10 spot 47,136.53 σ/min 0.080% → P(Up) modèle 0.69 (brut 0.66, marché 0.71) | 🟢 ACHAT fictif 8.62 parts Down à 0.22 (coût 2.00 $, avantage +0.078, Kelly ¼ suggère 1.87 $) | baleines x1.16, funding bottom 5%",
-    "2026-12-09 02:53:39 UTC  ETH ouverture 1,415.70 spot 1,417.30 σ/min 0.084% → P(Up) modèle 0.74 (brut 0.71, marché 0.78) | pas d'avantage suffisant (-0.134 sur Up à 0.87)"
+    "2026-12-09 02:53:39 UTC  ETH ouverture 1,415.70 spot 1,417.30 σ/min 0.084% → P(Up) modèle 0.74 (brut 0.71, marché 0.78) | pas d'avantage suffisant (-0.134 sur Up à 0.87)",
+    "2026-12-09 02:54:38 UTC  — exécution — MODE : PAPER",
+    "2026-12-09 02:54:38 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-09 02:54:38 UTC  ETH ouverture 1,415.70 spot 1,418.00 σ/min 0.084% → P(Up) modèle 0.79 (brut 0.81, marché 0.78) | pas d'avantage suffisant (-0.141 sur Up à 0.93)",
+    "2026-12-09 02:55:38 UTC  — exécution — MODE : PAPER",
+    "2026-12-09 02:55:38 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-09 02:55:38 UTC  ETH ouverture 1,415.70 spot 1,416.59 σ/min 0.085% → P(Up) modèle 0.75 (brut 0.65, marché 0.86) | pas d'avantage suffisant (-0.095 sur Up à 0.84)",
+    "2026-12-09 02:56:38 UTC  — exécution — MODE : PAPER",
+    "2026-12-09 02:56:38 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-09 02:56:39 UTC  ETH ouverture 1,415.70 spot 1,413.81 σ/min 0.086% → P(Up) modèle 0.52 (brut 0.17, marché 0.86) | 🟢 ACHAT fictif 5.47 parts Up à 0.35 (coût 2.00 $, avantage +0.150, Kelly ¼ suggère 4.23 $) | baleines x1.12, funding bottom 5%"
   ],
   "halted": false,
   "last_report": "2026-12-08",
