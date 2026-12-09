@@ -1040,10 +1040,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-09": 256
+  "2026-12-09": 257
  },
  "log": [
-  "2026-12-08T14:18:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T14:28:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T14:38:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T14:39:01Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Benevento Calcio vs. Calcio Padova -1.00 $",
@@ -1242,9 +1241,10 @@
   "2026-12-09T19:56:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T20:06:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T20:16:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-09T20:26:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-09T20:26:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-09T20:36:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-09T20:26:24Z",
+ "last_scan": "2026-12-09T20:36:24Z",
  "odds_remaining": 435,
  "odds_used": 65,
  "watch": {
@@ -6691,7 +6691,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-09T20:26:24Z",
+  "pinnfeed": "2026-12-09T20:36:24Z",
   "oddsapi": "2026-12-09T18:56:24Z"
  },
  "combo_bankroll": 93.0,
@@ -7879,7 +7879,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-09T20:26:24Z",
+  "last_watch": "2026-12-09T20:36:24Z",
   "last_totals": "2026-12-09T20:29:24Z",
   "bilan": {
    "laliga_outsiders": {
