@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-09 18:50:24 UTC_
+_Mis à jour : 2026-12-09 18:56:24 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-09 18:50:24 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-09 18:41:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:41:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
-2026-12-09 18:42:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:42:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
-2026-12-09 18:43:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:43:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
-2026-12-09 18:44:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:44:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
-2026-12-09 18:45:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:45:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
-2026-12-09 18:46:24 UTC  — exécution — MODE : PAPER
-2026-12-09 18:46:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
 2026-12-09 18:47:24 UTC  — exécution — MODE : PAPER
 2026-12-09 18:47:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
 2026-12-09 18:48:24 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-09 18:50:24 UTC_
 2026-12-09 18:49:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
 2026-12-09 18:50:24 UTC  — exécution — MODE : PAPER
 2026-12-09 18:50:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:51:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:51:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:52:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:52:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:53:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:53:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:54:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:54:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:55:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:55:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
+2026-12-09 18:56:24 UTC  — exécution — MODE : PAPER
+2026-12-09 18:56:24 UTC  📅 annonce économique en cours : Fed (FOMC) : décision sur les taux (09/12 19:00 UTC) → aucun nouveau pari
 ```
