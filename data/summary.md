@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-09 00:05:39 UTC_
+_Mis à jour : 2026-12-09 00:11:39 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,24 +36,24 @@ _Mis à jour : 2026-12-09 00:05:39 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-08 23:59:25 UTC  — exécution — MODE : PAPER
-2026-12-08 23:59:25 UTC  ⏸ perte du jour -10.10 $ ≥ limite : pause jusqu'à demain
-2026-12-09 00:00:25 UTC  — exécution — MODE : PAPER
-2026-12-09 00:00:25 UTC  BTC : 875s restantes, hors plage d'entrée
-2026-12-09 00:00:25 UTC  ETH : 875s restantes, hors plage d'entrée
-2026-12-09 00:01:25 UTC  — exécution — MODE : PAPER
-2026-12-09 00:01:25 UTC  BTC : 815s restantes, hors plage d'entrée
-2026-12-09 00:01:25 UTC  ETH : 815s restantes, hors plage d'entrée
-2026-12-09 00:02:25 UTC  — exécution — MODE : PAPER
-2026-12-09 00:02:25 UTC  BTC : 755s restantes, hors plage d'entrée
-2026-12-09 00:02:25 UTC  ETH : 755s restantes, hors plage d'entrée
-2026-12-09 00:03:25 UTC  — exécution — MODE : PAPER
-2026-12-09 00:03:25 UTC  BTC : 695s restantes, hors plage d'entrée
-2026-12-09 00:03:25 UTC  ETH : 695s restantes, hors plage d'entrée
-2026-12-09 00:04:25 UTC  — exécution — MODE : PAPER
-2026-12-09 00:04:25 UTC  BTC : 635s restantes, hors plage d'entrée
-2026-12-09 00:04:25 UTC  ETH : 635s restantes, hors plage d'entrée
-2026-12-09 00:05:38 UTC  — exécution — MODE : PAPER
 2026-12-09 00:05:38 UTC  BTC ouverture 47,266.59 spot 47,369.50 σ/min 0.061% → P(Up) modèle 0.78 (brut 0.89, marché 0.68) | pas d'avantage suffisant (-0.011 sur Up à 0.78)
 2026-12-09 00:05:39 UTC  ETH ouverture 1,427.90 spot 1,430.40 σ/min 0.063% → P(Up) modèle 0.77 (brut 0.83, marché 0.71) | pas d'avantage suffisant (+0.008 sur Down à 0.21)
+2026-12-09 00:06:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:06:38 UTC  BTC ouverture 47,266.59 spot 47,356.39 σ/min 0.061% → P(Up) modèle 0.77 (brut 0.87, marché 0.68) | pas d'avantage suffisant (-0.010 sur Up à 0.77)
+2026-12-09 00:06:39 UTC  ETH ouverture 1,427.90 spot 1,430.26 σ/min 0.063% → P(Up) modèle 0.77 (brut 0.83, marché 0.71) | pas d'avantage suffisant (+0.008 sur Down à 0.21)
+2026-12-09 00:07:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:07:38 UTC  BTC ouverture 47,266.59 spot 47,360.59 σ/min 0.061% → P(Up) modèle 0.79 (brut 0.90, marché 0.68) | pas d'avantage suffisant (+0.003 sur Down à 0.20)
+2026-12-09 00:07:39 UTC  ETH ouverture 1,427.90 spot 1,430.61 σ/min 0.063% → P(Up) modèle 0.80 (brut 0.88, marché 0.71) | pas d'avantage suffisant (-0.006 sur Down à 0.20)
+2026-12-09 00:08:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:08:38 UTC  BTC ouverture 47,266.59 spot 47,350.47 σ/min 0.061% → P(Up) modèle 0.78 (brut 0.89, marché 0.68) | pas d'avantage suffisant (-0.014 sur Down à 0.22)
+2026-12-09 00:08:39 UTC  ETH ouverture 1,427.90 spot 1,429.51 σ/min 0.063% → P(Up) modèle 0.74 (brut 0.77, marché 0.71) | pas d'avantage suffisant (-0.010 sur Up à 0.74)
+2026-12-09 00:09:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:09:38 UTC  BTC ouverture 47,266.59 spot 47,328.73 σ/min 0.061% → P(Up) modèle 0.76 (brut 0.84, marché 0.68) | pas d'avantage suffisant (+0.004 sur Up à 0.74)
+2026-12-09 00:09:39 UTC  ETH ouverture 1,427.90 spot 1,429.19 σ/min 0.063% → P(Up) modèle 0.73 (brut 0.74, marché 0.71) | pas d'avantage suffisant (+0.005 sur Up à 0.71)
+2026-12-09 00:10:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:10:38 UTC  BTC ouverture 47,266.59 spot 47,353.72 σ/min 0.061% → P(Up) modèle 0.87 (brut 0.94, marché 0.80) | pas d'avantage suffisant (-0.019 sur Up à 0.88)
+2026-12-09 00:10:39 UTC  ETH ouverture 1,427.90 spot 1,429.70 σ/min 0.063% → P(Up) modèle 0.80 (brut 0.85, marché 0.75) | pas d'avantage suffisant (-0.011 sur Down à 0.20)
+2026-12-09 00:11:38 UTC  — exécution — MODE : PAPER
+2026-12-09 00:11:38 UTC  BTC ouverture 47,266.59 spot 47,391.36 σ/min 0.061% → P(Up) modèle 0.88 (brut 0.97, marché 0.80) | pas d'avantage suffisant (aucun prix)
+2026-12-09 00:11:39 UTC  ETH ouverture 1,427.90 spot 1,430.80 σ/min 0.063% → P(Up) modèle 0.86 (brut 0.97, marché 0.75) | pas d'avantage suffisant (aucun prix)
 ```
