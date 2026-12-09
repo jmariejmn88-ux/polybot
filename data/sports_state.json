@@ -1040,11 +1040,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-09": 262
+  "2026-12-09": 263
  },
  "log": [
-  "2026-12-08T15:38:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-08T15:48:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T15:55:02Z nba : 1 matchs Polymarket, 2 Pinnacle, 1 appari\u00e9s, 1 pistes",
   "2026-12-08T15:58:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-08T16:08:02Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1242,9 +1240,11 @@
   "2026-12-09T21:16:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T21:26:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T21:32:24Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Empoli FC vs. FC S\u00fcdtirol +0.75 $",
-  "2026-12-09T21:32:24Z LABO PERDU Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. Virtus Entella -1.00 $"
+  "2026-12-09T21:32:24Z LABO PERDU Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. Virtus Entella -1.00 $",
+  "2026-12-09T21:33:24Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Palermo FC vs. US Cremonese -1.00 $",
+  "2026-12-09T21:36:24Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-09T21:26:24Z",
+ "last_scan": "2026-12-09T21:36:24Z",
  "odds_remaining": 435,
  "odds_used": 65,
  "watch": {
@@ -6345,7 +6345,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-09T21:26:24Z",
+  "pinnfeed": "2026-12-09T21:36:24Z",
   "oddsapi": "2026-12-09T18:56:24Z"
  },
  "combo_bankroll": 93.0,
@@ -6741,27 +6741,6 @@
     "prix": 0.55,
     "cout_part": 0.5624,
     "parts": 1.7782,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-08T05:23:36Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
-    "id": "L38",
-    "strategie": "serieb_under25",
-    "slug": "itsb-pal-cre-2026-12-09-more-markets",
-    "match": "Palermo FC vs. US Cremonese",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-09T19:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "858434008933073130673150568707349656622037048478852628962496827161663504385",
-    "marche": "7620026",
-    "prix": 0.46,
-    "cout_part": 0.4724,
-    "parts": 2.1168,
     "mise": 1.0,
     "proba_pinnacle": null,
     "ecart_pinnacle": null,
@@ -7527,13 +7506,34 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-09T21:32:24Z"
+   },
+   {
+    "id": "L38",
+    "strategie": "serieb_under25",
+    "slug": "itsb-pal-cre-2026-12-09-more-markets",
+    "match": "Palermo FC vs. US Cremonese",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-09T19:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "858434008933073130673150568707349656622037048478852628962496827161663504385",
+    "marche": "7620026",
+    "prix": 0.46,
+    "cout_part": 0.4724,
+    "parts": 2.1168,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-08T05:23:36Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-09T21:33:24Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-09T21:26:24Z",
+  "last_watch": "2026-12-09T21:36:24Z",
   "last_totals": "2026-12-09T21:29:24Z",
   "bilan": {
    "laliga_outsiders": {
@@ -7547,9 +7547,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 30,
-    "regles": 28,
+    "regles": 29,
     "gagnes": 14,
-    "gain": -1.9,
+    "gain": -2.9,
     "ecart_moyen": -0.0246
    }
   }
