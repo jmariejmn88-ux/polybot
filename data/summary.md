@@ -1,22 +1,24 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-09 05:03:38 UTC_
+_Mis à jour : 2026-12-09 05:05:38 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 70.50 $ |
-| Engagé (paris en cours) | 6.16 $ |
-| **Valeur totale** | **76.66 $ (-23.3 %)** |
-| Paris réglés | 215 |
-| Taux de réussite | 36 % |
-| Gain net cumulé | -23.34 $ |
+| Capital disponible | 80.50 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **80.50 $ (-19.5 %)** |
+| Paris réglés | 217 |
+| Taux de réussite | 37 % |
+| Gain net cumulé | -19.50 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-09 04:57 | Ethereum Up or Down - December 8, 11:45PM-12:00AM ET | Up | 0.50 | ✅ | +2.41 $ |
+| 2026-12-09 04:57 | Bitcoin Up or Down - December 8, 11:45PM-12:00AM ET | Up | 0.70 | ✅ | +1.43 $ |
 | 2026-12-09 04:08 | Bitcoin Up or Down - December 8, 11:00PM-11:15PM ET | Down | 0.34 | ❌ | -2.00 $ |
 | 2026-12-09 04:07 | Ethereum Up or Down - December 8, 11:00PM-11:15PM ET | Down | 0.54 | ✅ | +2.21 $ |
 | 2026-12-09 03:51 | Bitcoin Up or Down - December 8, 10:45PM-11:00PM ET | Down | 0.20 | ❌ | -2.00 $ |
@@ -30,20 +32,10 @@ _Mis à jour : 2026-12-09 05:03:38 UTC_
 | 2026-12-09 01:20 | Bitcoin Up or Down - December 8, 8:15PM-8:30PM ET | Up | 0.35 | ✅ | +3.47 $ |
 | 2026-12-09 01:20 | Ethereum Up or Down - December 8, 8:15PM-8:30PM ET | Up | 0.29 | ✅ | +4.57 $ |
 | 2026-12-09 01:06 | Ethereum Up or Down - December 8, 8:00PM-8:15PM ET | Up | 0.33 | ❌ | -2.00 $ |
-| 2026-12-09 01:06 | Bitcoin Up or Down - December 8, 8:00PM-8:15PM ET | Up | 0.42 | ✅ | +2.81 $ |
-| 2026-12-09 00:52 | Ethereum Up or Down - December 8, 7:45PM-8:00PM ET | Up | 0.23 | ❌ | -2.00 $ |
-| 2026-12-09 04:57 | Bitcoin Up or Down - December 8, 11:45PM-12:00AM ET | Up | 0.70 | ⏳ | — |
-| 2026-12-09 04:57 | Ethereum Up or Down - December 8, 11:45PM-12:00AM ET | Up | 0.50 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-09 04:55:38 UTC  BTC ouverture 47,448.11 spot 47,511.45 σ/min 0.067% → P(Up) modèle 0.83 (brut 0.85, marché 0.81) | pas d'avantage suffisant (-0.023 sur Up à 0.84)
-2026-12-09 04:55:39 UTC  ETH ouverture 1,420.28 spot 1,421.97 σ/min 0.081% → P(Up) modèle 0.79 (brut 0.78, marché 0.80) | pas d'avantage suffisant (-0.054 sur Up à 0.83)
-2026-12-09 04:56:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:56:38 UTC  BTC ouverture 47,448.11 spot 47,518.74 σ/min 0.067% → P(Up) modèle 0.86 (brut 0.91, marché 0.81) | pas d'avantage suffisant (-0.067 sur Up à 0.92)
-2026-12-09 04:56:39 UTC  ETH ouverture 1,420.28 spot 1,421.68 σ/min 0.081% → P(Up) modèle 0.78 (brut 0.77, marché 0.80) | pas d'avantage suffisant (-0.105 sur Up à 0.88)
-2026-12-09 04:57:38 UTC  — exécution — MODE : PAPER
 2026-12-09 04:57:39 UTC  BTC ouverture 47,448.11 spot 47,476.62 σ/min 0.067% → P(Up) modèle 0.78 (brut 0.75, marché 0.81) | 🟢 ACHAT fictif 5.00 parts Up à 0.70 (coût 3.57 $, avantage +0.064, Kelly ¼ suggère 4.32 $) | baleines x1.19, funding bottom 25%
 2026-12-09 04:57:40 UTC  ETH ouverture 1,420.28 spot 1,420.41 σ/min 0.082% → P(Up) modèle 0.66 (brut 0.53, marché 0.80) | 🟢 ACHAT fictif 5.00 parts Up à 0.50 (coût 2.59 $, avantage +0.147, Kelly ¼ suggère 5.55 $) | baleines x1.15, funding bottom 5%
 2026-12-09 04:58:38 UTC  — exécution — MODE : PAPER
@@ -58,4 +50,10 @@ _Mis à jour : 2026-12-09 05:03:38 UTC_
 2026-12-09 05:02:38 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-09 05:03:38 UTC  — exécution — MODE : PAPER
 2026-12-09 05:03:38 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-09 05:04:38 UTC  — exécution — MODE : PAPER
+2026-12-09 05:04:38 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-09 05:05:38 UTC  — exécution — MODE : PAPER
+2026-12-09 05:05:38 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 8, 11:45PM-12:00AM ET [Up] P&L +1.43 $ → capital 75.50 $
+2026-12-09 05:05:38 UTC  ✅ GAGNÉ Ethereum Up or Down - December 8, 11:45PM-12:00AM ET [Up] P&L +2.41 $ → capital 80.50 $
+2026-12-09 05:05:38 UTC  ⏸ nombre max de paris du jour atteint
 ```
