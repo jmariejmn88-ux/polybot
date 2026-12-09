@@ -1,14 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-09T10:53:50Z
+Mis à jour : 2026-12-09T10:56:13Z
 
-- Bankroll disponible : **72.12 $** (départ 100 $)
-- En jeu : 0 pari(s), 0.00 $
+- Bankroll disponible : **70.12 $** (départ 100 $)
+- En jeu : 1 pari(s), 2.00 $
 - Réglés : 46 (gagnés 12, perdus 34)
 - Résultat réel : **-27.88 $** (ROI -28.8%)
 - Résultat « attendu » selon Pinnacle : +14.68 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
+
+## Paris en cours
+
+| Match | Sélection | Prix | Pinnacle | Mise |
+|---|---|---|---|---|
+| Lincoln Red Imps FC vs. FC Midtjylland (2026-12-10T17:45) | FC Midtjylland — NON | 0.26 | 30% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -30,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 | CD Extremadura vs. Real Betis Balompié | Real Betis Balompié — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 190 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 193 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 435 / 500
