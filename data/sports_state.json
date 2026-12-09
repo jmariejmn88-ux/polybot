@@ -1040,10 +1040,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-09": 203
+  "2026-12-09": 204
  },
  "log": [
-  "2026-12-08T05:23:36Z LABO Serie B \u2013 moins de 2,5 buts : Palermo FC vs. US Cremonese / Moins de 2,5 buts @ 0.460 (pas de cote Pinnacle)",
   "2026-12-08T05:27:45Z foot : 75 matchs Polymarket, 677 Pinnacle, 68 appari\u00e9s, 14 pistes",
   "2026-12-08T05:37:44Z foot : 75 matchs Polymarket, 677 Pinnacle, 68 appari\u00e9s, 10 pistes",
   "2026-12-08T05:47:45Z foot : 77 matchs Polymarket, 678 Pinnacle, 71 appari\u00e9s, 12 pistes",
@@ -1242,9 +1241,10 @@
   "2026-12-09T11:06:05Z foot : 95 matchs Polymarket, 649 Pinnacle, 80 appari\u00e9s, 19 pistes",
   "2026-12-09T11:16:06Z foot : 92 matchs Polymarket, 651 Pinnacle, 77 appari\u00e9s, 16 pistes",
   "2026-12-09T11:26:06Z foot : 92 matchs Polymarket, 651 Pinnacle, 77 appari\u00e9s, 16 pistes",
-  "2026-12-09T11:36:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-09T11:36:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-09T11:46:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-09T11:36:08Z",
+ "last_scan": "2026-12-09T11:46:08Z",
  "odds_remaining": 435,
  "odds_used": 65,
  "watch": {
@@ -7415,7 +7415,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-09T11:36:08Z",
+  "pinnfeed": "2026-12-09T11:46:08Z",
   "oddsapi": "2026-12-09T09:55:50Z"
  },
  "combo_bankroll": 95.0,
@@ -7690,7 +7690,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-09T11:36:08Z",
+ "combo_try": "2026-12-09T11:46:08Z",
  "lab": {
   "open": [
    {
@@ -8498,7 +8498,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-09T11:36:08Z",
+  "last_watch": "2026-12-09T11:46:08Z",
   "last_totals": "2026-12-09T11:28:50Z",
   "bilan": {
    "laliga_outsiders": {
