@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-09 04:50:39 UTC_
+_Mis à jour : 2026-12-09 04:56:39 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,24 +36,24 @@ _Mis à jour : 2026-12-09 04:50:39 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-09 04:44:38 UTC  BTC : 22s restantes, hors plage d'entrée
-2026-12-09 04:44:38 UTC  ETH : 22s restantes, hors plage d'entrée
-2026-12-09 04:45:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:45:38 UTC  BTC : 862s restantes, hors plage d'entrée
-2026-12-09 04:45:38 UTC  ETH : 862s restantes, hors plage d'entrée
-2026-12-09 04:46:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:46:38 UTC  BTC : 802s restantes, hors plage d'entrée
-2026-12-09 04:46:38 UTC  ETH : 802s restantes, hors plage d'entrée
-2026-12-09 04:47:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:47:38 UTC  BTC : 742s restantes, hors plage d'entrée
-2026-12-09 04:47:38 UTC  ETH : 742s restantes, hors plage d'entrée
-2026-12-09 04:48:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:48:38 UTC  BTC : 682s restantes, hors plage d'entrée
-2026-12-09 04:48:38 UTC  ETH : 682s restantes, hors plage d'entrée
-2026-12-09 04:49:38 UTC  — exécution — MODE : PAPER
-2026-12-09 04:49:38 UTC  BTC : 622s restantes, hors plage d'entrée
-2026-12-09 04:49:38 UTC  ETH : 622s restantes, hors plage d'entrée
-2026-12-09 04:50:38 UTC  — exécution — MODE : PAPER
 2026-12-09 04:50:38 UTC  BTC ouverture 47,448.11 spot 47,506.64 σ/min 0.070% → P(Up) modèle 0.71 (brut 0.72, marché 0.69) | pas d'avantage suffisant (-0.015 sur Up à 0.71)
 2026-12-09 04:50:39 UTC  ETH ouverture 1,420.28 spot 1,422.30 σ/min 0.085% → P(Up) modèle 0.73 (brut 0.71, marché 0.76) | pas d'avantage suffisant (+0.002 sur Down à 0.25)
+2026-12-09 04:51:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:51:38 UTC  BTC ouverture 47,448.11 spot 47,510.41 σ/min 0.070% → P(Up) modèle 0.72 (brut 0.75, marché 0.69) | pas d'avantage suffisant (-0.017 sur Down à 0.28)
+2026-12-09 04:51:39 UTC  ETH ouverture 1,420.28 spot 1,422.25 σ/min 0.085% → P(Up) modèle 0.74 (brut 0.72, marché 0.76) | pas d'avantage suffisant (+0.030 sur Down à 0.22)
+2026-12-09 04:52:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:52:38 UTC  BTC ouverture 47,448.11 spot 47,491.95 σ/min 0.070% → P(Up) modèle 0.69 (brut 0.69, marché 0.69) | pas d'avantage suffisant (+0.019 sur Up à 0.66)
+2026-12-09 04:52:39 UTC  ETH ouverture 1,420.28 spot 1,422.18 σ/min 0.085% → P(Up) modèle 0.74 (brut 0.73, marché 0.76) | pas d'avantage suffisant (+0.016 sur Down à 0.23)
+2026-12-09 04:53:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:53:38 UTC  BTC ouverture 47,448.11 spot 47,489.24 σ/min 0.069% → P(Up) modèle 0.70 (brut 0.70, marché 0.69) | pas d'avantage suffisant (+0.013 sur Up à 0.67)
+2026-12-09 04:53:39 UTC  ETH ouverture 1,420.28 spot 1,422.38 σ/min 0.084% → P(Up) modèle 0.76 (brut 0.77, marché 0.76) | pas d'avantage suffisant (-0.078 sur Up à 0.83)
+2026-12-09 04:54:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:54:38 UTC  BTC ouverture 47,448.11 spot 47,523.18 σ/min 0.069% → P(Up) modèle 0.78 (brut 0.86, marché 0.69) | pas d'avantage suffisant (-0.065 sur Up à 0.83)
+2026-12-09 04:54:39 UTC  ETH ouverture 1,420.28 spot 1,422.46 σ/min 0.084% → P(Up) modèle 0.78 (brut 0.80, marché 0.76) | pas d'avantage suffisant (-0.072 sur Up à 0.84)
+2026-12-09 04:55:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:55:38 UTC  BTC ouverture 47,448.11 spot 47,511.45 σ/min 0.067% → P(Up) modèle 0.83 (brut 0.85, marché 0.81) | pas d'avantage suffisant (-0.023 sur Up à 0.84)
+2026-12-09 04:55:39 UTC  ETH ouverture 1,420.28 spot 1,421.97 σ/min 0.081% → P(Up) modèle 0.79 (brut 0.78, marché 0.80) | pas d'avantage suffisant (-0.054 sur Up à 0.83)
+2026-12-09 04:56:38 UTC  — exécution — MODE : PAPER
+2026-12-09 04:56:38 UTC  BTC ouverture 47,448.11 spot 47,518.74 σ/min 0.067% → P(Up) modèle 0.86 (brut 0.91, marché 0.81) | pas d'avantage suffisant (-0.067 sur Up à 0.92)
+2026-12-09 04:56:39 UTC  ETH ouverture 1,420.28 spot 1,421.68 σ/min 0.081% → P(Up) modèle 0.78 (brut 0.77, marché 0.80) | pas d'avantage suffisant (-0.105 sur Up à 0.88)
 ```
