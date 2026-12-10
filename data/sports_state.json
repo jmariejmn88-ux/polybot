@@ -1062,10 +1062,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 213
+  "2026-12-10": 214
  },
  "log": [
-  "2026-12-09T08:56:05Z foot : 95 matchs Polymarket, 663 Pinnacle, 78 appari\u00e9s, 18 pistes",
   "2026-12-09T09:06:06Z foot : 99 matchs Polymarket, 661 Pinnacle, 80 appari\u00e9s, 20 pistes",
   "2026-12-09T09:16:05Z foot : 99 matchs Polymarket, 664 Pinnacle, 80 appari\u00e9s, 24 pistes",
   "2026-12-09T09:26:05Z foot : 99 matchs Polymarket, 662 Pinnacle, 80 appari\u00e9s, 20 pistes",
@@ -1264,9 +1263,10 @@
   "2026-12-10T14:14:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T14:24:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T14:34:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T14:36:11Z PERDU Johor Darul Ta'zim vs. Shan United / Shan United \u2014 OUI : -2.00 $ \u2192 bankroll 68.12 $"
+  "2026-12-10T14:36:11Z PERDU Johor Darul Ta'zim vs. Shan United / Shan United \u2014 OUI : -2.00 $ \u2192 bankroll 68.12 $",
+  "2026-12-10T14:44:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T14:34:11Z",
+ "last_scan": "2026-12-10T14:44:11Z",
  "odds_remaining": 430,
  "odds_used": 70,
  "watch": {
@@ -9067,7 +9067,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T14:34:11Z",
+  "pinnfeed": "2026-12-10T14:44:11Z",
   "oddsapi": "2026-12-10T12:57:10Z"
  },
  "combo_bankroll": 93.0,
@@ -9446,7 +9446,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T14:34:11Z",
+ "combo_try": "2026-12-10T14:44:11Z",
  "lab": {
   "open": [],
   "closed": [
@@ -10253,7 +10253,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T14:34:11Z",
+  "last_watch": "2026-12-10T14:44:11Z",
   "last_totals": "2026-12-10T14:31:11Z",
   "bilan": {
    "laliga_outsiders": {
