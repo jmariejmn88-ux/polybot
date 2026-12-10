@@ -1062,10 +1062,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 236
+  "2026-12-10": 237
  },
  "log": [
-  "2026-12-09T12:36:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T12:46:08Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T12:56:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T12:56:09Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
@@ -1264,9 +1263,10 @@
   "2026-12-10T17:54:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T18:04:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T18:14:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T18:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-10T18:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-10T18:34:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T18:24:35Z",
+ "last_scan": "2026-12-10T18:34:35Z",
  "odds_remaining": 429,
  "odds_used": 71,
  "watch": {
@@ -1405,66 +1405,6 @@
        "tok": {
         "over": "70257050565792788589852350402922596641641064992962164194760320609630509919794",
         "under": "39728741422552887416136700783150754121458229511320648822175779643090492051382"
-       }
-      }
-     }
-    },
-    {
-     "slug": "col-kai-ucr-2026-12-10",
-     "match": "Qairat FK vs. Universitatea Craiova CS",
-     "t1": "Qairat FK",
-     "t2": "Universitatea Craiova CS",
-     "start": "2026-12-10T15:30:00Z",
-     "ligue": "europa-conference-league",
-     "pm": {
-      "home": 0.265,
-      "draw": 0.285,
-      "away": 0.445
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "20085180184321314826800613989950649055131794586382180072436852188101688308792",
-      "draw": "112504251945555315354654084726092203885226952584186133428404742087534465046534",
-      "away": "81529937975309395706646768291521630149571063646355488021150136271585021750191"
-     },
-     "mid": {
-      "home": "7477139",
-      "draw": "7477140",
-      "away": "7477141"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.09,
-        "away": 0.91
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7477388",
-       "tok": {
-        "home": "18828108436645228077462000894617619007185635532447243877572867278998794037102",
-        "away": "3708568395929037777063505314235045066955953513822048048389171044989545300783"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.445,
-        "under": 0.555
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7477401",
-       "tok": {
-        "over": "42544093027380493042053791274833484429126432352615405917769459350144730968565",
-        "under": "12430326576837491210571922885698682253427274102375041064524835706082370020943"
        }
       }
      }
@@ -8531,7 +8471,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T18:24:35Z",
+  "pinnfeed": "2026-12-10T18:34:35Z",
   "oddsapi": "2026-12-10T15:57:11Z"
  },
  "combo_bankroll": 93.0,
@@ -8910,7 +8850,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T18:24:35Z",
+ "combo_try": "2026-12-10T18:34:35Z",
  "lab": {
   "open": [],
   "closed": [
@@ -9717,8 +9657,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T18:24:35Z",
-  "last_totals": "2026-12-10T18:01:35Z",
+  "last_watch": "2026-12-10T18:34:35Z",
+  "last_totals": "2026-12-10T18:31:35Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
