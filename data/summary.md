@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-10 01:19:44 UTC_
+_Mis à jour : 2026-12-10 01:20:46 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 76.46 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 74.38 $ |
+| Engagé (paris en cours) | 2.08 $ |
 | **Valeur totale** | **76.46 $ (-23.5 %)** |
 | Paris réglés | 225 |
 | Taux de réussite | 37 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-10 01:19:44 UTC_
 | 2026-12-09 03:51 | Bitcoin Up or Down - December 8, 10:45PM-11:00PM ET | Down | 0.20 | ❌ | -2.00 $ |
 | 2026-12-09 03:20 | Ethereum Up or Down - December 8, 10:15PM-10:30PM ET | Up | 0.30 | ❌ | -2.00 $ |
 | 2026-12-09 03:11 | Bitcoin Up or Down - December 8, 10:00PM-10:15PM ET | Up | 0.29 | ✅ | +4.57 $ |
+| 2026-12-10 01:20 | Ethereum Up or Down - December 9, 8:15PM-8:30PM ET | Down | 0.40 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-10 01:14:44 UTC  — exécution — MODE : PAPER
-2026-12-10 01:14:44 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-10 01:14:44 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-10 01:15:44 UTC  — exécution — MODE : PAPER
 2026-12-10 01:15:44 UTC  BTC : 856s restantes, hors plage d'entrée
 2026-12-10 01:15:44 UTC  ETH : 856s restantes, hors plage d'entrée
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-10 01:19:44 UTC_
 2026-12-10 01:19:44 UTC  ❌ PERDU Ethereum Up or Down - December 9, 8:00PM-8:15PM ET [Up] P&L -2.00 $ → capital 76.46 $
 2026-12-10 01:19:44 UTC  BTC : 616s restantes, hors plage d'entrée
 2026-12-10 01:19:44 UTC  ETH : 616s restantes, hors plage d'entrée
+2026-12-10 01:20:44 UTC  — exécution — MODE : PAPER
+2026-12-10 01:20:45 UTC  BTC ouverture 49,626.71 spot 49,586.76 σ/min 0.075% → P(Up) modèle 0.44 (brut 0.36, marché 0.52) | pas d'avantage suffisant (+0.007 sur Down à 0.54)
+2026-12-10 01:20:46 UTC  ETH ouverture 1,491.06 spot 1,491.32 σ/min 0.070% → P(Up) modèle 0.51 (brut 0.53, marché 0.49) | 🟢 ACHAT fictif 5.00 parts Down à 0.40 (coût 2.08 $, avantage +0.069, Kelly ¼ suggère 2.25 $) | baleines x2.03, funding bottom 5%
 ```
