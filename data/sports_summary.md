@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-10T11:42:10Z
+Mis à jour : 2026-12-10T11:48:10Z
 
 - Bankroll disponible : **68.12 $** (départ 100 $)
 - En jeu : 2 pari(s), 4.00 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 | CD Extremadura vs. Real Betis Balompié | Real Betis Balompié — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 195 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 196 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 431 / 500
