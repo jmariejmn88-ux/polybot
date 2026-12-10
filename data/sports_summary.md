@@ -1,25 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-10T21:38:35Z
+Mis à jour : 2026-12-10T21:44:38Z
 
 - Bankroll disponible : **68.12 $** (départ 100 $)
-- En jeu : 1 pari(s), 2.00 $
-- Réglés : 47 (gagnés 12, perdus 35)
-- Résultat réel : **-29.88 $** (ROI -30.3%)
-- Résultat « attendu » selon Pinnacle : +15.31 $
+- En jeu : 0 pari(s), 0.00 $
+- Réglés : 48 (gagnés 12, perdus 36)
+- Résultat réel : **-31.88 $** (ROI -31.7%)
+- Résultat « attendu » selon Pinnacle : +15.53 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
-
-## Paris en cours
-
-| Match | Sélection | Prix | Pinnacle | Mise |
-|---|---|---|---|---|
-| Lincoln Red Imps FC vs. FC Midtjylland (2026-12-10T17:45) | FC Midtjylland — NON | 0.26 | 30% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
@@ -34,7 +29,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 | APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
-| CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 255 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 256 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 428 / 500

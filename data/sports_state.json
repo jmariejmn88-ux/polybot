@@ -1,30 +1,7 @@
 {
  "bankroll": 68.1204,
  "start_bankroll": 100.0,
- "open": [
-  {
-   "id": "S179681376946",
-   "sport": "foot",
-   "ligue": "UEFA - Conference League",
-   "match": "Lincoln Red Imps FC vs. FC Midtjylland",
-   "evt": "col-lin-mid-2026-12-10",
-   "coup_envoi": "2026-12-10T17:45:00Z",
-   "selection": "FC Midtjylland \u2014 NON",
-   "token": "43887667626944265239259028179004486246070092655844373595025761306898791816126",
-   "marche": "7481314",
-   "prix": 0.26,
-   "cout_part": 0.2696,
-   "parts": 7.4178,
-   "mise": 2.0,
-   "proba_pinnacle": 0.2996,
-   "avantage": 0.03,
-   "kelly": 0.0103,
-   "ouvert_le": "2026-12-09T10:56:09Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "S17956858130",
@@ -1059,14 +1036,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-10T14:36:11Z"
+  },
+  {
+   "id": "S179681376946",
+   "sport": "foot",
+   "ligue": "UEFA - Conference League",
+   "match": "Lincoln Red Imps FC vs. FC Midtjylland",
+   "evt": "col-lin-mid-2026-12-10",
+   "coup_envoi": "2026-12-10T17:45:00Z",
+   "selection": "FC Midtjylland \u2014 NON",
+   "token": "43887667626944265239259028179004486246070092655844373595025761306898791816126",
+   "marche": "7481314",
+   "prix": 0.26,
+   "cout_part": 0.2696,
+   "parts": 7.4178,
+   "mise": 2.0,
+   "proba_pinnacle": 0.2996,
+   "avantage": 0.03,
+   "kelly": 0.0103,
+   "ouvert_le": "2026-12-09T10:56:09Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-10T21:44:35Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 255
+  "2026-12-10": 256
  },
  "log": [
-  "2026-12-09T15:46:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-09T15:56:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T15:56:09Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
   "2026-12-09T16:06:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T16:16:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1264,9 +1261,11 @@
   "2026-12-10T21:04:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T21:14:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T21:24:36Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T21:34:36Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-10T21:34:36Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-10T21:44:35Z PERDU Lincoln Red Imps FC vs. FC Midtjylland / FC Midtjylland \u2014 NON : -2.00 $ \u2192 bankroll 68.12 $",
+  "2026-12-10T21:44:36Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T21:34:35Z",
+ "last_scan": "2026-12-10T21:44:35Z",
  "odds_remaining": 428,
  "odds_used": 72,
  "watch": {
@@ -7139,7 +7138,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T21:34:35Z",
+  "pinnfeed": "2026-12-10T21:44:35Z",
   "oddsapi": "2026-12-10T18:57:35Z"
  },
  "combo_bankroll": 93.0,
@@ -7518,7 +7517,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T21:34:35Z",
+ "combo_try": "2026-12-10T21:44:35Z",
  "lab": {
   "open": [],
   "closed": [
@@ -8325,7 +8324,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T21:34:35Z",
+  "last_watch": "2026-12-10T21:44:35Z",
   "last_totals": "2026-12-10T21:31:35Z",
   "bilan": {
    "laliga_outsiders": {
