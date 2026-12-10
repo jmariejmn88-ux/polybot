@@ -1062,10 +1062,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 231
+  "2026-12-10": 232
  },
  "log": [
-  "2026-12-09T11:46:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T11:56:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T12:06:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-09T12:16:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1264,9 +1263,10 @@
   "2026-12-10T17:04:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T17:14:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T17:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T17:34:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-10T17:34:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-10T17:44:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T17:34:35Z",
+ "last_scan": "2026-12-10T17:44:35Z",
  "odds_remaining": 429,
  "odds_used": 71,
  "watch": {
@@ -5214,74 +5214,6 @@
      }
     },
     {
-     "slug": "spl-fai-kha-2026-12-10",
-     "match": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-     "t1": "Al Faisaly Saudi Club",
-     "t2": "Al Khaleej Saudi Club",
-     "start": "2026-12-10T14:45:00Z",
-     "ligue": "Saudi Arabia - Pro League",
-     "pm": {
-      "home": 0.395,
-      "draw": 0.265,
-      "away": 0.355
-     },
-     "pin": {
-      "home": 0.3885,
-      "draw": 0.2549,
-      "away": 0.3566
-     },
-     "edge": {
-      "home": -0.0184,
-      "draw": -0.0199,
-      "away": -0.0098
-     },
-     "tok": {
-      "home": "916857536022707569332134999041488081870690717482396334877712984053068595200",
-      "draw": "916857536022707569332134999041488081870690717482396334877712984053068595456",
-      "away": "916857536022707569332134999041488081870690717482396334877712984053068595712"
-     },
-     "mid": {
-      "home": "7636462",
-      "draw": "7636463",
-      "away": "7636464"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.18,
-        "away": 0.82
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7647138",
-       "tok": {
-        "home": "710022669573649404885112404984395962930151793774526651163818421904472014848",
-        "away": "710022669573649404885112404984395962930151793774526651163818421904472014849"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.565,
-        "under": 0.435
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7647162",
-       "tok": {
-        "over": "796339307330766778603785359947617215616233354450699578868739879167854641152",
-        "under": "796339307330766778603785359947617215616233354450699578868739879167854641153"
-       }
-      }
-     }
-    },
-    {
      "slug": "egy1-gem-eas-2026-12-10",
      "match": "Ghazl El Mahalla SC vs. El Ahly SC",
      "t1": "Ghazl El Mahalla SC",
@@ -8735,7 +8667,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T17:34:35Z",
+  "pinnfeed": "2026-12-10T17:44:35Z",
   "oddsapi": "2026-12-10T15:57:11Z"
  },
  "combo_bankroll": 93.0,
@@ -9114,7 +9046,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T17:34:35Z",
+ "combo_try": "2026-12-10T17:44:35Z",
  "lab": {
   "open": [],
   "closed": [
@@ -9921,7 +9853,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T17:34:35Z",
+  "last_watch": "2026-12-10T17:44:35Z",
   "last_totals": "2026-12-10T17:31:35Z",
   "bilan": {
    "laliga_outsiders": {
