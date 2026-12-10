@@ -1062,10 +1062,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 224
+  "2026-12-10": 225
  },
  "log": [
-  "2026-12-09T10:46:06Z foot : 95 matchs Polymarket, 649 Pinnacle, 80 appari\u00e9s, 20 pistes",
   "2026-12-09T10:56:07Z foot : 95 matchs Polymarket, 651 Pinnacle, 81 appari\u00e9s, 21 pistes",
   "2026-12-09T10:56:09Z PARI foot Lincoln Red Imps FC vs. FC Midtjylland / FC Midtjylland \u2014 NON @ 0.260 (Pinnacle 30.0%, avantage +3.0%) mise 2.00 $",
   "2026-12-09T11:06:05Z foot : 95 matchs Polymarket, 649 Pinnacle, 80 appari\u00e9s, 19 pistes",
@@ -1264,9 +1263,10 @@
   "2026-12-10T15:57:12Z nba : 13 matchs Polymarket, 13 Pinnacle, 13 appari\u00e9s, 0 pistes",
   "2026-12-10T16:04:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T16:14:11Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T16:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-10T16:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-10T16:34:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T16:24:35Z",
+ "last_scan": "2026-12-10T16:34:35Z",
  "odds_remaining": 429,
  "odds_used": 71,
  "watch": {
@@ -8863,7 +8863,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T16:24:35Z",
+  "pinnfeed": "2026-12-10T16:34:35Z",
   "oddsapi": "2026-12-10T15:57:11Z"
  },
  "combo_bankroll": 93.0,
@@ -9242,7 +9242,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T16:24:35Z",
+ "combo_try": "2026-12-10T16:34:35Z",
  "lab": {
   "open": [],
   "closed": [
@@ -10049,8 +10049,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T16:24:35Z",
-  "last_totals": "2026-12-10T16:01:11Z",
+  "last_watch": "2026-12-10T16:34:35Z",
+  "last_totals": "2026-12-10T16:31:35Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
