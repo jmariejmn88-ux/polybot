@@ -1062,10 +1062,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-10": 227
+  "2026-12-10": 228
  },
  "log": [
-  "2026-12-09T11:06:05Z foot : 95 matchs Polymarket, 649 Pinnacle, 80 appari\u00e9s, 19 pistes",
   "2026-12-09T11:16:06Z foot : 92 matchs Polymarket, 651 Pinnacle, 77 appari\u00e9s, 16 pistes",
   "2026-12-09T11:26:06Z foot : 92 matchs Polymarket, 651 Pinnacle, 77 appari\u00e9s, 16 pistes",
   "2026-12-09T11:36:09Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1264,83 +1263,16 @@
   "2026-12-10T16:24:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T16:34:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T16:44:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-10T16:54:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-10T16:54:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-10T17:04:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-10T16:54:35Z",
+ "last_scan": "2026-12-10T17:04:35Z",
  "odds_remaining": 429,
  "odds_used": 71,
  "watch": {
   "foot": {
    "at": "2026-12-10T10:34:15Z",
    "games": [
-    {
-     "slug": "isp-che-chb-2026-12-10",
-     "match": "Chennaiyin FC vs. Churchill Brothers SC",
-     "t1": "Chennaiyin FC",
-     "t2": "Churchill Brothers SC",
-     "start": "2026-12-10T14:00:00Z",
-     "ligue": "India - Super League",
-     "pm": {
-      "home": 0.635,
-      "draw": 0.215,
-      "away": 0.155
-     },
-     "pin": {
-      "home": 0.6241,
-      "draw": 0.22,
-      "away": 0.1559
-     },
-     "edge": {
-      "home": -0.0225,
-      "draw": -0.0034,
-      "away": -0.0056
-     },
-     "tok": {
-      "home": "24213100400944384222561607198981919985516564690188948864351317655225059665677",
-      "draw": "72749785092496412263153037512844386621671737877606699873071348831210019219148",
-      "away": "100375648653880611347146222367598228733300228232164388907012405940907433102271"
-     },
-     "mid": {
-      "home": "7380566",
-      "draw": "7380567",
-      "away": "7380568"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.38,
-        "away": 0.62
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7380996",
-       "tok": {
-        "home": "87506491531363262041404389176514218966554299124966540954366672530679643820588",
-        "away": "66372268137486780942139334887515144997717791358482651603042363273424055734273"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.57,
-        "under": 0.43
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7381019",
-       "tok": {
-        "over": "13285274372756198646622895073880030868950370565291523982218361757661819598701",
-        "under": "82152100744899609448362154244144259371244417261847292736385210286271536604981"
-       }
-      }
-     }
-    },
     {
      "slug": "aus-ade-mac-2026-12-11",
      "match": "Adelaide United FC vs. Macarthur FC",
@@ -8863,7 +8795,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-10T16:54:35Z",
+  "pinnfeed": "2026-12-10T17:04:35Z",
   "oddsapi": "2026-12-10T15:57:11Z"
  },
  "combo_bankroll": 93.0,
@@ -9242,7 +9174,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-10T16:54:35Z",
+ "combo_try": "2026-12-10T17:04:35Z",
  "lab": {
   "open": [],
   "closed": [
@@ -10049,8 +9981,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-10T16:54:35Z",
-  "last_totals": "2026-12-10T16:31:35Z",
+  "last_watch": "2026-12-10T17:04:35Z",
+  "last_totals": "2026-12-10T17:01:35Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
