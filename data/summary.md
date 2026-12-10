@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-10 13:24:11 UTC_
+_Mis à jour : 2026-12-10 13:30:10 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-10 13:24:11 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-10 13:15:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:15:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:16:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:16:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:17:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:17:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:18:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:18:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:19:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:19:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:20:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:20:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 13:21:10 UTC  — exécution — MODE : PAPER
 2026-12-10 13:21:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 13:22:10 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-10 13:24:11 UTC_
 2026-12-10 13:23:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 13:24:10 UTC  — exécution — MODE : PAPER
 2026-12-10 13:24:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:25:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:25:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:26:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:26:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:27:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:27:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:28:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:28:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:29:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:29:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
+2026-12-10 13:30:10 UTC  — exécution — MODE : PAPER
+2026-12-10 13:30:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 ```
