@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-10T18:40:35Z
+Mis à jour : 2026-12-10T18:46:35Z
 
 - Bankroll disponible : **68.12 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.00 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
 | CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 237 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 238 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 429 / 500
