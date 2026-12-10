@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-10T15:54:13Z
+Mis à jour : 2026-12-10T16:00:11Z
 
 - Bankroll disponible : **68.12 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.00 $
@@ -37,4 +37,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Numancia vs. Athletic Club | Athletic Club — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 221 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 430 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 429 / 500
