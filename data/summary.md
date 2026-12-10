@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-10 14:00:11 UTC_
+_Mis à jour : 2026-12-10 14:06:11 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-10 14:00:11 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-10 13:51:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:51:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:52:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:52:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:53:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:53:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:54:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:54:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:55:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:55:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
-2026-12-10 13:56:10 UTC  — exécution — MODE : PAPER
-2026-12-10 13:56:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 13:57:10 UTC  — exécution — MODE : PAPER
 2026-12-10 13:57:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 13:58:10 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-10 14:00:11 UTC_
 2026-12-10 13:59:10 UTC  📅 annonce économique en cours : Inflation US (CPI) de novembre (10/12 13:30 UTC) → aucun nouveau pari
 2026-12-10 14:00:10 UTC  — exécution — MODE : PAPER
 2026-12-10 14:00:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:01:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:01:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:02:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:02:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:03:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:03:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:04:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:04:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:05:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:05:10 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 14:06:10 UTC  — exécution — MODE : PAPER
+2026-12-10 14:06:10 UTC  ⏸ nombre max de paris du jour atteint
 ```
