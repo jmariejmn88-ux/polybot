@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-10 23:54:50 UTC_
+_Mis à jour : 2026-12-11 00:00:50 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,19 +36,6 @@ _Mis à jour : 2026-12-10 23:54:50 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-10 23:45:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:45:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:46:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:46:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:47:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:47:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:48:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:48:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:49:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:49:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:50:50 UTC  — exécution — MODE : PAPER
-2026-12-10 23:50:50 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-10 23:51:50 UTC  — exécution — MODE : PAPER
 2026-12-10 23:51:50 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-10 23:52:50 UTC  — exécution — MODE : PAPER
 2026-12-10 23:52:50 UTC  ⏸ nombre max de paris du jour atteint
@@ -56,4 +43,17 @@ _Mis à jour : 2026-12-10 23:54:50 UTC_
 2026-12-10 23:53:50 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-10 23:54:50 UTC  — exécution — MODE : PAPER
 2026-12-10 23:54:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 23:55:50 UTC  — exécution — MODE : PAPER
+2026-12-10 23:55:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 23:56:50 UTC  — exécution — MODE : PAPER
+2026-12-10 23:56:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 23:57:50 UTC  — exécution — MODE : PAPER
+2026-12-10 23:57:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 23:58:50 UTC  — exécution — MODE : PAPER
+2026-12-10 23:58:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-10 23:59:50 UTC  — exécution — MODE : PAPER
+2026-12-10 23:59:50 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-11 00:00:50 UTC  — exécution — MODE : PAPER
+2026-12-11 00:00:50 UTC  BTC : 850s restantes, hors plage d'entrée
+2026-12-11 00:00:50 UTC  ETH : 850s restantes, hors plage d'entrée
 ```
