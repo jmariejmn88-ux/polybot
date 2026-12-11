@@ -1106,12 +1106,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-11": 175
+  "2026-12-11": 176
  },
  "log": [
-  "2026-12-10T03:53:55Z foot : 59 matchs Polymarket, 590 Pinnacle, 46 appari\u00e9s, 9 pistes",
-  "2026-12-10T03:56:45Z nba : 13 matchs Polymarket, 13 Pinnacle, 13 appari\u00e9s, 0 pistes",
-  "2026-12-10T04:03:55Z foot : 59 matchs Polymarket, 594 Pinnacle, 46 appari\u00e9s, 6 pistes",
   "2026-12-10T04:13:55Z foot : 59 matchs Polymarket, 594 Pinnacle, 46 appari\u00e9s, 5 pistes",
   "2026-12-10T04:23:57Z foot : 59 matchs Polymarket, 594 Pinnacle, 46 appari\u00e9s, 5 pistes",
   "2026-12-10T04:34:00Z foot : 59 matchs Polymarket, 594 Pinnacle, 46 appari\u00e9s, 4 pistes",
@@ -1308,9 +1305,12 @@
   "2026-12-11T09:09:39Z foot : 249 matchs Polymarket, 825 Pinnacle, 219 appari\u00e9s, 27 pistes",
   "2026-12-11T09:19:36Z foot : 249 matchs Polymarket, 829 Pinnacle, 219 appari\u00e9s, 27 pistes",
   "2026-12-11T09:29:37Z foot : 249 matchs Polymarket, 829 Pinnacle, 219 appari\u00e9s, 28 pistes",
-  "2026-12-11T09:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-11T09:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-11T09:49:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-11T09:49:19Z COMBO 2 matchs : PSMS Medan + Celtics \u2014 cote 5.26, pr\u00e9diction 20%, prix 0.190, avantage +6%, mise 1.00 $",
+  "2026-12-11T09:49:19Z COMBO 3 matchs : PSMS Medan + Celtics + CF Rayo Majadahonda \u2014 cote 10.06, pr\u00e9diction 10%, prix 0.099, avantage +5%, mise 1.00 $"
  ],
- "last_scan": "2026-12-11T09:39:18Z",
+ "last_scan": "2026-12-11T09:49:18Z",
  "odds_remaining": 424,
  "odds_used": 76,
  "watch": {
@@ -18022,12 +18022,117 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-11T09:39:18Z",
+  "pinnfeed": "2026-12-11T09:49:18Z",
   "oddsapi": "2026-12-11T06:58:07Z"
  },
- "combo_bankroll": 93.0,
+ "combo_bankroll": 91.0,
  "combo_start": 100.0,
- "combos_open": [],
+ "combos_open": [
+  {
+   "id": "C8",
+   "n": 2,
+   "prix": 0.1902,
+   "cote": 5.26,
+   "prediction": 0.2009,
+   "ev": 0.0563,
+   "mise": 1.0,
+   "parts": 5.2574,
+   "gain_potentiel": 4.26,
+   "ouvert_le": "2026-12-11T09:49:19Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "idn2-per-psm-2026-12-11",
+     "match": "Persikad Depok vs. PSMS Medan",
+     "ligue": "Indonesia - Championship",
+     "start": "2026-12-11T12:00:00Z",
+     "role": "away",
+     "pick": "PSMS Medan",
+     "type": "victoire",
+     "token": "1016821471662233136338497282240237806625664596765888494351375581305676759552",
+     "marche": "7724792",
+     "prix": 0.38,
+     "proba": 0.4411,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-bos-2026-12-11",
+     "match": "Spurs vs. Celtics",
+     "ligue": "NBA",
+     "start": "2026-12-12T01:00:00Z",
+     "role": "away",
+     "pick": "Celtics",
+     "type": "victoire",
+     "token": "697698877645980839688543441283969136008751713719430680351219554467008479233",
+     "marche": "7698335",
+     "prix": 0.45,
+     "proba": 0.4555,
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "n": 3,
+   "prix": 0.0994,
+   "cote": 10.06,
+   "prediction": 0.1043,
+   "ev": 0.0499,
+   "mise": 1.0,
+   "parts": 10.0622,
+   "gain_potentiel": 9.06,
+   "ouvert_le": "2026-12-11T09:49:19Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "idn2-per-psm-2026-12-11",
+     "match": "Persikad Depok vs. PSMS Medan",
+     "ligue": "Indonesia - Championship",
+     "start": "2026-12-11T12:00:00Z",
+     "role": "away",
+     "pick": "PSMS Medan",
+     "type": "victoire",
+     "token": "1016821471662233136338497282240237806625664596765888494351375581305676759552",
+     "marche": "7724792",
+     "prix": 0.38,
+     "proba": 0.4411,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-bos-2026-12-11",
+     "match": "Spurs vs. Celtics",
+     "ligue": "NBA",
+     "start": "2026-12-12T01:00:00Z",
+     "role": "away",
+     "pick": "Celtics",
+     "type": "victoire",
+     "token": "697698877645980839688543441283969136008751713719430680351219554467008479233",
+     "marche": "7698335",
+     "prix": 0.45,
+     "proba": 0.4555,
+     "resultat": null
+    },
+    {
+     "slug": "es3-maj-hue-2026-12-11",
+     "match": "CF Rayo Majadahonda vs. SD Huesca",
+     "ligue": "Spain - Primera Federacion",
+     "start": "2026-12-11T18:00:00Z",
+     "role": "home",
+     "pick": "CF Rayo Majadahonda",
+     "type": "victoire",
+     "token": "1305203179418714944922227634612554785812319128318222794154105283362315829248",
+     "marche": "7730692",
+     "prix": 0.51,
+     "proba": 0.5193,
+     "resultat": null
+    }
+   ]
+  }
+ ],
  "combos_closed": [
   {
    "id": "C3",
@@ -18401,7 +18506,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-11T09:39:18Z",
+ "combo_try": "2026-12-11T09:49:18Z",
  "lab": {
   "open": [
    {
@@ -19356,7 +19461,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-11T09:39:18Z",
+  "last_watch": "2026-12-11T09:49:18Z",
   "last_totals": "2026-12-11T09:33:07Z",
   "bilan": {
    "laliga_outsiders": {
