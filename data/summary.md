@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-11 00:48:51 UTC_
+_Mis à jour : 2026-12-11 00:49:51 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 103.01 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **105.01 $ (+5.0 %)** |
-| Paris réglés | 242 |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **103.01 $ (+3.0 %)** |
+| Paris réglés | 243 |
 | Taux de réussite | 39 % |
-| Gain net cumulé | +5.01 $ |
+| Gain net cumulé | +3.01 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-11 00:37 | Bitcoin Up or Down - December 10, 7:30PM-7:45PM ET | Down | 0.36 | ❌ | -2.00 $ |
 | 2026-12-11 00:35 | Ethereum Up or Down - December 10, 7:30PM-7:45PM ET | Down | 0.50 | ❌ | -2.59 $ |
 | 2026-12-11 00:20 | Bitcoin Up or Down - December 10, 7:15PM-7:30PM ET | Up | 0.28 | ❌ | -2.00 $ |
 | 2026-12-11 00:22 | Ethereum Up or Down - December 10, 7:15PM-7:30PM ET | Up | 0.33 | ✅ | +3.79 $ |
@@ -31,16 +32,10 @@ _Mis à jour : 2026-12-11 00:48:51 UTC_
 | 2026-12-10 02:21 | Bitcoin Up or Down - December 9, 9:15PM-9:30PM ET | Up | 0.58 | ❌ | -2.99 $ |
 | 2026-12-10 02:26 | Ethereum Up or Down - December 9, 9:15PM-9:30PM ET | Up | 0.27 | ✅ | +5.05 $ |
 | 2026-12-10 02:10 | Ethereum Up or Down - December 9, 9:00PM-9:15PM ET | Up | 0.74 | ✅ | +1.23 $ |
-| 2026-12-10 02:05 | Bitcoin Up or Down - December 9, 9:00PM-9:15PM ET | Up | 0.45 | ✅ | +2.66 $ |
-| 2026-12-11 00:37 | Bitcoin Up or Down - December 10, 7:30PM-7:45PM ET | Down | 0.36 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-11 00:42:51 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-11 00:43:50 UTC  — exécution — MODE : PAPER
-2026-12-11 00:43:50 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-11 00:43:50 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-11 00:44:50 UTC  — exécution — MODE : PAPER
 2026-12-11 00:44:51 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-11 00:44:51 UTC  ETH : déjà positionné sur cette fenêtre
@@ -57,4 +52,8 @@ _Mis à jour : 2026-12-11 00:48:51 UTC_
 2026-12-11 00:48:50 UTC  ❌ PERDU Ethereum Up or Down - December 10, 7:30PM-7:45PM ET [Down] P&L -2.59 $ → capital 103.01 $
 2026-12-11 00:48:51 UTC  BTC : 669s restantes, hors plage d'entrée
 2026-12-11 00:48:51 UTC  ETH : 669s restantes, hors plage d'entrée
+2026-12-11 00:49:50 UTC  — exécution — MODE : PAPER
+2026-12-11 00:49:51 UTC  ❌ PERDU Bitcoin Up or Down - December 10, 7:30PM-7:45PM ET [Down] P&L -2.00 $ → capital 103.01 $
+2026-12-11 00:49:51 UTC  BTC : 609s restantes, hors plage d'entrée
+2026-12-11 00:49:51 UTC  ETH : 609s restantes, hors plage d'entrée
 ```
