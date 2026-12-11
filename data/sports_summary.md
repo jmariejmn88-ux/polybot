@@ -1,14 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-11T04:45:07Z
+Mis à jour : 2026-12-11T04:49:38Z
 
-- Bankroll disponible : **68.12 $** (départ 100 $)
-- En jeu : 0 pari(s), 0.00 $
+- Bankroll disponible : **66.12 $** (départ 100 $)
+- En jeu : 1 pari(s), 2.00 $
 - Réglés : 48 (gagnés 12, perdus 36)
 - Résultat réel : **-31.88 $** (ROI -31.7%)
 - Résultat « attendu » selon Pinnacle : +15.53 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
+
+## Paris en cours
+
+| Match | Sélection | Prix | Pinnacle | Mise |
+|---|---|---|---|---|
+| Club Aurora vs. Club Blooming (2026-12-11T22:30) | Club Aurora — NON | 0.28 | 33% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -30,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 87 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 90 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 425 / 500
