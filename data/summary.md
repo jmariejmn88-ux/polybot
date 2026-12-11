@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-11 01:48:50 UTC_
+_Mis à jour : 2026-12-11 01:53:52 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 90.99 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 88.50 $ |
+| Engagé (paris en cours) | 2.49 $ |
 | **Valeur totale** | **90.99 $ (-9.0 %)** |
 | Paris réglés | 248 |
 | Taux de réussite | 38 % |
@@ -32,28 +32,29 @@ _Mis à jour : 2026-12-11 01:48:50 UTC_
 | 2026-12-10 03:20 | Bitcoin Up or Down - December 9, 10:15PM-10:30PM ET | Down | 0.23 | ❌ | -2.00 $ |
 | 2026-12-10 03:06 | Bitcoin Up or Down - December 9, 10:00PM-10:15PM ET | Down | 0.22 | ✅ | +6.62 $ |
 | 2026-12-10 02:52 | Ethereum Up or Down - December 9, 9:45PM-10:00PM ET | Up | 0.45 | ✅ | +2.66 $ |
+| 2026-12-11 01:53 | Ethereum Up or Down - December 10, 8:45PM-9:00PM ET | Down | 0.48 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-11 01:43:50 UTC  — exécution — MODE : PAPER
-2026-12-11 01:43:51 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-11 01:43:51 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-11 01:44:50 UTC  — exécution — MODE : PAPER
-2026-12-11 01:44:50 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-11 01:44:50 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-11 01:45:50 UTC  — exécution — MODE : PAPER
-2026-12-11 01:45:51 UTC  ❌ PERDU Bitcoin Up or Down - December 10, 8:30PM-8:45PM ET [Down] P&L -2.00 $ → capital 90.99 $
-2026-12-11 01:45:51 UTC  BTC : 849s restantes, hors plage d'entrée
-2026-12-11 01:45:51 UTC  ETH : 849s restantes, hors plage d'entrée
-2026-12-11 01:46:50 UTC  — exécution — MODE : PAPER
-2026-12-11 01:46:50 UTC  BTC : 790s restantes, hors plage d'entrée
-2026-12-11 01:46:50 UTC  ETH : 790s restantes, hors plage d'entrée
-2026-12-11 01:47:50 UTC  — exécution — MODE : PAPER
-2026-12-11 01:47:51 UTC  BTC : 729s restantes, hors plage d'entrée
 2026-12-11 01:47:51 UTC  ETH : 729s restantes, hors plage d'entrée
 2026-12-11 01:48:50 UTC  — exécution — MODE : PAPER
 2026-12-11 01:48:50 UTC  ❌ PERDU Ethereum Up or Down - December 10, 8:30PM-8:45PM ET [Up] P&L -2.99 $ → capital 90.99 $
 2026-12-11 01:48:50 UTC  BTC : 670s restantes, hors plage d'entrée
 2026-12-11 01:48:50 UTC  ETH : 670s restantes, hors plage d'entrée
+2026-12-11 01:49:50 UTC  — exécution — MODE : PAPER
+2026-12-11 01:49:50 UTC  BTC : 610s restantes, hors plage d'entrée
+2026-12-11 01:49:50 UTC  ETH : 610s restantes, hors plage d'entrée
+2026-12-11 01:50:50 UTC  — exécution — MODE : PAPER
+2026-12-11 01:50:51 UTC  BTC ouverture 47,163.65 spot 46,975.96 σ/min 0.089% → P(Up) modèle 0.19 (brut 0.06, marché 0.32) | pas d'avantage suffisant (-0.105 sur Down à 0.91)
+2026-12-11 01:50:52 UTC  ETH ouverture 1,453.34 spot 1,448.18 σ/min 0.085% → P(Up) modèle 0.27 (brut 0.08, marché 0.46) | pas d'avantage suffisant (-0.171 sur Down à 0.90)
+2026-12-11 01:51:50 UTC  — exécution — MODE : PAPER
+2026-12-11 01:51:51 UTC  BTC ouverture 47,163.65 spot 47,039.56 σ/min 0.088% → P(Up) modèle 0.23 (brut 0.14, marché 0.32) | pas d'avantage suffisant (-0.094 sur Down à 0.86)
+2026-12-11 01:51:52 UTC  ETH ouverture 1,453.34 spot 1,450.36 σ/min 0.083% → P(Up) modèle 0.32 (brut 0.18, marché 0.46) | pas d'avantage suffisant (-0.149 sur Down à 0.82)
+2026-12-11 01:52:50 UTC  — exécution — MODE : PAPER
+2026-12-11 01:52:51 UTC  BTC ouverture 47,163.65 spot 47,102.44 σ/min 0.089% → P(Up) modèle 0.30 (brut 0.28, marché 0.32) | pas d'avantage suffisant (+0.005 sur Up à 0.28)
+2026-12-11 01:52:52 UTC  ETH ouverture 1,453.34 spot 1,452.69 σ/min 0.084% → P(Up) modèle 0.37 (brut 0.42, marché 0.32) | pas d'avantage suffisant (+0.007 sur Down à 0.61)
+2026-12-11 01:53:50 UTC  — exécution — MODE : PAPER
+2026-12-11 01:53:51 UTC  BTC ouverture 47,163.65 spot 47,124.39 σ/min 0.088% → P(Up) modèle 0.33 (brut 0.34, marché 0.32) | pas d'avantage suffisant (+0.014 sur Down à 0.64)
+2026-12-11 01:53:52 UTC  ETH ouverture 1,453.34 spot 1,453.59 σ/min 0.085% → P(Up) modèle 0.42 (brut 0.53, marché 0.32) | 🟢 ACHAT fictif 5.00 parts Down à 0.48 (coût 2.49 $, avantage +0.078, Kelly ¼ suggère 3.52 $) | baleines x1.33, funding typical
 ```
