@@ -1106,10 +1106,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-11": 257
+  "2026-12-11": 258
  },
  "log": [
-  "2026-12-10T17:44:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T17:54:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T18:04:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-10T18:14:35Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1308,9 +1307,10 @@
   "2026-12-11T22:49:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T22:59:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T23:09:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-11T23:19:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-11T23:19:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-11T23:29:42Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-11T23:19:41Z",
+ "last_scan": "2026-12-11T23:29:41Z",
  "odds_remaining": 419,
  "odds_used": 81,
  "watch": {
@@ -13567,74 +13567,6 @@
      "lines": {}
     },
     {
-     "slug": "ecu1-mur-cue-2026-12-11",
-     "match": "Mushuc Runa SC vs. CD Cuenca",
-     "t1": "Mushuc Runa SC",
-     "t2": "CD Cuenca",
-     "start": "2026-12-11T20:30:00Z",
-     "ligue": "Ecuador - Serie A",
-     "pm": {
-      "home": 0.255,
-      "draw": 0.245,
-      "away": 0.495
-     },
-     "pin": {
-      "home": 0.2587,
-      "draw": 0.2609,
-      "away": 0.4804
-     },
-     "edge": {
-      "home": -0.0058,
-      "draw": 0.0067,
-      "away": -0.0271
-     },
-     "tok": {
-      "home": "951820532754821379068759790683618128728275139222796975510624296505006096384",
-      "draw": "951820532754821379068759790683618128728275139222796975510624296505006096640",
-      "away": "951820532754821379068759790683618128728275139222796975510624296505006096896"
-     },
-     "mid": {
-      "home": "7692579",
-      "draw": "7692580",
-      "away": "7692581"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.1,
-        "away": 0.9
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7693260",
-       "tok": {
-        "home": "561896075657383603851066610283967566173293570851278447271195783410667749376",
-        "away": "561896075657383603851066610283967566173293570851278447271195783410667749377"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.565,
-        "under": 0.435
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7693272",
-       "tok": {
-        "over": "779383269388793225514054511801152032324618096403374220798502086119891402752",
-        "under": "779383269388793225514054511801152032324618096403374220798502086119891402753"
-       }
-      }
-     }
-    },
-    {
      "slug": "idn1-mau-adb-2026-12-12",
      "match": "Madura United vs. Isenmulang Kalteng FC",
      "t1": "Madura United",
@@ -14323,7 +14255,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-11T23:19:41Z",
+  "pinnfeed": "2026-12-11T23:29:41Z",
   "oddsapi": "2026-12-11T21:58:41Z"
  },
  "combo_bankroll": 91.0,
@@ -15762,7 +15694,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-11T23:19:41Z",
+  "last_watch": "2026-12-11T23:29:41Z",
   "last_totals": "2026-12-11T23:03:41Z",
   "bilan": {
    "laliga_outsiders": {
