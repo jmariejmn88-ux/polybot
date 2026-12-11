@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-11T07:07:07Z
+Mis à jour : 2026-12-11T07:13:07Z
 
 - Bankroll disponible : **66.12 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.00 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 | FK Septemvri Sofia vs. PFC Levski Sofia | PFC Levski Sofia — OUI | perdu | -2.76 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 129 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 132 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 424 / 500
