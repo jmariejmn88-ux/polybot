@@ -1128,10 +1128,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 191
+  "2026-12-12": 192
  },
  "log": [
-  "2026-12-11T04:19:32Z foot : 196 matchs Polymarket, 783 Pinnacle, 177 appari\u00e9s, 19 pistes",
   "2026-12-11T04:29:32Z foot : 196 matchs Polymarket, 783 Pinnacle, 177 appari\u00e9s, 17 pistes",
   "2026-12-11T04:33:09Z LABO Serie B \u2013 moins de 2,5 buts : UC Sampdoria vs. L.R. Vicenza / Moins de 2,5 buts @ 0.560 (pas de cote Pinnacle)",
   "2026-12-11T04:39:32Z foot : 204 matchs Polymarket, 780 Pinnacle, 184 appari\u00e9s, 17 pistes",
@@ -1330,9 +1329,10 @@
   "2026-12-12T08:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T08:54:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T09:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-12T09:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-12T09:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-12T09:24:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-12T09:14:05Z",
+ "last_scan": "2026-12-12T09:24:05Z",
  "odds_remaining": 416,
  "odds_used": 84,
  "watch": {
@@ -25263,7 +25263,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T09:14:05Z",
+  "pinnfeed": "2026-12-12T09:24:05Z",
   "oddsapi": "2026-12-12T06:58:52Z"
  },
  "combo_bankroll": 106.3196,
@@ -25746,7 +25746,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T09:14:05Z",
+ "combo_try": "2026-12-12T09:24:05Z",
  "lab": {
   "open": [
    {
@@ -26827,7 +26827,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T09:14:05Z",
+  "last_watch": "2026-12-12T09:24:05Z",
   "last_totals": "2026-12-12T09:05:05Z",
   "bilan": {
    "laliga_outsiders": {
