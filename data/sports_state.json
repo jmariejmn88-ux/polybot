@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 235
+  "2026-12-12": 236
  },
  "log": [
-  "2026-12-11T11:19:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T11:29:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T11:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T11:49:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-12T16:04:22Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T16:14:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T16:24:21Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-12T16:34:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-12T16:34:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-12T16:44:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-12T16:34:21Z",
+ "last_scan": "2026-12-12T16:44:21Z",
  "odds_remaining": 413,
  "odds_used": 87,
  "watch": {
@@ -11418,74 +11418,6 @@
        "tok": {
         "over": "612198229651238501273581425429211830946532035446978014721842069051996635136",
         "under": "612198229651238501273581425429211830946532035446978014721842069051996635137"
-       }
-      }
-     }
-    },
-    {
-     "slug": "pol-wie-rad-2026-12-12",
-     "match": "Wieczysta Krakow vs. RKS Radomiak Radom",
-     "t1": "Wieczysta Krakow",
-     "t2": "RKS Radomiak Radom",
-     "start": "2026-12-12T13:45:00Z",
-     "ligue": "Poland - Ekstraklasa",
-     "pm": {
-      "home": 0.515,
-      "draw": 0.225,
-      "away": 0.255
-     },
-     "pin": {
-      "home": 0.5129,
-      "draw": 0.2337,
-      "away": 0.2534
-     },
-     "edge": {
-      "home": -0.0146,
-      "draw": -0.0,
-      "away": -0.0111
-     },
-     "tok": {
-      "home": "1107091744996262937187784419692526468747024840070155508266751468799963168768",
-      "draw": "1107091744996262937187784419692526468747024840070155508266751468799963169024",
-      "away": "1107091744996262937187784419692526468747024840070155508266751468799963169280"
-     },
-     "mid": {
-      "home": "7649659",
-      "draw": "7649660",
-      "away": "7649661"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.305,
-        "away": 0.695
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7649839",
-       "tok": {
-        "home": "900529737472585163090463761369864264620060223662269768789827676453298241536",
-        "away": "900529737472585163090463761369864264620060223662269768789827676453298241537"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.67,
-        "under": 0.33
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7649851",
-       "tok": {
-        "over": "881417951060678648837572370081078768985941536729921286616200807681024327680",
-        "under": "881417951060678648837572370081078768985941536729921286616200807681024327681"
        }
       }
      }
@@ -21716,7 +21648,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T16:34:21Z",
+  "pinnfeed": "2026-12-12T16:44:21Z",
   "oddsapi": "2026-12-12T15:59:21Z"
  },
  "combo_bankroll": 105.3196,
@@ -22244,7 +22176,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T16:34:21Z",
+ "combo_try": "2026-12-12T16:44:21Z",
  "lab": {
   "open": [
    {
@@ -23325,7 +23257,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T16:34:21Z",
+  "last_watch": "2026-12-12T16:44:21Z",
   "last_totals": "2026-12-12T16:35:21Z",
   "bilan": {
    "laliga_outsiders": {
