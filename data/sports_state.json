@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 250
+  "2026-12-12": 251
  },
  "log": [
-  "2026-12-11T14:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T14:49:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T14:59:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T15:09:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-12T18:51:21Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Cesena FC vs. Palermo FC +1.07 $",
   "2026-12-12T18:54:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:59:22Z nba : 8 matchs Polymarket, 8 Pinnacle, 8 appari\u00e9s, 0 pistes",
-  "2026-12-12T19:04:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-12T19:04:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-12T19:14:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-12T19:04:21Z",
+ "last_scan": "2026-12-12T19:14:21Z",
  "odds_remaining": 412,
  "odds_used": 88,
  "watch": {
@@ -1740,74 +1740,6 @@
        "tok": {
         "over": "831053582966454467297762629707336605684049387026476239410481734782157848576",
         "under": "831053582966454467297762629707336605684049387026476239410481734782157848577"
-       }
-      }
-     }
-    },
-    {
-     "slug": "fl1-psg-pfc-2026-12-12",
-     "match": "Paris Saint-Germain FC vs. Paris FC",
-     "t1": "Paris Saint-Germain FC",
-     "t2": "Paris FC",
-     "start": "2026-12-12T16:15:00Z",
-     "ligue": "France - Ligue 1",
-     "pm": {
-      "home": 0.655,
-      "draw": 0.195,
-      "away": 0.155
-     },
-     "pin": {
-      "home": 0.6472,
-      "draw": 0.1952,
-      "away": 0.1576
-     },
-     "edge": {
-      "home": -0.0191,
-      "draw": -0.0077,
-      "away": -0.0039
-     },
-     "tok": {
-      "home": "910380847800374303587450486548317785494409438936476057961803902287154774016",
-      "draw": "910380847800374303587450486548317785494409438936476057961803902287154774272",
-      "away": "910380847800374303587450486548317785494409438936476057961803902287154774528"
-     },
-     "mid": {
-      "home": "7579681",
-      "draw": "7579682",
-      "away": "7579683"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.415,
-        "away": 0.585
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7579935",
-       "tok": {
-        "home": "664834285425284309234801402505176783646004357888756762882223140770309734400",
-        "away": "664834285425284309234801402505176783646004357888756762882223140770309734401"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.655,
-        "under": 0.345
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7579947",
-       "tok": {
-        "over": "839241224297302364575483369357573714944463226550448557420151458986457038848",
-        "under": "839241224297302364575483369357573714944463226550448557420151458986457038849"
        }
       }
      }
@@ -10697,74 +10629,6 @@
      }
     },
     {
-     "slug": "itsb-ces-pal-2026-12-12",
-     "match": "Cesena FC vs. Palermo FC",
-     "t1": "Cesena FC",
-     "t2": "Palermo FC",
-     "start": "2026-12-12T16:15:00Z",
-     "ligue": "Italy - Serie B",
-     "pm": {
-      "home": 0.245,
-      "draw": 0.265,
-      "away": 0.495
-     },
-     "pin": {
-      "home": 0.2452,
-      "draw": 0.2632,
-      "away": 0.4915
-     },
-     "edge": {
-      "home": -0.009,
-      "draw": -0.0115,
-      "away": -0.016
-     },
-     "tok": {
-      "home": "1041935592733621689020671130580091415285330848489622109111570725692329951232",
-      "draw": "1041935592733621689020671130580091415285330848489622109111570725692329951488",
-      "away": "1041935592733621689020671130580091415285330848489622109111570725692329951744"
-     },
-     "mid": {
-      "home": "7680302",
-      "draw": "7680303",
-      "away": "7680304"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.09,
-        "away": 0.91
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7692761",
-       "tok": {
-        "home": "577308935280264865388438892638135067827852782599840419465878210237888987136",
-        "away": "577308935280264865388438892638135067827852782599840419465878210237888987137"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.545,
-        "under": 0.455
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7692773",
-       "tok": {
-        "over": "827406127728549273110276624152805940361610684549559602751658768970142449664",
-        "under": "827406127728549273110276624152805940361610684549559602751658768970142449665"
-       }
-      }
-     }
-    },
-    {
      "slug": "pt2-far-ama-2026-12-13",
      "match": "SC Farense vs. Amarante FC",
      "t1": "SC Farense",
@@ -16202,7 +16066,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T19:04:21Z",
+  "pinnfeed": "2026-12-12T19:14:21Z",
   "oddsapi": "2026-12-12T18:59:21Z"
  },
  "combo_bankroll": 105.3196,
@@ -16730,7 +16594,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T19:04:21Z",
+ "combo_try": "2026-12-12T19:14:21Z",
  "lab": {
   "open": [
    {
@@ -17811,7 +17675,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T19:04:21Z",
+  "last_watch": "2026-12-12T19:14:21Z",
   "last_totals": "2026-12-12T19:05:21Z",
   "bilan": {
    "laliga_outsiders": {
