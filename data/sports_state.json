@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 265
+  "2026-12-12": 266
  },
  "log": [
-  "2026-12-11T17:09:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T17:19:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T17:29:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T17:39:31Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-12T21:14:33Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T21:18:33Z LABO PERDU Serie B \u2013 moins de 2,5 buts : UC Sampdoria vs. L.R. Vicenza -1.00 $",
   "2026-12-12T21:24:34Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-12T21:34:33Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-12T21:34:33Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-12T21:44:33Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-12T21:34:33Z",
+ "last_scan": "2026-12-12T21:44:33Z",
  "odds_remaining": 412,
  "odds_used": 88,
  "watch": {
@@ -13834,7 +13834,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T21:34:33Z",
+  "pinnfeed": "2026-12-12T21:44:33Z",
   "oddsapi": "2026-12-12T18:59:21Z"
  },
  "combo_bankroll": 105.3196,
@@ -14362,7 +14362,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T21:34:33Z",
+ "combo_try": "2026-12-12T21:44:33Z",
  "lab": {
   "open": [
    {
@@ -15443,7 +15443,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T21:34:33Z",
+  "last_watch": "2026-12-12T21:44:33Z",
   "last_totals": "2026-12-12T21:35:33Z",
   "bilan": {
    "laliga_outsiders": {
