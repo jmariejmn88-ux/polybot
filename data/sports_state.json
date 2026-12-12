@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 224
+  "2026-12-12": 225
  },
  "log": [
-  "2026-12-11T09:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T09:49:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T09:49:19Z COMBO 2 matchs : PSMS Medan + Celtics \u2014 cote 5.26, pr\u00e9diction 20%, prix 0.190, avantage +6%, mise 1.00 $",
   "2026-12-11T09:49:19Z COMBO 3 matchs : PSMS Medan + Celtics + CF Rayo Majadahonda \u2014 cote 10.06, pr\u00e9diction 10%, prix 0.099, avantage +5%, mise 1.00 $",
@@ -1329,9 +1328,10 @@
   "2026-12-12T14:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T14:24:22Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T14:34:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-12T14:44:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-12T14:44:21Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-12T14:54:22Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-12T14:44:21Z",
+ "last_scan": "2026-12-12T14:54:21Z",
  "odds_remaining": 414,
  "odds_used": 86,
  "watch": {
@@ -24490,7 +24490,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T14:44:21Z",
+  "pinnfeed": "2026-12-12T14:54:21Z",
   "oddsapi": "2026-12-12T12:59:05Z"
  },
  "combo_bankroll": 105.3196,
@@ -25019,7 +25019,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T14:44:21Z",
+ "combo_try": "2026-12-12T14:54:21Z",
  "lab": {
   "open": [
    {
@@ -26100,7 +26100,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T14:44:21Z",
+  "last_watch": "2026-12-12T14:54:21Z",
   "last_totals": "2026-12-12T14:35:21Z",
   "bilan": {
    "laliga_outsiders": {
