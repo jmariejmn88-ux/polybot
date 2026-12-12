@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-12T03:28:52Z
+Mis à jour : 2026-12-12T03:34:43Z
 
 - Bankroll disponible : **71.02 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.00 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 | APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 65 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 69 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 418 / 500
