@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-12T09:56:05Z
+Mis à jour : 2026-12-12T10:02:05Z
 
 - Bankroll disponible : **68.90 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.11 $
@@ -37,4 +37,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 195 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 416 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 415 / 500
