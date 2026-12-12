@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 217
+  "2026-12-12": 218
  },
  "log": [
-  "2026-12-11T08:29:37Z foot : 247 matchs Polymarket, 828 Pinnacle, 218 appari\u00e9s, 28 pistes",
   "2026-12-11T08:39:40Z foot : 248 matchs Polymarket, 826 Pinnacle, 219 appari\u00e9s, 28 pistes",
   "2026-12-11T08:49:38Z foot : 248 matchs Polymarket, 826 Pinnacle, 219 appari\u00e9s, 26 pistes",
   "2026-12-11T08:59:37Z foot : 248 matchs Polymarket, 826 Pinnacle, 219 appari\u00e9s, 25 pistes",
@@ -1329,9 +1328,10 @@
   "2026-12-12T13:11:05Z PERDU Ankara Keciorengucu vs. Mardin 1969 Spor / Ankara Keciorengucu \u2014 NON : -2.11 $ \u2192 bankroll 68.90 $",
   "2026-12-12T13:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T13:24:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-12T13:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-12T13:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-12T13:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-12T13:34:05Z",
+ "last_scan": "2026-12-12T13:44:05Z",
  "odds_remaining": 414,
  "odds_used": 86,
  "watch": {
@@ -25040,7 +25040,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T13:34:05Z",
+  "pinnfeed": "2026-12-12T13:44:05Z",
   "oddsapi": "2026-12-12T12:59:05Z"
  },
  "combo_bankroll": 105.3196,
@@ -25569,7 +25569,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T13:34:05Z",
+ "combo_try": "2026-12-12T13:44:05Z",
  "lab": {
   "open": [
    {
@@ -26650,7 +26650,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T13:34:05Z",
+  "last_watch": "2026-12-12T13:44:05Z",
   "last_totals": "2026-12-12T13:35:05Z",
   "bilan": {
    "laliga_outsiders": {
