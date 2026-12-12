@@ -1,25 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-12T04:21:52Z
+Mis à jour : 2026-12-12T04:24:42Z
 
 - Bankroll disponible : **71.02 $** (départ 100 $)
-- En jeu : 1 pari(s), 2.00 $
-- Réglés : 49 (gagnés 13, perdus 36)
-- Résultat réel : **-26.98 $** (ROI -26.3%)
-- Résultat « attendu » selon Pinnacle : +15.77 $
+- En jeu : 0 pari(s), 0.00 $
+- Réglés : 50 (gagnés 13, perdus 37)
+- Résultat réel : **-28.98 $** (ROI -27.7%)
+- Résultat « attendu » selon Pinnacle : +16.02 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
-
-## Paris en cours
-
-| Match | Sélection | Prix | Pinnacle | Mise |
-|---|---|---|---|---|
-| Club Aurora vs. Club Blooming (2026-12-11T22:30) | Club Aurora — NON | 0.28 | 33% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 | Club The Strongest vs. Club Guabirá | Club The Strongest — NON | gagné | +4.89 $ |
 | Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
@@ -34,7 +29,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
-| APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis | APS Atrómitos Athinón — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 85 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 89 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 417 / 500
