@@ -1128,10 +1128,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 213
+  "2026-12-12": 214
  },
  "log": [
-  "2026-12-11T07:49:35Z foot : 245 matchs Polymarket, 809 Pinnacle, 218 appari\u00e9s, 36 pistes",
   "2026-12-11T07:59:35Z foot : 245 matchs Polymarket, 810 Pinnacle, 218 appari\u00e9s, 32 pistes",
   "2026-12-11T08:09:37Z foot : 249 matchs Polymarket, 810 Pinnacle, 219 appari\u00e9s, 28 pistes",
   "2026-12-11T08:09:44Z LABO La Liga \u2013 outsiders cote 5 \u00e0 9 : Real Betis Balompi\u00e9 vs. Real Racing Club / Real Racing Club gagne @ 0.150 (pas de cote Pinnacle)",
@@ -1330,9 +1329,10 @@
   "2026-12-12T12:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:54:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-12T12:59:07Z nba : 8 matchs Polymarket, 8 Pinnacle, 8 appari\u00e9s, 0 pistes"
+  "2026-12-12T12:59:07Z nba : 8 matchs Polymarket, 8 Pinnacle, 8 appari\u00e9s, 0 pistes",
+  "2026-12-12T13:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-12T12:59:05Z",
+ "last_scan": "2026-12-12T13:04:05Z",
  "odds_remaining": 414,
  "odds_used": 86,
  "watch": {
@@ -25189,7 +25189,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T12:54:05Z",
+  "pinnfeed": "2026-12-12T13:04:05Z",
   "oddsapi": "2026-12-12T12:59:05Z"
  },
  "combo_bankroll": 105.3196,
@@ -25718,7 +25718,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T12:59:05Z",
+ "combo_try": "2026-12-12T13:04:05Z",
  "lab": {
   "open": [
    {
@@ -26799,8 +26799,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T12:59:05Z",
-  "last_totals": "2026-12-12T12:35:05Z",
+  "last_watch": "2026-12-12T13:04:05Z",
+  "last_totals": "2026-12-12T13:05:05Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
