@@ -1127,11 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 248
+  "2026-12-12": 249
  },
  "log": [
-  "2026-12-11T13:59:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-11T14:09:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T14:19:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T14:29:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-11T14:39:18Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1327,11 @@
   "2026-12-12T18:14:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:24:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:34:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-12T18:44:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-12T18:44:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-12T18:51:21Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Cesena FC vs. Palermo FC +1.07 $",
+  "2026-12-12T18:54:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-12T18:44:21Z",
+ "last_scan": "2026-12-12T18:54:21Z",
  "odds_remaining": 413,
  "odds_used": 87,
  "watch": {
@@ -16672,7 +16672,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T18:44:21Z",
+  "pinnfeed": "2026-12-12T18:54:21Z",
   "oddsapi": "2026-12-12T15:59:21Z"
  },
  "combo_bankroll": 105.3196,
@@ -17200,30 +17200,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T18:44:21Z",
+ "combo_try": "2026-12-12T18:54:21Z",
  "lab": {
   "open": [
-   {
-    "id": "L42",
-    "strategie": "serieb_under25",
-    "slug": "itsb-ces-pal-2026-12-12-more-markets",
-    "match": "Cesena FC vs. Palermo FC",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-12T16:15:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "827406127728549273110276624152805940361610684549559602751658768970142449665",
-    "marche": "7692773",
-    "prix": 0.47,
-    "cout_part": 0.4825,
-    "parts": 2.0727,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-11T02:32:53Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L44",
     "strategie": "serieb_under25",
@@ -18275,13 +18254,34 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-12T17:50:21Z"
+   },
+   {
+    "id": "L42",
+    "strategie": "serieb_under25",
+    "slug": "itsb-ces-pal-2026-12-12-more-markets",
+    "match": "Cesena FC vs. Palermo FC",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-12T16:15:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "827406127728549273110276624152805940361610684549559602751658768970142449665",
+    "marche": "7692773",
+    "prix": 0.47,
+    "cout_part": 0.4825,
+    "parts": 2.0727,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-11T02:32:53Z",
+    "statut": "gagn\u00e9",
+    "gain": 1.0727,
+    "regle_le": "2026-12-12T18:51:21Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T18:44:21Z",
+  "last_watch": "2026-12-12T18:54:21Z",
   "last_totals": "2026-12-12T18:35:21Z",
   "bilan": {
    "laliga_outsiders": {
@@ -18295,9 +18295,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 40,
-    "regles": 33,
-    "gagnes": 16,
-    "gain": -2.84,
+    "regles": 34,
+    "gagnes": 17,
+    "gain": -1.77,
     "ecart_moyen": -0.0249
    }
   }
