@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-12T09:02:05Z
+Mis à jour : 2026-12-12T09:08:05Z
 
 - Bankroll disponible : **68.90 $** (départ 100 $)
 - En jeu : 1 pari(s), 2.11 $
@@ -36,5 +36,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 | SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 189 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 190 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 416 / 500
