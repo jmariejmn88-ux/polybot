@@ -1128,10 +1128,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-12": 198
+  "2026-12-12": 199
  },
  "log": [
-  "2026-12-11T05:29:31Z foot : 211 matchs Polymarket, 790 Pinnacle, 190 appari\u00e9s, 15 pistes",
   "2026-12-11T05:39:33Z foot : 216 matchs Polymarket, 790 Pinnacle, 195 appari\u00e9s, 19 pistes",
   "2026-12-11T05:49:38Z foot : 217 matchs Polymarket, 791 Pinnacle, 196 appari\u00e9s, 19 pistes",
   "2026-12-11T05:59:35Z foot : 217 matchs Polymarket, 790 Pinnacle, 196 appari\u00e9s, 22 pistes",
@@ -1330,9 +1329,10 @@
   "2026-12-12T10:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T10:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T10:24:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
-  "2026-12-12T10:24:06Z COMBO 2 matchs : Tochigi SC + AS Saint-\u00c9tienne \u2014 cote 4.95, pr\u00e9diction 21%, prix 0.202, avantage +6%, mise 1.00 $"
+  "2026-12-12T10:24:06Z COMBO 2 matchs : Tochigi SC + AS Saint-\u00c9tienne \u2014 cote 4.95, pr\u00e9diction 21%, prix 0.202, avantage +6%, mise 1.00 $",
+  "2026-12-12T10:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
  ],
- "last_scan": "2026-12-12T10:24:05Z",
+ "last_scan": "2026-12-12T10:34:05Z",
  "odds_remaining": 415,
  "odds_used": 85,
  "watch": {
@@ -25263,7 +25263,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-12T10:24:05Z",
+  "pinnfeed": "2026-12-12T10:34:05Z",
   "oddsapi": "2026-12-12T09:59:05Z"
  },
  "combo_bankroll": 105.3196,
@@ -25792,7 +25792,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-12T10:24:05Z",
+ "combo_try": "2026-12-12T10:34:05Z",
  "lab": {
   "open": [
    {
@@ -26873,8 +26873,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-12T10:24:05Z",
-  "last_totals": "2026-12-12T10:05:05Z",
+  "last_watch": "2026-12-12T10:34:05Z",
+  "last_totals": "2026-12-12T10:35:05Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
