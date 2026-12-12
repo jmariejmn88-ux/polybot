@@ -1,30 +1,7 @@
 {
  "bankroll": 68.9045,
  "start_bankroll": 100.0,
- "open": [
-  {
-   "id": "S179705848250",
-   "sport": "foot",
-   "ligue": "Turkey - 1st League",
-   "match": "Ankara Keciorengucu vs. Mardin 1969 Spor",
-   "evt": "tur2-kec-mar-2026-12-12",
-   "coup_envoi": "2026-12-12T10:30:00Z",
-   "selection": "Ankara Keciorengucu \u2014 NON",
-   "token": "1099118846155998975955655685411798459425394780943414500536502578582072066049",
-   "marche": "7676324",
-   "prix": 0.41,
-   "cout_part": 0.4221,
-   "parts": 5.0,
-   "mise": 2.1105,
-   "proba_pinnacle": 0.4696,
-   "avantage": 0.0475,
-   "kelly": 0.0206,
-   "ouvert_le": "2026-12-12T06:54:42Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "S17956858130",
@@ -1125,13 +1102,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-12T04:23:52Z"
+  },
+  {
+   "id": "S179705848250",
+   "sport": "foot",
+   "ligue": "Turkey - 1st League",
+   "match": "Ankara Keciorengucu vs. Mardin 1969 Spor",
+   "evt": "tur2-kec-mar-2026-12-12",
+   "coup_envoi": "2026-12-12T10:30:00Z",
+   "selection": "Ankara Keciorengucu \u2014 NON",
+   "token": "1099118846155998975955655685411798459425394780943414500536502578582072066049",
+   "marche": "7676324",
+   "prix": 0.41,
+   "cout_part": 0.4221,
+   "parts": 5.0,
+   "mise": 2.1105,
+   "proba_pinnacle": 0.4696,
+   "avantage": 0.0475,
+   "kelly": 0.0206,
+   "ouvert_le": "2026-12-12T06:54:42Z",
+   "statut": "perdu",
+   "gain": -2.1105,
+   "regle_le": "2026-12-12T13:11:05Z"
   }
  ],
  "pinn_calls": {
   "2026-12-12": 214
  },
  "log": [
-  "2026-12-11T07:59:35Z foot : 245 matchs Polymarket, 810 Pinnacle, 218 appari\u00e9s, 32 pistes",
   "2026-12-11T08:09:37Z foot : 249 matchs Polymarket, 810 Pinnacle, 219 appari\u00e9s, 28 pistes",
   "2026-12-11T08:09:44Z LABO La Liga \u2013 outsiders cote 5 \u00e0 9 : Real Betis Balompi\u00e9 vs. Real Racing Club / Real Racing Club gagne @ 0.150 (pas de cote Pinnacle)",
   "2026-12-11T08:19:39Z foot : 248 matchs Polymarket, 828 Pinnacle, 219 appari\u00e9s, 25 pistes",
@@ -1330,7 +1328,8 @@
   "2026-12-12T12:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:54:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:59:07Z nba : 8 matchs Polymarket, 8 Pinnacle, 8 appari\u00e9s, 0 pistes",
-  "2026-12-12T13:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)"
+  "2026-12-12T13:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
+  "2026-12-12T13:11:05Z PERDU Ankara Keciorengucu vs. Mardin 1969 Spor / Ankara Keciorengucu \u2014 NON : -2.11 $ \u2192 bankroll 68.90 $"
  ],
  "last_scan": "2026-12-12T13:04:05Z",
  "odds_remaining": 414,

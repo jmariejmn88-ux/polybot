@@ -1,25 +1,20 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-12T13:08:05Z
+Mis à jour : 2026-12-12T13:11:05Z
 
 - Bankroll disponible : **68.90 $** (départ 100 $)
-- En jeu : 1 pari(s), 2.11 $
-- Réglés : 50 (gagnés 13, perdus 37)
-- Résultat réel : **-28.98 $** (ROI -27.7%)
-- Résultat « attendu » selon Pinnacle : +16.02 $
+- En jeu : 0 pari(s), 0.00 $
+- Réglés : 51 (gagnés 13, perdus 38)
+- Résultat réel : **-31.10 $** (ROI -29.1%)
+- Résultat « attendu » selon Pinnacle : +16.26 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
-
-## Paris en cours
-
-| Match | Sélection | Prix | Pinnacle | Mise |
-|---|---|---|---|---|
-| Ankara Keciorengucu vs. Mardin 1969 Spor (2026-12-12T10:30) | Ankara Keciorengucu — NON | 0.41 | 47% | 2.11 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
 | Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 | Club The Strongest vs. Club Guabirá | Club The Strongest — NON | gagné | +4.89 $ |
 | Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
@@ -34,7 +29,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ballymena United vs. Larne FC | Draw (Ballymena United vs. Larne FC) — NON | perdu | -3.65 $ |
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
-| SC Heerenveen vs. De Treffers | SC Heerenveen — NON | perdu | -0.83 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 214 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 414 / 500
