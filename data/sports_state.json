@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 85
+  "2026-12-13": 86
  },
  "log": [
-  "2026-12-12T08:14:38Z foot : 348 matchs Polymarket, 1040 Pinnacle, 309 appari\u00e9s, 45 pistes",
   "2026-12-12T08:24:39Z foot : 345 matchs Polymarket, 1039 Pinnacle, 306 appari\u00e9s, 49 pistes",
   "2026-12-12T08:34:40Z foot : 346 matchs Polymarket, 1036 Pinnacle, 306 appari\u00e9s, 43 pistes",
   "2026-12-12T08:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-13T13:38:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T13:48:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T13:58:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-13T14:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T14:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T14:18:05Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T14:08:04Z",
+ "last_scan": "2026-12-13T14:18:04Z",
  "odds_remaining": 406,
  "odds_used": 94,
  "watch": {
@@ -5467,74 +5467,6 @@
      }
     },
     {
-     "slug": "pol-kor-jag-2026-12-13",
-     "match": "Korona Kielce vs. Jagiellonia Bialystok",
-     "t1": "Korona Kielce",
-     "t2": "Jagiellonia Bialystok",
-     "start": "2026-12-13T11:15:00Z",
-     "ligue": "Poland - Ekstraklasa",
-     "pm": {
-      "home": 0.425,
-      "draw": 0.27,
-      "away": 0.315
-     },
-     "pin": {
-      "home": 0.4185,
-      "draw": 0.2617,
-      "away": 0.3198
-     },
-     "edge": {
-      "home": -0.0187,
-      "draw": -0.0182,
-      "away": -0.0059
-     },
-     "tok": {
-      "home": "986693233769348561143503255275616784389662141745866258799400439468326387712",
-      "draw": "986693233769348561143503255275616784389662141745866258799400439468326387968",
-      "away": "986693233769348561143503255275616784389662141745866258799400439468326388224"
-     },
-     "mid": {
-      "home": "7656080",
-      "draw": "7656081",
-      "away": "7656082"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.235,
-        "away": 0.765
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7656329",
-       "tok": {
-        "home": "885146786590234297371948435367526689541486091875725311882044629113219579904",
-        "away": "885146786590234297371948435367526689541486091875725311882044629113219579905"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.575,
-        "under": 0.425
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7656342",
-       "tok": {
-        "over": "473824420242894002217411178728095036499141710395711779320839923523943137280",
-        "under": "473824420242894002217411178728095036499141710395711779320839923523943137281"
-       }
-      }
-     }
-    },
-    {
      "slug": "pol-cra-lpo-2026-12-13",
      "match": "KS Cracovia Krakow vs. KKS Lech Poznan",
      "t1": "KS Cracovia Krakow",
@@ -6951,45 +6883,6 @@
        }
       }
      }
-    },
-    {
-     "slug": "ere-psv-tel-2026-12-13",
-     "match": "PSV vs. Telstar 1963",
-     "t1": "PSV",
-     "t2": "Telstar 1963",
-     "start": "2026-12-13T11:15:00Z",
-     "ligue": "Netherlands - Eredivisie",
-     "pm": {
-      "home": 0.885,
-      "draw": 0.075,
-      "away": 0.0415
-     },
-     "pin": {
-      "home": 0.8572,
-      "draw": 0.0842,
-      "away": 0.0587
-     },
-     "edge": {
-      "home": -0.0329,
-      "draw": 0.0057,
-      "away": 0.0152
-     },
-     "tok": {
-      "home": "1159178493388333285185388941128345941527199575949628358512464623828975222784",
-      "draw": "1159178493388333285185388941128345941527199575949628358512464623828975223040",
-      "away": "1159178493388333285185388941128345941527199575949628358512464623828975223296"
-     },
-     "mid": {
-      "home": "7701060",
-      "draw": "7701061",
-      "away": "7701062"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {}
     },
     {
      "slug": "cze1-sso-fcs-2026-12-13",
@@ -10042,7 +9935,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T14:08:04Z",
+  "pinnfeed": "2026-12-13T14:18:04Z",
   "oddsapi": "2026-12-13T12:59:53Z"
  },
  "combo_bankroll": 105.3196,
@@ -10570,7 +10463,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T14:08:04Z",
+ "combo_try": "2026-12-13T14:18:04Z",
  "lab": {
   "open": [
    {
@@ -11651,7 +11544,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T14:08:04Z",
+  "last_watch": "2026-12-13T14:18:04Z",
   "last_totals": "2026-12-13T14:07:04Z",
   "bilan": {
    "laliga_outsiders": {
