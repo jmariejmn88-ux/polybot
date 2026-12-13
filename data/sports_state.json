@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 109
+  "2026-12-13": 110
  },
  "log": [
-  "2026-12-12T12:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:54:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:59:07Z nba : 8 matchs Polymarket, 8 Pinnacle, 8 appari\u00e9s, 0 pistes",
@@ -1329,9 +1328,10 @@
   "2026-12-13T17:38:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T17:48:05Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T17:58:05Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-13T18:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T18:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T18:18:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T18:08:04Z",
+ "last_scan": "2026-12-13T18:18:04Z",
  "odds_remaining": 405,
  "odds_used": 95,
  "watch": {
@@ -1470,74 +1470,6 @@
        "tok": {
         "over": "851037525053797608966730641105373349290770061568857657872383561425185931264",
         "under": "851037525053797608966730641105373349290770061568857657872383561425185931265"
-       }
-      }
-     }
-    },
-    {
-     "slug": "lal-dep-bil-2026-12-13",
-     "match": "RC Deportivo A Coru\u00f1a vs. Athletic Club",
-     "t1": "RC Deportivo A Coru\u00f1a",
-     "t2": "Athletic Club",
-     "start": "2026-12-13T15:15:00Z",
-     "ligue": "Spain - La Liga",
-     "pm": {
-      "home": 0.28,
-      "draw": 0.275,
-      "away": 0.445
-     },
-     "pin": {
-      "home": 0.2845,
-      "draw": 0.2764,
-      "away": 0.439
-     },
-     "edge": {
-      "home": -0.0055,
-      "draw": -0.0085,
-      "away": -0.0183
-     },
-     "tok": {
-      "home": "1162116059308358457923991679401233965320920568244916507423789930691346563072",
-      "draw": "1162116059308358457923991679401233965320920568244916507423789930691346563328",
-      "away": "1162116059308358457923991679401233965320920568244916507423789930691346563584"
-     },
-     "mid": {
-      "home": "7609087",
-      "draw": "7609088",
-      "away": "7609089"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.11,
-        "away": 0.89
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7609362",
-       "tok": {
-        "home": "879209718276329011694332690100909810651759587634091157442097344926592270336",
-        "away": "879209718276329011694332690100909810651759587634091157442097344926592270337"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.495,
-        "under": 0.505
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7609374",
-       "tok": {
-        "over": "581981073138944092445082704843762923931492375484138931605190558050796175360",
-        "under": "581981073138944092445082704843762923931492375484138931605190558050796175361"
        }
       }
      }
@@ -3967,74 +3899,6 @@
      }
     },
     {
-     "slug": "es2-gra-gir-2026-12-13",
-     "match": "Granada CF vs. Girona FC",
-     "t1": "Granada CF",
-     "t2": "Girona FC",
-     "start": "2026-12-13T15:15:00Z",
-     "ligue": "Spain - Segunda Division",
-     "pm": {
-      "home": 0.32,
-      "draw": 0.3,
-      "away": 0.38
-     },
-     "pin": {
-      "home": 0.3272,
-      "draw": 0.2995,
-      "away": 0.3732
-     },
-     "edge": {
-      "home": -0.0036,
-      "draw": -0.011,
-      "away": -0.0185
-     },
-     "tok": {
-      "home": "1072579597394559855664802835805164225519990756509238129632726079406723825664",
-      "draw": "1072579597394559855664802835805164225519990756509238129632726079406723825920",
-      "away": "1072579597394559855664802835805164225519990756509238129632726079406723826176"
-     },
-     "mid": {
-      "home": "7704400",
-      "draw": "7704401",
-      "away": "7704402"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.275,
-        "away": 0.725
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7709734",
-       "tok": {
-        "home": "605646262322509468428294085699552189474104652227238780072330767037378854912",
-        "away": "605646262322509468428294085699552189474104652227238780072330767037378854913"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.45,
-        "under": 0.55
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7709746",
-       "tok": {
-        "over": "716151810939643046568257827285979510666206702170788367022864797748099547136",
-        "under": "716151810939643046568257827285979510666206702170788367022864797748099547137"
-       }
-      }
-     }
-    },
-    {
      "slug": "ere-az-nec-2026-12-13",
      "match": "AZ vs. NEC",
      "t1": "AZ",
@@ -5964,7 +5828,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T18:08:04Z",
+  "pinnfeed": "2026-12-13T18:18:04Z",
   "oddsapi": "2026-12-13T16:00:04Z"
  },
  "combo_bankroll": 105.3196,
@@ -6492,7 +6356,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T18:08:04Z",
+ "combo_try": "2026-12-13T18:18:04Z",
  "lab": {
   "open": [
    {
@@ -7573,7 +7437,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T18:08:04Z",
+  "last_watch": "2026-12-13T18:18:04Z",
   "last_totals": "2026-12-13T18:07:04Z",
   "bilan": {
    "laliga_outsiders": {
