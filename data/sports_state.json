@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 43
+  "2026-12-13": 44
  },
  "log": [
-  "2026-12-12T02:34:16Z foot : 291 matchs Polymarket, 901 Pinnacle, 266 appari\u00e9s, 37 pistes",
   "2026-12-12T02:34:23Z LABO Serie B \u2013 moins de 2,5 buts : US Avellino 1912 vs. Empoli FC / Moins de 2,5 buts @ 0.510 (pas de cote Pinnacle)",
   "2026-12-12T02:44:17Z foot : 291 matchs Polymarket, 910 Pinnacle, 266 appari\u00e9s, 36 pistes",
   "2026-12-12T02:54:32Z foot : 292 matchs Polymarket, 912 Pinnacle, 267 appari\u00e9s, 34 pistes",
@@ -1329,9 +1328,10 @@
   "2026-12-13T06:47:43Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T06:57:43Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T06:59:43Z nba : 6 matchs Polymarket, 6 Pinnacle, 6 appari\u00e9s, 0 pistes",
-  "2026-12-13T07:07:43Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T07:07:43Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T07:17:43Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T07:07:42Z",
+ "last_scan": "2026-12-13T07:17:42Z",
  "odds_remaining": 408,
  "odds_used": 92,
  "watch": {
@@ -11582,7 +11582,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T07:07:42Z",
+  "pinnfeed": "2026-12-13T07:17:42Z",
   "oddsapi": "2026-12-13T06:59:42Z"
  },
  "combo_bankroll": 105.3196,
@@ -12110,7 +12110,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T07:07:42Z",
+ "combo_try": "2026-12-13T07:17:42Z",
  "lab": {
   "open": [
    {
@@ -13191,7 +13191,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T07:07:42Z",
+  "last_watch": "2026-12-13T07:17:42Z",
   "last_totals": "2026-12-13T07:06:42Z",
   "bilan": {
    "laliga_outsiders": {
