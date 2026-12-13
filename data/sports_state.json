@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 104
+  "2026-12-13": 105
  },
  "log": [
-  "2026-12-12T11:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T11:54:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T12:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,83 +1328,16 @@
   "2026-12-13T16:48:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T16:58:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T17:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-13T17:18:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T17:18:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T17:28:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T17:18:04Z",
+ "last_scan": "2026-12-13T17:28:04Z",
  "odds_remaining": 405,
  "odds_used": 95,
  "watch": {
   "foot": {
    "at": "2026-12-12T08:34:40Z",
    "games": [
-    {
-     "slug": "bun-mai-fre-2026-12-13",
-     "match": "1. FSV Mainz 05 vs. SC Freiburg",
-     "t1": "1. FSV Mainz 05",
-     "t2": "SC Freiburg",
-     "start": "2026-12-13T14:30:00Z",
-     "ligue": "Germany - Bundesliga",
-     "pm": {
-      "home": 0.405,
-      "draw": 0.265,
-      "away": 0.335
-     },
-     "pin": {
-      "home": 0.3991,
-      "draw": 0.2665,
-      "away": 0.3344
-     },
-     "edge": {
-      "home": -0.0179,
-      "draw": -0.0083,
-      "away": -0.0117
-     },
-     "tok": {
-      "home": "961830861781748416473415352434184899771599707469176151869727184529267884032",
-      "draw": "961830861781748416473415352434184899771599707469176151869727184529267884288",
-      "away": "961830861781748416473415352434184899771599707469176151869727184529267884544"
-     },
-     "mid": {
-      "home": "7607224",
-      "draw": "7607225",
-      "away": "7607226"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.19,
-        "away": 0.81
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7607738",
-       "tok": {
-        "home": "531113797542719132496235781414371265750707333211293488853121067582383718400",
-        "away": "531113797542719132496235781414371265750707333211293488853121067582383718401"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.555,
-        "under": 0.445
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7607751",
-       "tok": {
-        "over": "501887725568739205434950142315527213259727187753356255258128955171141582848",
-        "under": "501887725568739205434950142315527213259727187753356255258128955171141582849"
-       }
-      }
-     }
-    },
     {
      "slug": "por-cas-nac-2026-12-13",
      "match": "Casa Pia AC vs. CD Nacional",
@@ -4359,74 +4291,6 @@
      }
     },
     {
-     "slug": "svk1-dbb-kos-2026-12-13",
-     "match": "MFK Dukla Bansk\u00e1 Bystrica vs. FC Ko\u0161ice",
-     "t1": "MFK Dukla Bansk\u00e1 Bystrica",
-     "t2": "FC Ko\u0161ice",
-     "start": "2026-12-13T14:30:00Z",
-     "ligue": "Slovakia - Super Liga",
-     "pm": {
-      "home": 0.325,
-      "draw": 0.225,
-      "away": 0.44
-     },
-     "pin": {
-      "home": 0.3249,
-      "draw": 0.241,
-      "away": 0.4342
-     },
-     "edge": {
-      "home": -0.0111,
-      "draw": 0.0072,
-      "away": -0.0181
-     },
-     "tok": {
-      "home": "1235995281483361083059969762566059279069128983554264490857186730818544861184",
-      "draw": "1235995281483361083059969762566059279069128983554264490857186730818544861440",
-      "away": "1235995281483361083059969762566059279069128983554264490857186730818544861696"
-     },
-     "mid": {
-      "home": "7703678",
-      "draw": "7703679",
-      "away": "7703680"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.405,
-        "away": 0.595
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7723453",
-       "tok": {
-        "home": "651038630797914058112133022728596965367342938248591953300898301189512232960",
-        "away": "651038630797914058112133022728596965367342938248591953300898301189512232961"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.635,
-        "under": 0.365
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7723465",
-       "tok": {
-        "over": "648487710486644376151330395084790320062349672560754299804513624906488872960",
-        "under": "648487710486644376151330395084790320062349672560754299804513624906488872961"
-       }
-      }
-     }
-    },
-    {
      "slug": "es2-gra-gir-2026-12-13",
      "match": "Granada CF vs. Girona FC",
      "t1": "Granada CF",
@@ -6005,74 +5869,6 @@
      }
     },
     {
-     "slug": "aze1-sbh-saf-2026-12-13",
-     "match": "Sabah Masazir vs. Safa",
-     "t1": "Sabah Masazir",
-     "t2": "Safa",
-     "start": "2026-12-13T14:30:00Z",
-     "ligue": "Azerbaijan - Premier League",
-     "pm": {
-      "home": 0.81,
-      "draw": 0.125,
-      "away": 0.045
-     },
-     "pin": {
-      "home": 0.7833,
-      "draw": 0.1327,
-      "away": 0.084
-     },
-     "edge": {
-      "home": -0.0344,
-      "draw": 0.0022,
-      "away": 0.0369
-     },
-     "tok": {
-      "home": "954544168652867048092810064675430934823094963356192693159370954956364316672",
-      "draw": "954544168652867048092810064675430934823094963356192693159370954956364316928",
-      "away": "954544168652867048092810064675430934823094963356192693159370954956364317184"
-     },
-     "mid": {
-      "home": "7721588",
-      "draw": "7721589",
-      "away": "7721590"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.635,
-        "away": 0.365
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7721775",
-       "tok": {
-        "home": "493331424746080415341073471792178549033764687488962381076290736244624719872",
-        "away": "493331424746080415341073471792178549033764687488962381076290736244624719873"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.605,
-        "under": 0.395
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7721787",
-       "tok": {
-        "over": "572587393311900610820449624093771030006435239203629463505648414463352635392",
-        "under": "572587393311900610820449624093771030006435239203629463505648414463352635393"
-       }
-      }
-     }
-    },
-    {
      "slug": "fif-usa-jam-2026-12-13",
      "match": "United States vs. Jamaica",
      "t1": "United States",
@@ -6552,7 +6348,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T17:18:04Z",
+  "pinnfeed": "2026-12-13T17:28:04Z",
   "oddsapi": "2026-12-13T16:00:04Z"
  },
  "combo_bankroll": 105.3196,
@@ -7080,7 +6876,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T17:18:04Z",
+ "combo_try": "2026-12-13T17:28:04Z",
  "lab": {
   "open": [
    {
@@ -8161,7 +7957,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T17:18:04Z",
+  "last_watch": "2026-12-13T17:28:04Z",
   "last_totals": "2026-12-13T17:07:04Z",
   "bilan": {
    "laliga_outsiders": {
