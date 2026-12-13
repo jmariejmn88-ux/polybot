@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 91
+  "2026-12-13": 92
  },
  "log": [
-  "2026-12-12T09:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T09:24:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T09:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T09:44:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-13T14:38:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T14:48:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T14:58:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-13T15:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T15:08:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T15:18:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T15:08:04Z",
+ "last_scan": "2026-12-13T15:18:04Z",
  "odds_remaining": 406,
  "odds_used": 94,
  "watch": {
@@ -5795,74 +5795,6 @@
      }
     },
     {
-     "slug": "hun-zal-hon-2026-12-13",
-     "match": "Zalaegerszeg TE vs. Budapest Honved FC",
-     "t1": "Zalaegerszeg TE",
-     "t2": "Budapest Honved FC",
-     "start": "2026-12-13T12:15:00Z",
-     "ligue": "Hungary - NB 1",
-     "pm": {
-      "home": 0.48,
-      "draw": 0.265,
-      "away": 0.265
-     },
-     "pin": {
-      "home": 0.4705,
-      "draw": 0.2607,
-      "away": 0.2688
-     },
-     "edge": {
-      "home": -0.022,
-      "draw": -0.0141,
-      "away": -0.0059
-     },
-     "tok": {
-      "home": "1163533428187080276517126121204447524390077773676316295680993636265347776512",
-      "draw": "1163533428187080276517126121204447524390077773676316295680993636265347776768",
-      "away": "1163533428187080276517126121204447524390077773676316295680993636265347777024"
-     },
-     "mid": {
-      "home": "7656467",
-      "draw": "7656468",
-      "away": "7656469"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.24,
-        "away": 0.76
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7657134",
-       "tok": {
-        "home": "725255897083225466305534375812732471559725293493183793625363433052740517888",
-        "away": "725255897083225466305534375812732471559725293493183793625363433052740517889"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.55,
-        "under": 0.45
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7657149",
-       "tok": {
-        "over": "791540257848756387927030256608647203675712812931430324778644909132341051392",
-        "under": "791540257848756387927030256608647203675712812931430324778644909132341051393"
-       }
-      }
-     }
-    },
-    {
      "slug": "wsl-whu-avl-2026-12-13",
      "match": "West Ham United FC vs. Aston Villa WFC",
      "t1": "West Ham United FC",
@@ -9237,7 +9169,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T15:08:04Z",
+  "pinnfeed": "2026-12-13T15:18:04Z",
   "oddsapi": "2026-12-13T12:59:53Z"
  },
  "combo_bankroll": 105.3196,
@@ -9765,7 +9697,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T15:08:04Z",
+ "combo_try": "2026-12-13T15:18:04Z",
  "lab": {
   "open": [
    {
@@ -10846,7 +10778,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T15:08:04Z",
+  "last_watch": "2026-12-13T15:18:04Z",
   "last_totals": "2026-12-13T15:07:04Z",
   "bilan": {
    "laliga_outsiders": {
