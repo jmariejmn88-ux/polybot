@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-13": 100
+  "2026-12-13": 101
  },
  "log": [
-  "2026-12-12T11:04:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T11:14:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T11:24:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
   "2026-12-12T11:34:06Z PinnFeed : PinnFeed : trop de requ\u00eates (429)",
@@ -1329,9 +1328,10 @@
   "2026-12-13T16:28:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-13T16:31:04Z LABO PERDU Serie B \u2013 moins de 2,5 buts : US Cremonese vs. Carrarese Calcio -1.00 $",
   "2026-12-13T16:36:04Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Virtus Entella vs. SS Arezzo +0.63 $",
-  "2026-12-13T16:38:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-13T16:38:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-13T16:48:04Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-13T16:38:04Z",
+ "last_scan": "2026-12-13T16:48:04Z",
  "odds_remaining": 405,
  "odds_used": 95,
  "watch": {
@@ -4098,74 +4098,6 @@
        "tok": {
         "over": "805370620252334963483073111179057769035538767687435921166975770246760103936",
         "under": "805370620252334963483073111179057769035538767687435921166975770246760103937"
-       }
-      }
-     }
-    },
-    {
-     "slug": "pol-cra-lpo-2026-12-13",
-     "match": "KS Cracovia Krakow vs. KKS Lech Poznan",
-     "t1": "KS Cracovia Krakow",
-     "t2": "KKS Lech Poznan",
-     "start": "2026-12-13T13:45:00Z",
-     "ligue": "Poland - Ekstraklasa",
-     "pm": {
-      "home": 0.285,
-      "draw": 0.255,
-      "away": 0.465
-     },
-     "pin": {
-      "home": 0.2852,
-      "draw": 0.2581,
-      "away": 0.4567
-     },
-     "edge": {
-      "home": -0.0099,
-      "draw": -0.0064,
-      "away": -0.0208
-     },
-     "tok": {
-      "home": "938059428292939606940917678287558211748704520604067970113715425274125877248",
-      "draw": "938059428292939606940917678287558211748704520604067970113715425274125877504",
-      "away": "938059428292939606940917678287558211748704520604067970113715425274125877760"
-     },
-     "mid": {
-      "home": "7656083",
-      "draw": "7656084",
-      "away": "7656085"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.385,
-        "away": 0.615
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7656292",
-       "tok": {
-        "home": "490192638241673553611427460879824485133610261755350213989681438096017588224",
-        "away": "490192638241673553611427460879824485133610261755350213989681438096017588225"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.58,
-        "under": 0.42
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7656304",
-       "tok": {
-        "over": "865225760026714900995058415528965651135261675263397800327457568703329075200",
-        "under": "865225760026714900995058415528965651135261675263397800327457568703329075201"
        }
       }
      }
@@ -7611,7 +7543,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-13T16:38:04Z",
+  "pinnfeed": "2026-12-13T16:48:04Z",
   "oddsapi": "2026-12-13T16:00:04Z"
  },
  "combo_bankroll": 105.3196,
@@ -8139,7 +8071,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-13T16:38:04Z",
+ "combo_try": "2026-12-13T16:48:04Z",
  "lab": {
   "open": [
    {
@@ -9220,7 +9152,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-13T16:38:04Z",
+  "last_watch": "2026-12-13T16:48:04Z",
   "last_totals": "2026-12-13T16:37:04Z",
   "bilan": {
    "laliga_outsiders": {
