@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-14": 3
+  "2026-12-14": 4
  },
  "log": [
-  "2026-12-12T18:24:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:34:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:44:22Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-12T18:51:21Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Cesena FC vs. Palermo FC +1.07 $",
@@ -1329,9 +1328,10 @@
   "2026-12-13T23:58:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-14T00:08:18Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-14T00:19:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-14T00:29:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-14T00:29:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-14T00:39:18Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-14T00:29:17Z",
+ "last_scan": "2026-12-14T00:39:17Z",
  "odds_remaining": 403,
  "odds_used": 97,
  "watch": {
@@ -1528,7 +1528,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-14T00:29:17Z",
+  "pinnfeed": "2026-12-14T00:39:17Z",
   "oddsapi": "2026-12-13T22:00:17Z"
  },
  "combo_bankroll": 105.3196,
@@ -2056,7 +2056,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-14T00:29:17Z",
+ "combo_try": "2026-12-14T00:39:17Z",
  "lab": {
   "open": [],
   "closed": [
@@ -3136,7 +3136,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-14T00:29:17Z",
+  "last_watch": "2026-12-14T00:39:17Z",
   "last_totals": "2026-12-14T00:37:17Z",
   "bilan": {
    "laliga_outsiders": {
