@@ -1,6 +1,6 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 63.2407,
+  "bankroll": 61.2407,
   "created": "2026-11-24 18:46:36 UTC",
   "open": [
     {
@@ -35,6 +35,39 @@
       },
       "reason": "modèle 0.55 vs prix 0.41 → avantage +0.119",
       "opened_at": "2026-12-14 00:05:18 UTC"
+    },
+    {
+      "slug": "btc-updown-15m-1797206400",
+      "title": "Bitcoin Up or Down - December 13, 7:00PM-7:15PM ET",
+      "asset": "btc",
+      "side": "Down",
+      "price": 0.26,
+      "shares": 7.3135,
+      "cost": 2.0,
+      "model_p": 0.3588,
+      "edge": 0.0853,
+      "model_raw": 0.2726,
+      "secs_left": 403,
+      "spot": 47643.2,
+      "open_price": 47594.44,
+      "sigma_min": 0.000688,
+      "fee": 0.0985,
+      "mode": "PAPER",
+      "kelly_f": 0.1174,
+      "kelly_stake": 1.86,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 0.72,
+        "whale_net24_usd": -26315940,
+        "whale_buyshare24": 0.481,
+        "funding": -6.30628106651276e-06,
+        "funding_pct": 5,
+        "funding_band": "bottom 5%",
+        "oi_pct": 5,
+        "oi_band": "record low"
+      },
+      "reason": "modèle 0.36 vs prix 0.26 → avantage +0.085",
+      "opened_at": "2026-12-14 00:08:18 UTC"
     }
   ],
   "closed": [
@@ -9782,15 +9815,6 @@
     }
   ],
   "log": [
-    "2026-12-13 21:39:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-13 21:40:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-13 21:40:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-13 21:41:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-13 21:41:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-13 21:42:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-13 21:42:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-13 21:43:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-13 21:43:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
     "2026-12-13 21:44:17 UTC  — exécution — MODE : PAPER",
     "2026-12-13 21:44:17 UTC  ⏸ perte du jour -11.04 $ ≥ limite : pause jusqu'à demain",
     "2026-12-13 21:45:17 UTC  — exécution — MODE : PAPER",
@@ -10081,7 +10105,16 @@
     "2026-12-14 00:04:17 UTC  ETH : 643s restantes, hors plage d'entrée",
     "2026-12-14 00:05:17 UTC  — exécution — MODE : PAPER",
     "2026-12-14 00:05:17 UTC  BTC ouverture 47,594.44 spot 47,603.68 σ/min 0.068% → P(Up) modèle 0.55 (brut 0.54, marché 0.56) | pas d'avantage suffisant (-0.001 sur Up à 0.53)",
-    "2026-12-14 00:05:18 UTC  ETH ouverture 1,469.64 spot 1,470.45 σ/min 0.074% → P(Up) modèle 0.45 (brut 0.60, marché 0.31) | 🟢 ACHAT fictif 5.00 parts Down à 0.41 (coût 2.13 $, avantage +0.119, Kelly ¼ suggère 3.40 $) | baleines x0.23, funding bottom 25%"
+    "2026-12-14 00:05:18 UTC  ETH ouverture 1,469.64 spot 1,470.45 σ/min 0.074% → P(Up) modèle 0.45 (brut 0.60, marché 0.31) | 🟢 ACHAT fictif 5.00 parts Down à 0.41 (coût 2.13 $, avantage +0.119, Kelly ¼ suggère 3.40 $) | baleines x0.23, funding bottom 25%",
+    "2026-12-14 00:06:17 UTC  — exécution — MODE : PAPER",
+    "2026-12-14 00:06:17 UTC  BTC ouverture 47,594.44 spot 47,624.06 σ/min 0.068% → P(Up) modèle 0.59 (brut 0.63, marché 0.56) | pas d'avantage suffisant (+0.003 sur Down à 0.39)",
+    "2026-12-14 00:06:17 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-14 00:07:17 UTC  — exécution — MODE : PAPER",
+    "2026-12-14 00:07:17 UTC  BTC ouverture 47,594.44 spot 47,642.74 σ/min 0.069% → P(Up) modèle 0.63 (brut 0.71, marché 0.56) | pas d'avantage suffisant (+0.042 sur Down à 0.31)",
+    "2026-12-14 00:07:17 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-14 00:08:17 UTC  — exécution — MODE : PAPER",
+    "2026-12-14 00:08:18 UTC  BTC ouverture 47,594.44 spot 47,643.20 σ/min 0.069% → P(Up) modèle 0.64 (brut 0.73, marché 0.56) | 🟢 ACHAT fictif 7.31 parts Down à 0.26 (coût 2.00 $, avantage +0.085, Kelly ¼ suggère 1.86 $) | baleines x0.72, funding bottom 5%",
+    "2026-12-14 00:08:18 UTC  ETH : déjà positionné sur cette fenêtre"
   ],
   "halted": false,
   "last_report": "2026-12-13",
