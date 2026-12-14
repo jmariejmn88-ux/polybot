@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-14T00:55:36Z
+Mis à jour : 2026-12-14T01:01:36Z
 
 - Bankroll disponible : **68.90 $** (départ 100 $)
 - En jeu : 0 pari(s), 0.00 $
@@ -30,5 +30,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 5 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 403 / 500
+PinnFeed (foot) — requêtes aujourd'hui : 6 / 1 000
+The Odds API (nba) — crédits restants ce mois-ci : 402 / 500
