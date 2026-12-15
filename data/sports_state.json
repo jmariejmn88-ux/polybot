@@ -1127,10 +1127,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-15": 75
+  "2026-12-15": 76
  },
  "log": [
-  "2026-12-14T04:49:36Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-14T04:59:36Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-14T05:09:36Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-14T05:19:36Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1329,9 +1328,10 @@
   "2026-12-15T11:56:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T12:06:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T12:16:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-15T12:26:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
+  "2026-12-15T12:26:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
+  "2026-12-15T12:36:49Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))"
  ],
- "last_scan": "2026-12-15T12:26:48Z",
+ "last_scan": "2026-12-15T12:36:48Z",
  "odds_remaining": 391,
  "odds_used": 109,
  "watch": {
@@ -1466,7 +1466,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-15T12:26:48Z",
+  "pinnfeed": "2026-12-15T12:36:48Z",
   "oddsapi": "2026-12-15T10:01:35Z"
  },
  "combo_bankroll": 105.3196,
@@ -1994,7 +1994,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-15T12:26:48Z",
+ "combo_try": "2026-12-15T12:36:48Z",
  "lab": {
   "open": [],
   "closed": [
@@ -3074,7 +3074,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-15T12:26:48Z",
+  "last_watch": "2026-12-15T12:36:48Z",
   "last_totals": "2026-12-15T12:10:48Z",
   "bilan": {
    "laliga_outsiders": {
