@@ -10710,18 +10710,6 @@
     }
   ],
   "log": [
-    "2026-12-15 17:25:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:25:01 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-15 17:26:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:26:01 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-15 17:27:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:27:01 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-15 17:28:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:28:01 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-15 17:29:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:29:01 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-15 17:30:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 17:30:01 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-15 17:31:01 UTC  — exécution — MODE : PAPER",
     "2026-12-15 17:31:01 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-15 17:32:01 UTC  — exécution — MODE : PAPER",
@@ -11009,10 +10997,22 @@
     "2026-12-15 19:53:01 UTC  — exécution — MODE : PAPER",
     "2026-12-15 19:53:01 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-15 19:54:01 UTC  — exécution — MODE : PAPER",
-    "2026-12-15 19:54:01 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-15 19:54:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 19:55:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 19:55:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 19:56:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 19:56:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 19:57:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 19:57:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 19:58:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 19:58:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 19:59:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 19:59:01 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-15 20:00:01 UTC  — exécution — MODE : PAPER",
+    "2026-12-15 20:00:01 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
-  "last_report": "2026-12-14",
+  "last_report": "2026-12-15",
   "paused_day": "2026-12-14",
   "last_review": "2026-W51"
 }
