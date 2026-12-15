@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-15 00:05:27 UTC_
+_Mis à jour : 2026-12-15 00:11:24 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,24 +38,24 @@ _Mis à jour : 2026-12-15 00:05:27 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-14 23:59:24 UTC  — exécution — MODE : PAPER
-2026-12-14 23:59:24 UTC  ⏸ perte du jour -10.81 $ ≥ limite : pause jusqu'à demain
-2026-12-15 00:00:24 UTC  — exécution — MODE : PAPER
-2026-12-15 00:00:24 UTC  BTC : 876s restantes, hors plage d'entrée
-2026-12-15 00:00:24 UTC  ETH : 876s restantes, hors plage d'entrée
-2026-12-15 00:01:24 UTC  — exécution — MODE : PAPER
-2026-12-15 00:01:24 UTC  BTC : 816s restantes, hors plage d'entrée
-2026-12-15 00:01:24 UTC  ETH : 816s restantes, hors plage d'entrée
-2026-12-15 00:02:24 UTC  — exécution — MODE : PAPER
-2026-12-15 00:02:24 UTC  BTC : 756s restantes, hors plage d'entrée
-2026-12-15 00:02:24 UTC  ETH : 756s restantes, hors plage d'entrée
-2026-12-15 00:03:24 UTC  — exécution — MODE : PAPER
-2026-12-15 00:03:24 UTC  BTC : 696s restantes, hors plage d'entrée
-2026-12-15 00:03:24 UTC  ETH : 696s restantes, hors plage d'entrée
-2026-12-15 00:04:24 UTC  — exécution — MODE : PAPER
-2026-12-15 00:04:24 UTC  BTC : 636s restantes, hors plage d'entrée
-2026-12-15 00:04:24 UTC  ETH : 636s restantes, hors plage d'entrée
-2026-12-15 00:05:24 UTC  — exécution — MODE : PAPER
 2026-12-15 00:05:25 UTC  BTC ouverture 45,691.37 spot 45,724.60 σ/min 0.152% → P(Up) modèle 0.51 (brut 0.56, marché 0.47) | 🟢 ACHAT fictif 5.00 parts Down à 0.40 (coût 2.08 $, avantage +0.069, Kelly ¼ suggère 1.61 $) | baleines x1.07, funding bottom 5%
 2026-12-15 00:05:27 UTC  ETH ouverture 1,383.22 spot 1,382.75 σ/min 0.206% → P(Up) modèle 0.54 (brut 0.48, marché 0.59) | 🟢 ACHAT fictif 5.00 parts Up à 0.45 (coût 2.34 $, avantage +0.069, Kelly ¼ suggère 1.70 $) | baleines x1.67, funding bottom 5%
+2026-12-15 00:06:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:06:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:06:24 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-15 00:07:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:07:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:07:24 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-15 00:08:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:08:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:08:24 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-15 00:09:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:09:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:09:24 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-15 00:10:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:10:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:10:24 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-15 00:11:24 UTC  — exécution — MODE : PAPER
+2026-12-15 00:11:24 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-15 00:11:24 UTC  ETH : déjà positionné sur cette fenêtre
 ```
