@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-16 01:36:18 UTC_
+_Mis à jour : 2026-12-16 01:42:16 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,24 +38,24 @@ _Mis à jour : 2026-12-16 01:36:18 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-16 01:30:16 UTC  ETH : 884s restantes, hors plage d'entrée
-2026-12-16 01:31:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:31:16 UTC  BTC : 824s restantes, hors plage d'entrée
-2026-12-16 01:31:16 UTC  ETH : 824s restantes, hors plage d'entrée
-2026-12-16 01:32:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:32:16 UTC  ❌ PERDU Ethereum Up or Down - December 15, 8:15PM-8:30PM ET [Down] P&L -1.06 $ → capital 71.26 $
-2026-12-16 01:32:16 UTC  BTC : 764s restantes, hors plage d'entrée
-2026-12-16 01:32:16 UTC  ETH : 764s restantes, hors plage d'entrée
-2026-12-16 01:33:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:33:16 UTC  BTC : 704s restantes, hors plage d'entrée
-2026-12-16 01:33:16 UTC  ETH : 704s restantes, hors plage d'entrée
-2026-12-16 01:34:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:34:16 UTC  BTC : 644s restantes, hors plage d'entrée
-2026-12-16 01:34:16 UTC  ETH : 644s restantes, hors plage d'entrée
-2026-12-16 01:35:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:35:17 UTC  BTC ouverture 44,507.33 spot 44,529.26 σ/min 0.115% → P(Up) modèle 0.48 (brut 0.56, marché 0.41) | 🟢 ACHAT fictif 5.00 parts Down à 0.44 (coût 2.29 $, avantage +0.062, Kelly ¼ suggère 2.04 $) | baleines x1.79, funding bottom 25%
-2026-12-16 01:35:18 UTC  ETH ouverture 1,386.94 spot 1,386.35 σ/min 0.105% → P(Up) modèle 0.40 (brut 0.45, marché 0.35) | pas d'avantage suffisant (+0.022 sur Down à 0.56)
-2026-12-16 01:36:16 UTC  — exécution — MODE : PAPER
 2026-12-16 01:36:16 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-16 01:36:18 UTC  ETH ouverture 1,386.94 spot 1,387.59 σ/min 0.106% → P(Up) modèle 0.46 (brut 0.56, marché 0.35) | 🟢 ACHAT fictif 5.00 parts Down à 0.39 (coût 2.03 $, avantage +0.135, Kelly ¼ suggère 3.92 $) | baleines x1.79, funding typical
+2026-12-16 01:37:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:37:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:37:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:38:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:38:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:38:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:39:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:39:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:39:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:40:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:40:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:40:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:41:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:41:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:41:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:42:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:42:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:42:16 UTC  ETH : déjà positionné sur cette fenêtre
 ```
