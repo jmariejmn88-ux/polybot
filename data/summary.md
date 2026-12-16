@@ -1,22 +1,24 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-16 01:13:16 UTC_
+_Mis à jour : 2026-12-16 01:16:16 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 72.32 $ |
-| Engagé (paris en cours) | 4.08 $ |
-| **Valeur totale** | **76.40 $ (-23.6 %)** |
-| Paris réglés | 293 |
-| Taux de réussite | 37 % |
-| Gain net cumulé | -23.60 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **72.32 $ (-27.7 %)** |
+| Paris réglés | 295 |
+| Taux de réussite | 36 % |
+| Gain net cumulé | -27.68 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-16 01:07 | Ethereum Up or Down - December 15, 8:00PM-8:15PM ET | Up | 0.20 | ❌ | -2.00 $ |
+| 2026-12-16 01:05 | Bitcoin Up or Down - December 15, 8:00PM-8:15PM ET | Down | 0.40 | ❌ | -2.08 $ |
 | 2026-12-16 00:05 | Ethereum Up or Down - December 15, 7:00PM-7:15PM ET | Down | 0.35 | ✅ | +3.47 $ |
 | 2026-12-16 00:05 | Bitcoin Up or Down - December 15, 7:00PM-7:15PM ET | Down | 0.21 | ✅ | +7.02 $ |
 | 2026-12-15 03:23 | Ethereum Up or Down - December 14, 10:15PM-10:30PM ET | Down | 0.31 | ✅ | +4.15 $ |
@@ -30,25 +32,10 @@ _Mis à jour : 2026-12-16 01:13:16 UTC_
 | 2026-12-15 02:12 | Bitcoin Up or Down - December 14, 9:00PM-9:15PM ET | Up | 0.53 | ❌ | -2.74 $ |
 | 2026-12-15 01:54 | Ethereum Up or Down - December 14, 8:45PM-9:00PM ET | Up | 0.47 | ❌ | -2.44 $ |
 | 2026-12-15 01:37 | Ethereum Up or Down - December 14, 8:30PM-8:45PM ET | Down | 0.39 | ❌ | -2.03 $ |
-| 2026-12-15 01:21 | Ethereum Up or Down - December 14, 8:15PM-8:30PM ET | Down | 0.48 | ✅ | +2.51 $ |
-| 2026-12-15 01:24 | Bitcoin Up or Down - December 14, 8:15PM-8:30PM ET | Up | 0.27 | ❌ | -2.00 $ |
-| 2026-12-16 01:05 | Bitcoin Up or Down - December 15, 8:00PM-8:15PM ET | Down | 0.40 | ⏳ | — |
-| 2026-12-16 01:07 | Ethereum Up or Down - December 15, 8:00PM-8:15PM ET | Up | 0.20 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-16 01:07:16 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-16 01:07:18 UTC  ETH ouverture 1,386.64 spot 1,384.01 σ/min 0.118% → P(Up) modèle 0.41 (brut 0.27, marché 0.56) | 🟢 ACHAT fictif 9.47 parts Up à 0.20 (coût 2.00 $, avantage +0.203, Kelly ¼ suggère 4.77 $) | baleines x1.88, funding typical
-2026-12-16 01:08:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:08:16 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-16 01:08:16 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-16 01:09:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:09:16 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-16 01:09:16 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-16 01:10:16 UTC  — exécution — MODE : PAPER
-2026-12-16 01:10:16 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-16 01:10:16 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-16 01:11:16 UTC  — exécution — MODE : PAPER
 2026-12-16 01:11:16 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-16 01:11:16 UTC  ETH : déjà positionné sur cette fenêtre
@@ -58,4 +45,15 @@ _Mis à jour : 2026-12-16 01:13:16 UTC_
 2026-12-16 01:13:16 UTC  — exécution — MODE : PAPER
 2026-12-16 01:13:16 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-16 01:13:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:14:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:14:16 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-16 01:14:16 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-16 01:15:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:15:16 UTC  BTC : 884s restantes, hors plage d'entrée
+2026-12-16 01:15:16 UTC  ETH : 884s restantes, hors plage d'entrée
+2026-12-16 01:16:16 UTC  — exécution — MODE : PAPER
+2026-12-16 01:16:16 UTC  ❌ PERDU Bitcoin Up or Down - December 15, 8:00PM-8:15PM ET [Down] P&L -2.08 $ → capital 72.32 $
+2026-12-16 01:16:16 UTC  ❌ PERDU Ethereum Up or Down - December 15, 8:00PM-8:15PM ET [Up] P&L -2.00 $ → capital 72.32 $
+2026-12-16 01:16:16 UTC  BTC : 824s restantes, hors plage d'entrée
+2026-12-16 01:16:16 UTC  ETH : 824s restantes, hors plage d'entrée
 ```
