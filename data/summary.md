@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-16 04:07:16 UTC_
+_Mis à jour : 2026-12-16 04:12:16 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,16 +36,6 @@ _Mis à jour : 2026-12-16 04:07:16 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-16 03:58:16 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-16 03:59:16 UTC  — exécution — MODE : PAPER
-2026-12-16 03:59:16 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-16 04:00:16 UTC  — exécution — MODE : PAPER
-2026-12-16 04:00:16 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-16 04:01:16 UTC  — exécution — MODE : PAPER
-2026-12-16 04:01:16 UTC  ❌ PERDU Ethereum Up or Down - December 15, 10:45PM-11:00PM ET [Down] P&L -2.00 $ → capital 65.82 $
-2026-12-16 04:01:16 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-16 04:02:16 UTC  — exécution — MODE : PAPER
-2026-12-16 04:02:16 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-16 04:03:16 UTC  — exécution — MODE : PAPER
 2026-12-16 04:03:16 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-16 04:04:16 UTC  — exécution — MODE : PAPER
@@ -56,4 +46,14 @@ _Mis à jour : 2026-12-16 04:07:16 UTC_
 2026-12-16 04:06:16 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-16 04:07:16 UTC  — exécution — MODE : PAPER
 2026-12-16 04:07:16 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-16 04:08:16 UTC  — exécution — MODE : PAPER
+2026-12-16 04:08:16 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-16 04:09:16 UTC  — exécution — MODE : PAPER
+2026-12-16 04:09:16 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-16 04:10:16 UTC  — exécution — MODE : PAPER
+2026-12-16 04:10:16 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-16 04:11:16 UTC  — exécution — MODE : PAPER
+2026-12-16 04:11:16 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-16 04:12:16 UTC  — exécution — MODE : PAPER
+2026-12-16 04:12:16 UTC  ⏸ nombre max de paris du jour atteint
 ```
