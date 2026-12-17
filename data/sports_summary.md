@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T14:12:29Z
+Mis à jour : 2026-12-17T14:18:29Z
 
 - Bankroll disponible : **59.05 $** (départ 100 $)
 - En jeu : 3 pari(s), 5.86 $
@@ -38,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Norway vs. Wales | Norway — NON | perdu | -2.00 $ |
 | Ballymena United vs. Larne FC | Draw (Ballymena United vs. Larne FC) — NON | perdu | -3.65 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 256 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 259 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 374 / 500
