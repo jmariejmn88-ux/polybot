@@ -1172,12 +1172,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 57
+  "2026-12-17": 60
  },
  "log": [
-  "2026-12-15T20:47:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-15T20:57:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-15T21:07:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T21:17:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T21:27:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T21:37:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1374,9 +1371,12 @@
   "2026-12-17T02:43:13Z foot : 46 matchs Polymarket, 493 Pinnacle, 35 appari\u00e9s, 17 pistes",
   "2026-12-17T02:47:06Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $",
   "2026-12-17T02:53:12Z foot : 47 matchs Polymarket, 493 Pinnacle, 36 appari\u00e9s, 19 pistes",
-  "2026-12-17T03:03:12Z foot : 49 matchs Polymarket, 493 Pinnacle, 37 appari\u00e9s, 20 pistes"
+  "2026-12-17T03:03:12Z foot : 49 matchs Polymarket, 493 Pinnacle, 37 appari\u00e9s, 20 pistes",
+  "2026-12-17T03:13:12Z foot : 49 matchs Polymarket, 493 Pinnacle, 37 appari\u00e9s, 20 pistes",
+  "2026-12-17T03:17:06Z COMBO PERDU (0/2 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $",
+  "2026-12-17T03:17:06Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $"
  ],
- "last_scan": "2026-12-17T03:03:06Z",
+ "last_scan": "2026-12-17T03:13:06Z",
  "odds_remaining": 378,
  "odds_used": 122,
  "watch": {
@@ -1564,7 +1564,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-17T03:03:12Z",
+   "at": "2026-12-17T03:13:12Z",
    "games": [
     {
      "slug": "isp-muc-mob-2026-12-17",
@@ -2039,8 +2039,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0325,
-        "away": 0.9675
+        "home": 0.037,
+        "away": 0.963
        },
        "pin": {},
        "edge": {},
@@ -2136,17 +2136,17 @@
      "pm": {
       "home": 0.505,
       "draw": 0.245,
-      "away": 0.245
+      "away": 0.255
      },
      "pin": {
-      "home": 0.51,
-      "draw": 0.2381,
-      "away": 0.2519
+      "home": 0.4934,
+      "draw": 0.244,
+      "away": 0.2627
      },
      "edge": {
-      "home": -0.0075,
-      "draw": -0.0161,
-      "away": -0.0023
+      "home": -0.0241,
+      "draw": -0.0103,
+      "away": -0.0018
      },
      "tok": {
       "home": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
@@ -2167,8 +2167,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.285,
-        "away": 0.715
+        "home": 0.275,
+        "away": 0.725
        },
        "pin": {},
        "edge": {},
@@ -2202,19 +2202,19 @@
      "start": "2026-12-17T20:00:00Z",
      "ligue": "UEFA - Conference League",
      "pm": {
-      "home": 0.585,
-      "draw": 0.22,
-      "away": 0.195
+      "home": 0.545,
+      "draw": 0.235,
+      "away": 0.215
      },
      "pin": {
-      "home": 0.5767,
-      "draw": 0.2208,
-      "away": 0.2026
+      "home": 0.5516,
+      "draw": 0.2279,
+      "away": 0.2205
      },
      "edge": {
-      "home": -0.0205,
-      "draw": -0.0078,
-      "away": -0.0003
+      "home": -0.0058,
+      "draw": -0.0161,
+      "away": -0.0029
      },
      "tok": {
       "home": "1275364222804860390001136959912816752334661076402273217882483646601694806016",
@@ -2235,8 +2235,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.35,
-        "away": 0.65
+        "home": 0.33,
+        "away": 0.67
        },
        "pin": {},
        "edge": {},
@@ -2363,8 +2363,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.21,
-        "away": 0.79
+        "home": 0.205,
+        "away": 0.795
        },
        "pin": {},
        "edge": {},
@@ -2755,8 +2755,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.385,
-        "away": 0.615
+        "home": 0.38,
+        "away": 0.62
        },
        "pin": {},
        "edge": {},
@@ -3715,8 +3715,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.25,
-        "away": 0.75
+        "home": 0.245,
+        "away": 0.755
        },
        "pin": {},
        "edge": {},
@@ -3830,8 +3830,8 @@
      "start": "2026-12-17T21:00:00Z",
      "ligue": "soccer-gtm",
      "pm": {
-      "home": 0.41,
-      "draw": 0.365,
+      "home": 0.405,
+      "draw": 0.325,
       "away": 0.28
      },
      "pin": {},
@@ -3869,8 +3869,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.46,
-        "under": 0.54
+        "over": 0.45,
+        "under": 0.55
        },
        "pin": {},
        "edge": {},
@@ -4592,7 +4592,7 @@
      "start": "2026-12-17T12:00:00Z",
      "ligue": "ASEAN - Club Championship",
      "pm": {
-      "home": 0.385,
+      "home": 0.375,
       "draw": 0.25,
       "away": 0.375
      },
@@ -4602,7 +4602,7 @@
       "away": 0.3414
      },
      "edge": {
-      "home": -0.0241,
+      "home": -0.014,
       "draw": 0.0264,
       "away": -0.0453
      },
@@ -4660,9 +4660,9 @@
      "start": "2026-12-17T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.425,
+      "home": 0.415,
       "draw": 0.51,
-      "away": 0.475
+      "away": 0.48
      },
      "pin": {},
      "edge": {},
@@ -4727,7 +4727,7 @@
      "ligue": "aze2-games",
      "pm": {
       "home": 0.495,
-      "draw": 0.495,
+      "draw": 0.49,
       "away": 0.495
      },
      "pin": {},
@@ -4753,117 +4753,12 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-17T03:03:06Z",
+  "pinnfeed": "2026-12-17T03:13:06Z",
   "oddsapi": "2026-12-17T01:03:06Z"
  },
  "combo_bankroll": 101.3196,
  "combo_start": 100.0,
- "combos_open": [
-  {
-   "id": "C13",
-   "n": 2,
-   "prix": 0.2426,
-   "cote": 4.12,
-   "prediction": 0.3166,
-   "ev": 0.3048,
-   "mise": 1.0,
-   "parts": 4.1215,
-   "gain_potentiel": 3.12,
-   "ouvert_le": "2026-12-17T00:00:07Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "col-bor-rfc1-2026-12-17",
-     "match": "FK Borac Banja Luka vs. R\u012bga FC",
-     "ligue": "UEFA - Conference League",
-     "start": "2026-12-17T20:00:00Z",
-     "role": "home",
-     "pick": "FK Borac Banja Luka",
-     "type": "victoire",
-     "token": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
-     "marche": "7663722",
-     "prix": 0.51,
-     "proba": 0.5167,
-     "resultat": null
-    },
-    {
-     "slug": "nba-sas-tor-2026-12-16",
-     "match": "Spurs vs. Raptors",
-     "ligue": "NBA",
-     "start": "2026-12-17T00:30:00Z",
-     "role": "away",
-     "pick": "Raptors",
-     "type": "victoire",
-     "token": "68378570667256832543413870366848617854039258854322532583959558444793942475877",
-     "marche": "7526256",
-     "prix": 0.43,
-     "proba": 0.6127,
-     "resultat": null
-    }
-   ]
-  },
-  {
-   "id": "C14",
-   "n": 3,
-   "prix": 0.1073,
-   "cote": 9.32,
-   "prediction": 0.1376,
-   "ev": 0.2825,
-   "mise": 1.0,
-   "parts": 9.3193,
-   "gain_potentiel": 8.32,
-   "ouvert_le": "2026-12-17T00:00:07Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "col-bor-rfc1-2026-12-17",
-     "match": "FK Borac Banja Luka vs. R\u012bga FC",
-     "ligue": "UEFA - Conference League",
-     "start": "2026-12-17T20:00:00Z",
-     "role": "home",
-     "pick": "FK Borac Banja Luka",
-     "type": "victoire",
-     "token": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
-     "marche": "7663722",
-     "prix": 0.51,
-     "proba": 0.5167,
-     "resultat": null
-    },
-    {
-     "slug": "col1-cab-isf-2026-12-16",
-     "match": "CA Bucaramanga vs. Independiente Santa Fe",
-     "ligue": "Colombia - Primera A",
-     "start": "2026-12-17T00:30:00Z",
-     "role": "home",
-     "pick": "CA Bucaramanga",
-     "type": "victoire",
-     "token": "1181365145749038113481326610161551936123346067805939300668289171216664625152",
-     "marche": "7784856",
-     "prix": 0.43,
-     "proba": 0.4347,
-     "resultat": null
-    },
-    {
-     "slug": "nba-sas-tor-2026-12-16",
-     "match": "Spurs vs. Raptors",
-     "ligue": "NBA",
-     "start": "2026-12-17T00:30:00Z",
-     "role": "away",
-     "pick": "Raptors",
-     "type": "victoire",
-     "token": "68378570667256832543413870366848617854039258854322532583959558444793942475877",
-     "marche": "7526256",
-     "prix": 0.43,
-     "proba": 0.6127,
-     "resultat": null
-    }
-   ]
-  }
- ],
+ "combos_open": [],
  "combos_closed": [
   {
    "id": "C3",
@@ -5486,6 +5381,110 @@
      "prix": 0.42,
      "proba": 0.4783,
      "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "n": 2,
+   "prix": 0.2426,
+   "cote": 4.12,
+   "prediction": 0.3166,
+   "ev": 0.3048,
+   "mise": 1.0,
+   "parts": 4.1215,
+   "gain_potentiel": 3.12,
+   "ouvert_le": "2026-12-17T00:00:07Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-17T03:17:06Z",
+   "legs": [
+    {
+     "slug": "col-bor-rfc1-2026-12-17",
+     "match": "FK Borac Banja Luka vs. R\u012bga FC",
+     "ligue": "UEFA - Conference League",
+     "start": "2026-12-17T20:00:00Z",
+     "role": "home",
+     "pick": "FK Borac Banja Luka",
+     "type": "victoire",
+     "token": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
+     "marche": "7663722",
+     "prix": 0.51,
+     "proba": 0.5167,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-tor-2026-12-16",
+     "match": "Spurs vs. Raptors",
+     "ligue": "NBA",
+     "start": "2026-12-17T00:30:00Z",
+     "role": "away",
+     "pick": "Raptors",
+     "type": "victoire",
+     "token": "68378570667256832543413870366848617854039258854322532583959558444793942475877",
+     "marche": "7526256",
+     "prix": 0.43,
+     "proba": 0.6127,
+     "resultat": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "n": 3,
+   "prix": 0.1073,
+   "cote": 9.32,
+   "prediction": 0.1376,
+   "ev": 0.2825,
+   "mise": 1.0,
+   "parts": 9.3193,
+   "gain_potentiel": 8.32,
+   "ouvert_le": "2026-12-17T00:00:07Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-17T03:17:06Z",
+   "legs": [
+    {
+     "slug": "col-bor-rfc1-2026-12-17",
+     "match": "FK Borac Banja Luka vs. R\u012bga FC",
+     "ligue": "UEFA - Conference League",
+     "start": "2026-12-17T20:00:00Z",
+     "role": "home",
+     "pick": "FK Borac Banja Luka",
+     "type": "victoire",
+     "token": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
+     "marche": "7663722",
+     "prix": 0.51,
+     "proba": 0.5167,
+     "resultat": null
+    },
+    {
+     "slug": "col1-cab-isf-2026-12-16",
+     "match": "CA Bucaramanga vs. Independiente Santa Fe",
+     "ligue": "Colombia - Primera A",
+     "start": "2026-12-17T00:30:00Z",
+     "role": "home",
+     "pick": "CA Bucaramanga",
+     "type": "victoire",
+     "token": "1181365145749038113481326610161551936123346067805939300668289171216664625152",
+     "marche": "7784856",
+     "prix": 0.43,
+     "proba": 0.4347,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-tor-2026-12-16",
+     "match": "Spurs vs. Raptors",
+     "ligue": "NBA",
+     "start": "2026-12-17T00:30:00Z",
+     "role": "away",
+     "pick": "Raptors",
+     "type": "victoire",
+     "token": "68378570667256832543413870366848617854039258854322532583959558444793942475877",
+     "marche": "7526256",
+     "prix": 0.43,
+     "proba": 0.6127,
+     "resultat": 0.0
     }
    ]
   }
@@ -6570,8 +6569,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-17T03:03:06Z",
-  "last_totals": "2026-12-17T02:44:06Z",
+  "last_watch": "2026-12-17T03:13:06Z",
+  "last_totals": "2026-12-17T03:14:06Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
