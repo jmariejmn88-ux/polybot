@@ -25,28 +25,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179749700655",
-   "sport": "foot",
-   "ligue": "Netherlands - Cup",
-   "match": "SV Excelsior'31 vs. NEC",
-   "evt": "nlc-se-nec-2026-12-17",
-   "coup_envoi": "2026-12-17T17:45:00Z",
-   "selection": "NEC \u2014 NON",
-   "token": "1137940255625360166797774761028061390956870435340380997893332464069163090433",
-   "marche": "7576176",
-   "prix": 0.12,
-   "cout_part": 0.1253,
-   "parts": 15.9642,
-   "mise": 2.0,
-   "proba_pinnacle": 0.1579,
-   "avantage": 0.0326,
-   "kelly": 0.0093,
-   "ouvert_le": "2026-12-17T08:43:26Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179753363456",
    "sport": "foot",
    "ligue": "France - Cup",
@@ -1279,13 +1257,34 @@
    "statut": "gagn\u00e9",
    "gain": 3.1424,
    "regle_le": "2026-12-17T15:20:43Z"
+  },
+  {
+   "id": "S179749700655",
+   "sport": "foot",
+   "ligue": "Netherlands - Cup",
+   "match": "SV Excelsior'31 vs. NEC",
+   "evt": "nlc-se-nec-2026-12-17",
+   "coup_envoi": "2026-12-17T17:45:00Z",
+   "selection": "NEC \u2014 NON",
+   "token": "1137940255625360166797774761028061390956870435340380997893332464069163090433",
+   "marche": "7576176",
+   "prix": 0.12,
+   "cout_part": 0.1253,
+   "parts": 15.9642,
+   "mise": 2.0,
+   "proba_pinnacle": 0.1579,
+   "avantage": 0.0326,
+   "kelly": 0.0093,
+   "ouvert_le": "2026-12-17T08:43:26Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-17T20:58:54Z"
   }
  ],
  "pinn_calls": {
   "2026-12-17": 379
  },
  "log": [
-  "2026-12-16T16:13:04Z foot : 67 matchs Polymarket, 527 Pinnacle, 56 appari\u00e9s, 34 pistes",
   "2026-12-16T16:13:08Z PARI foot Shan United vs. Port FC / Port FC \u2014 NON @ 0.140 (Pinnacle 19.0%, avantage +4.4%) mise 2.00 $",
   "2026-12-16T16:23:04Z foot : 67 matchs Polymarket, 526 Pinnacle, 55 appari\u00e9s, 31 pistes",
   "2026-12-16T16:33:04Z foot : 67 matchs Polymarket, 524 Pinnacle, 55 appari\u00e9s, 32 pistes",
@@ -1484,7 +1483,8 @@
   "2026-12-17T20:33:55Z foot : 71 matchs Polymarket, 654 Pinnacle, 60 appari\u00e9s, 7 pistes",
   "2026-12-17T20:43:55Z foot : 72 matchs Polymarket, 656 Pinnacle, 62 appari\u00e9s, 13 pistes",
   "2026-12-17T20:43:55Z PARI foot Melbourne City FC vs. Melbourne Victory FC / Melbourne City FC \u2014 OUI @ 0.370 (Pinnacle 49.4%, avantage +11.3%) mise 2.00 $",
-  "2026-12-17T20:53:52Z foot : 71 matchs Polymarket, 655 Pinnacle, 60 appari\u00e9s, 7 pistes"
+  "2026-12-17T20:53:52Z foot : 71 matchs Polymarket, 655 Pinnacle, 60 appari\u00e9s, 7 pistes",
+  "2026-12-17T20:58:54Z PERDU SV Excelsior'31 vs. NEC / NEC \u2014 NON : -2.00 $ \u2192 bankroll 60.05 $"
  ],
  "last_scan": "2026-12-17T20:53:43Z",
  "odds_remaining": 372,
