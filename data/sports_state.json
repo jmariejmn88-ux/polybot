@@ -1,29 +1,7 @@
 {
- "bankroll": 59.0469,
+ "bankroll": 64.0469,
  "start_bankroll": 100.0,
  "open": [
-  {
-   "id": "S179743998752",
-   "sport": "foot",
-   "ligue": "ASEAN - Club Championship",
-   "match": "Persib Bandung vs. Johor Darul Ta'zim",
-   "evt": "aseanc-pba-joh-2026-12-17",
-   "coup_envoi": "2026-12-17T12:00:00Z",
-   "selection": "Persib Bandung \u2014 NON",
-   "token": "1107430771008639782915131475823921753133484139036116815333209479200934723585",
-   "marche": "7862949",
-   "prix": 0.36,
-   "cout_part": 0.3715,
-   "parts": 5.0,
-   "mise": 1.8576,
-   "proba_pinnacle": 0.408,
-   "avantage": 0.0365,
-   "kelly": 0.0145,
-   "ouvert_le": "2026-12-16T16:53:07Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
   {
    "id": "S179749400754",
    "sport": "foot",
@@ -1235,13 +1213,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-17T14:06:29Z"
+  },
+  {
+   "id": "S179743998752",
+   "sport": "foot",
+   "ligue": "ASEAN - Club Championship",
+   "match": "Persib Bandung vs. Johor Darul Ta'zim",
+   "evt": "aseanc-pba-joh-2026-12-17",
+   "coup_envoi": "2026-12-17T12:00:00Z",
+   "selection": "Persib Bandung \u2014 NON",
+   "token": "1107430771008639782915131475823921753133484139036116815333209479200934723585",
+   "marche": "7862949",
+   "prix": 0.36,
+   "cout_part": 0.3715,
+   "parts": 5.0,
+   "mise": 1.8576,
+   "proba_pinnacle": 0.408,
+   "avantage": 0.0365,
+   "kelly": 0.0145,
+   "ouvert_le": "2026-12-16T16:53:07Z",
+   "statut": "gagn\u00e9",
+   "gain": 3.1424,
+   "regle_le": "2026-12-17T15:20:43Z"
   }
  ],
  "pinn_calls": {
   "2026-12-17": 277
  },
  "log": [
-  "2026-12-16T10:12:40Z foot : 75 matchs Polymarket, 580 Pinnacle, 63 appari\u00e9s, 33 pistes",
   "2026-12-16T10:22:40Z foot : 75 matchs Polymarket, 578 Pinnacle, 63 appari\u00e9s, 34 pistes",
   "2026-12-16T10:32:55Z foot : 75 matchs Polymarket, 578 Pinnacle, 63 appari\u00e9s, 33 pistes",
   "2026-12-16T10:42:59Z foot : 75 matchs Polymarket, 578 Pinnacle, 63 appari\u00e9s, 31 pistes",
@@ -1440,7 +1439,8 @@
   "2026-12-17T14:43:41Z foot : 84 matchs Polymarket, 653 Pinnacle, 69 appari\u00e9s, 18 pistes",
   "2026-12-17T14:53:40Z foot : 84 matchs Polymarket, 652 Pinnacle, 69 appari\u00e9s, 17 pistes",
   "2026-12-17T15:03:42Z foot : 84 matchs Polymarket, 650 Pinnacle, 69 appari\u00e9s, 16 pistes",
-  "2026-12-17T15:13:59Z foot : 84 matchs Polymarket, 663 Pinnacle, 69 appari\u00e9s, 17 pistes"
+  "2026-12-17T15:13:59Z foot : 84 matchs Polymarket, 663 Pinnacle, 69 appari\u00e9s, 17 pistes",
+  "2026-12-17T15:20:43Z GAGN\u00c9 Persib Bandung vs. Johor Darul Ta'zim / Persib Bandung \u2014 NON : +3.14 $ \u2192 bankroll 64.05 $"
  ],
  "last_scan": "2026-12-17T15:13:43Z",
  "odds_remaining": 374,

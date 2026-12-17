@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T15:19:43Z
+Mis à jour : 2026-12-17T15:20:43Z
 
-- Bankroll disponible : **59.05 $** (départ 100 $)
-- En jeu : 3 pari(s), 5.86 $
-- Réglés : 53 (gagnés 13, perdus 40)
-- Résultat réel : **-35.10 $** (ROI -31.7%)
-- Résultat « attendu » selon Pinnacle : +17.30 $
+- Bankroll disponible : **64.05 $** (départ 100 $)
+- En jeu : 2 pari(s), 4.00 $
+- Réglés : 54 (gagnés 14, perdus 40)
+- Résultat réel : **-31.95 $** (ROI -28.4%)
+- Résultat « attendu » selon Pinnacle : +17.49 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| Persib Bandung vs. Johor Darul Ta'zim (2026-12-17T12:00) | Persib Bandung — NON | 0.36 | 41% | 1.86 $ |
 | Stade Bordelais vs. FC Lorient (2026-12-18T19:45) | FC Lorient — NON | 0.11 | 15% | 2.00 $ |
 | SV Excelsior'31 vs. NEC (2026-12-17T17:45) | NEC — NON | 0.12 | 16% | 2.00 $ |
 
@@ -22,6 +21,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
 | Sabah Masazir vs. Sumqayit FK | Sabah Masazir — NON | perdu | -2.00 $ |
 | Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 | Norway vs. Wales | Norway — NON | perdu | -2.00 $ |
-| Ballymena United vs. Larne FC | Draw (Ballymena United vs. Larne FC) — NON | perdu | -3.65 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 277 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 374 / 500
