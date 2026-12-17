@@ -1172,12 +1172,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 48
+  "2026-12-17": 51
  },
  "log": [
-  "2026-12-15T19:57:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-15T20:07:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-15T20:17:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T20:27:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T20:37:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T20:47:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1374,9 +1371,12 @@
   "2026-12-17T02:03:12Z foot : 46 matchs Polymarket, 489 Pinnacle, 35 appari\u00e9s, 18 pistes",
   "2026-12-17T02:13:12Z foot : 46 matchs Polymarket, 489 Pinnacle, 35 appari\u00e9s, 18 pistes",
   "2026-12-17T02:23:12Z foot : 46 matchs Polymarket, 490 Pinnacle, 35 appari\u00e9s, 19 pistes",
-  "2026-12-17T02:33:12Z foot : 46 matchs Polymarket, 491 Pinnacle, 35 appari\u00e9s, 17 pistes"
+  "2026-12-17T02:33:12Z foot : 46 matchs Polymarket, 491 Pinnacle, 35 appari\u00e9s, 17 pistes",
+  "2026-12-17T02:42:06Z COMBO PERDU (0/2 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $",
+  "2026-12-17T02:43:13Z foot : 46 matchs Polymarket, 493 Pinnacle, 35 appari\u00e9s, 17 pistes",
+  "2026-12-17T02:47:06Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $"
  ],
- "last_scan": "2026-12-17T02:33:06Z",
+ "last_scan": "2026-12-17T02:43:06Z",
  "odds_remaining": 378,
  "odds_used": 122,
  "watch": {
@@ -1564,7 +1564,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-17T02:33:12Z",
+   "at": "2026-12-17T02:43:13Z",
    "games": [
     {
      "slug": "isp-muc-mob-2026-12-17",
@@ -1749,8 +1749,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.265,
+        "away": 0.735
        },
        "pin": {},
        "edge": {},
@@ -2007,7 +2007,7 @@
      "ligue": "Spain - Copa del Rey",
      "pm": {
       "home": 0.015,
-      "draw": 0.033,
+      "draw": 0.0325,
       "away": 0.9545
      },
      "pin": {
@@ -2017,7 +2017,7 @@
      },
      "edge": {
       "home": 0.0065,
-      "draw": 0.0034,
+      "draw": 0.0039,
       "away": -0.0169
      },
      "tok": {
@@ -2039,8 +2039,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.048,
-        "away": 0.952
+        "home": 0.0465,
+        "away": 0.9535
        },
        "pin": {},
        "edge": {},
@@ -3399,7 +3399,7 @@
      "ligue": "England - EFL Cup",
      "pm": {
       "home": 0.075,
-      "draw": 0.155,
+      "draw": 0.16,
       "away": 0.765
      },
      "pin": {
@@ -3409,7 +3409,7 @@
      },
      "edge": {
       "home": 0.0045,
-      "draw": 0.0012,
+      "draw": -0.004,
       "away": -0.0197
      },
      "tok": {
@@ -3682,19 +3682,19 @@
      "start": "2026-12-17T19:00:00Z",
      "ligue": "Portugal - Cup",
      "pm": {
-      "home": 0.085,
-      "draw": 0.16,
+      "home": 0.08,
+      "draw": 0.155,
       "away": 0.765
      },
      "pin": {
-      "home": 0.1004,
-      "draw": 0.1683,
-      "away": 0.7313
+      "home": 0.095,
+      "draw": 0.1631,
+      "away": 0.7419
      },
      "edge": {
-      "home": 0.0115,
-      "draw": 0.0015,
-      "away": -0.0426
+      "home": 0.0113,
+      "draw": 0.0016,
+      "away": -0.032
      },
      "tok": {
       "home": "1077196437583100497689996724704576984728119866707337440809288814857732227072",
@@ -3715,8 +3715,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.245,
-        "away": 0.755
+        "home": 0.25,
+        "away": 0.75
        },
        "pin": {},
        "edge": {},
@@ -3783,16 +3783,16 @@
       "spread": {
        "line": -2.5,
        "pm": {
-        "home": 0.48,
-        "away": 0.52
+        "home": 0.485,
+        "away": 0.515
        },
        "pin": {
         "home": 0.4848,
         "away": 0.5152
        },
        "edge": {
-        "home": -0.0077,
-        "away": -0.0173
+        "home": -0.0127,
+        "away": -0.0123
        },
        "mid": "7810196",
        "tok": {
@@ -3830,9 +3830,9 @@
      "start": "2026-12-17T21:00:00Z",
      "ligue": "soccer-gtm",
      "pm": {
-      "home": 0.395,
-      "draw": 0.34,
-      "away": 0.305
+      "home": 0.415,
+      "draw": 0.375,
+      "away": 0.28
      },
      "pin": {},
      "edge": {},
@@ -3869,8 +3869,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.45,
-        "under": 0.55
+        "over": 0.455,
+        "under": 0.545
        },
        "pin": {},
        "edge": {},
@@ -4329,16 +4329,16 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.505,
-        "away": 0.495
+        "home": 0.51,
+        "away": 0.49
        },
        "pin": {
         "home": 0.4978,
         "away": 0.5022
        },
        "edge": {
-        "home": -0.0197,
-        "away": -0.0053
+        "home": -0.0247,
+        "away": -0.0003
        },
        "mid": "7822406",
        "tok": {
@@ -4513,8 +4513,8 @@
      "ligue": "aze2-games",
      "pm": {
       "home": 0.23,
-      "draw": 0.255,
-      "away": 0.725
+      "draw": 0.26,
+      "away": 0.73
      },
      "pin": {},
      "edge": {},
@@ -4574,116 +4574,12 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-17T02:33:06Z",
+  "pinnfeed": "2026-12-17T02:43:06Z",
   "oddsapi": "2026-12-17T01:03:06Z"
  },
  "combo_bankroll": 101.3196,
  "combo_start": 100.0,
  "combos_open": [
-  {
-   "id": "C11",
-   "n": 2,
-   "prix": 0.2044,
-   "cote": 4.89,
-   "prediction": 0.2268,
-   "ev": 0.1097,
-   "mise": 1.0,
-   "parts": 4.8931,
-   "gain_potentiel": 3.89,
-   "ouvert_le": "2026-12-16T15:33:03Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "nba-mia-mem-2026-12-16",
-     "match": "Heat vs. Grizzlies",
-     "ligue": "NBA",
-     "start": "2026-12-17T01:00:00Z",
-     "role": "away",
-     "pick": "Grizzlies",
-     "type": "victoire",
-     "token": "36021256214845283979980777291977034842446638933113755607521297828552878959112",
-     "marche": "7526269",
-     "prix": 0.46,
-     "proba": 0.4718,
-     "resultat": null
-    },
-    {
-     "slug": "nba-gsw-ind-2026-12-16",
-     "match": "Warriors vs. Pacers",
-     "ligue": "NBA",
-     "start": "2026-12-17T00:00:00Z",
-     "role": "home",
-     "pick": "Warriors",
-     "type": "victoire",
-     "token": "98907593001477892954204136796949476549701879116258810649096918247603003966850",
-     "marche": "7526236",
-     "prix": 0.4,
-     "proba": 0.4807,
-     "resultat": null
-    }
-   ]
-  },
-  {
-   "id": "C12",
-   "n": 3,
-   "prix": 0.1433,
-   "cote": 6.98,
-   "prediction": 0.1574,
-   "ev": 0.0985,
-   "mise": 1.0,
-   "parts": 6.977,
-   "gain_potentiel": 5.98,
-   "ouvert_le": "2026-12-16T18:53:06Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "nba-mia-mem-2026-12-16",
-     "match": "Heat vs. Grizzlies",
-     "ligue": "NBA",
-     "start": "2026-12-17T01:00:00Z",
-     "role": "home",
-     "pick": "Heat",
-     "type": "victoire",
-     "token": "14076448312949743306210047283312247944681373496720428209424257093614107945952",
-     "marche": "7526269",
-     "prix": 0.53,
-     "proba": 0.5369,
-     "resultat": null
-    },
-    {
-     "slug": "nba-cle-orl-2026-12-16",
-     "match": "Cavaliers vs. Magic",
-     "ligue": "NBA",
-     "start": "2026-12-17T00:00:00Z",
-     "role": "away",
-     "pick": "Magic",
-     "type": "victoire",
-     "token": "37095839611076104326718900932443536057695409786555571969287286957186292330276",
-     "marche": "7526243",
-     "prix": 0.57,
-     "proba": 0.6131,
-     "resultat": null
-    },
-    {
-     "slug": "nba-sas-tor-2026-12-16",
-     "match": "Spurs vs. Raptors",
-     "ligue": "NBA",
-     "start": "2026-12-17T00:30:00Z",
-     "role": "home",
-     "pick": "Spurs",
-     "type": "victoire",
-     "token": "107347624352758528928158476286536087765771848805241321687073936509320397226676",
-     "marche": "7526256",
-     "prix": 0.42,
-     "proba": 0.4783,
-     "resultat": null
-    }
-   ]
-  },
   {
    "id": "C13",
    "n": 2,
@@ -5307,6 +5203,110 @@
      "prix": 0.52,
      "proba": 0.5756,
      "resultat": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "n": 2,
+   "prix": 0.2044,
+   "cote": 4.89,
+   "prediction": 0.2268,
+   "ev": 0.1097,
+   "mise": 1.0,
+   "parts": 4.8931,
+   "gain_potentiel": 3.89,
+   "ouvert_le": "2026-12-16T15:33:03Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-17T02:42:06Z",
+   "legs": [
+    {
+     "slug": "nba-mia-mem-2026-12-16",
+     "match": "Heat vs. Grizzlies",
+     "ligue": "NBA",
+     "start": "2026-12-17T01:00:00Z",
+     "role": "away",
+     "pick": "Grizzlies",
+     "type": "victoire",
+     "token": "36021256214845283979980777291977034842446638933113755607521297828552878959112",
+     "marche": "7526269",
+     "prix": 0.46,
+     "proba": 0.4718,
+     "resultat": null
+    },
+    {
+     "slug": "nba-gsw-ind-2026-12-16",
+     "match": "Warriors vs. Pacers",
+     "ligue": "NBA",
+     "start": "2026-12-17T00:00:00Z",
+     "role": "home",
+     "pick": "Warriors",
+     "type": "victoire",
+     "token": "98907593001477892954204136796949476549701879116258810649096918247603003966850",
+     "marche": "7526236",
+     "prix": 0.4,
+     "proba": 0.4807,
+     "resultat": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "n": 3,
+   "prix": 0.1433,
+   "cote": 6.98,
+   "prediction": 0.1574,
+   "ev": 0.0985,
+   "mise": 1.0,
+   "parts": 6.977,
+   "gain_potentiel": 5.98,
+   "ouvert_le": "2026-12-16T18:53:06Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2026-12-17T02:47:06Z",
+   "legs": [
+    {
+     "slug": "nba-mia-mem-2026-12-16",
+     "match": "Heat vs. Grizzlies",
+     "ligue": "NBA",
+     "start": "2026-12-17T01:00:00Z",
+     "role": "home",
+     "pick": "Heat",
+     "type": "victoire",
+     "token": "14076448312949743306210047283312247944681373496720428209424257093614107945952",
+     "marche": "7526269",
+     "prix": 0.53,
+     "proba": 0.5369,
+     "resultat": null
+    },
+    {
+     "slug": "nba-cle-orl-2026-12-16",
+     "match": "Cavaliers vs. Magic",
+     "ligue": "NBA",
+     "start": "2026-12-17T00:00:00Z",
+     "role": "away",
+     "pick": "Magic",
+     "type": "victoire",
+     "token": "37095839611076104326718900932443536057695409786555571969287286957186292330276",
+     "marche": "7526243",
+     "prix": 0.57,
+     "proba": 0.6131,
+     "resultat": 0.0
+    },
+    {
+     "slug": "nba-sas-tor-2026-12-16",
+     "match": "Spurs vs. Raptors",
+     "ligue": "NBA",
+     "start": "2026-12-17T00:30:00Z",
+     "role": "home",
+     "pick": "Spurs",
+     "type": "victoire",
+     "token": "107347624352758528928158476286536087765771848805241321687073936509320397226676",
+     "marche": "7526256",
+     "prix": 0.42,
+     "proba": 0.4783,
+     "resultat": null
     }
    ]
   }
@@ -6391,8 +6391,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-17T02:33:06Z",
-  "last_totals": "2026-12-17T02:14:06Z",
+  "last_watch": "2026-12-17T02:43:06Z",
+  "last_totals": "2026-12-17T02:44:06Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
