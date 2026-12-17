@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T15:49:43Z
+Mis à jour : 2026-12-17T15:55:43Z
 
 - Bankroll disponible : **64.05 $** (départ 100 $)
 - En jeu : 2 pari(s), 4.00 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 | Norway vs. Wales | Norway — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 286 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 289 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 374 / 500
