@@ -11672,14 +11672,6 @@
     }
   ],
   "log": [
-    "2026-12-17 16:20:43 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 16:20:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-17 16:21:43 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 16:21:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-17 16:22:43 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 16:22:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-17 16:23:43 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 16:23:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 16:24:43 UTC  — exécution — MODE : PAPER",
     "2026-12-17 16:24:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 16:25:43 UTC  — exécution — MODE : PAPER",
@@ -11971,7 +11963,15 @@
     "2026-12-17 18:48:43 UTC  — exécution — MODE : PAPER",
     "2026-12-17 18:48:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 18:49:43 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 18:49:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain"
+    "2026-12-17 18:49:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-17 18:50:43 UTC  — exécution — MODE : PAPER",
+    "2026-12-17 18:50:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-17 18:51:43 UTC  — exécution — MODE : PAPER",
+    "2026-12-17 18:51:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-17 18:52:43 UTC  — exécution — MODE : PAPER",
+    "2026-12-17 18:52:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-17 18:53:43 UTC  — exécution — MODE : PAPER",
+    "2026-12-17 18:53:43 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain"
   ],
   "halted": false,
   "last_report": "2026-12-16",
