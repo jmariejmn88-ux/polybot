@@ -1172,10 +1172,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 54
+  "2026-12-17": 57
  },
  "log": [
-  "2026-12-15T20:37:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T20:47:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T20:57:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T21:07:01Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1374,9 +1373,10 @@
   "2026-12-17T02:42:06Z COMBO PERDU (0/2 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $",
   "2026-12-17T02:43:13Z foot : 46 matchs Polymarket, 493 Pinnacle, 35 appari\u00e9s, 17 pistes",
   "2026-12-17T02:47:06Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 101.32 $",
-  "2026-12-17T02:53:12Z foot : 47 matchs Polymarket, 493 Pinnacle, 36 appari\u00e9s, 19 pistes"
+  "2026-12-17T02:53:12Z foot : 47 matchs Polymarket, 493 Pinnacle, 36 appari\u00e9s, 19 pistes",
+  "2026-12-17T03:03:12Z foot : 49 matchs Polymarket, 493 Pinnacle, 37 appari\u00e9s, 20 pistes"
  ],
- "last_scan": "2026-12-17T02:53:06Z",
+ "last_scan": "2026-12-17T03:03:06Z",
  "odds_remaining": 378,
  "odds_used": 122,
  "watch": {
@@ -1564,7 +1564,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-17T02:53:12Z",
+   "at": "2026-12-17T03:03:12Z",
    "games": [
     {
      "slug": "isp-muc-mob-2026-12-17",
@@ -1858,7 +1858,7 @@
      "start": "2026-12-17T18:00:00Z",
      "ligue": "Spain - Copa del Rey",
      "pm": {
-      "home": 0.35,
+      "home": 0.345,
       "draw": 0.285,
       "away": 0.36
      },
@@ -1868,7 +1868,7 @@
       "away": 0.3595
      },
      "edge": {
-      "home": -0.0138,
+      "home": -0.0087,
       "draw": -0.0023,
       "away": -0.012
      },
@@ -1965,8 +1965,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.055,
-        "away": 0.945
+        "home": 0.06,
+        "away": 0.94
        },
        "pin": {},
        "edge": {},
@@ -2039,8 +2039,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0465,
-        "away": 0.9535
+        "home": 0.0325,
+        "away": 0.9675
        },
        "pin": {},
        "edge": {},
@@ -2445,8 +2445,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.535,
-        "under": 0.465
+        "over": 0.53,
+        "under": 0.47
        },
        "pin": {},
        "edge": {},
@@ -2861,14 +2861,14 @@
       "away": 0.135
      },
      "pin": {
-      "home": 0.6616,
-      "draw": 0.1972,
-      "away": 0.1412
+      "home": 0.6646,
+      "draw": 0.1961,
+      "away": 0.1394
      },
      "edge": {
-      "home": -0.0243,
-      "draw": -0.0057,
-      "away": 0.0003
+      "home": -0.0214,
+      "draw": -0.0068,
+      "away": -0.0015
      },
      "tok": {
       "home": "990521581249226624162886032932529110391436838506687273453880840460039094272",
@@ -2889,8 +2889,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.435,
-        "away": 0.565
+        "home": 0.44,
+        "away": 0.56
        },
        "pin": {},
        "edge": {},
@@ -3546,7 +3546,7 @@
      "start": "2026-12-17T14:45:00Z",
      "ligue": "Saudi Arabia - Pro League",
      "pm": {
-      "home": 0.16,
+      "home": 0.165,
       "draw": 0.195,
       "away": 0.645
      },
@@ -3556,7 +3556,7 @@
       "away": 0.6465
      },
      "edge": {
-      "home": 0.0,
+      "home": -0.0052,
       "draw": -0.0161,
       "away": -0.0099
      },
@@ -3616,17 +3616,17 @@
      "pm": {
       "home": 0.925,
       "draw": 0.045,
-      "away": 0.0245
+      "away": 0.0225
      },
      "pin": {
-      "home": 0.9118,
-      "draw": 0.0524,
-      "away": 0.0358
+      "home": 0.9115,
+      "draw": 0.0526,
+      "away": 0.0359
      },
      "edge": {
-      "home": -0.0167,
-      "draw": 0.0053,
-      "away": 0.0101
+      "home": -0.017,
+      "draw": 0.0054,
+      "away": 0.0123
      },
      "tok": {
       "home": "1230369910055985766450051650281451141968383610240779120260590723018937860096",
@@ -3830,9 +3830,9 @@
      "start": "2026-12-17T21:00:00Z",
      "ligue": "soccer-gtm",
      "pm": {
-      "home": 0.415,
-      "draw": 0.36,
-      "away": 0.295
+      "home": 0.41,
+      "draw": 0.365,
+      "away": 0.28
      },
      "pin": {},
      "edge": {},
@@ -4074,6 +4074,80 @@
        "tok": {
         "over": "495173355539867146031759478239454203446535187403518882361813927605164834816",
         "under": "495173355539867146031759478239454203446535187403518882361813927605164834817"
+       }
+      }
+     }
+    },
+    {
+     "slug": "rou1-ffc-fap-2026-12-18",
+     "match": "FCV Farul Constan\u0163a vs. FC Arge\u0219 Pite\u0219ti",
+     "t1": "FCV Farul Constan\u0163a",
+     "t2": "FC Arge\u0219 Pite\u0219ti",
+     "start": "2026-12-18T15:00:00Z",
+     "ligue": "Romania - Liga 1",
+     "pm": {
+      "home": 0.475,
+      "draw": 0.265,
+      "away": 0.265
+     },
+     "pin": {
+      "home": 0.4699,
+      "draw": 0.2602,
+      "away": 0.2699
+     },
+     "edge": {
+      "home": -0.0175,
+      "draw": -0.0145,
+      "away": -0.0049
+     },
+     "tok": {
+      "home": "1026825822102708417129267069433806330265249230199478680047178066605876707328",
+      "draw": "1026825822102708417129267069433806330265249230199478680047178066605876707584",
+      "away": "1026825822102708417129267069433806330265249230199478680047178066605876707840"
+     },
+     "mid": {
+      "home": "7818357",
+      "draw": "7818358",
+      "away": "7818359"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.23,
+        "away": 0.77
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7834882",
+       "tok": {
+        "home": "467533897068068001941422109071413441853919024628244027089209956253954998272",
+        "away": "467533897068068001941422109071413441853919024628244027089209956253954998273"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.475,
+        "under": 0.525
+       },
+       "pin": {
+        "over": 0.4776,
+        "under": 0.5224
+       },
+       "edge": {
+        "over": -0.0099,
+        "under": -0.0151
+       },
+       "mid": "7834894",
+       "tok": {
+        "over": "765789864341115697786148814942993504038204396338995755546309173389780058112",
+        "under": "765789864341115697786148814942993504038204396338995755546309173389780058113"
        }
       }
      }
@@ -4343,16 +4417,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.51,
-        "under": 0.49
+        "over": 0.52,
+        "under": 0.48
        },
        "pin": {
         "over": 0.5171,
         "under": 0.4829
        },
        "edge": {
-        "over": -0.0054,
-        "under": -0.0196
+        "over": -0.0154,
+        "under": -0.0096
        },
        "mid": "7822455",
        "tok": {
@@ -4518,7 +4592,7 @@
      "start": "2026-12-17T12:00:00Z",
      "ligue": "ASEAN - Club Championship",
      "pm": {
-      "home": 0.37,
+      "home": 0.385,
       "draw": 0.25,
       "away": 0.375
      },
@@ -4528,7 +4602,7 @@
       "away": 0.3414
      },
      "edge": {
-      "home": -0.0089,
+      "home": -0.0241,
       "draw": 0.0264,
       "away": -0.0453
      },
@@ -4588,7 +4662,7 @@
      "pm": {
       "home": 0.425,
       "draw": 0.51,
-      "away": 0.47
+      "away": 0.475
      },
      "pin": {},
      "edge": {},
@@ -4643,12 +4717,43 @@
        }
       }
      }
+    },
+    {
+     "slug": "aze2-mba-kha-2026-12-17",
+     "match": "Moik Baku vs. Khankendi FK",
+     "t1": "Moik Baku",
+     "t2": "Khankendi FK",
+     "start": "2026-12-17T10:00:00Z",
+     "ligue": "aze2-games",
+     "pm": {
+      "home": 0.495,
+      "draw": 0.495,
+      "away": 0.495
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "1233785245831619717886006930870704283347125619654492832259467315966445092864",
+      "draw": "1233785245831619717886006930870704283347125619654492832259467315966445093120",
+      "away": "1233785245831619717886006930870704283347125619654492832259467315966445093376"
+     },
+     "mid": {
+      "home": "7874778",
+      "draw": "7874779",
+      "away": "7874780"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
     }
    ]
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-17T02:53:06Z",
+  "pinnfeed": "2026-12-17T03:03:06Z",
   "oddsapi": "2026-12-17T01:03:06Z"
  },
  "combo_bankroll": 101.3196,
@@ -6465,7 +6570,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-17T02:53:06Z",
+  "last_watch": "2026-12-17T03:03:06Z",
   "last_totals": "2026-12-17T02:44:06Z",
   "bilan": {
    "laliga_outsiders": {
