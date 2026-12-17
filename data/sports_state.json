@@ -1172,10 +1172,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 105
+  "2026-12-17": 106
  },
  "log": [
-  "2026-12-15T23:47:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-15T23:57:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-16T00:07:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-16T00:17:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1374,7 +1373,8 @@
   "2026-12-17T05:13:24Z foot : 56 matchs Polymarket, 443 Pinnacle, 26 appari\u00e9s, 16 pistes",
   "2026-12-17T05:23:25Z foot : 56 matchs Polymarket, 449 Pinnacle, 29 appari\u00e9s, 17 pistes",
   "2026-12-17T05:33:24Z foot : 59 matchs Polymarket, 451 Pinnacle, 33 appari\u00e9s, 16 pistes",
-  "2026-12-17T05:43:24Z foot : 59 matchs Polymarket, 457 Pinnacle, 35 appari\u00e9s, 16 pistes"
+  "2026-12-17T05:43:24Z foot : 59 matchs Polymarket, 457 Pinnacle, 35 appari\u00e9s, 16 pistes",
+  "2026-12-17T05:44:18Z LABO Serie B \u2013 moins de 2,5 buts : Hellas Verona FC vs. US Cremonese / Moins de 2,5 buts @ 0.500 (Pinnacle 49%, \u00e9cart -2.4%)"
  ],
  "last_scan": "2026-12-17T05:43:16Z",
  "odds_remaining": 377,
@@ -5966,7 +5966,29 @@
  ],
  "combo_try": "2026-12-16T23:53:06Z",
  "lab": {
-  "open": [],
+  "open": [
+   {
+    "id": "L52",
+    "strategie": "serieb_under25",
+    "slug": "itsb-ver-cre-2026-12-18-more-markets",
+    "match": "Hellas Verona FC vs. US Cremonese",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-18T19:30:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "612619204578653719915720270540381789658513876032339159157908547790585200641",
+    "marche": "7826323",
+    "prix": 0.5,
+    "cout_part": 0.5125,
+    "parts": 1.9512,
+    "mise": 1.0,
+    "proba_pinnacle": 0.488,
+    "ecart_pinnacle": -0.0245,
+    "ouvert_le": "2026-12-17T05:44:18Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   }
+  ],
   "closed": [
    {
     "id": "L4",
@@ -7045,7 +7067,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-17T05:43:16Z",
-  "last_totals": "2026-12-17T05:14:16Z",
+  "last_totals": "2026-12-17T05:44:16Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -7057,11 +7079,11 @@
    },
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
-    "paris": 40,
+    "paris": 41,
     "regles": 40,
     "gagnes": 20,
     "gain": -2.16,
-    "ecart_moyen": -0.0249
+    "ecart_moyen": -0.0248
    }
   }
  }
