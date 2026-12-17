@@ -11672,8 +11672,6 @@
     }
   ],
   "log": [
-    "2026-12-17 01:21:06 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 01:21:06 UTC  BTC ouverture 44,527.13 spot 44,482.20 σ/min 0.124% → P(Up) modèle 0.38 (brut 0.39, marché 0.36) | pas d'avantage suffisant (+0.031 sur Up à 0.33)",
     "2026-12-17 01:21:07 UTC  ETH ouverture 1,376.84 spot 1,376.18 σ/min 0.114% → P(Up) modèle 0.42 (brut 0.44, marché 0.40) | pas d'avantage suffisant (+0.022 sur Up à 0.38)",
     "2026-12-17 01:22:06 UTC  — exécution — MODE : PAPER",
     "2026-12-17 01:22:06 UTC  BTC ouverture 44,527.13 spot 44,513.31 σ/min 0.123% → P(Up) modèle 0.41 (brut 0.46, marché 0.36) | pas d'avantage suffisant (-0.003 sur Up à 0.40)",
@@ -11971,7 +11969,9 @@
     "2026-12-17 03:41:06 UTC  — exécution — MODE : PAPER",
     "2026-12-17 03:41:06 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 03:42:06 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 03:42:06 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain"
+    "2026-12-17 03:42:06 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-17 03:43:16 UTC  — exécution — MODE : PAPER",
+    "2026-12-17 03:43:16 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain"
   ],
   "halted": false,
   "last_report": "2026-12-16",
