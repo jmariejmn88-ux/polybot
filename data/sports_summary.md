@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T05:49:16Z
+Mis à jour : 2026-12-17T05:53:26Z
 
-- Bankroll disponible : **65.05 $** (départ 100 $)
-- En jeu : 2 pari(s), 3.86 $
+- Bankroll disponible : **63.05 $** (départ 100 $)
+- En jeu : 3 pari(s), 5.86 $
 - Réglés : 51 (gagnés 13, perdus 38)
 - Résultat réel : **-31.10 $** (ROI -29.1%)
 - Résultat « attendu » selon Pinnacle : +16.26 $
@@ -16,6 +16,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | Shan United vs. Port FC (2026-12-17T11:30) | Port FC — NON | 0.14 | 19% | 2.00 $ |
 | Persib Bandung vs. Johor Darul Ta'zim (2026-12-17T12:00) | Persib Bandung — NON | 0.36 | 41% | 1.86 $ |
+| Sabah Masazir vs. Sumqayit FK (2026-12-17T11:00) | Sabah Masazir — NON | 0.19 | 24% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -37,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 | Shanghai Shenhua FC vs. PKR Svay Rieng | Shanghai Shenhua FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 106 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 109 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 377 / 500
