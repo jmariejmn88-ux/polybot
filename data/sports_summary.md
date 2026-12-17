@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T13:37:29Z
+Mis à jour : 2026-12-17T13:43:42Z
 
 - Bankroll disponible : **59.05 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.86 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ballymena United vs. Larne FC | Draw (Ballymena United vs. Larne FC) — NON | perdu | -3.65 $ |
 | CD Atlético Paso vs. Sevilla FC | CD Atlético Paso — OUI | perdu | -0.42 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 247 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 250 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 374 / 500
