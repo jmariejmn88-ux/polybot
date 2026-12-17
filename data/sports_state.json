@@ -1,5 +1,5 @@
 {
- "bankroll": 61.0469,
+ "bankroll": 59.0469,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -86,6 +86,28 @@
    "avantage": 0.0302,
    "kelly": 0.0085,
    "ouvert_le": "2026-12-17T07:53:27Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": ""
+  },
+  {
+   "id": "S179749700655",
+   "sport": "foot",
+   "ligue": "Netherlands - Cup",
+   "match": "SV Excelsior'31 vs. NEC",
+   "evt": "nlc-se-nec-2026-12-17",
+   "coup_envoi": "2026-12-17T17:45:00Z",
+   "selection": "NEC \u2014 NON",
+   "token": "1137940255625360166797774761028061390956870435340380997893332464069163090433",
+   "marche": "7576176",
+   "prix": 0.12,
+   "cout_part": 0.1253,
+   "parts": 15.9642,
+   "mise": 2.0,
+   "proba_pinnacle": 0.1579,
+   "avantage": 0.0326,
+   "kelly": 0.0093,
+   "ouvert_le": "2026-12-17T08:43:26Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1216,11 +1238,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 157
+  "2026-12-17": 160
  },
  "log": [
-  "2026-12-16T03:10:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
-  "2026-12-16T03:20:18Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-16T03:31:17Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-16T03:41:18Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
   "2026-12-16T03:51:18Z foot : donn\u00e9es indisponibles (PinnFeed : cl\u00e9 refus\u00e9e \u2014 v\u00e9rifie le secret PINNFEED_KEY et les 2 sports choisis (soccer, basketball))",
@@ -1418,9 +1438,11 @@
   "2026-12-17T08:03:27Z foot : 91 matchs Polymarket, 507 Pinnacle, 74 appari\u00e9s, 20 pistes",
   "2026-12-17T08:13:26Z foot : 91 matchs Polymarket, 599 Pinnacle, 74 appari\u00e9s, 19 pistes",
   "2026-12-17T08:23:26Z foot : 91 matchs Polymarket, 641 Pinnacle, 74 appari\u00e9s, 17 pistes",
-  "2026-12-17T08:33:27Z foot : 91 matchs Polymarket, 639 Pinnacle, 74 appari\u00e9s, 17 pistes"
+  "2026-12-17T08:33:27Z foot : 91 matchs Polymarket, 639 Pinnacle, 74 appari\u00e9s, 17 pistes",
+  "2026-12-17T08:43:25Z foot : 91 matchs Polymarket, 638 Pinnacle, 74 appari\u00e9s, 16 pistes",
+  "2026-12-17T08:43:26Z PARI foot SV Excelsior'31 vs. NEC / NEC \u2014 NON @ 0.120 (Pinnacle 15.8%, avantage +3.3%) mise 2.00 $"
  ],
- "last_scan": "2026-12-17T08:33:16Z",
+ "last_scan": "2026-12-17T08:43:16Z",
  "odds_remaining": 376,
  "odds_used": 124,
  "watch": {
@@ -1616,7 +1638,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-17T08:33:27Z",
+   "at": "2026-12-17T08:43:25Z",
    "games": [
     {
      "slug": "isp-muc-mob-2026-12-17",
@@ -1763,18 +1785,18 @@
      "ligue": "Netherlands - Cup",
      "pm": {
       "home": 0.04,
-      "draw": 0.085,
+      "draw": 0.075,
       "away": 0.885
      },
      "pin": {
-      "home": 0.0576,
-      "draw": 0.0828,
-      "away": 0.8596
+      "home": 0.0665,
+      "draw": 0.0914,
+      "away": 0.8421
      },
      "edge": {
-      "home": 0.0157,
-      "draw": -0.0061,
-      "away": -0.0305
+      "home": 0.0246,
+      "draw": 0.0129,
+      "away": -0.048
      },
      "tok": {
       "home": "1137940255625360166797774761028061390956870435340380997893332464069163089920",
@@ -1795,8 +1817,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.02,
-        "away": 0.98
+        "home": 0.0195,
+        "away": 0.9805
        },
        "pin": {},
        "edge": {},
@@ -1809,16 +1831,16 @@
       "total": {
        "line": 4.5,
        "pm": {
-        "over": 0.51,
-        "under": 0.49
+        "over": 0.515,
+        "under": 0.485
        },
        "pin": {
-        "over": 0.5235,
-        "under": 0.4765
+        "over": 0.524,
+        "under": 0.476
        },
        "edge": {
-        "over": 0.001,
-        "under": -0.026
+        "over": -0.0035,
+        "under": -0.0215
        },
        "mid": "7598393",
        "tok": {
@@ -2198,7 +2220,7 @@
      "start": "2026-12-18T19:45:00Z",
      "ligue": "coupe-de-france",
      "pm": {
-      "home": 0.1025,
+      "home": 0.102,
       "draw": 0.115,
       "away": 0.87
      },
@@ -2426,7 +2448,7 @@
      "pm": {
       "home": 0.875,
       "draw": 0.085,
-      "away": 0.0355
+      "away": 0.035
      },
      "pin": {},
      "edge": {},
@@ -2486,7 +2508,7 @@
      "pm": {
       "home": 0.495,
       "draw": 0.245,
-      "away": 0.265
+      "away": 0.255
      },
      "pin": {
       "home": 0.4934,
@@ -2496,7 +2518,7 @@
      "edge": {
       "home": -0.0141,
       "draw": -0.0073,
-      "away": -0.0151
+      "away": -0.0049
      },
      "tok": {
       "home": "1145585064325804301808365058220845075628589924383783325148793565645702692864",
@@ -2753,14 +2775,14 @@
       "away": 0.525
      },
      "pin": {
-      "home": 0.2199,
-      "draw": 0.2528,
-      "away": 0.5273
+      "home": 0.2301,
+      "draw": 0.2564,
+      "away": 0.5135
      },
      "edge": {
-      "home": -0.0138,
-      "draw": -0.0117,
-      "away": -0.0101
+      "home": -0.0036,
+      "draw": -0.0081,
+      "away": -0.0239
      },
      "tok": {
       "home": "1139825631687003701709662814690475513427329085186873910140683822527609307136",
@@ -2817,18 +2839,18 @@
      "ligue": "UEFA - Conference League",
      "pm": {
       "home": 0.055,
-      "draw": 0.145,
-      "away": 0.805
+      "draw": 0.135,
+      "away": 0.815
      },
      "pin": {
-      "home": 0.0692,
-      "draw": 0.1489,
-      "away": 0.7819
+      "home": 0.06,
+      "draw": 0.1416,
+      "away": 0.7985
      },
      "edge": {
-      "home": 0.0116,
-      "draw": -0.0023,
-      "away": -0.0309
+      "home": 0.0024,
+      "draw": 0.0007,
+      "away": -0.0241
      },
      "tok": {
       "home": "1190056527753316700698610738687839360348241653356546260193896024347001225216",
@@ -2977,8 +2999,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.345,
-        "away": 0.655
+        "home": 0.34,
+        "away": 0.66
        },
        "pin": {},
        "edge": {},
@@ -3037,8 +3059,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.675,
-        "away": 0.325
+        "home": 0.67,
+        "away": 0.33
        },
        "pin": {},
        "edge": {},
@@ -3051,8 +3073,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.735,
-        "under": 0.265
+        "over": 0.725,
+        "under": 0.275
        },
        "pin": {},
        "edge": {},
@@ -3074,7 +3096,7 @@
      "pm": {
       "home": 0.625,
       "draw": 0.215,
-      "away": 0.165
+      "away": 0.155
      },
      "pin": {
       "home": 0.62,
@@ -3084,7 +3106,7 @@
      "edge": {
       "home": -0.0168,
       "draw": -0.009,
-      "away": -0.0063
+      "away": 0.0041
      },
      "tok": {
       "home": "1057475765930045776417516355733325920883372802022341868581484826381088980992",
@@ -3217,14 +3239,14 @@
       "away": 0.135
      },
      "pin": {
-      "home": 0.6655,
-      "draw": 0.1912,
-      "away": 0.1433
+      "home": 0.6594,
+      "draw": 0.196,
+      "away": 0.1446
      },
      "edge": {
-      "home": -0.0205,
-      "draw": -0.0116,
-      "away": 0.0024
+      "home": -0.0266,
+      "draw": -0.0068,
+      "away": 0.0038
      },
      "tok": {
       "home": "990521581249226624162886032932529110391436838506687273453880840460039094272",
@@ -3259,8 +3281,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.635,
-        "under": 0.365
+        "over": 0.615,
+        "under": 0.385
        },
        "pin": {},
        "edge": {},
@@ -3618,19 +3640,19 @@
      "start": "2026-12-17T18:00:00Z",
      "ligue": "Spain - Copa del Rey",
      "pm": {
-      "home": 0.495,
-      "draw": 0.285,
-      "away": 0.235
+      "home": 0.505,
+      "draw": 0.275,
+      "away": 0.215
      },
      "pin": {
-      "home": 0.4847,
-      "draw": 0.2818,
-      "away": 0.2336
+      "home": 0.5063,
+      "draw": 0.2712,
+      "away": 0.2225
      },
      "edge": {
-      "home": -0.0228,
-      "draw": -0.0134,
-      "away": -0.0104
+      "home": -0.0111,
+      "draw": -0.0138,
+      "away": -0.0009
      },
      "tok": {
       "home": "1115907844812322783770911282794075715032987379235284510577138545611402903552",
@@ -3651,8 +3673,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.245,
-        "away": 0.755
+        "home": 0.265,
+        "away": 0.735
        },
        "pin": {},
        "edge": {},
@@ -3665,8 +3687,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.455,
-        "under": 0.545
+        "over": 0.465,
+        "under": 0.535
        },
        "pin": {},
        "edge": {},
@@ -4225,8 +4247,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.12,
-        "away": 0.88
+        "home": 0.125,
+        "away": 0.875
        },
        "pin": {},
        "edge": {},
@@ -4396,9 +4418,9 @@
      "start": "2026-12-18T19:30:00Z",
      "ligue": "Italy - Serie C Group B",
      "pm": {
-      "home": 0.405,
+      "home": 0.41,
       "draw": 0.29,
-      "away": 0.32
+      "away": 0.325
      },
      "pin": {
       "home": 0.3988,
@@ -4406,9 +4428,9 @@
       "away": 0.3132
      },
      "edge": {
-      "home": -0.0182,
+      "home": -0.0233,
       "draw": -0.0123,
-      "away": -0.0177
+      "away": -0.0228
      },
      "tok": {
       "home": "1051524781638267027744714063351630723834809935024310102963933570146735489024",
@@ -4563,8 +4585,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.29,
+        "away": 0.71
        },
        "pin": {},
        "edge": {},
@@ -4631,8 +4653,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.25,
-        "away": 0.75
+        "home": 0.245,
+        "away": 0.755
        },
        "pin": {},
        "edge": {},
@@ -4668,7 +4690,7 @@
      "pm": {
       "home": 0.32,
       "draw": 0.225,
-      "away": 0.46
+      "away": 0.465
      },
      "pin": {
       "home": 0.3201,
@@ -4678,7 +4700,7 @@
      "edge": {
       "home": -0.0107,
       "draw": -0.0042,
-      "away": -0.0221
+      "away": -0.0271
      },
      "tok": {
       "home": "1077897594762329787275970192612798600932559815140664078544921800253080862720",
@@ -4699,8 +4721,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.25,
-        "away": 0.75
+        "home": 0.255,
+        "away": 0.745
        },
        "pin": {},
        "edge": {},
@@ -4773,8 +4795,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.21,
-        "away": 0.79
+        "home": 0.215,
+        "away": 0.785
        },
        "pin": {},
        "edge": {},
@@ -4841,8 +4863,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.185,
-        "away": 0.815
+        "home": 0.18,
+        "away": 0.82
        },
        "pin": {},
        "edge": {},
@@ -4946,7 +4968,7 @@
      "pm": {
       "home": 0.165,
       "draw": 0.185,
-      "away": 0.645
+      "away": 0.635
      },
      "pin": {
       "home": 0.1787,
@@ -4956,7 +4978,7 @@
      "edge": {
       "home": 0.0068,
       "draw": -0.0016,
-      "away": -0.026
+      "away": -0.0162
      },
      "tok": {
       "home": "1161117830786061637998675731404166062657804459462568798725975248991116328960",
@@ -5014,7 +5036,7 @@
      "pm": {
       "home": 0.935,
       "draw": 0.045,
-      "away": 0.0225
+      "away": 0.022
      },
      "pin": {
       "home": 0.9123,
@@ -5024,7 +5046,7 @@
      "edge": {
       "home": -0.0257,
       "draw": 0.0052,
-      "away": 0.0117
+      "away": 0.0122
      },
      "tok": {
       "home": "1230369910055985766450051650281451141968383610240779120260590723018937860096",
@@ -5086,13 +5108,13 @@
      },
      "pin": {
       "home": 0.0932,
-      "draw": 0.1625,
-      "away": 0.7443
+      "draw": 0.1624,
+      "away": 0.7444
      },
      "edge": {
       "home": 0.0095,
       "draw": 0.0009,
-      "away": -0.0297
+      "away": -0.0296
      },
      "tok": {
       "home": "1077196437583100497689996724704576984728119866707337440809288814857732227072",
@@ -5153,14 +5175,14 @@
       "away": 0.032
      },
      "pin": {
-      "home": 0.8558,
-      "draw": 0.0963,
-      "away": 0.048
+      "home": 0.8568,
+      "draw": 0.0955,
+      "away": 0.0476
      },
      "edge": {
-      "home": -0.0247,
-      "draw": 0.0074,
-      "away": 0.0144
+      "home": -0.0236,
+      "draw": 0.0066,
+      "away": 0.0141
      },
      "tok": {
       "home": "1290979578083225619386906807557787484517696510709025123813232445917927309312",
@@ -5185,12 +5207,12 @@
         "away": 0.505
        },
        "pin": {
-        "home": 0.4935,
-        "away": 0.5065
+        "home": 0.4957,
+        "away": 0.5043
        },
        "edge": {
-        "home": -0.014,
-        "away": -0.011
+        "home": -0.0118,
+        "away": -0.0132
        },
        "mid": "7810196",
        "tok": {
@@ -5205,12 +5227,12 @@
         "under": 0.495
        },
        "pin": {
-        "over": 0.4979,
-        "under": 0.5021
+        "over": 0.5,
+        "under": 0.5
        },
        "edge": {
-        "over": -0.0196,
-        "under": -0.0054
+        "over": -0.0175,
+        "under": -0.0075
        },
        "mid": "7810207",
        "tok": {
@@ -5370,7 +5392,7 @@
      "start": "2026-12-18T19:00:00Z",
      "ligue": "Netherlands - Eerste Divisie",
      "pm": {
-      "home": 0.37,
+      "home": 0.375,
       "draw": 0.265,
       "away": 0.38
      },
@@ -5380,7 +5402,7 @@
       "away": 0.3703
      },
      "edge": {
-      "home": -0.0142,
+      "home": -0.0193,
       "draw": -0.0124,
       "away": -0.0215
      },
@@ -5471,8 +5493,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.24,
-        "away": 0.76
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -5506,7 +5528,7 @@
      "start": "2026-12-18T19:00:00Z",
      "ligue": "Netherlands - Eerste Divisie",
      "pm": {
-      "home": 0.635,
+      "home": 0.625,
       "draw": 0.215,
       "away": 0.16
      },
@@ -5516,7 +5538,7 @@
       "away": 0.1683
      },
      "edge": {
-      "home": -0.0325,
+      "home": -0.0226,
       "draw": -0.0058,
       "away": 0.0016
      },
@@ -5539,8 +5561,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.38,
-        "away": 0.62
+        "home": 0.385,
+        "away": 0.615
        },
        "pin": {},
        "edge": {},
@@ -5574,7 +5596,7 @@
      "start": "2026-12-18T19:00:00Z",
      "ligue": "Netherlands - Eerste Divisie",
      "pm": {
-      "home": 0.64,
+      "home": 0.635,
       "draw": 0.19,
       "away": 0.18
      },
@@ -5584,7 +5606,7 @@
       "away": 0.1792
      },
      "edge": {
-      "home": -0.0228,
+      "home": -0.0179,
       "draw": -0.0056,
       "away": -0.0082
      },
@@ -5607,8 +5629,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.425,
-        "away": 0.575
+        "home": 0.43,
+        "away": 0.57
        },
        "pin": {},
        "edge": {},
@@ -5647,7 +5669,7 @@
       "away": 0.055
      },
      "pin": {
-      "home": 0.811,
+      "home": 0.8111,
       "draw": 0.129,
       "away": 0.06
      },
@@ -6339,7 +6361,7 @@
      "ligue": "bel2-games",
      "pm": {
       "home": 0.4,
-      "draw": 0.275,
+      "draw": 0.28,
       "away": 0.345
      },
      "pin": {},
@@ -6399,18 +6421,18 @@
      "ligue": "Indonesia - Super League",
      "pm": {
       "home": 0.405,
-      "draw": 0.265,
+      "draw": 0.26,
       "away": 0.35
      },
      "pin": {
-      "home": 0.3928,
-      "draw": 0.2619,
-      "away": 0.3453
+      "home": 0.3935,
+      "draw": 0.2616,
+      "away": 0.345
      },
      "edge": {
-      "home": -0.0242,
-      "draw": -0.0129,
-      "away": -0.0161
+      "home": -0.0236,
+      "draw": -0.008,
+      "away": -0.0164
      },
      "tok": {
       "home": "1270979567025636416754854788138269057439468930588200074000547619525034508288",
@@ -6431,8 +6453,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.36,
-        "away": 0.64
+        "home": 0.355,
+        "away": 0.645
        },
        "pin": {},
        "edge": {},
@@ -6466,7 +6488,7 @@
      "start": "2026-12-18T08:30:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.55,
+      "home": 0.545,
       "draw": 0.245,
       "away": 0.21
      },
@@ -6476,7 +6498,7 @@
       "away": 0.2105
      },
      "edge": {
-      "home": -0.0188,
+      "home": -0.0138,
       "draw": -0.0083,
       "away": -0.0078
      },
@@ -6895,7 +6917,7 @@
      "ligue": "Netherlands - Eerste Divisie",
      "pm": {
       "home": 0.5,
-      "draw": 0.22,
+      "draw": 0.225,
       "away": 0.305
      },
      "pin": {
@@ -6905,7 +6927,7 @@
      },
      "edge": {
       "home": -0.0306,
-      "draw": -0.0035,
+      "draw": -0.0086,
       "away": -0.0225
      },
      "tok": {
@@ -7001,8 +7023,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.305,
+        "away": 0.695
        },
        "pin": {},
        "edge": {},
@@ -7042,19 +7064,19 @@
      "start": "2026-12-18T19:00:00Z",
      "ligue": "Netherlands - Eerste Divisie",
      "pm": {
-      "home": 0.485,
-      "draw": 0.235,
+      "home": 0.49,
+      "draw": 0.23,
       "away": 0.285
      },
      "pin": {
-      "home": 0.4835,
-      "draw": 0.2326,
-      "away": 0.2839
+      "home": 0.4724,
+      "draw": 0.231,
+      "away": 0.2966
      },
      "edge": {
-      "home": -0.014,
-      "draw": -0.0114,
-      "away": -0.0113
+      "home": -0.0301,
+      "draw": -0.0079,
+      "away": 0.0014
      },
      "tok": {
       "home": "1055428159146301542931531859647653874441905362536366837296437009602983231488",
@@ -7163,8 +7185,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.57,
-        "under": 0.43
+        "over": 0.575,
+        "under": 0.425
        },
        "pin": {},
        "edge": {},
@@ -7184,9 +7206,9 @@
      "start": "2026-12-17T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.08,
-      "draw": 0.16,
-      "away": 0.81
+      "home": 0.085,
+      "draw": 0.29,
+      "away": 0.805
      },
      "pin": {},
      "edge": {},
@@ -7209,8 +7231,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.15,
-        "away": 0.85
+        "home": 0.155,
+        "away": 0.845
        },
        "pin": {},
        "edge": {},
@@ -7269,8 +7291,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.315,
-        "away": 0.685
+        "home": 0.31,
+        "away": 0.69
        },
        "pin": {},
        "edge": {},
@@ -7283,8 +7305,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.625,
-        "under": 0.375
+        "over": 0.63,
+        "under": 0.37
        },
        "pin": {},
        "edge": {},
@@ -7300,7 +7322,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-17T08:33:16Z",
+  "pinnfeed": "2026-12-17T08:43:16Z",
   "oddsapi": "2026-12-17T07:03:16Z"
  },
  "combo_bankroll": 101.3196,
@@ -9138,7 +9160,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-17T08:33:16Z",
+  "last_watch": "2026-12-17T08:43:16Z",
   "last_totals": "2026-12-17T08:14:16Z",
   "bilan": {
    "laliga_outsiders": {
