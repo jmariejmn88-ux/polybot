@@ -1,5 +1,5 @@
 {
- "bankroll": 62.0469,
+ "bankroll": 60.0469,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -64,6 +64,28 @@
    "avantage": 0.0364,
    "kelly": 0.0102,
    "ouvert_le": "2026-12-17T18:53:54Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": ""
+  },
+  {
+   "id": "S179754023557",
+   "sport": "foot",
+   "ligue": "Australia - A League Women",
+   "match": "Melbourne City FC vs. Melbourne Victory FC",
+   "evt": "aus-mct-vic-2026-12-19",
+   "coup_envoi": "2026-12-19T08:40:00Z",
+   "selection": "Melbourne City FC \u2014 OUI",
+   "token": "921411951053073013491081786554708912623438562357963399323261435059384614912",
+   "marche": "7619332",
+   "prix": 0.37,
+   "cout_part": 0.3817,
+   "parts": 5.2403,
+   "mise": 2.0,
+   "proba_pinnacle": 0.4945,
+   "avantage": 0.1128,
+   "kelly": 0.0456,
+   "ouvert_le": "2026-12-17T20:43:55Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1260,11 +1282,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-17": 373
+  "2026-12-17": 376
  },
  "log": [
-  "2026-12-16T15:52:56Z foot : 67 matchs Polymarket, 534 Pinnacle, 56 appari\u00e9s, 29 pistes",
-  "2026-12-16T16:02:57Z foot : 67 matchs Polymarket, 527 Pinnacle, 56 appari\u00e9s, 32 pistes",
   "2026-12-16T16:03:03Z nba : 13 matchs Polymarket, 13 Pinnacle, 13 appari\u00e9s, 0 pistes",
   "2026-12-16T16:13:04Z foot : 67 matchs Polymarket, 527 Pinnacle, 56 appari\u00e9s, 34 pistes",
   "2026-12-16T16:13:08Z PARI foot Shan United vs. Port FC / Port FC \u2014 NON @ 0.140 (Pinnacle 19.0%, avantage +4.4%) mise 2.00 $",
@@ -1462,9 +1482,11 @@
   "2026-12-17T20:03:54Z foot : 72 matchs Polymarket, 649 Pinnacle, 61 appari\u00e9s, 5 pistes",
   "2026-12-17T20:13:55Z foot : 72 matchs Polymarket, 658 Pinnacle, 61 appari\u00e9s, 7 pistes",
   "2026-12-17T20:23:54Z foot : 72 matchs Polymarket, 658 Pinnacle, 61 appari\u00e9s, 7 pistes",
-  "2026-12-17T20:33:55Z foot : 71 matchs Polymarket, 654 Pinnacle, 60 appari\u00e9s, 7 pistes"
+  "2026-12-17T20:33:55Z foot : 71 matchs Polymarket, 654 Pinnacle, 60 appari\u00e9s, 7 pistes",
+  "2026-12-17T20:43:55Z foot : 72 matchs Polymarket, 656 Pinnacle, 62 appari\u00e9s, 13 pistes",
+  "2026-12-17T20:43:55Z PARI foot Melbourne City FC vs. Melbourne Victory FC / Melbourne City FC \u2014 OUI @ 0.370 (Pinnacle 49.4%, avantage +11.3%) mise 2.00 $"
  ],
- "last_scan": "2026-12-17T20:33:43Z",
+ "last_scan": "2026-12-17T20:43:43Z",
  "odds_remaining": 372,
  "odds_used": 128,
  "watch": {
@@ -1660,7 +1682,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-17T20:33:55Z",
+   "at": "2026-12-17T20:43:55Z",
    "games": [
     {
      "slug": "aus-syd-per-2026-12-18",
@@ -2138,6 +2160,74 @@
      }
     },
     {
+     "slug": "aus-mct-vic-2026-12-19",
+     "match": "Melbourne City FC vs. Melbourne Victory FC",
+     "t1": "Melbourne City FC",
+     "t2": "Melbourne Victory FC",
+     "start": "2026-12-19T08:40:00Z",
+     "ligue": "Australia - A League Women",
+     "pm": {
+      "home": 0.36,
+      "draw": 0.285,
+      "away": 0.365
+     },
+     "pin": {
+      "home": 0.4945,
+      "draw": 0.2473,
+      "away": 0.2582
+     },
+     "edge": {
+      "home": 0.1229,
+      "draw": -0.0478,
+      "away": -0.1184
+     },
+     "tok": {
+      "home": "921411951053073013491081786554708912623438562357963399323261435059384614912",
+      "draw": "921411951053073013491081786554708912623438562357963399323261435059384615168",
+      "away": "921411951053073013491081786554708912623438562357963399323261435059384615424"
+     },
+     "mid": {
+      "home": "7619332",
+      "draw": "7619333",
+      "away": "7619334"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.195,
+        "away": 0.805
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7639455",
+       "tok": {
+        "home": "656259880954983993591255704093122442170384504109480887310370452483958898688",
+        "away": "656259880954983993591255704093122442170384504109480887310370452483958898689"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.49,
+        "under": 0.51
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7639486",
+       "tok": {
+        "over": "726760590441869146520099098230148206500171707922101469008502580069550522368",
+        "under": "726760590441869146520099098230148206500171707922101469008502580069550522369"
+       }
+      }
+     }
+    },
+    {
      "slug": "sea-fro-laz-2026-12-18",
      "match": "Frosinone Calcio vs. SS Lazio",
      "t1": "Frosinone Calcio",
@@ -2219,7 +2309,7 @@
      "start": "2026-12-18T19:30:00Z",
      "ligue": "Germany - Bundesliga",
      "pm": {
-      "home": 0.715,
+      "home": 0.725,
       "draw": 0.155,
       "away": 0.125
      },
@@ -2229,7 +2319,7 @@
       "away": 0.1323
      },
      "edge": {
-      "home": -0.0202,
+      "home": -0.03,
       "draw": 0.0011,
       "away": 0.0019
      },
@@ -2272,8 +2362,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.745,
-        "under": 0.255
+        "over": 0.755,
+        "under": 0.245
        },
        "pin": {},
        "edge": {},
@@ -2647,7 +2737,7 @@
      "pm": {
       "home": 0.39,
       "draw": 0.275,
-      "away": 0.34
+      "away": 0.345
      },
      "pin": {
       "home": 0.3861,
@@ -2657,7 +2747,7 @@
      "edge": {
       "home": -0.0158,
       "draw": -0.006,
-      "away": -0.0163
+      "away": -0.0214
      },
      "tok": {
       "home": "1231044271721953932582677169038399201167346662766750372746726747848516304896",
@@ -2678,8 +2768,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.275,
-        "away": 0.725
+        "home": 0.22,
+        "away": 0.78
        },
        "pin": {},
        "edge": {},
@@ -2746,8 +2836,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.345,
-        "away": 0.655
+        "home": 0.22,
+        "away": 0.78
        },
        "pin": {},
        "edge": {},
@@ -2760,16 +2850,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.5,
-        "under": 0.5
+        "over": 0.495,
+        "under": 0.505
        },
        "pin": {
         "over": 0.5,
         "under": 0.5
        },
        "edge": {
-        "over": -0.0125,
-        "under": -0.0125
+        "over": -0.0075,
+        "under": -0.0175
        },
        "mid": "7751707",
        "tok": {
@@ -2948,8 +3038,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.28,
-        "away": 0.72
+        "home": 0.23,
+        "away": 0.77
        },
        "pin": {},
        "edge": {},
@@ -3016,8 +3106,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.24,
-        "away": 0.76
+        "home": 0.185,
+        "away": 0.815
        },
        "pin": {},
        "edge": {},
@@ -3368,8 +3458,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.023,
-        "away": 0.977
+        "home": 0.025,
+        "away": 0.975
        },
        "pin": {},
        "edge": {},
@@ -4105,8 +4195,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.105,
-        "away": 0.895
+        "home": 0.11,
+        "away": 0.89
        },
        "pin": {},
        "edge": {},
@@ -4179,8 +4269,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.255,
-        "away": 0.745
+        "home": 0.26,
+        "away": 0.74
        },
        "pin": {},
        "edge": {},
@@ -4419,7 +4509,7 @@
      "ligue": "Portugal - Liga 2",
      "pm": {
       "home": 0.55,
-      "draw": 0.245,
+      "draw": 0.24,
       "away": 0.205
      },
      "pin": {
@@ -4429,7 +4519,7 @@
      },
      "edge": {
       "home": -0.0212,
-      "draw": -0.0099,
+      "draw": -0.0048,
       "away": 0.0013
      },
      "tok": {
@@ -5047,7 +5137,7 @@
      "ligue": "bel2-games",
      "pm": {
       "home": 0.41,
-      "draw": 0.255,
+      "draw": 0.27,
       "away": 0.345
      },
      "pin": {},
@@ -5107,8 +5197,8 @@
      "ligue": "Indonesia - Super League",
      "pm": {
       "home": 0.4,
-      "draw": 0.26,
-      "away": 0.345
+      "draw": 0.265,
+      "away": 0.35
      },
      "pin": {
       "home": 0.3943,
@@ -5117,8 +5207,8 @@
      },
      "edge": {
       "home": -0.0177,
-      "draw": -0.0086,
-      "away": -0.0116
+      "draw": -0.0137,
+      "away": -0.0167
      },
      "tok": {
       "home": "1270979567025636416754854788138269057439468930588200074000547619525034508288",
@@ -5174,19 +5264,19 @@
      "start": "2026-12-18T08:30:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.55,
+      "home": 0.545,
       "draw": 0.245,
       "away": 0.21
      },
      "pin": {
-      "home": 0.5436,
+      "home": 0.5445,
       "draw": 0.2459,
-      "away": 0.2105
+      "away": 0.2097
      },
      "edge": {
-      "home": -0.0188,
-      "draw": -0.0083,
-      "away": -0.0078
+      "home": -0.0129,
+      "draw": -0.0084,
+      "away": -0.0086
      },
      "tok": {
       "home": "1238128388783936566213294762275450430978012069837147605541142781922425962496",
@@ -5561,7 +5651,36 @@
       "draw": 0.05,
       "away": 0.05
      },
-     "lines": {}
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.5,
+        "away": 0.5
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7888043",
+       "tok": {
+        "home": "539610167656610672307148688126813143536271441142918406109476599448612110336",
+        "away": "539610167656610672307148688126813143536271441142918406109476599448612110337"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.5,
+        "under": 0.5
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7888055",
+       "tok": {
+        "over": "548551550167650020136469028235792012093193473812948244451625596370397691904",
+        "under": "548551550167650020136469028235792012093193473812948244451625596370397691905"
+       }
+      }
+     }
     },
     {
      "slug": "mar1-fus-dhe-2026-12-18",
@@ -5571,7 +5690,7 @@
      "start": "2026-12-18T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.585,
+      "home": 0.57,
       "draw": 0.295,
       "away": 0.26
      },
@@ -5851,14 +5970,22 @@
      "t1": "Rans Nusantara",
      "t2": "Persis Solo",
      "start": "2026-12-18T08:30:00Z",
-     "ligue": "idn2-games",
+     "ligue": "Indonesia - Championship",
      "pm": {
-      "home": 0.495,
-      "draw": 0.235,
-      "away": 0.27
+      "home": 0.445,
+      "draw": 0.245,
+      "away": 0.3
      },
-     "pin": {},
-     "edge": {},
+     "pin": {
+      "home": 0.4213,
+      "draw": 0.2664,
+      "away": 0.3123
+     },
+     "edge": {
+      "home": -0.0361,
+      "draw": 0.0122,
+      "away": 0.0018
+     },
      "tok": {
       "home": "1284533985790047647978101288322760740756658495814674926881635981510081249280",
       "draw": "1284533985790047647978101288322760740756658495814674926881635981510081249536",
@@ -5878,8 +6005,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.31,
-        "away": 0.69
+        "home": 0.355,
+        "away": 0.645
        },
        "pin": {},
        "edge": {},
@@ -5892,8 +6019,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.605,
-        "under": 0.395
+        "over": 0.58,
+        "under": 0.42
        },
        "pin": {},
        "edge": {},
@@ -6093,7 +6220,7 @@
      "start": "2026-12-18T18:00:00Z",
      "ligue": "Spain - Primera Federacion",
      "pm": {
-      "home": 0.445,
+      "home": 0.45,
       "draw": 0.245,
       "away": 0.255
      },
@@ -6103,7 +6230,7 @@
       "away": 0.2792
      },
      "edge": {
-      "home": -0.0035,
+      "home": -0.0086,
       "draw": 0.0128,
       "away": 0.0147
      },
@@ -6126,8 +6253,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": null,
-        "away": null
+        "home": 0.275,
+        "away": 0.725
        },
        "pin": {},
        "edge": {},
@@ -6140,8 +6267,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": null,
-        "under": null
+        "over": 0.505,
+        "under": 0.495
        },
        "pin": {},
        "edge": {},
@@ -6157,7 +6284,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-17T20:33:43Z",
+  "pinnfeed": "2026-12-17T20:43:43Z",
   "oddsapi": "2026-12-17T19:03:43Z"
  },
  "combo_bankroll": 101.3196,
@@ -7995,7 +8122,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-17T20:33:43Z",
+  "last_watch": "2026-12-17T20:43:43Z",
   "last_totals": "2026-12-17T20:14:43Z",
   "bilan": {
    "laliga_outsiders": {

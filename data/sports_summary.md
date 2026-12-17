@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-17T20:41:43Z
+Mis à jour : 2026-12-17T20:43:57Z
 
-- Bankroll disponible : **62.05 $** (départ 100 $)
-- En jeu : 3 pari(s), 6.00 $
+- Bankroll disponible : **60.05 $** (départ 100 $)
+- En jeu : 4 pari(s), 8.00 $
 - Réglés : 54 (gagnés 14, perdus 40)
 - Résultat réel : **-31.95 $** (ROI -28.4%)
 - Résultat « attendu » selon Pinnacle : +17.49 $
@@ -17,6 +17,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Stade Bordelais vs. FC Lorient (2026-12-18T19:45) | FC Lorient — NON | 0.11 | 15% | 2.00 $ |
 | SV Excelsior'31 vs. NEC (2026-12-17T17:45) | NEC — NON | 0.12 | 16% | 2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne (2026-12-18T20:00) | CA Pontarlier — OUI | 0.10 | 14% | 2.00 $ |
+| Melbourne City FC vs. Melbourne Victory FC (2026-12-19T08:40) | Melbourne City FC — OUI | 0.37 | 49% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -38,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 | Norway vs. Wales | Norway — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 373 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 376 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 372 / 500
