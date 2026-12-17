@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-17 00:41:07 UTC_
+_Mis à jour : 2026-12-17 00:47:06 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,24 +36,24 @@ _Mis à jour : 2026-12-17 00:41:07 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-17 00:35:06 UTC  BTC ouverture 44,138.74 spot 44,517.17 σ/min 0.108% → P(Up) modèle 0.83 (brut 0.97, marché 0.69) | pas d'avantage suffisant (-0.121 sur Up à 0.95)
-2026-12-17 00:35:07 UTC  ETH ouverture 1,362.27 spot 1,374.30 σ/min 0.104% → P(Up) modèle 0.96 (brut 0.97, marché 0.95) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:36:06 UTC  — exécution — MODE : PAPER
-2026-12-17 00:36:06 UTC  BTC ouverture 44,138.74 spot 44,401.82 σ/min 0.108% → P(Up) modèle 0.83 (brut 0.97, marché 0.69) | pas d'avantage suffisant (-0.102 sur Up à 0.93)
-2026-12-17 00:36:07 UTC  ETH ouverture 1,362.27 spot 1,371.60 σ/min 0.104% → P(Up) modèle 0.96 (brut 0.97, marché 0.95) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:37:06 UTC  — exécution — MODE : PAPER
-2026-12-17 00:37:06 UTC  BTC ouverture 44,138.74 spot 44,375.90 σ/min 0.109% → P(Up) modèle 0.83 (brut 0.97, marché 0.69) | pas d'avantage suffisant (-0.095 sur Up à 0.92)
-2026-12-17 00:37:07 UTC  ETH ouverture 1,362.27 spot 1,369.54 σ/min 0.105% → P(Up) modèle 0.96 (brut 0.97, marché 0.95) | pas d'avantage suffisant (+0.025 sur Up à 0.93)
-2026-12-17 00:38:06 UTC  — exécution — MODE : PAPER
-2026-12-17 00:38:06 UTC  BTC ouverture 44,138.74 spot 44,315.94 σ/min 0.109% → P(Up) modèle 0.81 (brut 0.93, marché 0.69) | pas d'avantage suffisant (-0.113 sur Up à 0.92)
-2026-12-17 00:38:07 UTC  ETH ouverture 1,362.27 spot 1,368.56 σ/min 0.105% → P(Up) modèle 0.96 (brut 0.96, marché 0.95) | pas d'avantage suffisant (+0.004 sur Up à 0.95)
-2026-12-17 00:39:06 UTC  — exécution — MODE : PAPER
-2026-12-17 00:39:06 UTC  BTC ouverture 44,138.74 spot 44,393.29 σ/min 0.112% → P(Up) modèle 0.94 (brut 0.97, marché 0.92) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:39:07 UTC  ETH ouverture 1,362.27 spot 1,369.21 σ/min 0.107% → P(Up) modèle 0.96 (brut 0.97, marché 0.95) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:40:06 UTC  — exécution — MODE : PAPER
-2026-12-17 00:40:06 UTC  BTC ouverture 44,138.74 spot 44,355.28 σ/min 0.112% → P(Up) modèle 0.94 (brut 0.97, marché 0.92) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:40:07 UTC  ETH ouverture 1,362.27 spot 1,368.79 σ/min 0.106% → P(Up) modèle 0.98 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
-2026-12-17 00:41:06 UTC  — exécution — MODE : PAPER
 2026-12-17 00:41:06 UTC  BTC ouverture 44,138.74 spot 44,376.04 σ/min 0.112% → P(Up) modèle 0.94 (brut 0.97, marché 0.92) | pas d'avantage suffisant (aucun prix)
 2026-12-17 00:41:07 UTC  ETH ouverture 1,362.27 spot 1,369.06 σ/min 0.106% → P(Up) modèle 0.98 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-17 00:42:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:42:06 UTC  BTC ouverture 44,138.74 spot 44,403.98 σ/min 0.112% → P(Up) modèle 0.94 (brut 0.97, marché 0.92) | pas d'avantage suffisant (aucun prix)
+2026-12-17 00:42:06 UTC  ETH ouverture 1,362.27 spot 1,369.58 σ/min 0.107% → P(Up) modèle 0.98 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-17 00:43:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:43:06 UTC  BTC : 114s restantes, hors plage d'entrée
+2026-12-17 00:43:06 UTC  ETH : 114s restantes, hors plage d'entrée
+2026-12-17 00:44:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:44:06 UTC  BTC : 54s restantes, hors plage d'entrée
+2026-12-17 00:44:06 UTC  ETH : 54s restantes, hors plage d'entrée
+2026-12-17 00:45:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:45:06 UTC  BTC : 894s restantes, hors plage d'entrée
+2026-12-17 00:45:06 UTC  ETH : 894s restantes, hors plage d'entrée
+2026-12-17 00:46:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:46:06 UTC  BTC : 834s restantes, hors plage d'entrée
+2026-12-17 00:46:06 UTC  ETH : 834s restantes, hors plage d'entrée
+2026-12-17 00:47:06 UTC  — exécution — MODE : PAPER
+2026-12-17 00:47:06 UTC  BTC : 774s restantes, hors plage d'entrée
+2026-12-17 00:47:06 UTC  ETH : 774s restantes, hors plage d'entrée
 ```
