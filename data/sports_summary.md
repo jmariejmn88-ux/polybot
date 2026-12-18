@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T21:54:09Z
+Mis à jour : 2026-12-18T22:00:39Z
 
 - Bankroll disponible : **51.59 $** (départ 100 $)
 - En jeu : 6 pari(s), 12.46 $
@@ -41,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 396 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 399 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 364 / 500
