@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T18:58:43Z
+Mis à jour : 2026-12-18T19:04:49Z
 
 - Bankroll disponible : **51.59 $** (départ 100 $)
 - En jeu : 6 pari(s), 12.46 $
@@ -42,4 +42,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 345 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 365 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 364 / 500
