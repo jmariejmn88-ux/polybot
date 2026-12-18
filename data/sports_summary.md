@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T22:28:17Z
+Mis à jour : 2026-12-18T22:30:48Z
 
-- Bankroll disponible : **51.59 $** (départ 100 $)
-- En jeu : 6 pari(s), 12.46 $
+- Bankroll disponible : **50.02 $** (départ 100 $)
+- En jeu : 7 pari(s), 14.02 $
 - Réglés : 56 (gagnés 14, perdus 42)
 - Résultat réel : **-35.95 $** (ROI -30.8%)
 - Résultat « attendu » selon Pinnacle : +18.34 $
@@ -20,6 +20,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
 | Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
+| Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
 
 ## 15 derniers résultats
 
@@ -41,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 405 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 408 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 363 / 500
