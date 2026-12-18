@@ -35,39 +35,6 @@
       },
       "reason": "modèle 0.55 vs prix 0.46 → avantage +0.072",
       "opened_at": "2026-12-18 01:07:56 UTC"
-    },
-    {
-      "slug": "btc-updown-15m-1797555600",
-      "title": "Bitcoin Up or Down - December 17, 8:00PM-8:15PM ET",
-      "asset": "btc",
-      "side": "Down",
-      "price": 0.29,
-      "shares": 6.57,
-      "cost": 2.0,
-      "model_p": 0.3886,
-      "edge": 0.0841,
-      "model_raw": 0.3421,
-      "secs_left": 366,
-      "spot": 45218.67,
-      "open_price": 45167.485,
-      "sigma_min": 0.001194,
-      "fee": 0.0947,
-      "mode": "PAPER",
-      "kelly_f": 0.121,
-      "kelly_stake": 1.29,
-      "sizing": "fixe",
-      "ctx": {
-        "whale_mult": 1.53,
-        "whale_net24_usd": 15854891,
-        "whale_buyshare24": 0.505,
-        "funding": 4.925196606351875e-05,
-        "funding_pct": 75,
-        "funding_band": "typical",
-        "oi_pct": 5,
-        "oi_band": "record low"
-      },
-      "reason": "modèle 0.39 vs prix 0.29 → avantage +0.084",
-      "opened_at": "2026-12-18 01:08:56 UTC"
     }
   ],
   "closed": [
@@ -11884,12 +11851,46 @@
       "payout": 0.0,
       "pnl": -2.1347,
       "settled_at": "2026-12-18 01:05:54 UTC"
+    },
+    {
+      "slug": "btc-updown-15m-1797555600",
+      "title": "Bitcoin Up or Down - December 17, 8:00PM-8:15PM ET",
+      "asset": "btc",
+      "side": "Down",
+      "price": 0.29,
+      "shares": 6.57,
+      "cost": 2.0,
+      "model_p": 0.3886,
+      "edge": 0.0841,
+      "model_raw": 0.3421,
+      "secs_left": 366,
+      "spot": 45218.67,
+      "open_price": 45167.485,
+      "sigma_min": 0.001194,
+      "fee": 0.0947,
+      "mode": "PAPER",
+      "kelly_f": 0.121,
+      "kelly_stake": 1.29,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 1.53,
+        "whale_net24_usd": 15854891,
+        "whale_buyshare24": 0.505,
+        "funding": 4.925196606351875e-05,
+        "funding_pct": 75,
+        "funding_band": "typical",
+        "oi_pct": 5,
+        "oi_band": "record low"
+      },
+      "reason": "modèle 0.39 vs prix 0.29 → avantage +0.084",
+      "opened_at": "2026-12-18 01:08:56 UTC",
+      "won": false,
+      "payout": 0.0,
+      "pnl": -2.0,
+      "settled_at": "2026-12-18 01:15:54 UTC"
     }
   ],
   "log": [
-    "2026-12-17 23:24:54 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-17 23:25:54 UTC  — exécution — MODE : PAPER",
-    "2026-12-17 23:25:54 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 23:26:54 UTC  — exécution — MODE : PAPER",
     "2026-12-17 23:26:54 UTC  ⏸ perte du jour -12.72 $ ≥ limite : pause jusqu'à demain",
     "2026-12-17 23:27:54 UTC  — exécution — MODE : PAPER",
@@ -12186,10 +12187,13 @@
     "2026-12-18 01:13:54 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-18 01:14:54 UTC  — exécution — MODE : PAPER",
     "2026-12-18 01:14:55 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-18 01:14:55 UTC  ETH : déjà positionné sur cette fenêtre"
+    "2026-12-18 01:14:55 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-18 01:15:54 UTC  — exécution — MODE : PAPER",
+    "2026-12-18 01:15:54 UTC  ❌ PERDU Bitcoin Up or Down - December 17, 8:00PM-8:15PM ET [Down] P&L -2.00 $ → capital 40.57 $",
+    "2026-12-18 01:15:54 UTC  ⏸ perte du jour -10.13 $ ≥ limite : pause jusqu'à demain"
   ],
   "halted": false,
   "last_report": "2026-12-17",
-  "paused_day": "2026-12-17",
+  "paused_day": "2026-12-18",
   "last_review": "2026-W51"
 }
