@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T14:32:43Z
+Mis à jour : 2026-12-18T14:35:43Z
 
 - Bankroll disponible : **54.99 $** (départ 100 $)
-- En jeu : 5 pari(s), 11.06 $
-- Réglés : 55 (gagnés 14, perdus 41)
-- Résultat réel : **-33.95 $** (ROI -29.6%)
-- Résultat « attendu » selon Pinnacle : +18.01 $
+- En jeu : 4 pari(s), 9.06 $
+- Réglés : 56 (gagnés 14, perdus 42)
+- Résultat réel : **-35.95 $** (ROI -30.8%)
+- Résultat « attendu » selon Pinnacle : +18.34 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -18,12 +18,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CA Pontarlier vs. AS Saint-Étienne (2026-12-18T20:00) | CA Pontarlier — OUI | 0.10 | 14% | 2.00 $ |
 | Melbourne City FC vs. Melbourne Victory FC (2026-12-19T08:40) | Melbourne City FC — OUI | 0.37 | 49% | 2.00 $ |
 | Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
-| Semen Padang FC vs. PSGC Ciamis (2026-12-18T12:00) | Semen Padang FC — NON | 0.23 | 28% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
 | Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
@@ -38,7 +38,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
-| Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 264 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 366 / 500
