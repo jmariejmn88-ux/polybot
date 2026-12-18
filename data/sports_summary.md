@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T11:22:24Z
+Mis à jour : 2026-12-18T11:28:24Z
 
 - Bankroll disponible : **54.99 $** (départ 100 $)
 - En jeu : 5 pari(s), 11.06 $
@@ -40,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 | Manta FC vs. Mushuc Runa SC | Mushuc Runa SC — NON | perdu | -2.61 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 207 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 210 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 367 / 500
