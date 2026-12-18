@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T18:40:43Z
+Mis à jour : 2026-12-18T18:47:34Z
 
-- Bankroll disponible : **54.99 $** (départ 100 $)
-- En jeu : 4 pari(s), 9.06 $
+- Bankroll disponible : **51.59 $** (départ 100 $)
+- En jeu : 6 pari(s), 12.46 $
 - Réglés : 56 (gagnés 14, perdus 42)
 - Résultat réel : **-35.95 $** (ROI -30.8%)
 - Résultat « attendu » selon Pinnacle : +18.34 $
@@ -18,6 +18,8 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CA Pontarlier vs. AS Saint-Étienne (2026-12-18T20:00) | CA Pontarlier — OUI | 0.10 | 14% | 2.00 $ |
 | Melbourne City FC vs. Melbourne Victory FC (2026-12-19T08:40) | Melbourne City FC — OUI | 0.37 | 49% | 2.00 $ |
 | Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
+| Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
+| West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 
 ## 15 derniers résultats
 
@@ -39,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 | FK Mladost Lucani vs. FK Zemun | Draw (FK Mladost Lucani vs. FK Zemun) — NON | gagné | +1.69 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 339 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 342 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 365 / 500
