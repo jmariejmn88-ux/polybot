@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-18T01:05:55Z
+Mis à jour : 2026-12-18T01:07:56Z
 
 - Bankroll disponible : **56.99 $** (départ 100 $)
 - En jeu : 4 pari(s), 9.06 $
