@@ -12224,12 +12224,6 @@
     }
   ],
   "log": [
-    "2026-12-19 00:05:18 UTC  ETH ouverture 1,515.21 spot 1,518.96 σ/min 0.119% → P(Up) modèle 0.79 (brut 0.75, marché 0.82) | pas d'avantage suffisant (-0.079 sur Up à 0.86)",
-    "2026-12-19 00:06:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 00:06:17 UTC  BTC ouverture 45,708.42 spot 45,815.21 σ/min 0.088% → P(Up) modèle 0.73 (brut 0.82, marché 0.65) | pas d'avantage suffisant (-0.162 sur Up à 0.89)",
-    "2026-12-19 00:06:18 UTC  ETH ouverture 1,515.21 spot 1,522.68 σ/min 0.122% → P(Up) modèle 0.87 (brut 0.92, marché 0.82) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-19 00:07:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 00:07:17 UTC  BTC ouverture 45,708.42 spot 45,791.44 σ/min 0.088% → P(Up) modèle 0.82 (brut 0.78, marché 0.85) | pas d'avantage suffisant (-0.041 sur Up à 0.85)",
     "2026-12-19 00:07:17 UTC  ETH ouverture 1,515.21 spot 1,521.79 σ/min 0.122% → P(Up) modèle 0.87 (brut 0.91, marché 0.82) | pas d'avantage suffisant (aucun prix)",
     "2026-12-19 00:08:17 UTC  — exécution — MODE : PAPER",
     "2026-12-19 00:08:17 UTC  BTC ouverture 45,708.42 spot 45,807.20 σ/min 0.087% → P(Up) modèle 0.85 (brut 0.84, marché 0.85) | pas d'avantage suffisant (-0.058 sur Up à 0.90)",
@@ -12523,7 +12517,13 @@
     "2026-12-19 01:41:17 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-19 01:42:17 UTC  — exécution — MODE : PAPER",
     "2026-12-19 01:42:17 UTC  BTC ouverture 46,537.13 spot 47,174.21 σ/min 0.144% → P(Up) modèle 0.98 (brut 0.97, marché 0.99) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-19 01:42:17 UTC  ETH : déjà positionné sur cette fenêtre"
+    "2026-12-19 01:42:17 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-19 01:43:17 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 01:43:17 UTC  BTC : 103s restantes, hors plage d'entrée",
+    "2026-12-19 01:43:17 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-19 01:44:17 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 01:44:17 UTC  BTC : 43s restantes, hors plage d'entrée",
+    "2026-12-19 01:44:17 UTC  ETH : déjà positionné sur cette fenêtre"
   ],
   "halted": false,
   "last_report": "2026-12-18",
