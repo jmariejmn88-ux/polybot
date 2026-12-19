@@ -1,42 +1,8 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 39.486,
+  "bankroll": 44.486,
   "created": "2026-11-24 18:46:36 UTC",
-  "open": [
-    {
-      "slug": "btc-updown-15m-1797651000",
-      "title": "Bitcoin Up or Down - December 18, 10:30PM-10:45PM ET",
-      "asset": "btc",
-      "side": "Up",
-      "price": 0.43,
-      "shares": 5.0,
-      "cost": 2.2358,
-      "model_p": 0.5613,
-      "edge": 0.1142,
-      "model_raw": 0.4977,
-      "secs_left": 435,
-      "spot": 46862.07,
-      "open_price": 46862.634999999995,
-      "sigma_min": 0.000807,
-      "fee": 0.0858,
-      "mode": "PAPER",
-      "kelly_f": 0.2065,
-      "kelly_stake": 2.01,
-      "sizing": "fixe",
-      "ctx": {
-        "whale_mult": 1.19,
-        "whale_net24_usd": 83178563,
-        "whale_buyshare24": 0.535,
-        "funding": 7.298425968772936e-05,
-        "funding_pct": 95,
-        "funding_band": "top 25%",
-        "oi_pct": 5,
-        "oi_band": "bottom 5%"
-      },
-      "reason": "modèle 0.56 vs prix 0.43 → avantage +0.114",
-      "opened_at": "2026-12-19 03:37:46 UTC"
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "slug": "eth-updown-15m-1795560300",
@@ -12591,13 +12557,46 @@
       "payout": 5.0,
       "pnl": 2.7642,
       "settled_at": "2026-12-19 03:46:45 UTC"
+    },
+    {
+      "slug": "btc-updown-15m-1797651000",
+      "title": "Bitcoin Up or Down - December 18, 10:30PM-10:45PM ET",
+      "asset": "btc",
+      "side": "Up",
+      "price": 0.43,
+      "shares": 5.0,
+      "cost": 2.2358,
+      "model_p": 0.5613,
+      "edge": 0.1142,
+      "model_raw": 0.4977,
+      "secs_left": 435,
+      "spot": 46862.07,
+      "open_price": 46862.634999999995,
+      "sigma_min": 0.000807,
+      "fee": 0.0858,
+      "mode": "PAPER",
+      "kelly_f": 0.2065,
+      "kelly_stake": 2.01,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 1.19,
+        "whale_net24_usd": 83178563,
+        "whale_buyshare24": 0.535,
+        "funding": 7.298425968772936e-05,
+        "funding_pct": 95,
+        "funding_band": "top 25%",
+        "oi_pct": 5,
+        "oi_band": "bottom 5%"
+      },
+      "reason": "modèle 0.56 vs prix 0.43 → avantage +0.114",
+      "opened_at": "2026-12-19 03:37:46 UTC",
+      "won": true,
+      "payout": 5.0,
+      "pnl": 2.7642,
+      "settled_at": "2026-12-19 03:47:45 UTC"
     }
   ],
   "log": [
-    "2026-12-19 02:10:45 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 02:10:45 UTC  BTC ouverture 46,995.15 spot 47,009.86 σ/min 0.149% → P(Up) modèle 0.54 (brut 0.54, marché 0.55) | pas d'avantage suffisant (-0.022 sur Down à 0.46)",
-    "2026-12-19 02:10:46 UTC  ETH ouverture 1,561.57 spot 1,561.89 σ/min 0.197% → P(Up) modèle 0.56 (brut 0.52, marché 0.59) | pas d'avantage suffisant (+0.011 sur Up à 0.53)",
-    "2026-12-19 02:11:45 UTC  — exécution — MODE : PAPER",
     "2026-12-19 02:11:45 UTC  BTC ouverture 46,995.15 spot 47,067.08 σ/min 0.149% → P(Up) modèle 0.64 (brut 0.74, marché 0.55) | pas d'avantage suffisant (-0.198 sur Up à 0.83)",
     "2026-12-19 02:11:46 UTC  ETH ouverture 1,561.57 spot 1,562.70 σ/min 0.196% → P(Up) modèle 0.59 (brut 0.59, marché 0.59) | pas d'avantage suffisant (-0.010 sur Down à 0.40)",
     "2026-12-19 02:12:45 UTC  — exécution — MODE : PAPER",
@@ -12893,7 +12892,11 @@
     "2026-12-19 03:46:45 UTC  — exécution — MODE : PAPER",
     "2026-12-19 03:46:45 UTC  ✅ GAGNÉ Ethereum Up or Down - December 18, 10:30PM-10:45PM ET [Up] P&L +2.76 $ → capital 39.49 $",
     "2026-12-19 03:46:45 UTC  BTC : 795s restantes, hors plage d'entrée",
-    "2026-12-19 03:46:45 UTC  ETH : 795s restantes, hors plage d'entrée"
+    "2026-12-19 03:46:45 UTC  ETH : 795s restantes, hors plage d'entrée",
+    "2026-12-19 03:47:45 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 03:47:45 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 18, 10:30PM-10:45PM ET [Up] P&L +2.76 $ → capital 44.49 $",
+    "2026-12-19 03:47:45 UTC  BTC : 735s restantes, hors plage d'entrée",
+    "2026-12-19 03:47:45 UTC  ETH : 735s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-18",
