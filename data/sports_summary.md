@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T13:22:20Z
+Mis à jour : 2026-12-19T13:27:56Z
 
 - Bankroll disponible : **34.77 $** (départ 100 $)
 - En jeu : 11 pari(s), 23.28 $
@@ -46,5 +46,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 242 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 245 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
