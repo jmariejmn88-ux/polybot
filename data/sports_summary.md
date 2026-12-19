@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T11:01:05Z
+Mis à jour : 2026-12-19T11:07:55Z
 
-- Bankroll disponible : **36.77 $** (départ 100 $)
-- En jeu : 11 pari(s), 23.28 $
+- Bankroll disponible : **34.77 $** (départ 100 $)
+- En jeu : 12 pari(s), 25.28 $
 - Réglés : 58 (gagnés 14, perdus 44)
 - Résultat réel : **-39.95 $** (ROI -33.1%)
 - Résultat « attendu » selon Pinnacle : +19.56 $
@@ -25,6 +25,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Chiangrai United vs. Rasisalai United (2026-12-19T11:30) | Chiangrai United — NON | 0.22 | 26% | 2.00 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
 | Lannion FC vs. Le Mans FC (2026-12-19T17:00) | Le Mans FC — NON | 0.08 | 11% | 2.00 $ |
+| Brighton and Hove Albion WFC vs. Chelsea FC (2026-12-19T12:45) | Chelsea FC — NON | 0.25 | 29% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -46,5 +47,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 200 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 203 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 359 / 500
