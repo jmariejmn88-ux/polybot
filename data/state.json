@@ -12671,10 +12671,6 @@
     }
   ],
   "log": [
-    "2026-12-19 03:22:46 UTC  BTC ouverture 46,708.71 spot 46,778.84 σ/min 0.127% → P(Up) modèle 0.68 (brut 0.68, marché 0.69) | 🟢 ACHAT fictif 8.62 parts Down à 0.22 (coût 2.00 $, avantage +0.087, Kelly ¼ suggère 1.09 $) | baleines x1.19, funding top 25%",
-    "2026-12-19 03:22:47 UTC  ETH ouverture 1,553.71 spot 1,555.65 σ/min 0.123% → P(Up) modèle 0.65 (brut 0.65, marché 0.65) | pas d'avantage suffisant (+0.005 sur Up à 0.63)",
-    "2026-12-19 03:23:45 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 03:23:45 UTC  BTC : déjà positionné sur cette fenêtre",
     "2026-12-19 03:23:45 UTC  ETH ouverture 1,553.71 spot 1,554.64 σ/min 0.124% → P(Up) modèle 0.62 (brut 0.58, marché 0.65) | pas d'avantage suffisant (+0.058 sur Up à 0.54)",
     "2026-12-19 03:24:45 UTC  — exécution — MODE : PAPER",
     "2026-12-19 03:24:45 UTC  BTC : déjà positionné sur cette fenêtre",
@@ -12970,7 +12966,11 @@
     "2026-12-19 05:33:45 UTC  — exécution — MODE : PAPER",
     "2026-12-19 05:33:45 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-19 05:34:45 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 05:34:45 UTC  ⏸ nombre max de paris du jour atteint"
+    "2026-12-19 05:34:45 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-19 05:35:45 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 05:35:45 UTC  ⏸ nombre max de paris du jour atteint",
+    "2026-12-19 05:36:45 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 05:36:45 UTC  ⏸ nombre max de paris du jour atteint"
   ],
   "halted": false,
   "last_report": "2026-12-18",
