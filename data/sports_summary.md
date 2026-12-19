@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T18:36:20Z
+Mis à jour : 2026-12-19T18:37:40Z
 
 - Bankroll disponible : **56.89 $** (départ 100 $)
-- En jeu : 6 pari(s), 10.86 $
-- Réglés : 64 (gagnés 17, perdus 47)
-- Résultat réel : **-32.25 $** (ROI -23.9%)
-- Résultat « attendu » selon Pinnacle : +22.00 $
+- En jeu : 5 pari(s), 9.30 $
+- Réglés : 65 (gagnés 17, perdus 48)
+- Résultat réel : **-33.81 $** (ROI -24.7%)
+- Résultat « attendu » selon Pinnacle : +22.40 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,7 +15,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
-| Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
 | Maghreb AS de Fes vs. Horoya AC (2026-12-19T19:00) | Maghreb AS de Fes — NON | 0.24 | 28% | 2.00 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
@@ -25,6 +24,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Zamalek SC vs. Young Africans SC | Young Africans SC — OUI | perdu | -1.56 $ |
 | KR Reykjavik vs. IA Akranes | KR Reykjavik — NON | gagné | +6.37 $ |
 | Brighton and Hove Albion WFC vs. Chelsea FC | Chelsea FC — NON | perdu | -2.00 $ |
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
@@ -39,7 +39,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
 | Sabah Masazir vs. Sumqayit FK | Sabah Masazir — NON | perdu | -2.00 $ |
 | Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
-| Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 332 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 335 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 357 / 500
