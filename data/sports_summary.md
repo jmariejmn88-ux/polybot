@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T21:29:55Z
+Mis à jour : 2026-12-19T21:31:36Z
 
 - Bankroll disponible : **56.89 $** (départ 100 $)
-- En jeu : 4 pari(s), 7.30 $
-- Réglés : 66 (gagnés 17, perdus 49)
-- Résultat réel : **-35.81 $** (ROI -25.8%)
-- Résultat « attendu » selon Pinnacle : +23.12 $
+- En jeu : 3 pari(s), 5.30 $
+- Réglés : 67 (gagnés 17, perdus 50)
+- Résultat réel : **-37.81 $** (ROI -26.9%)
+- Résultat « attendu » selon Pinnacle : +23.40 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -15,7 +15,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
-| Maghreb AS de Fes vs. Horoya AC (2026-12-19T19:00) | Maghreb AS de Fes — NON | 0.24 | 28% | 2.00 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
 
@@ -23,6 +22,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Maghreb AS de Fes vs. Horoya AC | Maghreb AS de Fes — NON | perdu | -2.00 $ |
 | Lannion FC vs. Le Mans FC | Le Mans FC — NON | perdu | -2.00 $ |
 | Zamalek SC vs. Young Africans SC | Young Africans SC — OUI | perdu | -1.56 $ |
 | KR Reykjavik vs. IA Akranes | KR Reykjavik — NON | gagné | +6.37 $ |
@@ -37,7 +37,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
 | Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
-| Sabah Masazir vs. Sumqayit FK | Sabah Masazir — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 386 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 356 / 500
