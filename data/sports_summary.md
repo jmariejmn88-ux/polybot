@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T17:19:21Z
+Mis à jour : 2026-12-19T17:25:20Z
 
 - Bankroll disponible : **56.89 $** (départ 100 $)
 - En jeu : 6 pari(s), 10.86 $
@@ -41,5 +41,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
 | Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 311 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 314 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 357 / 500
