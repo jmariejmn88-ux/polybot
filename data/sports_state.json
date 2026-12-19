@@ -1549,7 +1549,6 @@
   "2026-12-19": 377
  },
  "log": [
-  "2026-12-18T18:47:26Z foot : 221 matchs Polymarket, 773 Pinnacle, 198 appari\u00e9s, 27 pistes",
   "2026-12-18T18:47:27Z PARI foot Hornchurch FC vs. Harrogate Town AFC / Draw (Hornchurch FC vs. Harrogate Town AFC) \u2014 NON @ 0.660 (Pinnacle 74.0%, avantage +6.8%) mise 3.36 $",
   "2026-12-18T18:47:30Z PARI foot West Torrens Birkalla vs. Adelaide Olympic / West Torrens Birkalla \u2014 NON @ 0.290 (Pinnacle 35.8%, avantage +5.8%) mise 0.04 $",
   "2026-12-18T18:57:25Z foot : 221 matchs Polymarket, 775 Pinnacle, 196 appari\u00e9s, 22 pistes",
@@ -1748,7 +1747,8 @@
   "2026-12-19T20:39:54Z foot : 137 matchs Polymarket, 486 Pinnacle, 115 appari\u00e9s, 28 pistes",
   "2026-12-19T20:49:53Z foot : 136 matchs Polymarket, 487 Pinnacle, 116 appari\u00e9s, 31 pistes",
   "2026-12-19T20:59:54Z foot : 136 matchs Polymarket, 487 Pinnacle, 116 appari\u00e9s, 28 pistes",
-  "2026-12-19T21:00:37Z PERDU Lannion FC vs. Le Mans FC / Le Mans FC \u2014 NON : -2.00 $ \u2192 bankroll 56.89 $"
+  "2026-12-19T21:00:37Z PERDU Lannion FC vs. Le Mans FC / Le Mans FC \u2014 NON : -2.00 $ \u2192 bankroll 56.89 $",
+  "2026-12-19T21:04:36Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Ascoli Calcio 1898 FC vs. Modena FC 2018 +1.12 $"
  ],
  "last_scan": "2026-12-19T20:59:36Z",
  "odds_remaining": 356,
@@ -11897,27 +11897,6 @@
  "lab": {
   "open": [
    {
-    "id": "L60",
-    "strategie": "serieb_under25",
-    "slug": "itsb-asc-mod-2026-12-19-more-markets",
-    "match": "Ascoli Calcio 1898 FC vs. Modena FC 2018",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-19T18:30:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "676554246293201776669826080272884626897121268998502946773717798469817597953",
-    "marche": "7849072",
-    "prix": 0.46,
-    "cout_part": 0.4724,
-    "parts": 2.1168,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-18T04:47:08Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L61",
     "strategie": "serieb_under25",
     "slug": "itsb-cat-are-2026-12-20-more-markets",
@@ -13241,6 +13220,27 @@
     "statut": "gagn\u00e9",
     "gain": 0.7473,
     "regle_le": "2026-12-19T18:48:40Z"
+   },
+   {
+    "id": "L60",
+    "strategie": "serieb_under25",
+    "slug": "itsb-asc-mod-2026-12-19-more-markets",
+    "match": "Ascoli Calcio 1898 FC vs. Modena FC 2018",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-19T18:30:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "676554246293201776669826080272884626897121268998502946773717798469817597953",
+    "marche": "7849072",
+    "prix": 0.46,
+    "cout_part": 0.4724,
+    "parts": 2.1168,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-18T04:47:08Z",
+    "statut": "gagn\u00e9",
+    "gain": 1.1168,
+    "regle_le": "2026-12-19T21:04:36Z"
    }
   ],
   "strategies": {
@@ -13261,9 +13261,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 50,
-    "regles": 47,
-    "gagnes": 24,
-    "gain": -1.97,
+    "regles": 48,
+    "gagnes": 25,
+    "gain": -0.85,
     "ecart_moyen": -0.0244
    }
   }
