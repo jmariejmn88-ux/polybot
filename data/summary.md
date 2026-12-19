@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-19 02:49:45 UTC_
+_Mis à jour : 2026-12-19 02:50:47 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 39.42 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 37.42 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **39.42 $ (-60.6 %)** |
 | Paris réglés | 335 |
 | Taux de réussite | 35 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-19 02:49:45 UTC_
 | 2026-12-18 01:07 | Ethereum Up or Down - December 17, 8:00PM-8:15PM ET | Up | 0.46 | ❌ | -2.39 $ |
 | 2026-12-18 01:08 | Bitcoin Up or Down - December 17, 8:00PM-8:15PM ET | Down | 0.29 | ❌ | -2.00 $ |
 | 2026-12-18 00:52 | Ethereum Up or Down - December 17, 7:45PM-8:00PM ET | Down | 0.41 | ❌ | -2.13 $ |
+| 2026-12-19 02:50 | Bitcoin Up or Down - December 18, 9:45PM-10:00PM ET | Up | 0.25 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-19 02:44:45 UTC  — exécution — MODE : PAPER
-2026-12-19 02:44:45 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-19 02:44:45 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-19 02:45:45 UTC  — exécution — MODE : PAPER
 2026-12-19 02:45:45 UTC  ❌ PERDU Ethereum Up or Down - December 18, 9:30PM-9:45PM ET [Down] P&L -2.00 $ → capital 34.42 $
 2026-12-19 02:45:45 UTC  BTC : 855s restantes, hors plage d'entrée
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-19 02:49:45 UTC_
 2026-12-19 02:49:45 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 18, 9:30PM-9:45PM ET [Down] P&L +2.66 $ → capital 39.42 $
 2026-12-19 02:49:45 UTC  BTC : 615s restantes, hors plage d'entrée
 2026-12-19 02:49:45 UTC  ETH : 615s restantes, hors plage d'entrée
+2026-12-19 02:50:45 UTC  — exécution — MODE : PAPER
+2026-12-19 02:50:46 UTC  BTC ouverture 46,879.19 spot 46,797.01 σ/min 0.136% → P(Up) modèle 0.44 (brut 0.33, marché 0.56) | 🟢 ACHAT fictif 7.60 parts Up à 0.25 (coût 2.00 $, avantage +0.179, Kelly ¼ suggère 2.39 $) | baleines x1.18, funding top 25%
+2026-12-19 02:50:47 UTC  ETH ouverture 1,566.49 spot 1,556.14 σ/min 0.134% → P(Up) modèle 0.03 (brut 0.04, marché 0.02) | pas d'avantage suffisant (aucun prix)
 ```
