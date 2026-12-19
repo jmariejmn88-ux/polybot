@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T04:12:45Z
+Mis à jour : 2026-12-19T04:17:21Z
 
-- Bankroll disponible : **46.02 $** (départ 100 $)
-- En jeu : 7 pari(s), 14.02 $
+- Bankroll disponible : **42.77 $** (départ 100 $)
+- En jeu : 8 pari(s), 17.28 $
 - Réglés : 58 (gagnés 14, perdus 44)
 - Résultat réel : **-39.95 $** (ROI -33.1%)
 - Résultat « attendu » selon Pinnacle : +19.56 $
@@ -21,6 +21,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
 | KR Reykjavik vs. IA Akranes (2026-12-19T12:00) | KR Reykjavik — NON | 0.23 | 31% | 2.00 $ |
 | Maghreb AS de Fes vs. Horoya AC (2026-12-19T19:00) | Maghreb AS de Fes — NON | 0.24 | 28% | 2.00 $ |
+| Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 
 ## 15 derniers résultats
 
@@ -42,5 +43,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 77 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 80 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 361 / 500
