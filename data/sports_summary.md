@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T14:54:21Z
+Mis à jour : 2026-12-19T14:59:52Z
 
 - Bankroll disponible : **43.52 $** (départ 100 $)
 - En jeu : 10 pari(s), 21.28 $
@@ -45,5 +45,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 269 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 272 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
