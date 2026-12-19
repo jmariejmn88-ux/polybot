@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T11:07:55Z
+Mis à jour : 2026-12-19T11:13:05Z
 
 - Bankroll disponible : **34.77 $** (départ 100 $)
-- En jeu : 12 pari(s), 25.28 $
-- Réglés : 58 (gagnés 14, perdus 44)
-- Résultat réel : **-39.95 $** (ROI -33.1%)
-- Résultat « attendu » selon Pinnacle : +19.56 $
+- En jeu : 11 pari(s), 23.28 $
+- Réglés : 59 (gagnés 14, perdus 45)
+- Résultat réel : **-41.95 $** (ROI -34.2%)
+- Résultat « attendu » selon Pinnacle : +20.15 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| Melbourne City FC vs. Melbourne Victory FC (2026-12-19T08:40) | Melbourne City FC — OUI | 0.37 | 49% | 2.00 $ |
 | Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
 | Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
@@ -31,6 +30,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
@@ -45,7 +45,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
-| Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 203 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 359 / 500

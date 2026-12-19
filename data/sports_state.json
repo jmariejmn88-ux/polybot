@@ -3,28 +3,6 @@
  "start_bankroll": 100.0,
  "open": [
   {
-   "id": "S179754023557",
-   "sport": "foot",
-   "ligue": "Australia - A League Women",
-   "match": "Melbourne City FC vs. Melbourne Victory FC",
-   "evt": "aus-mct-vic-2026-12-19",
-   "coup_envoi": "2026-12-19T08:40:00Z",
-   "selection": "Melbourne City FC \u2014 OUI",
-   "token": "921411951053073013491081786554708912623438562357963399323261435059384614912",
-   "marche": "7619332",
-   "prix": 0.37,
-   "cout_part": 0.3817,
-   "parts": 5.2403,
-   "mise": 2.0,
-   "proba_pinnacle": 0.4945,
-   "avantage": 0.1128,
-   "kelly": 0.0456,
-   "ouvert_le": "2026-12-17T20:43:55Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179755410958",
    "sport": "foot",
    "ligue": "England - National League",
@@ -1543,13 +1521,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-19T00:33:17Z"
+  },
+  {
+   "id": "S179754023557",
+   "sport": "foot",
+   "ligue": "Australia - A League Women",
+   "match": "Melbourne City FC vs. Melbourne Victory FC",
+   "evt": "aus-mct-vic-2026-12-19",
+   "coup_envoi": "2026-12-19T08:40:00Z",
+   "selection": "Melbourne City FC \u2014 OUI",
+   "token": "921411951053073013491081786554708912623438562357963399323261435059384614912",
+   "marche": "7619332",
+   "prix": 0.37,
+   "cout_part": 0.3817,
+   "parts": 5.2403,
+   "mise": 2.0,
+   "proba_pinnacle": 0.4945,
+   "avantage": 0.1128,
+   "kelly": 0.0456,
+   "ouvert_le": "2026-12-17T20:43:55Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-19T11:13:05Z"
   }
  ],
  "pinn_calls": {
   "2026-12-19": 203
  },
  "log": [
-  "2026-12-18T07:04:08Z nba : 12 matchs Polymarket, 11 Pinnacle, 11 appari\u00e9s, 2 pistes",
   "2026-12-18T07:06:42Z foot : 232 matchs Polymarket, 625 Pinnacle, 195 appari\u00e9s, 24 pistes",
   "2026-12-18T07:16:36Z foot : 232 matchs Polymarket, 636 Pinnacle, 197 appari\u00e9s, 25 pistes",
   "2026-12-18T07:26:35Z foot : 232 matchs Polymarket, 641 Pinnacle, 199 appari\u00e9s, 25 pistes",
@@ -1748,7 +1747,8 @@
   "2026-12-19T10:47:48Z foot : 296 matchs Polymarket, 899 Pinnacle, 253 appari\u00e9s, 31 pistes",
   "2026-12-19T10:57:46Z foot : 296 matchs Polymarket, 899 Pinnacle, 253 appari\u00e9s, 31 pistes",
   "2026-12-19T11:07:49Z foot : 296 matchs Polymarket, 883 Pinnacle, 253 appari\u00e9s, 34 pistes",
-  "2026-12-19T11:07:52Z PARI foot Brighton and Hove Albion WFC vs. Chelsea FC / Chelsea FC \u2014 NON @ 0.250 (Pinnacle 29.3%, avantage +3.3%) mise 2.00 $"
+  "2026-12-19T11:07:52Z PARI foot Brighton and Hove Albion WFC vs. Chelsea FC / Chelsea FC \u2014 NON @ 0.250 (Pinnacle 29.3%, avantage +3.3%) mise 2.00 $",
+  "2026-12-19T11:13:05Z PERDU Melbourne City FC vs. Melbourne Victory FC / Melbourne City FC \u2014 OUI : -2.00 $ \u2192 bankroll 34.77 $"
  ],
  "last_scan": "2026-12-19T11:07:05Z",
  "odds_remaining": 359,
