@@ -1,5 +1,5 @@
 {
- "bankroll": 48.516,
+ "bankroll": 56.8893,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -42,28 +42,6 @@
    "avantage": 0.0399,
    "kelly": 0.0118,
    "ouvert_le": "2026-12-18T22:30:45Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179763964863",
-   "sport": "foot",
-   "ligue": "Iceland - Pre-Season Cup",
-   "match": "KR Reykjavik vs. IA Akranes",
-   "evt": "clf-kr-ia-2026-12-19",
-   "coup_envoi": "2026-12-19T12:00:00Z",
-   "selection": "KR Reykjavik \u2014 NON",
-   "token": "1169524371532870903062545718590410906684226135792928525628931112139225038849",
-   "marche": "7902210",
-   "prix": 0.23,
-   "cout_part": 0.2389,
-   "parts": 8.3733,
-   "mise": 2.0,
-   "proba_pinnacle": 0.3074,
-   "avantage": 0.0685,
-   "kelly": 0.0225,
-   "ouvert_le": "2026-12-19T00:20:48Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1543,13 +1521,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-19T15:13:21Z"
+  },
+  {
+   "id": "S179763964863",
+   "sport": "foot",
+   "ligue": "Iceland - Pre-Season Cup",
+   "match": "KR Reykjavik vs. IA Akranes",
+   "evt": "clf-kr-ia-2026-12-19",
+   "coup_envoi": "2026-12-19T12:00:00Z",
+   "selection": "KR Reykjavik \u2014 NON",
+   "token": "1169524371532870903062545718590410906684226135792928525628931112139225038849",
+   "marche": "7902210",
+   "prix": 0.23,
+   "cout_part": 0.2389,
+   "parts": 8.3733,
+   "mise": 2.0,
+   "proba_pinnacle": 0.3074,
+   "avantage": 0.0685,
+   "kelly": 0.0225,
+   "ouvert_le": "2026-12-19T00:20:48Z",
+   "statut": "gagn\u00e9",
+   "gain": 6.3733,
+   "regle_le": "2026-12-19T15:16:20Z"
   }
  ],
  "pinn_calls": {
   "2026-12-19": 275
  },
  "log": [
-  "2026-12-18T11:36:57Z foot : 243 matchs Polymarket, 709 Pinnacle, 215 appari\u00e9s, 29 pistes",
   "2026-12-18T11:46:54Z foot : 239 matchs Polymarket, 713 Pinnacle, 212 appari\u00e9s, 27 pistes",
   "2026-12-18T11:56:55Z foot : 239 matchs Polymarket, 713 Pinnacle, 212 appari\u00e9s, 28 pistes",
   "2026-12-18T12:07:01Z foot : 240 matchs Polymarket, 709 Pinnacle, 213 appari\u00e9s, 31 pistes",
@@ -1748,7 +1747,8 @@
   "2026-12-19T15:02:20Z GAGN\u00c9 Woking FC vs. Eastleigh FC / Draw (Woking FC vs. Eastleigh FC) \u2014 NON : +1.94 $ \u2192 bankroll 48.52 $",
   "2026-12-19T15:09:20Z PERDU Hornchurch FC vs. Harrogate Town AFC / Draw (Hornchurch FC vs. Harrogate Town AFC) \u2014 NON : -3.36 $ \u2192 bankroll 48.52 $",
   "2026-12-19T15:09:43Z foot : 179 matchs Polymarket, 562 Pinnacle, 149 appari\u00e9s, 26 pistes",
-  "2026-12-19T15:13:21Z PERDU Brighton and Hove Albion WFC vs. Chelsea FC / Chelsea FC \u2014 NON : -2.00 $ \u2192 bankroll 48.52 $"
+  "2026-12-19T15:13:21Z PERDU Brighton and Hove Albion WFC vs. Chelsea FC / Chelsea FC \u2014 NON : -2.00 $ \u2192 bankroll 48.52 $",
+  "2026-12-19T15:16:20Z GAGN\u00c9 KR Reykjavik vs. IA Akranes / KR Reykjavik \u2014 NON : +6.37 $ \u2192 bankroll 56.89 $"
  ],
  "last_scan": "2026-12-19T15:09:21Z",
  "odds_remaining": 358,
