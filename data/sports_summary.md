@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T15:09:46Z
+Mis à jour : 2026-12-19T15:13:21Z
 
 - Bankroll disponible : **48.52 $** (départ 100 $)
-- En jeu : 8 pari(s), 14.86 $
-- Réglés : 62 (gagnés 16, perdus 46)
-- Résultat réel : **-36.62 $** (ROI -27.9%)
-- Résultat « attendu » selon Pinnacle : +21.17 $
+- En jeu : 7 pari(s), 12.86 $
+- Réglés : 63 (gagnés 16, perdus 47)
+- Résultat réel : **-38.62 $** (ROI -29.0%)
+- Résultat « attendu » selon Pinnacle : +21.43 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -21,12 +21,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
 | Lannion FC vs. Le Mans FC (2026-12-19T17:00) | Le Mans FC — NON | 0.08 | 11% | 2.00 $ |
-| Brighton and Hove Albion WFC vs. Chelsea FC (2026-12-19T12:45) | Chelsea FC — NON | 0.25 | 29% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Brighton and Hove Albion WFC vs. Chelsea FC | Chelsea FC — NON | perdu | -2.00 $ |
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
 | Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
@@ -41,7 +41,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
 | Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 | Club The Strongest vs. Club Guabirá | Club The Strongest — NON | gagné | +4.89 $ |
-| Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 275 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
