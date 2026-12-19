@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T00:18:19Z
+Mis à jour : 2026-12-19T00:20:50Z
 
-- Bankroll disponible : **50.02 $** (départ 100 $)
-- En jeu : 6 pari(s), 12.02 $
+- Bankroll disponible : **48.02 $** (départ 100 $)
+- En jeu : 7 pari(s), 14.02 $
 - Réglés : 57 (gagnés 14, perdus 43)
 - Résultat réel : **-37.95 $** (ROI -32.0%)
 - Résultat « attendu » selon Pinnacle : +18.87 $
@@ -20,6 +20,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
+| KR Reykjavik vs. IA Akranes (2026-12-19T12:00) | KR Reykjavik — NON | 0.23 | 31% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -41,5 +42,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 | OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 7 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 10 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 363 / 500
