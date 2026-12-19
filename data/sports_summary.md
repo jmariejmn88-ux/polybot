@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T14:59:52Z
+Mis à jour : 2026-12-19T15:02:21Z
 
-- Bankroll disponible : **43.52 $** (départ 100 $)
-- En jeu : 10 pari(s), 21.28 $
-- Réglés : 60 (gagnés 15, perdus 45)
-- Résultat réel : **-35.20 $** (ROI -28.2%)
-- Résultat « attendu » selon Pinnacle : +20.42 $
+- Bankroll disponible : **48.52 $** (départ 100 $)
+- En jeu : 9 pari(s), 18.22 $
+- Réglés : 61 (gagnés 16, perdus 45)
+- Résultat réel : **-33.26 $** (ROI -26.0%)
+- Résultat « attendu » selon Pinnacle : +20.83 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
 | Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
@@ -29,6 +28,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
@@ -43,7 +43,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club The Strongest vs. Club Guabirá | Club The Strongest — NON | gagné | +4.89 $ |
 | Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
-| FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 272 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
