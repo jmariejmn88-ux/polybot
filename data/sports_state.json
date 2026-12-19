@@ -3,28 +3,6 @@
  "start_bankroll": 100.0,
  "open": [
   {
-   "id": "S179749400754",
-   "sport": "foot",
-   "ligue": "France - Cup",
-   "match": "Stade Bordelais vs. FC Lorient",
-   "evt": "cde-sbf-lor-2026-12-18",
-   "coup_envoi": "2026-12-18T19:45:00Z",
-   "selection": "FC Lorient \u2014 NON",
-   "token": "1342272914562103165838663071796120222226319350034747447725411692759211835905",
-   "marche": "7613873",
-   "prix": 0.11,
-   "cout_part": 0.1149,
-   "parts": 17.4072,
-   "mise": 2.0,
-   "proba_pinnacle": 0.1451,
-   "avantage": 0.0302,
-   "kelly": 0.0085,
-   "ouvert_le": "2026-12-17T07:53:27Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179753363456",
    "sport": "foot",
    "ligue": "France - Cup",
@@ -1389,14 +1367,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-18T14:35:43Z"
+  },
+  {
+   "id": "S179749400754",
+   "sport": "foot",
+   "ligue": "France - Cup",
+   "match": "Stade Bordelais vs. FC Lorient",
+   "evt": "cde-sbf-lor-2026-12-18",
+   "coup_envoi": "2026-12-18T19:45:00Z",
+   "selection": "FC Lorient \u2014 NON",
+   "token": "1342272914562103165838663071796120222226319350034747447725411692759211835905",
+   "marche": "7613873",
+   "prix": 0.11,
+   "cout_part": 0.1149,
+   "parts": 17.4072,
+   "mise": 2.0,
+   "proba_pinnacle": 0.1451,
+   "avantage": 0.0302,
+   "kelly": 0.0085,
+   "ouvert_le": "2026-12-17T07:53:27Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-19T00:18:17Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-19": 6
+  "2026-12-19": 7
  },
  "log": [
-  "2026-12-17T19:13:54Z foot : 93 matchs Polymarket, 664 Pinnacle, 76 appari\u00e9s, 8 pistes",
-  "2026-12-17T19:23:54Z foot : 93 matchs Polymarket, 664 Pinnacle, 76 appari\u00e9s, 7 pistes",
   "2026-12-17T19:33:53Z foot : 93 matchs Polymarket, 664 Pinnacle, 76 appari\u00e9s, 7 pistes",
   "2026-12-17T19:43:55Z foot : 93 matchs Polymarket, 671 Pinnacle, 76 appari\u00e9s, 9 pistes",
   "2026-12-17T19:53:55Z foot : 71 matchs Polymarket, 670 Pinnacle, 60 appari\u00e9s, 5 pistes",
@@ -1594,7 +1592,9 @@
   "2026-12-18T23:40:45Z foot : 211 matchs Polymarket, 724 Pinnacle, 190 appari\u00e9s, 22 pistes",
   "2026-12-18T23:50:43Z foot : 211 matchs Polymarket, 724 Pinnacle, 190 appari\u00e9s, 22 pistes",
   "2026-12-19T00:00:44Z foot : 217 matchs Polymarket, 724 Pinnacle, 194 appari\u00e9s, 24 pistes",
-  "2026-12-19T00:10:45Z foot : 217 matchs Polymarket, 726 Pinnacle, 195 appari\u00e9s, 25 pistes"
+  "2026-12-19T00:10:45Z foot : 217 matchs Polymarket, 726 Pinnacle, 195 appari\u00e9s, 25 pistes",
+  "2026-12-19T00:18:17Z PERDU Stade Bordelais vs. FC Lorient / FC Lorient \u2014 NON : -2.00 $ \u2192 bankroll 50.02 $",
+  "2026-12-19T00:18:19Z LABO Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. SS Arezzo / Moins de 2,5 buts @ 0.530 (Pinnacle 52%, \u00e9cart -1.9%)"
  ],
  "last_scan": "2026-12-19T00:10:18Z",
  "odds_remaining": 363,
@@ -17573,6 +17573,27 @@
     "statut": "ouvert",
     "gain": "",
     "regle_le": ""
+   },
+   {
+    "id": "L61",
+    "strategie": "serieb_under25",
+    "slug": "itsb-cat-are-2026-12-20-more-markets",
+    "match": "US Catanzaro 1929 vs. SS Arezzo",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-20T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "612486700602241769752851516968920174168056540192848040827540520007062519809",
+    "marche": "7871684",
+    "prix": 0.53,
+    "cout_part": 0.5425,
+    "parts": 1.8435,
+    "mise": 1.0,
+    "proba_pinnacle": 0.523,
+    "ecart_pinnacle": -0.0195,
+    "ouvert_le": "2026-12-19T00:18:19Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
    }
   ],
   "closed": [
@@ -18674,7 +18695,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-19T00:10:18Z",
-  "last_totals": "2026-12-18T23:48:17Z",
+  "last_totals": "2026-12-19T00:18:17Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -18686,11 +18707,11 @@
    },
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
-    "paris": 48,
+    "paris": 49,
     "regles": 41,
     "gagnes": 20,
     "gain": -3.16,
-    "ecart_moyen": -0.0246
+    "ecart_moyen": -0.0244
    }
   }
  }
