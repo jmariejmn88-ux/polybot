@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T00:28:17Z
+Mis à jour : 2026-12-19T00:33:17Z
 
 - Bankroll disponible : **48.02 $** (départ 100 $)
-- En jeu : 7 pari(s), 14.02 $
-- Réglés : 57 (gagnés 14, perdus 43)
-- Résultat réel : **-37.95 $** (ROI -32.0%)
-- Résultat « attendu » selon Pinnacle : +18.87 $
+- En jeu : 6 pari(s), 12.02 $
+- Réglés : 58 (gagnés 14, perdus 44)
+- Résultat réel : **-39.95 $** (ROI -33.1%)
+- Résultat « attendu » selon Pinnacle : +19.56 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| CA Pontarlier vs. AS Saint-Étienne (2026-12-18T20:00) | CA Pontarlier — OUI | 0.10 | 14% | 2.00 $ |
 | Melbourne City FC vs. Melbourne Victory FC (2026-12-19T08:40) | Melbourne City FC — OUI | 0.37 | 49% | 2.00 $ |
 | Woking FC vs. Eastleigh FC (2026-12-19T12:30) | Draw (Woking FC vs. Eastleigh FC) — NON | 0.60 | 69% | 3.06 $ |
 | Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
@@ -26,6 +25,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
@@ -40,7 +40,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
-| OFI Crete vs. POT Iraklis | OFI Crete — OUI | gagné | +2.39 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 10 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 13 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 363 / 500
