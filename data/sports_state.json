@@ -1549,7 +1549,6 @@
   "2026-12-19": 395
  },
  "log": [
-  "2026-12-18T19:37:26Z foot : 204 matchs Polymarket, 735 Pinnacle, 182 appari\u00e9s, 20 pistes",
   "2026-12-18T19:47:24Z foot : 201 matchs Polymarket, 707 Pinnacle, 181 appari\u00e9s, 22 pistes",
   "2026-12-18T20:00:36Z foot : 200 matchs Polymarket, 702 Pinnacle, 180 appari\u00e9s, 19 pistes",
   "2026-12-18T20:10:35Z foot : 200 matchs Polymarket, 703 Pinnacle, 180 appari\u00e9s, 20 pistes",
@@ -1748,14 +1747,15 @@
   "2026-12-19T21:31:36Z PERDU Maghreb AS de Fes vs. Horoya AC / Maghreb AS de Fes \u2014 NON : -2.00 $ \u2192 bankroll 56.89 $",
   "2026-12-19T21:39:54Z foot : 137 matchs Polymarket, 487 Pinnacle, 117 appari\u00e9s, 25 pistes",
   "2026-12-19T21:49:53Z foot : 137 matchs Polymarket, 487 Pinnacle, 117 appari\u00e9s, 25 pistes",
-  "2026-12-19T21:59:54Z foot : 137 matchs Polymarket, 487 Pinnacle, 117 appari\u00e9s, 25 pistes"
+  "2026-12-19T21:59:54Z foot : 137 matchs Polymarket, 487 Pinnacle, 117 appari\u00e9s, 25 pistes",
+  "2026-12-19T22:06:37Z nba : 7 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-19T21:59:36Z",
- "odds_remaining": 356,
- "odds_used": 144,
+ "last_scan": "2026-12-19T22:06:36Z",
+ "odds_remaining": 355,
+ "odds_used": 145,
  "watch": {
   "nba": {
-   "at": "2026-12-19T19:06:37Z",
+   "at": "2026-12-19T22:06:37Z",
    "games": [
     {
      "slug": "nba-por-cha-2026-12-19",
@@ -1765,16 +1765,16 @@
      "start": "2026-12-19T23:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.595,
-      "away": 0.405
+      "home": 0.615,
+      "away": 0.385
      },
      "pin": {
-      "home": 0.5916,
-      "away": 0.4084
+      "home": 0.6058,
+      "away": 0.3942
      },
      "edge": {
-      "home": -0.0155,
-      "away": -0.0086
+      "home": -0.021,
+      "away": -0.0027
      },
      "tok": {
       "home": "790549406631331178337726866101207255504320355249462644382846435641490669568",
@@ -1792,8 +1792,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.575,
-        "away": 0.425
+        "home": 0.595,
+        "away": 0.405
        },
        "pin": {},
        "edge": {},
@@ -1806,8 +1806,8 @@
       "total": {
        "line": 182.5,
        "pm": {
-        "over": 0.9625,
-        "under": 0.0375
+        "over": 0.97,
+        "under": 0.03
        },
        "pin": {},
        "edge": {},
@@ -1831,12 +1831,12 @@
       "away": 0.605
      },
      "pin": {
-      "home": 0.3869,
-      "away": 0.6131
+      "home": 0.3946,
+      "away": 0.6054
      },
      "edge": {
-      "home": -0.0201,
-      "away": -0.0038
+      "home": -0.0123,
+      "away": -0.0116
      },
      "tok": {
       "home": "512347229939121026426350496239700350641506705163393035659425361434301693952",
@@ -1854,8 +1854,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.355,
-        "away": 0.645
+        "home": 0.36,
+        "away": 0.64
        },
        "pin": {},
        "edge": {},
@@ -1868,8 +1868,8 @@
       "total": {
        "line": 189.5,
        "pm": {
-        "over": 0.942,
-        "under": 0.058
+        "over": 0.9505,
+        "under": 0.0495
        },
        "pin": {},
        "edge": {},
@@ -1889,16 +1889,16 @@
      "start": "2026-12-20T01:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.305,
-      "away": 0.695
+      "home": 0.315,
+      "away": 0.685
      },
      "pin": {
-      "home": 0.3379,
-      "away": 0.6621
+      "home": 0.3221,
+      "away": 0.6779
      },
      "edge": {
-      "home": 0.0223,
-      "away": -0.0435
+      "home": -0.0037,
+      "away": -0.0179
      },
      "tok": {
       "home": "643612717970844616333027375384405552806535753087823696393203677172126973952",
@@ -1916,8 +1916,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.28,
-        "away": 0.72
+        "home": 0.285,
+        "away": 0.715
        },
        "pin": {},
        "edge": {},
@@ -1951,16 +1951,16 @@
      "start": "2026-12-20T02:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.345,
-      "away": 0.655
+      "home": 0.305,
+      "away": 0.695
      },
      "pin": {
-      "home": 0.3465,
-      "away": 0.6535
+      "home": 0.3052,
+      "away": 0.6948
      },
      "edge": {
-      "home": -0.0098,
-      "away": -0.0128
+      "home": -0.0104,
+      "away": -0.0108
      },
      "tok": {
       "home": "840625608983037786157740119476513106804770220077072468898183854054193496064",
@@ -1978,8 +1978,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.33,
-        "away": 0.67
+        "home": 0.28,
+        "away": 0.72
        },
        "pin": {},
        "edge": {},
@@ -1992,8 +1992,8 @@
       "total": {
        "line": 203.5,
        "pm": {
-        "over": 0.9515,
-        "under": 0.0485
+        "over": 0.9465,
+        "under": 0.0535
        },
        "pin": {},
        "edge": {},
@@ -2004,6 +2004,87 @@
        }
       }
      }
+    },
+    {
+     "slug": "nba-was-bkn-2026-12-20",
+     "match": "Wizards vs. Nets",
+     "t1": "Wizards",
+     "t2": "Nets",
+     "start": "2026-12-20T20:00:00Z",
+     "ligue": "nba-2026",
+     "pm": {
+      "home": 0.405,
+      "away": 0.595
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "871209692888808827138922907201437325332289932400226897912667122482433490944",
+      "away": "871209692888808827138922907201437325332289932400226897912667122482433490945"
+     },
+     "mid": {
+      "home": "7626509",
+      "away": "7626509"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
+    },
+    {
+     "slug": "nba-hou-tor-2026-12-20",
+     "match": "Rockets vs. Raptors",
+     "t1": "Rockets",
+     "t2": "Raptors",
+     "start": "2026-12-20T20:30:00Z",
+     "ligue": "nba-2026",
+     "pm": {
+      "home": 0.715,
+      "away": 0.285
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "702796789130973427318383319129176658954332367007259724201055073274630766592",
+      "away": "702796789130973427318383319129176658954332367007259724201055073274630766593"
+     },
+     "mid": {
+      "home": "7626511",
+      "away": "7626511"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
+    },
+    {
+     "slug": "nba-phx-mem-2026-12-20",
+     "match": "Suns vs. Grizzlies",
+     "t1": "Suns",
+     "t2": "Grizzlies",
+     "start": "2026-12-20T21:00:00Z",
+     "ligue": "nba-2026",
+     "pm": {
+      "home": 0.385,
+      "away": 0.615
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "658217623039655214309279449968856259948356765171965256753149522147736027136",
+      "away": "658217623039655214309279449968856259948356765171965256753149522147736027137"
+     },
+     "mid": {
+      "home": "7626516",
+      "away": "7626516"
+     },
+     "rate": {
+      "home": 0.05,
+      "away": 0.05
+     },
+     "lines": {}
     }
    ]
   },
@@ -11121,7 +11202,7 @@
  },
  "last_scan_src": {
   "pinnfeed": "2026-12-19T21:59:36Z",
-  "oddsapi": "2026-12-19T19:06:36Z"
+  "oddsapi": "2026-12-19T22:06:36Z"
  },
  "combo_bankroll": 99.3196,
  "combo_start": 100.0,
@@ -13315,7 +13396,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-19T21:59:36Z",
+  "last_watch": "2026-12-19T22:06:36Z",
   "last_totals": "2026-12-19T21:54:36Z",
   "bilan": {
    "laliga_outsiders": {
