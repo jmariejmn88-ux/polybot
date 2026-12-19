@@ -12224,9 +12224,6 @@
     }
   ],
   "log": [
-    "2026-12-19 00:07:17 UTC  ETH ouverture 1,515.21 spot 1,521.79 σ/min 0.122% → P(Up) modèle 0.87 (brut 0.91, marché 0.82) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-19 00:08:17 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 00:08:17 UTC  BTC ouverture 45,708.42 spot 45,807.20 σ/min 0.087% → P(Up) modèle 0.85 (brut 0.84, marché 0.85) | pas d'avantage suffisant (-0.058 sur Up à 0.90)",
     "2026-12-19 00:08:18 UTC  ETH ouverture 1,515.21 spot 1,523.08 σ/min 0.123% → P(Up) modèle 0.89 (brut 0.96, marché 0.82) | pas d'avantage suffisant (aucun prix)",
     "2026-12-19 00:09:17 UTC  — exécution — MODE : PAPER",
     "2026-12-19 00:09:17 UTC  BTC ouverture 45,708.42 spot 45,819.01 σ/min 0.087% → P(Up) modèle 0.87 (brut 0.89, marché 0.85) | pas d'avantage suffisant (-0.081 sur Up à 0.95)",
@@ -12523,7 +12520,10 @@
     "2026-12-19 01:43:17 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-19 01:44:17 UTC  — exécution — MODE : PAPER",
     "2026-12-19 01:44:17 UTC  BTC : 43s restantes, hors plage d'entrée",
-    "2026-12-19 01:44:17 UTC  ETH : déjà positionné sur cette fenêtre"
+    "2026-12-19 01:44:17 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-19 01:45:45 UTC  — exécution — MODE : PAPER",
+    "2026-12-19 01:45:45 UTC  BTC : 855s restantes, hors plage d'entrée",
+    "2026-12-19 01:45:45 UTC  ETH : 855s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-18",
