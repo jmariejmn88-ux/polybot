@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T15:08:21Z
+Mis à jour : 2026-12-19T15:09:46Z
 
 - Bankroll disponible : **48.52 $** (départ 100 $)
-- En jeu : 9 pari(s), 18.22 $
-- Réglés : 61 (gagnés 16, perdus 45)
-- Résultat réel : **-33.26 $** (ROI -26.0%)
-- Résultat « attendu » selon Pinnacle : +20.83 $
+- En jeu : 8 pari(s), 14.86 $
+- Réglés : 62 (gagnés 16, perdus 46)
+- Résultat réel : **-36.62 $** (ROI -27.9%)
+- Résultat « attendu » selon Pinnacle : +21.17 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -14,7 +14,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Prix | Pinnacle | Mise |
 |---|---|---|---|---|
-| Hornchurch FC vs. Harrogate Town AFC (2026-12-19T12:30) | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | 0.66 | 74% | 3.36 $ |
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Zamalek SC vs. Young Africans SC (2026-12-19T16:00) | Young Africans SC — OUI | 0.15 | 20% | 1.56 $ |
 | KR Reykjavik vs. IA Akranes (2026-12-19T12:00) | KR Reykjavik — NON | 0.23 | 31% | 2.00 $ |
@@ -28,6 +27,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
 | Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
@@ -42,7 +42,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Club Aurora vs. Club Blooming | Club Aurora — NON | perdu | -2.00 $ |
 | Club The Strongest vs. Club Guabirá | Club The Strongest — NON | gagné | +4.89 $ |
 | Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
-| Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 272 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 275 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
