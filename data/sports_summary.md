@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T18:54:21Z
+Mis à jour : 2026-12-19T18:59:40Z
 
 - Bankroll disponible : **56.89 $** (départ 100 $)
 - En jeu : 5 pari(s), 9.30 $
@@ -40,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Sabah Masazir vs. Sumqayit FK | Sabah Masazir — NON | perdu | -2.00 $ |
 | Ankara Keciorengucu vs. Mardin 1969 Spor | Ankara Keciorengucu — NON | perdu | -2.11 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 338 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 341 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 357 / 500
