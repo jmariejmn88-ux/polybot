@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T10:01:05Z
+Mis à jour : 2026-12-19T10:07:57Z
 
 - Bankroll disponible : **36.77 $** (départ 100 $)
 - En jeu : 11 pari(s), 23.28 $
@@ -46,5 +46,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 | Persiku Kudus vs. Sumsel United | Persiku Kudus — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 182 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 360 / 500
+PinnFeed (foot) — requêtes aujourd'hui : 185 / 1 000
+The Odds API (nba) — crédits restants ce mois-ci : 359 / 500
