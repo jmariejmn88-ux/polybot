@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-19T13:57:20Z
+Mis à jour : 2026-12-19T14:01:21Z
 
-- Bankroll disponible : **34.77 $** (départ 100 $)
-- En jeu : 11 pari(s), 23.28 $
-- Réglés : 59 (gagnés 14, perdus 45)
-- Résultat réel : **-41.95 $** (ROI -34.2%)
-- Résultat « attendu » selon Pinnacle : +20.15 $
+- Bankroll disponible : **43.52 $** (départ 100 $)
+- En jeu : 10 pari(s), 21.28 $
+- Réglés : 60 (gagnés 15, perdus 45)
+- Résultat réel : **-35.20 $** (ROI -28.2%)
+- Résultat « attendu » selon Pinnacle : +20.42 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -21,7 +21,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | KR Reykjavik vs. IA Akranes (2026-12-19T12:00) | KR Reykjavik — NON | 0.23 | 31% | 2.00 $ |
 | Maghreb AS de Fes vs. Horoya AC (2026-12-19T19:00) | Maghreb AS de Fes — NON | 0.24 | 28% | 2.00 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
-| Chiangrai United vs. Rasisalai United (2026-12-19T11:30) | Chiangrai United — NON | 0.22 | 26% | 2.00 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
 | Lannion FC vs. Le Mans FC (2026-12-19T17:00) | Le Mans FC — NON | 0.08 | 11% | 2.00 $ |
 | Brighton and Hove Albion WFC vs. Chelsea FC (2026-12-19T12:45) | Chelsea FC — NON | 0.25 | 29% | 2.00 $ |
@@ -30,6 +29,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
@@ -44,7 +44,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Lincoln Red Imps FC vs. FC Midtjylland | FC Midtjylland — NON | perdu | -2.00 $ |
 | Johor Darul Ta'zim vs. Shan United | Shan United — OUI | perdu | -2.00 $ |
 | FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) — NON | perdu | -2.96 $ |
-| NK Slaven Belupo vs. HNK Hajduk Split | Draw (NK Slaven Belupo vs. HNK Hajduk Split) — NON | perdu | -3.16 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 251 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 254 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 358 / 500
