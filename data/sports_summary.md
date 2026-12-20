@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-20T04:05:13Z
+Mis à jour : 2026-12-20T04:06:55Z
 
 - Bankroll disponible : **54.89 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.30 $
@@ -40,4 +40,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 72 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 354 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 353 / 500
