@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-20T13:55:57Z
+Mis à jour : 2026-12-20T13:56:39Z
 
 - Bankroll disponible : **54.38 $** (départ 100 $)
-- En jeu : 4 pari(s), 7.30 $
-- Réglés : 68 (gagnés 17, perdus 51)
-- Résultat réel : **-38.32 $** (ROI -27.2%)
-- Résultat « attendu » selon Pinnacle : +23.47 $
+- En jeu : 3 pari(s), 5.30 $
+- Réglés : 69 (gagnés 17, perdus 52)
+- Résultat réel : **-40.32 $** (ROI -28.2%)
+- Résultat « attendu » selon Pinnacle : +23.69 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -17,12 +17,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
-| FC Vizela vs. FC Penafiel (2026-12-20T11:00) | FC Penafiel — OUI | 0.27 | 31% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| FC Vizela vs. FC Penafiel | FC Penafiel — OUI | perdu | -2.00 $ |
 | Buriram United vs. Lamphun Warriors FC | Buriram United — NON | perdu | -0.51 $ |
 | Maghreb AS de Fes vs. Horoya AC | Maghreb AS de Fes — NON | perdu | -2.00 $ |
 | Lannion FC vs. Le Mans FC | Le Mans FC — NON | perdu | -2.00 $ |
@@ -37,7 +37,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
-| Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 249 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 350 / 500

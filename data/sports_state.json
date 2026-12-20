@@ -67,28 +67,6 @@
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
-  },
-  {
-   "id": "S179772179670",
-   "sport": "foot",
-   "ligue": "Portugal - Liga 2",
-   "match": "FC Vizela vs. FC Penafiel",
-   "evt": "pt2-viz-pen-2026-12-20",
-   "coup_envoi": "2026-12-20T11:00:00Z",
-   "selection": "FC Penafiel \u2014 OUI",
-   "token": "1342971691534729524453062797357553450939590720809616199224239989479209697792",
-   "marche": "7822139",
-   "prix": 0.27,
-   "cout_part": 0.2799,
-   "parts": 7.1466,
-   "mise": 2.0,
-   "proba_pinnacle": 0.3109,
-   "avantage": 0.031,
-   "kelly": 0.0108,
-   "ouvert_le": "2026-12-19T23:09:56Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
   }
  ],
  "closed": [
@@ -1587,13 +1565,34 @@
    "statut": "perdu",
    "gain": -0.5117,
    "regle_le": "2026-12-20T13:31:39Z"
+  },
+  {
+   "id": "S179772179670",
+   "sport": "foot",
+   "ligue": "Portugal - Liga 2",
+   "match": "FC Vizela vs. FC Penafiel",
+   "evt": "pt2-viz-pen-2026-12-20",
+   "coup_envoi": "2026-12-20T11:00:00Z",
+   "selection": "FC Penafiel \u2014 OUI",
+   "token": "1342971691534729524453062797357553450939590720809616199224239989479209697792",
+   "marche": "7822139",
+   "prix": 0.27,
+   "cout_part": 0.2799,
+   "parts": 7.1466,
+   "mise": 2.0,
+   "proba_pinnacle": 0.3109,
+   "avantage": 0.031,
+   "kelly": 0.0108,
+   "ouvert_le": "2026-12-19T23:09:56Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-20T13:56:39Z"
   }
  ],
  "pinn_calls": {
   "2026-12-20": 249
  },
  "log": [
-  "2026-12-19T09:47:48Z foot : 300 matchs Polymarket, 898 Pinnacle, 257 appari\u00e9s, 38 pistes",
   "2026-12-19T09:57:48Z foot : 300 matchs Polymarket, 898 Pinnacle, 257 appari\u00e9s, 39 pistes",
   "2026-12-19T10:06:05Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes",
   "2026-12-19T10:07:50Z foot : 300 matchs Polymarket, 891 Pinnacle, 257 appari\u00e9s, 39 pistes",
@@ -1792,7 +1791,8 @@
   "2026-12-20T13:31:39Z PERDU Buriram United vs. Lamphun Warriors FC / Buriram United \u2014 NON : -0.51 $ \u2192 bankroll 54.38 $",
   "2026-12-20T13:35:54Z foot : 99 matchs Polymarket, 485 Pinnacle, 86 appari\u00e9s, 18 pistes",
   "2026-12-20T13:45:52Z foot : 84 matchs Polymarket, 481 Pinnacle, 71 appari\u00e9s, 11 pistes",
-  "2026-12-20T13:55:53Z foot : 84 matchs Polymarket, 480 Pinnacle, 71 appari\u00e9s, 10 pistes"
+  "2026-12-20T13:55:53Z foot : 84 matchs Polymarket, 480 Pinnacle, 71 appari\u00e9s, 10 pistes",
+  "2026-12-20T13:56:39Z PERDU FC Vizela vs. FC Penafiel / FC Penafiel \u2014 OUI : -2.00 $ \u2192 bankroll 54.38 $"
  ],
  "last_scan": "2026-12-20T13:55:39Z",
  "odds_remaining": 350,
@@ -10185,7 +10185,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-20T13:55:39Z",
-  "last_totals": "2026-12-20T13:26:39Z",
+  "last_totals": "2026-12-20T13:56:39Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
