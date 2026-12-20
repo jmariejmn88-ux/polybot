@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-20T13:31:39Z
+Mis à jour : 2026-12-20T13:37:39Z
 
 - Bankroll disponible : **54.38 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.30 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
 | Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 240 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 243 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 350 / 500
