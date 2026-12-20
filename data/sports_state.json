@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-20": 414
+  "2026-12-20": 417
  },
  "log": [
-  "2026-12-19T18:06:37Z foot : 150 matchs Polymarket, 512 Pinnacle, 126 appari\u00e9s, 44 pistes",
   "2026-12-19T18:16:36Z foot : 149 matchs Polymarket, 512 Pinnacle, 125 appari\u00e9s, 34 pistes",
   "2026-12-19T18:26:35Z foot : 149 matchs Polymarket, 512 Pinnacle, 125 appari\u00e9s, 28 pistes",
   "2026-12-19T18:37:21Z PERDU Zamalek SC vs. Young Africans SC / Young Africans SC \u2014 OUI : -1.56 $ \u2192 bankroll 56.89 $",
@@ -1792,9 +1791,10 @@
   "2026-12-20T22:37:01Z foot : 22 matchs Polymarket, 329 Pinnacle, 21 appari\u00e9s, 8 pistes",
   "2026-12-20T22:47:01Z foot : 22 matchs Polymarket, 329 Pinnacle, 21 appari\u00e9s, 10 pistes",
   "2026-12-20T22:57:01Z foot : 22 matchs Polymarket, 329 Pinnacle, 21 appari\u00e9s, 10 pistes",
-  "2026-12-20T23:08:01Z foot : 22 matchs Polymarket, 327 Pinnacle, 21 appari\u00e9s, 10 pistes"
+  "2026-12-20T23:08:01Z foot : 22 matchs Polymarket, 327 Pinnacle, 21 appari\u00e9s, 10 pistes",
+  "2026-12-20T23:18:01Z foot : 22 matchs Polymarket, 328 Pinnacle, 21 appari\u00e9s, 9 pistes"
  ],
- "last_scan": "2026-12-20T23:07:55Z",
+ "last_scan": "2026-12-20T23:17:55Z",
  "odds_remaining": 347,
  "odds_used": 153,
  "watch": {
@@ -2238,7 +2238,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-20T23:08:01Z",
+   "at": "2026-12-20T23:18:01Z",
    "games": [
     {
      "slug": "spl-riy-hil-2026-10-16",
@@ -2355,8 +2355,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.365,
-        "away": 0.635
+        "home": 0.36,
+        "away": 0.64
        },
        "pin": {},
        "edge": {},
@@ -2470,19 +2470,19 @@
      "start": "2026-12-21T08:00:00Z",
      "ligue": "Australia - A League",
      "pm": {
-      "home": 0.53,
+      "home": 0.535,
       "draw": 0.245,
       "away": 0.225
      },
      "pin": {
-      "home": 0.5306,
-      "draw": 0.2472,
-      "away": 0.2223
+      "home": 0.5326,
+      "draw": 0.2466,
+      "away": 0.2208
      },
      "edge": {
-      "home": -0.0119,
-      "draw": -0.007,
-      "away": -0.0115
+      "home": -0.0148,
+      "draw": -0.0076,
+      "away": -0.0129
      },
      "tok": {
       "home": "970945033553872982355134048427482588220022927462640109901923060477623009280",
@@ -2614,7 +2614,7 @@
      "pm": {
       "home": 0.505,
       "draw": 0.245,
-      "away": 0.245
+      "away": 0.255
      },
      "pin": {
       "home": 0.5034,
@@ -2624,7 +2624,7 @@
      "edge": {
       "home": -0.0141,
       "draw": -0.0094,
-      "away": -0.0024
+      "away": -0.0127
      },
      "tok": {
       "home": "1036257990401462590600926330418361056733540479311406054487042971588785864704",
@@ -2959,18 +2959,18 @@
      "ligue": "Guatemala - Liga Nacional",
      "pm": {
       "home": 0.635,
-      "draw": 0.215,
+      "draw": 0.225,
       "away": 0.145
      },
      "pin": {
-      "home": 0.6191,
-      "draw": 0.2369,
-      "away": 0.144
+      "home": 0.6206,
+      "draw": 0.2353,
+      "away": 0.1441
      },
      "edge": {
-      "home": -0.0275,
-      "draw": 0.0135,
-      "away": -0.0072
+      "home": -0.026,
+      "draw": 0.0016,
+      "away": -0.0071
      },
      "tok": {
       "home": "1064839260808861051660414761124823589056191935454182448089177357047660806144",
@@ -3009,12 +3009,12 @@
         "under": 0.52
        },
        "pin": {
-        "over": 0.4773,
-        "under": 0.5227
+        "over": 0.4826,
+        "under": 0.5174
        },
        "edge": {
-        "over": -0.0152,
-        "under": -0.0098
+        "over": -0.0099,
+        "under": -0.0151
        },
        "mid": "7878938",
        "tok": {
@@ -3034,7 +3034,7 @@
      "pm": {
       "home": 0.645,
       "draw": 0.205,
-      "away": 0.145
+      "away": 0.155
      },
      "pin": {
       "home": 0.6365,
@@ -3044,7 +3044,7 @@
      "edge": {
       "home": -0.02,
       "draw": -0.0046,
-      "away": 0.0038
+      "away": -0.0065
      },
      "tok": {
       "home": "1041957320734604437405962648515895848413247102852615091442631326509020741632",
@@ -3199,8 +3199,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.18,
-        "away": 0.82
+        "home": 0.165,
+        "away": 0.835
        },
        "pin": {},
        "edge": {},
@@ -3520,7 +3520,7 @@
      "pm": {
       "home": 0.61,
       "draw": 0.205,
-      "away": 0.18
+      "away": 0.175
      },
      "pin": {
       "home": 0.5945,
@@ -3530,7 +3530,7 @@
      "edge": {
       "home": -0.0274,
       "draw": 0.0021,
-      "away": 0.0029
+      "away": 0.0081
      },
      "tok": {
       "home": "960553061531467532965154138763362132451894246060401998422670663348519960576",
@@ -3633,8 +3633,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.535,
-        "under": 0.465
+        "over": 0.53,
+        "under": 0.47
        },
        "pin": {},
        "edge": {},
@@ -3798,7 +3798,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-20T23:07:55Z",
+  "pinnfeed": "2026-12-20T23:17:55Z",
   "oddsapi": "2026-12-20T22:07:55Z"
  },
  "combo_bankroll": 98.3196,
@@ -4684,7 +4684,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-20T23:07:55Z",
+ "combo_try": "2026-12-20T23:17:55Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6037,7 +6037,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-20T23:07:55Z",
+  "last_watch": "2026-12-20T23:17:55Z",
   "last_totals": "2026-12-20T22:57:55Z",
   "bilan": {
    "laliga_outsiders": {
