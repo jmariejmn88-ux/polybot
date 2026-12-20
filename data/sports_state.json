@@ -1590,11 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-20": 351
+  "2026-12-20": 354
  },
  "log": [
-  "2026-12-19T15:18:20Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Sevilla FC vs. Real Racing Club -1.00 $",
-  "2026-12-19T15:20:42Z foot : 176 matchs Polymarket, 588 Pinnacle, 147 appari\u00e9s, 30 pistes",
   "2026-12-19T15:30:42Z foot : 176 matchs Polymarket, 564 Pinnacle, 147 appari\u00e9s, 29 pistes",
   "2026-12-19T15:40:40Z foot : 176 matchs Polymarket, 563 Pinnacle, 147 appari\u00e9s, 33 pistes",
   "2026-12-19T15:51:39Z foot : 169 matchs Polymarket, 590 Pinnacle, 142 appari\u00e9s, 30 pistes",
@@ -1792,9 +1790,11 @@
   "2026-12-20T19:07:57Z nba : 10 matchs Polymarket, 10 Pinnacle, 10 appari\u00e9s, 2 pistes",
   "2026-12-20T19:16:01Z foot : 24 matchs Polymarket, 325 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-20T19:26:01Z foot : 24 matchs Polymarket, 325 Pinnacle, 22 appari\u00e9s, 7 pistes",
-  "2026-12-20T19:36:02Z foot : 23 matchs Polymarket, 323 Pinnacle, 21 appari\u00e9s, 7 pistes"
+  "2026-12-20T19:36:02Z foot : 23 matchs Polymarket, 323 Pinnacle, 21 appari\u00e9s, 7 pistes",
+  "2026-12-20T19:46:01Z foot : 20 matchs Polymarket, 325 Pinnacle, 19 appari\u00e9s, 6 pistes",
+  "2026-12-20T19:46:55Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Deportivo Alav\u00e9s vs. Elche CF -1.00 $"
  ],
- "last_scan": "2026-12-20T19:35:55Z",
+ "last_scan": "2026-12-20T19:45:55Z",
  "odds_remaining": 348,
  "odds_used": 152,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-20T19:36:02Z",
+   "at": "2026-12-20T19:46:01Z",
    "games": [
     {
      "slug": "spl-riy-hil-2026-10-16",
@@ -2434,7 +2434,7 @@
      "start": "2026-12-21T14:45:00Z",
      "ligue": "Saudi Arabia - Pro League",
      "pm": {
-      "home": 0.035,
+      "home": 0.036,
       "draw": 0.07,
       "away": 0.885
      },
@@ -2444,7 +2444,7 @@
       "away": 0.8841
      },
      "edge": {
-      "home": 0.0051,
+      "home": 0.004,
       "draw": 0.0009,
       "away": -0.006
      },
@@ -2569,37 +2569,6 @@
      }
     },
     {
-     "slug": "cde-rcl-ur-2026-12-20",
-     "match": "Racing Club de Lens vs. US Reipertswiller",
-     "t1": "Racing Club de Lens",
-     "t2": "US Reipertswiller",
-     "start": "2026-12-20T20:00:00Z",
-     "ligue": "coupe-de-france",
-     "pm": {
-      "home": 0.963,
-      "draw": 0.0215,
-      "away": 0.012
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "1190749857525423390226162468676602868167968031463323591556300269392895148032",
-      "draw": "1190749857525423390226162468676602868167968031463323591556300269392895148288",
-      "away": "1190749857525423390226162468676602868167968031463323591556300269392895148544"
-     },
-     "mid": {
-      "home": "7661244",
-      "draw": "7661245",
-      "away": "7661246"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {}
-    },
-    {
      "slug": "isp-muc-kas-2026-12-21",
      "match": "Mumbai City FC vs. Inter Kashi FC",
      "t1": "Mumbai City FC",
@@ -2612,14 +2581,14 @@
       "away": 0.075
      },
      "pin": {
-      "home": 0.7206,
-      "draw": 0.183,
-      "away": 0.0964
+      "home": 0.7181,
+      "draw": 0.187,
+      "away": 0.0949
      },
      "edge": {
-      "home": -0.0241,
-      "draw": -0.0044,
-      "away": 0.018
+      "home": -0.0266,
+      "draw": -0.0004,
+      "away": 0.0164
      },
      "tok": {
       "home": "1267715634645550807711994379941704714675635699323421249295615983004134932480",
@@ -2644,12 +2613,12 @@
         "away": 0.52
        },
        "pin": {
-        "home": 0.4792,
-        "away": 0.5208
+        "home": 0.4705,
+        "away": 0.5295
        },
        "edge": {
-        "home": -0.0133,
-        "away": -0.0117
+        "home": -0.0219,
+        "away": -0.003
        },
        "mid": "7667041",
        "tok": {
@@ -2664,12 +2633,12 @@
         "under": 0.48
        },
        "pin": {
-        "over": 0.5249,
-        "under": 0.4752
+        "over": 0.5,
+        "under": 0.5
        },
        "edge": {
-        "over": -0.0076,
-        "under": -0.0173
+        "over": -0.0325,
+        "under": 0.0075
        },
        "mid": "7667097",
        "tok": {
@@ -2748,80 +2717,6 @@
      }
     },
     {
-     "slug": "lal-dep-rea-2026-12-20",
-     "match": "RC Deportivo A Coru\u00f1a vs. Real Madrid CF",
-     "t1": "RC Deportivo A Coru\u00f1a",
-     "t2": "Real Madrid CF",
-     "start": "2026-12-20T20:00:00Z",
-     "ligue": "Spain - La Liga",
-     "pm": {
-      "home": 0.065,
-      "draw": 0.115,
-      "away": 0.825
-     },
-     "pin": {
-      "home": 0.0722,
-      "draw": 0.1218,
-      "away": 0.806
-     },
-     "edge": {
-      "home": 0.0041,
-      "draw": 0.0017,
-      "away": -0.0262
-     },
-     "tok": {
-      "home": "1323765434721175833581063971856418246151433082647167648513462412590905819136",
-      "draw": "1323765434721175833581063971856418246151433082647167648513462412590905819392",
-      "away": "1323765434721175833581063971856418246151433082647167648513462412590905819648"
-     },
-     "mid": {
-      "home": "7780033",
-      "draw": "7780034",
-      "away": "7780035"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.016,
-        "away": 0.984
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7780127",
-       "tok": {
-        "home": "795908348532854419443401373166122638610736211888792790162449088177705582592",
-        "away": "795908348532854419443401373166122638610736211888792790162449088177705582593"
-       }
-      },
-      "total": {
-       "line": 3.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {
-        "over": 0.526,
-        "under": 0.474
-       },
-       "edge": {
-        "over": -0.0115,
-        "under": -0.0135
-       },
-       "mid": "7780140",
-       "tok": {
-        "over": "632112467130868307728841497100606046938477755384691227752003054364103016448",
-        "under": "632112467130868307728841497100606046938477755384691227752003054364103016449"
-       }
-      }
-     }
-    },
-    {
      "slug": "por-cds-gui-2026-12-20",
      "match": "CD Santa Clara vs. Vit\u00f3ria SC",
      "t1": "CD Santa Clara",
@@ -2876,8 +2771,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.425,
-        "under": 0.575
+        "over": 0.415,
+        "under": 0.585
        },
        "pin": {},
        "edge": {},
@@ -2902,14 +2797,14 @@
       "away": 0.865
      },
      "pin": {
-      "home": 0.0539,
-      "draw": 0.0918,
-      "away": 0.8544
+      "home": 0.0536,
+      "draw": 0.0911,
+      "away": 0.8554
      },
      "edge": {
-      "home": 0.0067,
-      "draw": -0.0075,
-      "away": -0.0165
+      "home": 0.0064,
+      "draw": -0.0082,
+      "away": -0.0155
      },
      "tok": {
       "home": "943470440457959584427378995116572416494301855002975276267791937323023728640",
@@ -3072,8 +2967,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0335,
-        "away": 0.9665
+        "home": 0.033,
+        "away": 0.967
        },
        "pin": {},
        "edge": {},
@@ -3181,19 +3076,19 @@
      "start": "2026-12-21T17:00:00Z",
      "ligue": "England - Women Super League 2",
      "pm": {
-      "home": 0.365,
+      "home": 0.37,
       "draw": 0.25,
-      "away": 0.39
+      "away": 0.395
      },
      "pin": {
-      "home": 0.3599,
-      "draw": 0.2545,
-      "away": 0.3855
+      "home": 0.3626,
+      "draw": 0.2503,
+      "away": 0.387
      },
      "edge": {
-      "home": -0.0167,
-      "draw": -0.0048,
-      "away": -0.0164
+      "home": -0.019,
+      "draw": -0.0091,
+      "away": -0.0199
      },
      "tok": {
       "home": "1205630715917111511767360999036144746299771407867174212046285878351825469440",
@@ -3228,8 +3123,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.58,
-        "under": 0.42
+        "over": 0.585,
+        "under": 0.415
        },
        "pin": {},
        "edge": {},
@@ -3249,19 +3144,19 @@
      "start": "2026-12-21T18:30:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.27,
-      "draw": 0.235,
-      "away": 0.51
+      "home": 0.285,
+      "draw": 0.225,
+      "away": 0.495
      },
      "pin": {
-      "home": 0.2701,
-      "draw": 0.2319,
-      "away": 0.498
+      "home": 0.2869,
+      "draw": 0.2369,
+      "away": 0.4762
      },
      "edge": {
-      "home": -0.0098,
-      "draw": -0.0121,
-      "away": -0.0245
+      "home": -0.0083,
+      "draw": 0.0032,
+      "away": -0.0313
      },
      "tok": {
       "home": "1354447475753921078682003494386812796370116472066095079552443355106461614080",
@@ -3310,74 +3205,6 @@
      }
     },
     {
-     "slug": "es2-cas-gra-2026-12-20",
-     "match": "CD Castell\u00f3n vs. Granada CF",
-     "t1": "CD Castell\u00f3n",
-     "t2": "Granada CF",
-     "start": "2026-12-20T20:00:00Z",
-     "ligue": "Spain - Segunda Division",
-     "pm": {
-      "home": 0.705,
-      "draw": 0.185,
-      "away": 0.115
-     },
-     "pin": {
-      "home": 0.6879,
-      "draw": 0.1925,
-      "away": 0.1196
-     },
-     "edge": {
-      "home": -0.0275,
-      "draw": -0.0,
-      "away": -0.0005
-     },
-     "tok": {
-      "home": "1106665418305436782412711270087908868168999319804823265801540554451333414912",
-      "draw": "1106665418305436782412711270087908868168999319804823265801540554451333415168",
-      "away": "1106665418305436782412711270087908868168999319804823265801540554451333415424"
-     },
-     "mid": {
-      "home": "7870120",
-      "draw": "7870121",
-      "away": "7870122"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.445,
-        "away": 0.555
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7887174",
-       "tok": {
-        "home": "886503176500208647227220972326359605527059823559683408172098612053288157184",
-        "away": "886503176500208647227220972326359605527059823559683408172098612053288157185"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.585,
-        "under": 0.415
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7887186",
-       "tok": {
-        "over": "867162195262742077121105227806518347581644619913998408744549775110779699200",
-        "under": "867162195262742077121105227806518347581644619913998408744549775110779699201"
-       }
-      }
-     }
-    },
-    {
      "slug": "gtm-mun-xel-2026-12-20",
      "match": "CSD Municipal vs. CSD Xelaj\u00fa MC",
      "t1": "CSD Municipal",
@@ -3386,7 +3213,7 @@
      "ligue": "Guatemala - Liga Nacional",
      "pm": {
       "home": 0.675,
-      "draw": 0.215,
+      "draw": 0.21,
       "away": 0.105
      },
      "pin": {
@@ -3396,7 +3223,7 @@
      },
      "edge": {
       "home": -0.0282,
-      "draw": -0.0082,
+      "draw": -0.003,
       "away": 0.0172
      },
      "tok": {
@@ -3602,8 +3429,8 @@
      "ligue": "la-liga-2",
      "pm": {
       "home": 0.36,
-      "draw": 0.28,
-      "away": 0.36
+      "draw": 0.285,
+      "away": 0.355
      },
      "pin": {},
      "edge": {},
@@ -3662,7 +3489,7 @@
      "ligue": "Turkey - 1st League",
      "pm": {
       "home": 0.5,
-      "draw": 0.255,
+      "draw": 0.265,
       "away": 0.25
      },
      "pin": {
@@ -3672,7 +3499,7 @@
      },
      "edge": {
       "home": -0.0207,
-      "draw": -0.0094,
+      "draw": -0.0196,
       "away": -0.0063
      },
      "tok": {
@@ -3729,8 +3556,8 @@
      "start": "2026-12-21T17:00:00Z",
      "ligue": "Turkey - 1st League",
      "pm": {
-      "home": 0.475,
-      "draw": 0.255,
+      "home": 0.48,
+      "draw": 0.26,
       "away": 0.27
      },
      "pin": {
@@ -3739,8 +3566,8 @@
       "away": 0.2705
      },
      "edge": {
-      "home": -0.0138,
-      "draw": -0.0086,
+      "home": -0.0188,
+      "draw": -0.0137,
       "away": -0.0094
      },
      "tok": {
@@ -4015,7 +3842,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-20T19:35:55Z",
+  "pinnfeed": "2026-12-20T19:45:55Z",
   "oddsapi": "2026-12-20T19:07:55Z"
  },
  "combo_bankroll": 98.3196,
@@ -4901,31 +4728,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-20T19:35:55Z",
+ "combo_try": "2026-12-20T19:45:55Z",
  "lab": {
-  "open": [
-   {
-    "id": "L64",
-    "strategie": "laliga_outsiders",
-    "slug": "lal-ala-elc-2026-12-20",
-    "match": "Deportivo Alav\u00e9s vs. Elche CF",
-    "ligue": "Spain - La Liga",
-    "coup_envoi": "2026-12-20T17:30:00Z",
-    "selection": "Elche CF gagne",
-    "token": "1236509371955967729917708105807588644455419919479828484739814823905198080512",
-    "marche": "7776925",
-    "prix": 0.2,
-    "cout_part": 0.208,
-    "parts": 4.8077,
-    "mise": 1.0,
-    "proba_pinnacle": 0.1979,
-    "ecart_pinnacle": -0.0101,
-    "ouvert_le": "2026-12-19T05:37:27Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "id": "L4",
@@ -6249,21 +6054,42 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-20T18:47:55Z"
+   },
+   {
+    "id": "L64",
+    "strategie": "laliga_outsiders",
+    "slug": "lal-ala-elc-2026-12-20",
+    "match": "Deportivo Alav\u00e9s vs. Elche CF",
+    "ligue": "Spain - La Liga",
+    "coup_envoi": "2026-12-20T17:30:00Z",
+    "selection": "Elche CF gagne",
+    "token": "1236509371955967729917708105807588644455419919479828484739814823905198080512",
+    "marche": "7776925",
+    "prix": 0.2,
+    "cout_part": 0.208,
+    "parts": 4.8077,
+    "mise": 1.0,
+    "proba_pinnacle": 0.1979,
+    "ecart_pinnacle": -0.0101,
+    "ouvert_le": "2026-12-19T05:37:27Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-20T19:46:55Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-20T19:35:55Z",
+  "last_watch": "2026-12-20T19:45:55Z",
   "last_totals": "2026-12-20T19:26:55Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
     "paris": 14,
-    "regles": 13,
+    "regles": 14,
     "gagnes": 2,
-    "gain": -2.6,
+    "gain": -3.6,
     "ecart_moyen": -0.0043
    },
    "serieb_under25": {
