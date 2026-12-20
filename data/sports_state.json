@@ -1590,11 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-20": 333
+  "2026-12-20": 336
  },
  "log": [
-  "2026-12-19T14:28:49Z foot : 235 matchs Polymarket, 778 Pinnacle, 202 appari\u00e9s, 35 pistes",
-  "2026-12-19T14:38:50Z foot : 235 matchs Polymarket, 764 Pinnacle, 202 appari\u00e9s, 35 pistes",
   "2026-12-19T14:48:44Z foot : 181 matchs Polymarket, 764 Pinnacle, 151 appari\u00e9s, 26 pistes",
   "2026-12-19T14:59:49Z foot : 181 matchs Polymarket, 762 Pinnacle, 151 appari\u00e9s, 25 pistes",
   "2026-12-19T15:02:20Z GAGN\u00c9 Woking FC vs. Eastleigh FC / Draw (Woking FC vs. Eastleigh FC) \u2014 NON : +1.94 $ \u2192 bankroll 48.52 $",
@@ -1792,9 +1790,11 @@
   "2026-12-20T18:06:03Z foot : 28 matchs Polymarket, 328 Pinnacle, 26 appari\u00e9s, 7 pistes",
   "2026-12-20T18:16:01Z foot : 26 matchs Polymarket, 327 Pinnacle, 24 appari\u00e9s, 5 pistes",
   "2026-12-20T18:26:02Z foot : 26 matchs Polymarket, 327 Pinnacle, 24 appari\u00e9s, 6 pistes",
-  "2026-12-20T18:36:01Z foot : 26 matchs Polymarket, 323 Pinnacle, 24 appari\u00e9s, 7 pistes"
+  "2026-12-20T18:36:01Z foot : 26 matchs Polymarket, 323 Pinnacle, 24 appari\u00e9s, 7 pistes",
+  "2026-12-20T18:46:01Z foot : 25 matchs Polymarket, 325 Pinnacle, 23 appari\u00e9s, 7 pistes",
+  "2026-12-20T18:47:55Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Palermo FC vs. Virtus Entella -1.00 $"
  ],
- "last_scan": "2026-12-20T18:35:55Z",
+ "last_scan": "2026-12-20T18:45:55Z",
  "odds_remaining": 349,
  "odds_used": 151,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-20T18:36:01Z",
+   "at": "2026-12-20T18:46:01Z",
    "games": [
     {
      "slug": "spl-riy-hil-2026-10-16",
@@ -2434,7 +2434,7 @@
      "start": "2026-12-21T14:45:00Z",
      "ligue": "Saudi Arabia - Pro League",
      "pm": {
-      "home": 0.033,
+      "home": 0.0375,
       "draw": 0.07,
       "away": 0.885
      },
@@ -2444,7 +2444,7 @@
       "away": 0.8841
      },
      "edge": {
-      "home": 0.0071,
+      "home": 0.0024,
       "draw": 0.0009,
       "away": -0.006
      },
@@ -2541,8 +2541,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.355,
-        "away": 0.645
+        "home": 0.36,
+        "away": 0.64
        },
        "pin": {},
        "edge": {},
@@ -2555,8 +2555,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.63,
-        "under": 0.37
+        "over": 0.635,
+        "under": 0.365
        },
        "pin": {},
        "edge": {},
@@ -2576,9 +2576,9 @@
      "start": "2026-12-20T20:00:00Z",
      "ligue": "coupe-de-france",
      "pm": {
-      "home": 0.962,
-      "draw": 0.027,
-      "away": 0.0155
+      "home": 0.955,
+      "draw": 0.0295,
+      "away": 0.016
      },
      "pin": {},
      "edge": {},
@@ -2687,7 +2687,7 @@
      "start": "2026-12-21T08:00:00Z",
      "ligue": "Australia - A League",
      "pm": {
-      "home": 0.535,
+      "home": 0.525,
       "draw": 0.245,
       "away": 0.225
      },
@@ -2697,7 +2697,7 @@
       "away": 0.2256
      },
      "edge": {
-      "home": -0.022,
+      "home": -0.012,
       "draw": -0.0053,
       "away": -0.0081
      },
@@ -2802,16 +2802,16 @@
       "total": {
        "line": 3.5,
        "pm": {
-        "over": 0.515,
-        "under": 0.485
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {
         "over": 0.5193,
         "under": 0.4807
        },
        "edge": {
-        "over": -0.0082,
-        "under": -0.0168
+        "over": -0.0182,
+        "under": -0.0068
        },
        "mid": "7780140",
        "tok": {
@@ -2834,14 +2834,14 @@
       "away": 0.345
      },
      "pin": {
-      "home": 0.3999,
-      "draw": 0.2602,
-      "away": 0.34
+      "home": 0.3936,
+      "draw": 0.2603,
+      "away": 0.3461
      },
      "edge": {
-      "home": -0.0071,
-      "draw": -0.0043,
-      "away": -0.0163
+      "home": -0.0134,
+      "draw": -0.0042,
+      "away": -0.0102
      },
      "tok": {
       "home": "941032606854595164623617757007244949109049006569395695116056899358163992576",
@@ -2902,14 +2902,14 @@
       "away": 0.335
      },
      "pin": {
-      "home": 0.3622,
-      "draw": 0.3053,
-      "away": 0.3325
+      "home": 0.3609,
+      "draw": 0.3043,
+      "away": 0.3348
      },
      "edge": {
-      "home": -0.0143,
-      "draw": -0.0103,
-      "away": -0.0137
+      "home": -0.0157,
+      "draw": -0.0113,
+      "away": -0.0114
      },
      "tok": {
       "home": "966032784289553628527250432252268035506010830448815619062108485458377834496",
@@ -2930,8 +2930,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.15,
-        "away": 0.85
+        "home": 0.155,
+        "away": 0.845
        },
        "pin": {},
        "edge": {},
@@ -3250,18 +3250,18 @@
      "ligue": "England - Women Super League 2",
      "pm": {
       "home": 0.365,
-      "draw": 0.255,
+      "draw": 0.25,
       "away": 0.39
      },
      "pin": {
-      "home": 0.3589,
-      "draw": 0.2584,
-      "away": 0.3827
+      "home": 0.3599,
+      "draw": 0.2545,
+      "away": 0.3855
      },
      "edge": {
-      "home": -0.0177,
-      "draw": -0.0061,
-      "away": -0.0192
+      "home": -0.0167,
+      "draw": -0.0048,
+      "away": -0.0164
      },
      "tok": {
       "home": "1205630715917111511767360999036144746299771407867174212046285878351825469440",
@@ -3296,8 +3296,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.565,
-        "under": 0.435
+        "over": 0.575,
+        "under": 0.425
        },
        "pin": {},
        "edge": {},
@@ -3317,9 +3317,9 @@
      "start": "2026-12-21T18:30:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.275,
+      "home": 0.27,
       "draw": 0.225,
-      "away": 0.515
+      "away": 0.52
      },
      "pin": {
       "home": 0.2677,
@@ -3327,9 +3327,9 @@
       "away": 0.5021
      },
      "edge": {
-      "home": -0.0172,
+      "home": -0.0121,
       "draw": -0.0036,
-      "away": -0.0254
+      "away": -0.0304
      },
      "tok": {
       "home": "1354447475753921078682003494386812796370116472066095079552443355106461614080",
@@ -3378,74 +3378,6 @@
      }
     },
     {
-     "slug": "ere-psv-zwo-2026-12-20",
-     "match": "PSV vs. PEC Zwolle",
-     "t1": "PSV",
-     "t2": "PEC Zwolle",
-     "start": "2026-12-20T19:00:00Z",
-     "ligue": "Netherlands - Eredivisie",
-     "pm": {
-      "home": 0.895,
-      "draw": 0.065,
-      "away": 0.0355
-     },
-     "pin": {
-      "home": 0.8813,
-      "draw": 0.0767,
-      "away": 0.0419
-     },
-     "edge": {
-      "home": -0.0184,
-      "draw": 0.0087,
-      "away": 0.0047
-     },
-     "tok": {
-      "home": "1099911954080603511867061729747104480692379194197677788140432863242605297664",
-      "draw": "1099911954080603511867061729747104480692379194197677788140432863242605297920",
-      "away": "1099911954080603511867061729747104480692379194197677788140432863242605298176"
-     },
-     "mid": {
-      "home": "7869376",
-      "draw": "7869377",
-      "away": "7869379"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.745,
-        "away": 0.255
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7928645",
-       "tok": {
-        "home": "857403335663551796065956071741897259256017908033650889662469990717826531328",
-        "away": "857403335663551796065956071741897259256017908033650889662469990717826531329"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.815,
-        "under": 0.185
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7928657",
-       "tok": {
-        "over": "854832881356554394756554376216099533216510254164050682489612205792002310144",
-        "under": "854832881356554394756554376216099533216510254164050682489612205792002310145"
-       }
-      }
-     }
-    },
-    {
      "slug": "es2-cas-gra-2026-12-20",
      "match": "CD Castell\u00f3n vs. Granada CF",
      "t1": "CD Castell\u00f3n",
@@ -3458,14 +3390,14 @@
       "away": 0.105
      },
      "pin": {
-      "home": 0.6907,
-      "draw": 0.1928,
-      "away": 0.1165
+      "home": 0.6903,
+      "draw": 0.1933,
+      "away": 0.1164
      },
      "edge": {
-      "home": -0.0247,
-      "draw": -0.0101,
-      "away": 0.0068
+      "home": -0.0251,
+      "draw": -0.0096,
+      "away": 0.0067
      },
      "tok": {
       "home": "1106665418305436782412711270087908868168999319804823265801540554451333414912",
@@ -3737,7 +3669,7 @@
      "start": "2026-12-21T19:30:00Z",
      "ligue": "la-liga-2",
      "pm": {
-      "home": 0.365,
+      "home": 0.36,
       "draw": 0.28,
       "away": 0.365
      },
@@ -3798,7 +3730,7 @@
      "ligue": "Turkey - 1st League",
      "pm": {
       "home": 0.5,
-      "draw": 0.26,
+      "draw": 0.255,
       "away": 0.25
      },
      "pin": {
@@ -3808,7 +3740,7 @@
      },
      "edge": {
       "home": -0.0207,
-      "draw": -0.0145,
+      "draw": -0.0094,
       "away": -0.0063
      },
      "tok": {
@@ -3980,8 +3912,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.525,
-        "under": 0.475
+        "over": 0.52,
+        "under": 0.48
        },
        "pin": {},
        "edge": {},
@@ -4048,8 +3980,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.545,
-        "under": 0.455
+        "over": 0.555,
+        "under": 0.445
        },
        "pin": {},
        "edge": {},
@@ -4213,7 +4145,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-20T18:35:55Z",
+  "pinnfeed": "2026-12-20T18:45:55Z",
   "oddsapi": "2026-12-20T16:07:39Z"
  },
  "combo_bankroll": 99.3196,
@@ -5053,30 +4985,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-20T18:35:55Z",
+ "combo_try": "2026-12-20T18:45:55Z",
  "lab": {
   "open": [
-   {
-    "id": "L63",
-    "strategie": "serieb_under25",
-    "slug": "itsb-pal-ent-2026-12-20-more-markets",
-    "match": "Palermo FC vs. Virtus Entella",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-20T16:15:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "471371151273498158412506433170176720674577076163155297490072923687614414849",
-    "marche": "7871647",
-    "prix": 0.45,
-    "cout_part": 0.4624,
-    "parts": 2.1627,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-19T02:18:47Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L64",
     "strategie": "laliga_outsiders",
@@ -6401,13 +6312,34 @@
     "statut": "gagn\u00e9",
     "gain": 0.8435,
     "regle_le": "2026-12-20T16:31:39Z"
+   },
+   {
+    "id": "L63",
+    "strategie": "serieb_under25",
+    "slug": "itsb-pal-ent-2026-12-20-more-markets",
+    "match": "Palermo FC vs. Virtus Entella",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-20T16:15:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "471371151273498158412506433170176720674577076163155297490072923687614414849",
+    "marche": "7871647",
+    "prix": 0.45,
+    "cout_part": 0.4624,
+    "parts": 2.1627,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-19T02:18:47Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-20T18:47:55Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-20T18:35:55Z",
+  "last_watch": "2026-12-20T18:45:55Z",
   "last_totals": "2026-12-20T18:26:55Z",
   "bilan": {
    "laliga_outsiders": {
@@ -6421,9 +6353,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 50,
-    "regles": 49,
+    "regles": 50,
     "gagnes": 26,
-    "gain": -0.01,
+    "gain": -1.01,
     "ecart_moyen": -0.0244
    }
   }
