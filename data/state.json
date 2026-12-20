@@ -12745,9 +12745,6 @@
     }
   ],
   "log": [
-    "2026-12-19 22:40:36 UTC  — exécution — MODE : PAPER",
-    "2026-12-19 22:40:36 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-19 22:41:36 UTC  — exécution — MODE : PAPER",
     "2026-12-19 22:41:36 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-19 22:42:36 UTC  — exécution — MODE : PAPER",
     "2026-12-19 22:42:36 UTC  ⏸ nombre max de paris du jour atteint",
@@ -13044,7 +13041,10 @@
     "2026-12-20 00:44:36 UTC  ETH : 24s restantes, hors plage d'entrée",
     "2026-12-20 00:45:36 UTC  — exécution — MODE : PAPER",
     "2026-12-20 00:45:36 UTC  BTC : 864s restantes, hors plage d'entrée",
-    "2026-12-20 00:45:36 UTC  ETH : 864s restantes, hors plage d'entrée"
+    "2026-12-20 00:45:36 UTC  ETH : 864s restantes, hors plage d'entrée",
+    "2026-12-20 00:46:50 UTC  — exécution — MODE : PAPER",
+    "2026-12-20 00:46:50 UTC  BTC : 790s restantes, hors plage d'entrée",
+    "2026-12-20 00:46:50 UTC  ETH : 790s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-19",
