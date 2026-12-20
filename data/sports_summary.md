@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-20T07:01:23Z
+Mis à jour : 2026-12-20T07:07:26Z
 
 - Bankroll disponible : **54.89 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.30 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
 | Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 123 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 353 / 500
+PinnFeed (foot) — requêtes aujourd'hui : 126 / 1 000
+The Odds API (nba) — crédits restants ce mois-ci : 352 / 500
