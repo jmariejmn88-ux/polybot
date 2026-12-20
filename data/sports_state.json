@@ -1593,7 +1593,6 @@
   "2026-12-20": 294
  },
  "log": [
-  "2026-12-19T12:17:43Z foot : 272 matchs Polymarket, 884 Pinnacle, 232 appari\u00e9s, 34 pistes",
   "2026-12-19T12:27:43Z foot : 272 matchs Polymarket, 882 Pinnacle, 232 appari\u00e9s, 33 pistes",
   "2026-12-19T12:37:44Z foot : 270 matchs Polymarket, 856 Pinnacle, 231 appari\u00e9s, 29 pistes",
   "2026-12-19T12:47:47Z foot : 259 matchs Polymarket, 853 Pinnacle, 222 appari\u00e9s, 26 pistes",
@@ -1792,7 +1791,8 @@
   "2026-12-20T16:05:47Z foot : 58 matchs Polymarket, 356 Pinnacle, 50 appari\u00e9s, 9 pistes",
   "2026-12-20T16:07:41Z nba : 10 matchs Polymarket, 10 Pinnacle, 10 appari\u00e9s, 1 pistes",
   "2026-12-20T16:15:46Z foot : 45 matchs Polymarket, 355 Pinnacle, 39 appari\u00e9s, 9 pistes",
-  "2026-12-20T16:25:48Z foot : 45 matchs Polymarket, 354 Pinnacle, 39 appari\u00e9s, 11 pistes"
+  "2026-12-20T16:25:48Z foot : 45 matchs Polymarket, 354 Pinnacle, 39 appari\u00e9s, 11 pistes",
+  "2026-12-20T16:31:39Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : US Catanzaro 1929 vs. SS Arezzo +0.84 $"
  ],
  "last_scan": "2026-12-20T16:25:39Z",
  "odds_remaining": 349,
@@ -6347,27 +6347,6 @@
  "lab": {
   "open": [
    {
-    "id": "L61",
-    "strategie": "serieb_under25",
-    "slug": "itsb-cat-are-2026-12-20-more-markets",
-    "match": "US Catanzaro 1929 vs. SS Arezzo",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-20T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "612486700602241769752851516968920174168056540192848040827540520007062519809",
-    "marche": "7871684",
-    "prix": 0.53,
-    "cout_part": 0.5425,
-    "parts": 1.8435,
-    "mise": 1.0,
-    "proba_pinnacle": 0.523,
-    "ecart_pinnacle": -0.0195,
-    "ouvert_le": "2026-12-19T00:18:19Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L63",
     "strategie": "serieb_under25",
     "slug": "itsb-pal-ent-2026-12-20-more-markets",
@@ -7691,6 +7670,27 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-20T15:21:39Z"
+   },
+   {
+    "id": "L61",
+    "strategie": "serieb_under25",
+    "slug": "itsb-cat-are-2026-12-20-more-markets",
+    "match": "US Catanzaro 1929 vs. SS Arezzo",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-20T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "612486700602241769752851516968920174168056540192848040827540520007062519809",
+    "marche": "7871684",
+    "prix": 0.53,
+    "cout_part": 0.5425,
+    "parts": 1.8435,
+    "mise": 1.0,
+    "proba_pinnacle": 0.523,
+    "ecart_pinnacle": -0.0195,
+    "ouvert_le": "2026-12-19T00:18:19Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.8435,
+    "regle_le": "2026-12-20T16:31:39Z"
    }
   ],
   "strategies": {
@@ -7698,7 +7698,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-20T16:25:39Z",
-  "last_totals": "2026-12-20T15:56:39Z",
+  "last_totals": "2026-12-20T16:26:39Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -7711,9 +7711,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 50,
-    "regles": 48,
-    "gagnes": 25,
-    "gain": -0.85,
+    "regles": 49,
+    "gagnes": 26,
+    "gain": -0.01,
     "ecart_moyen": -0.0244
    }
   }
