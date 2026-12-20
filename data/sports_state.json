@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-20": 360
+  "2026-12-20": 363
  },
  "log": [
-  "2026-12-19T15:51:39Z foot : 169 matchs Polymarket, 590 Pinnacle, 142 appari\u00e9s, 30 pistes",
   "2026-12-19T16:01:38Z foot : 168 matchs Polymarket, 560 Pinnacle, 141 appari\u00e9s, 30 pistes",
   "2026-12-19T16:06:21Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes",
   "2026-12-19T16:11:38Z foot : 168 matchs Polymarket, 560 Pinnacle, 141 appari\u00e9s, 29 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-20T19:46:01Z foot : 20 matchs Polymarket, 325 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-20T19:46:55Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Deportivo Alav\u00e9s vs. Elche CF -1.00 $",
   "2026-12-20T19:56:01Z foot : 20 matchs Polymarket, 324 Pinnacle, 19 appari\u00e9s, 6 pistes",
-  "2026-12-20T20:06:01Z foot : 20 matchs Polymarket, 318 Pinnacle, 19 appari\u00e9s, 6 pistes"
+  "2026-12-20T20:06:01Z foot : 20 matchs Polymarket, 318 Pinnacle, 19 appari\u00e9s, 6 pistes",
+  "2026-12-20T20:16:01Z foot : 19 matchs Polymarket, 329 Pinnacle, 18 appari\u00e9s, 5 pistes"
  ],
- "last_scan": "2026-12-20T20:05:55Z",
+ "last_scan": "2026-12-20T20:15:56Z",
  "odds_remaining": 348,
  "odds_used": 152,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-20T20:06:01Z",
+   "at": "2026-12-20T20:16:01Z",
    "games": [
     {
      "slug": "spl-riy-hil-2026-10-16",
@@ -2661,14 +2661,14 @@
       "away": 0.225
      },
      "pin": {
-      "home": 0.5255,
-      "draw": 0.2489,
-      "away": 0.2256
+      "home": 0.526,
+      "draw": 0.2488,
+      "away": 0.2251
      },
      "edge": {
-      "home": -0.012,
-      "draw": -0.0053,
-      "away": -0.0081
+      "home": -0.0114,
+      "draw": -0.0054,
+      "away": -0.0086
      },
      "tok": {
       "home": "970945033553872982355134048427482588220022927462640109901923060477623009280",
@@ -2703,8 +2703,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.59,
-        "under": 0.41
+        "over": 0.585,
+        "under": 0.415
        },
        "pin": {},
        "edge": {},
@@ -2712,74 +2712,6 @@
        "tok": {
         "over": "524233854275158410808007284436474113010843333841029343747167827138296414208",
         "under": "524233854275158410808007284436474113010843333841029343747167827138296414209"
-       }
-      }
-     }
-    },
-    {
-     "slug": "por-cds-gui-2026-12-20",
-     "match": "CD Santa Clara vs. Vit\u00f3ria SC",
-     "t1": "CD Santa Clara",
-     "t2": "Vit\u00f3ria SC",
-     "start": "2026-12-20T20:30:00Z",
-     "ligue": "Portugal - Primeira Liga",
-     "pm": {
-      "home": 0.355,
-      "draw": 0.305,
-      "away": 0.335
-     },
-     "pin": {
-      "home": 0.3492,
-      "draw": 0.3053,
-      "away": 0.3455
-     },
-     "edge": {
-      "home": -0.0172,
-      "draw": -0.0103,
-      "away": -0.0006
-     },
-     "tok": {
-      "home": "966032784289553628527250432252268035506010830448815619062108485458377834496",
-      "draw": "966032784289553628527250432252268035506010830448815619062108485458377834752",
-      "away": "966032784289553628527250432252268035506010830448815619062108485458377835008"
-     },
-     "mid": {
-      "home": "7780374",
-      "draw": "7780375",
-      "away": "7780376"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.145,
-        "away": 0.855
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7791371",
-       "tok": {
-        "home": "512370183451402349818056965010556826853502086563310406715240088378646986752",
-        "away": "512370183451402349818056965010556826853502086563310406715240088378646986753"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.415,
-        "under": 0.585
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7791403",
-       "tok": {
-        "over": "516920151393417003867046338006637846658169525702592133125329937956834639872",
-        "under": "516920151393417003867046338006637846658169525702592133125329937956834639873"
        }
       }
      }
@@ -3214,7 +3146,7 @@
      "pm": {
       "home": 0.675,
       "draw": 0.21,
-      "away": 0.105
+      "away": 0.115
      },
      "pin": {
       "home": 0.6578,
@@ -3224,7 +3156,7 @@
      "edge": {
       "home": -0.0282,
       "draw": -0.003,
-      "away": 0.0172
+      "away": 0.0068
      },
      "tok": {
       "home": "1064839260808861051660414761124823589056191935454182448089177357047660806144",
@@ -3263,12 +3195,12 @@
         "under": 0.505
        },
        "pin": {
-        "over": 0.4935,
-        "under": 0.5065
+        "over": 0.4937,
+        "under": 0.5063
        },
        "edge": {
-        "over": -0.014,
-        "under": -0.011
+        "over": -0.0138,
+        "under": -0.0112
        },
        "mid": "7878938",
        "tok": {
@@ -3772,7 +3704,7 @@
      "start": "2026-12-21T14:00:00Z",
      "ligue": "Azerbaijan - Premier League",
      "pm": {
-      "home": 0.085,
+      "home": 0.09,
       "draw": 0.165,
       "away": 0.75
      },
@@ -3782,7 +3714,7 @@
       "away": 0.7326
      },
      "edge": {
-      "home": 0.0099,
+      "home": 0.0046,
       "draw": -0.0032,
       "away": -0.0268
      },
@@ -3842,7 +3774,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-20T20:05:55Z",
+  "pinnfeed": "2026-12-20T20:15:56Z",
   "oddsapi": "2026-12-20T19:07:55Z"
  },
  "combo_bankroll": 98.3196,
@@ -4728,7 +4660,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-20T20:05:55Z",
+ "combo_try": "2026-12-20T20:15:56Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6081,7 +6013,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-20T20:05:55Z",
+  "last_watch": "2026-12-20T20:15:56Z",
   "last_totals": "2026-12-20T19:56:55Z",
   "bilan": {
    "laliga_outsiders": {
