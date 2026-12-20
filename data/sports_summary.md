@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-20T13:29:39Z
+Mis à jour : 2026-12-20T13:31:39Z
 
 - Bankroll disponible : **54.38 $** (départ 100 $)
-- En jeu : 5 pari(s), 7.81 $
-- Réglés : 67 (gagnés 17, perdus 50)
-- Résultat réel : **-37.81 $** (ROI -26.9%)
-- Résultat « attendu » selon Pinnacle : +23.40 $
+- En jeu : 4 pari(s), 7.30 $
+- Réglés : 68 (gagnés 17, perdus 51)
+- Résultat réel : **-38.32 $** (ROI -27.2%)
+- Résultat « attendu » selon Pinnacle : +23.47 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -18,12 +18,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | US Castanet vs. Olympique de Marseille (2026-12-20T13:45) | Olympique de Marseille — NON | 0.10 | 14% | 2.00 $ |
 | FC Vizela vs. FC Penafiel (2026-12-20T11:00) | FC Penafiel — OUI | 0.27 | 31% | 2.00 $ |
-| Buriram United vs. Lamphun Warriors FC (2026-12-20T11:00) | Buriram United — NON | 0.23 | 27% | 0.51 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Buriram United vs. Lamphun Warriors FC | Buriram United — NON | perdu | -0.51 $ |
 | Maghreb AS de Fes vs. Horoya AC | Maghreb AS de Fes — NON | perdu | -2.00 $ |
 | Lannion FC vs. Le Mans FC | Le Mans FC — NON | perdu | -2.00 $ |
 | Zamalek SC vs. Young Africans SC | Young Africans SC — OUI | perdu | -1.56 $ |
@@ -38,7 +38,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 | SV Excelsior'31 vs. NEC | NEC — NON | perdu | -2.00 $ |
 | Persib Bandung vs. Johor Darul Ta'zim | Persib Bandung — NON | gagné | +3.14 $ |
-| Shan United vs. Port FC | Port FC — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 240 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 350 / 500

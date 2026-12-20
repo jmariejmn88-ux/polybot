@@ -89,28 +89,6 @@
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
-  },
-  {
-   "id": "S179776295171",
-   "sport": "foot",
-   "ligue": "Thailand - League 1",
-   "match": "Buriram United vs. Lamphun Warriors FC",
-   "evt": "tha1-bur-lam-2026-12-20",
-   "coup_envoi": "2026-12-20T11:00:00Z",
-   "selection": "Buriram United \u2014 NON",
-   "token": "1242697676551744237053349729341942178081159962659184949099050836901731762177",
-   "marche": "7927318",
-   "prix": 0.23,
-   "cout_part": 0.2389,
-   "parts": 2.1422,
-   "mise": 0.5117,
-   "proba_pinnacle": 0.2691,
-   "avantage": 0.0302,
-   "kelly": 0.0099,
-   "ouvert_le": "2026-12-20T10:35:51Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
   }
  ],
  "closed": [
@@ -1587,13 +1565,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-19T21:31:36Z"
+  },
+  {
+   "id": "S179776295171",
+   "sport": "foot",
+   "ligue": "Thailand - League 1",
+   "match": "Buriram United vs. Lamphun Warriors FC",
+   "evt": "tha1-bur-lam-2026-12-20",
+   "coup_envoi": "2026-12-20T11:00:00Z",
+   "selection": "Buriram United \u2014 NON",
+   "token": "1242697676551744237053349729341942178081159962659184949099050836901731762177",
+   "marche": "7927318",
+   "prix": 0.23,
+   "cout_part": 0.2389,
+   "parts": 2.1422,
+   "mise": 0.5117,
+   "proba_pinnacle": 0.2691,
+   "avantage": 0.0302,
+   "kelly": 0.0099,
+   "ouvert_le": "2026-12-20T10:35:51Z",
+   "statut": "perdu",
+   "gain": -0.5117,
+   "regle_le": "2026-12-20T13:31:39Z"
   }
  ],
  "pinn_calls": {
   "2026-12-20": 240
  },
  "log": [
-  "2026-12-19T09:07:44Z foot : 301 matchs Polymarket, 698 Pinnacle, 208 appari\u00e9s, 34 pistes",
   "2026-12-19T09:17:43Z foot : 301 matchs Polymarket, 719 Pinnacle, 211 appari\u00e9s, 34 pistes",
   "2026-12-19T09:27:45Z foot : 301 matchs Polymarket, 721 Pinnacle, 211 appari\u00e9s, 38 pistes",
   "2026-12-19T09:37:46Z foot : 301 matchs Polymarket, 720 Pinnacle, 211 appari\u00e9s, 34 pistes",
@@ -1792,7 +1791,8 @@
   "2026-12-20T13:05:56Z foot : 112 matchs Polymarket, 537 Pinnacle, 96 appari\u00e9s, 15 pistes",
   "2026-12-20T13:07:39Z nba : 10 matchs Polymarket, 10 Pinnacle, 10 appari\u00e9s, 1 pistes",
   "2026-12-20T13:15:54Z foot : 104 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 16 pistes",
-  "2026-12-20T13:25:55Z foot : 104 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 18 pistes"
+  "2026-12-20T13:25:55Z foot : 104 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 18 pistes",
+  "2026-12-20T13:31:39Z PERDU Buriram United vs. Lamphun Warriors FC / Buriram United \u2014 NON : -0.51 $ \u2192 bankroll 54.38 $"
  ],
  "last_scan": "2026-12-20T13:25:39Z",
  "odds_remaining": 350,
