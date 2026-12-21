@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-21 03:10:14 UTC_
+_Mis à jour : 2026-12-21 03:16:12 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -37,24 +37,24 @@ _Mis à jour : 2026-12-21 03:10:14 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-21 03:04:12 UTC  BTC : 648s restantes, hors plage d'entrée
-2026-12-21 03:04:12 UTC  ETH : 648s restantes, hors plage d'entrée
-2026-12-21 03:05:12 UTC  — exécution — MODE : PAPER
-2026-12-21 03:05:13 UTC  BTC ouverture 45,577.99 spot 45,751.37 σ/min 0.089% → P(Up) modèle 0.73 (brut 0.92, marché 0.55) | pas d'avantage suffisant (-0.173 sur Up à 0.90)
-2026-12-21 03:05:14 UTC  ETH ouverture 1,496.57 spot 1,505.49 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.96, marché 0.83) | pas d'avantage suffisant (-0.058 sur Up à 0.95)
-2026-12-21 03:06:12 UTC  — exécution — MODE : PAPER
-2026-12-21 03:06:13 UTC  BTC ouverture 45,577.99 spot 45,754.13 σ/min 0.089% → P(Up) modèle 0.74 (brut 0.94, marché 0.55) | pas d'avantage suffisant (-0.185 sur Up à 0.92)
-2026-12-21 03:06:13 UTC  ETH ouverture 1,496.57 spot 1,505.65 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.97, marché 0.83) | pas d'avantage suffisant (aucun prix)
-2026-12-21 03:07:12 UTC  — exécution — MODE : PAPER
-2026-12-21 03:07:13 UTC  BTC ouverture 45,577.99 spot 45,737.40 σ/min 0.089% → P(Up) modèle 0.93 (brut 0.93, marché 0.94) | pas d'avantage suffisant (-0.003 sur Up à 0.93)
-2026-12-21 03:07:13 UTC  ETH ouverture 1,496.57 spot 1,504.49 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.96, marché 0.83) | pas d'avantage suffisant (aucun prix)
-2026-12-21 03:08:12 UTC  — exécution — MODE : PAPER
-2026-12-21 03:08:13 UTC  BTC ouverture 45,577.99 spot 45,747.81 σ/min 0.088% → P(Up) modèle 0.95 (brut 0.96, marché 0.94) | pas d'avantage suffisant (aucun prix)
-2026-12-21 03:08:13 UTC  ETH ouverture 1,496.57 spot 1,504.60 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.97, marché 0.83) | pas d'avantage suffisant (aucun prix)
-2026-12-21 03:09:12 UTC  — exécution — MODE : PAPER
-2026-12-21 03:09:13 UTC  BTC ouverture 45,577.99 spot 45,675.06 σ/min 0.089% → P(Up) modèle 0.89 (brut 0.85, marché 0.94) | pas d'avantage suffisant (+0.049 sur Up à 0.84)
-2026-12-21 03:09:13 UTC  ETH ouverture 1,496.57 spot 1,502.94 σ/min 0.114% → P(Up) modèle 0.89 (brut 0.95, marché 0.83) | pas d'avantage suffisant (aucun prix)
-2026-12-21 03:10:12 UTC  — exécution — MODE : PAPER
 2026-12-21 03:10:14 UTC  BTC ouverture 45,577.99 spot 45,639.52 σ/min 0.089% → P(Up) modèle 0.85 (brut 0.77, marché 0.94) | 🟢 ACHAT fictif 5.00 parts Up à 0.71 (coût 3.63 $, avantage +0.128, Kelly ¼ suggère 4.54 $) | baleines x0.6, funding bottom 25%
 2026-12-21 03:10:14 UTC  ETH ouverture 1,496.57 spot 1,502.41 σ/min 0.114% → P(Up) modèle 0.97 (brut 0.95, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-21 03:11:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:11:12 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-21 03:11:13 UTC  ETH ouverture 1,496.57 spot 1,503.89 σ/min 0.114% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-21 03:12:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:12:12 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-21 03:12:13 UTC  ETH ouverture 1,496.57 spot 1,505.03 σ/min 0.113% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-21 03:13:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:13:12 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-21 03:13:12 UTC  ETH : 108s restantes, hors plage d'entrée
+2026-12-21 03:14:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:14:12 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-21 03:14:12 UTC  ETH : 48s restantes, hors plage d'entrée
+2026-12-21 03:15:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:15:12 UTC  BTC : 888s restantes, hors plage d'entrée
+2026-12-21 03:15:12 UTC  ETH : 888s restantes, hors plage d'entrée
+2026-12-21 03:16:12 UTC  — exécution — MODE : PAPER
+2026-12-21 03:16:12 UTC  BTC : 828s restantes, hors plage d'entrée
+2026-12-21 03:16:12 UTC  ETH : 828s restantes, hors plage d'entrée
 ```
