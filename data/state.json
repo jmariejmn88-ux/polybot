@@ -1,6 +1,6 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 33.7315,
+  "bankroll": 41.045,
   "created": "2026-11-24 18:46:36 UTC",
   "open": [
     {
@@ -35,39 +35,6 @@
       },
       "reason": "modèle 0.60 vs prix 0.48 → avantage +0.100",
       "opened_at": "2026-12-21 01:20:13 UTC"
-    },
-    {
-      "slug": "eth-updown-15m-1797815700",
-      "title": "Ethereum Up or Down - December 20, 8:15PM-8:30PM ET",
-      "asset": "eth",
-      "side": "Up",
-      "price": 0.26,
-      "shares": 7.3135,
-      "cost": 2.0,
-      "model_p": 0.4121,
-      "edge": 0.1386,
-      "model_raw": 0.3091,
-      "secs_left": 348,
-      "spot": 1513.93,
-      "open_price": 1515.35,
-      "sigma_min": 0.000831,
-      "fee": 0.0985,
-      "mode": "PAPER",
-      "kelly_f": 0.1907,
-      "kelly_stake": 1.7,
-      "sizing": "fixe",
-      "ctx": {
-        "whale_mult": 0.84,
-        "whale_net24_usd": -40776501,
-        "whale_buyshare24": 0.376,
-        "funding": -7.619745965162267e-07,
-        "funding_pct": 25,
-        "funding_band": "bottom 25%",
-        "oi_pct": 25,
-        "oi_band": "bottom 25%"
-      },
-      "reason": "modèle 0.41 vs prix 0.26 → avantage +0.139",
-      "opened_at": "2026-12-21 01:24:14 UTC"
     }
   ],
   "closed": [
@@ -13697,13 +13664,46 @@
       "payout": 5.0,
       "pnl": 2.5628,
       "settled_at": "2026-12-21 01:18:12 UTC"
+    },
+    {
+      "slug": "eth-updown-15m-1797815700",
+      "title": "Ethereum Up or Down - December 20, 8:15PM-8:30PM ET",
+      "asset": "eth",
+      "side": "Up",
+      "price": 0.26,
+      "shares": 7.3135,
+      "cost": 2.0,
+      "model_p": 0.4121,
+      "edge": 0.1386,
+      "model_raw": 0.3091,
+      "secs_left": 348,
+      "spot": 1513.93,
+      "open_price": 1515.35,
+      "sigma_min": 0.000831,
+      "fee": 0.0985,
+      "mode": "PAPER",
+      "kelly_f": 0.1907,
+      "kelly_stake": 1.7,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 0.84,
+        "whale_net24_usd": -40776501,
+        "whale_buyshare24": 0.376,
+        "funding": -7.619745965162267e-07,
+        "funding_pct": 25,
+        "funding_band": "bottom 25%",
+        "oi_pct": 25,
+        "oi_band": "bottom 25%"
+      },
+      "reason": "modèle 0.41 vs prix 0.26 → avantage +0.139",
+      "opened_at": "2026-12-21 01:24:14 UTC",
+      "won": true,
+      "payout": 7.3135,
+      "pnl": 5.3135,
+      "settled_at": "2026-12-21 01:31:12 UTC"
     }
   ],
   "log": [
-    "2026-12-20 23:50:12 UTC  — exécution — MODE : PAPER",
-    "2026-12-20 23:50:12 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-20 23:51:12 UTC  — exécution — MODE : PAPER",
-    "2026-12-20 23:51:12 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-20 23:52:12 UTC  — exécution — MODE : PAPER",
     "2026-12-20 23:52:12 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-20 23:53:12 UTC  — exécution — MODE : PAPER",
@@ -13999,7 +13999,11 @@
     "2026-12-21 01:29:12 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-21 01:30:12 UTC  — exécution — MODE : PAPER",
     "2026-12-21 01:30:12 UTC  BTC : 888s restantes, hors plage d'entrée",
-    "2026-12-21 01:30:12 UTC  ETH : 888s restantes, hors plage d'entrée"
+    "2026-12-21 01:30:12 UTC  ETH : 888s restantes, hors plage d'entrée",
+    "2026-12-21 01:31:12 UTC  — exécution — MODE : PAPER",
+    "2026-12-21 01:31:12 UTC  ✅ GAGNÉ Ethereum Up or Down - December 20, 8:15PM-8:30PM ET [Up] P&L +5.31 $ → capital 41.05 $",
+    "2026-12-21 01:31:12 UTC  BTC : 828s restantes, hors plage d'entrée",
+    "2026-12-21 01:31:12 UTC  ETH : 828s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-20",
