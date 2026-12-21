@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-21": 6
+  "2026-12-21": 9
  },
  "log": [
-  "2026-12-19T19:19:54Z foot : 146 matchs Polymarket, 495 Pinnacle, 123 appari\u00e9s, 30 pistes",
   "2026-12-19T19:29:54Z foot : 146 matchs Polymarket, 495 Pinnacle, 123 appari\u00e9s, 30 pistes",
   "2026-12-19T19:39:54Z foot : 142 matchs Polymarket, 493 Pinnacle, 119 appari\u00e9s, 30 pistes",
   "2026-12-19T19:49:54Z foot : 137 matchs Polymarket, 489 Pinnacle, 115 appari\u00e9s, 28 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-21T00:00:13Z COMBO 2 matchs : Bucks + Pacers \u2014 cote 4.71, pr\u00e9diction 26%, prix 0.212, avantage +21%, mise 1.00 $",
   "2026-12-21T00:00:13Z COMBO 3 matchs : Bucks + Pacers + Mardin 1969 Spor \u2014 cote 9.01, pr\u00e9diction 13%, prix 0.111, avantage +14%, mise 1.00 $",
   "2026-12-21T00:09:19Z foot : 24 matchs Polymarket, 328 Pinnacle, 22 appari\u00e9s, 11 pistes",
-  "2026-12-21T00:20:19Z foot : 24 matchs Polymarket, 328 Pinnacle, 22 appari\u00e9s, 11 pistes"
+  "2026-12-21T00:20:19Z foot : 24 matchs Polymarket, 328 Pinnacle, 22 appari\u00e9s, 11 pistes",
+  "2026-12-21T00:31:18Z foot : 24 matchs Polymarket, 328 Pinnacle, 22 appari\u00e9s, 11 pistes"
  ],
- "last_scan": "2026-12-21T00:20:14Z",
+ "last_scan": "2026-12-21T00:31:13Z",
  "odds_remaining": 347,
  "odds_used": 153,
  "watch": {
@@ -2238,7 +2238,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-21T00:20:19Z",
+   "at": "2026-12-21T00:31:18Z",
    "games": [
     {
      "slug": "spl-riy-hil-2026-10-16",
@@ -2472,7 +2472,7 @@
      "pm": {
       "home": 0.535,
       "draw": 0.245,
-      "away": 0.225
+      "away": 0.22
      },
      "pin": {
       "home": 0.5344,
@@ -2482,7 +2482,7 @@
      "edge": {
       "home": -0.013,
       "draw": -0.0083,
-      "away": -0.014
+      "away": -0.0089
      },
      "tok": {
       "home": "970945033553872982355134048427482588220022927462640109901923060477623009280",
@@ -3185,8 +3185,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.16,
-        "away": 0.84
+        "home": 0.165,
+        "away": 0.835
        },
        "pin": {},
        "edge": {},
@@ -3220,7 +3220,7 @@
      "start": "2026-12-21T14:00:00Z",
      "ligue": "Turkey - 1st League",
      "pm": {
-      "home": 0.495,
+      "home": 0.5,
       "draw": 0.255,
       "away": 0.245
      },
@@ -3230,7 +3230,7 @@
       "away": 0.2508
      },
      "edge": {
-      "home": -0.0118,
+      "home": -0.0168,
       "draw": -0.011,
       "away": -0.0034
      },
@@ -3253,8 +3253,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.265,
+        "away": 0.735
        },
        "pin": {},
        "edge": {},
@@ -3431,8 +3431,8 @@
      "ligue": "Indonesia - Super League",
      "pm": {
       "home": 0.645,
-      "draw": 0.195,
-      "away": 0.16
+      "draw": 0.2,
+      "away": 0.165
      },
      "pin": {
       "home": 0.6358,
@@ -3441,8 +3441,8 @@
      },
      "edge": {
       "home": -0.0207,
-      "draw": -0.0042,
-      "away": -0.0011
+      "draw": -0.0094,
+      "away": -0.0063
      },
      "tok": {
       "home": "981037276142406443606863003613815307099057209405149173432941075627570626560",
@@ -3504,7 +3504,7 @@
      "start": "2026-12-22T12:00:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.059,
+      "home": 0.0555,
       "draw": 0.12,
       "away": 0.815
      },
@@ -3514,7 +3514,7 @@
       "away": 0.7903
      },
      "edge": {
-      "home": 0.0152,
+      "home": 0.0188,
       "draw": 0.0075,
       "away": -0.0323
      },
@@ -3619,8 +3619,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.65,
-        "under": 0.35
+        "over": 0.655,
+        "under": 0.345
        },
        "pin": {},
        "edge": {},
@@ -3687,8 +3687,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {},
        "edge": {},
@@ -3708,9 +3708,9 @@
      "start": "2026-12-22T12:00:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.475,
-      "draw": 0.28,
-      "away": 0.255
+      "home": 0.465,
+      "draw": 0.285,
+      "away": 0.26
      },
      "pin": {
       "home": 0.4553,
@@ -3718,9 +3718,9 @@
       "away": 0.2625
      },
      "edge": {
-      "home": -0.0322,
-      "draw": -0.0079,
-      "away": -0.002
+      "home": -0.0221,
+      "draw": -0.013,
+      "away": -0.0071
      },
      "tok": {
       "home": "1314135961802835908629543030641461275849078798973110333873211797340550070272",
@@ -3926,7 +3926,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-21T00:20:14Z",
+  "pinnfeed": "2026-12-21T00:31:13Z",
   "oddsapi": "2026-12-20T22:07:55Z"
  },
  "combo_bankroll": 95.3196,
@@ -6328,7 +6328,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-21T00:20:14Z",
+  "last_watch": "2026-12-21T00:31:13Z",
   "last_totals": "2026-12-21T00:28:13Z",
   "bilan": {
    "laliga_outsiders": {
