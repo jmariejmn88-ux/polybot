@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-21T01:20:14Z
+Mis à jour : 2026-12-21T01:24:14Z
 
 - Bankroll disponible : **54.38 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.30 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 21 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 24 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 346 / 500
