@@ -1,8 +1,42 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 38.9192,
+  "bankroll": 35.2923,
   "created": "2026-11-24 18:46:36 UTC",
-  "open": [],
+  "open": [
+    {
+      "slug": "btc-updown-15m-1797822000",
+      "title": "Bitcoin Up or Down - December 20, 10:00PM-10:15PM ET",
+      "asset": "btc",
+      "side": "Up",
+      "price": 0.711,
+      "shares": 5.0,
+      "cost": 3.6269,
+      "model_p": 0.8536,
+      "edge": 0.1282,
+      "model_raw": 0.7722,
+      "secs_left": 288,
+      "spot": 45639.52,
+      "open_price": 45577.985,
+      "sigma_min": 0.000889,
+      "fee": 0.0719,
+      "mode": "PAPER",
+      "kelly_f": 0.4668,
+      "kelly_stake": 4.54,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 0.6,
+        "whale_net24_usd": -127454713,
+        "whale_buyshare24": 0.394,
+        "funding": 2.927146395646034e-07,
+        "funding_pct": 25,
+        "funding_band": "bottom 25%",
+        "oi_pct": 5,
+        "oi_band": "record low"
+      },
+      "reason": "modèle 0.85 vs prix 0.71 → avantage +0.128",
+      "opened_at": "2026-12-21 03:10:14 UTC"
+    }
+  ],
   "closed": [
     {
       "slug": "eth-updown-15m-1795560300",
@@ -14040,12 +14074,6 @@
     }
   ],
   "log": [
-    "2026-12-21 01:32:12 UTC  BTC : 768s restantes, hors plage d'entrée",
-    "2026-12-21 01:32:12 UTC  ETH : 768s restantes, hors plage d'entrée",
-    "2026-12-21 01:33:12 UTC  — exécution — MODE : PAPER",
-    "2026-12-21 01:33:12 UTC  BTC : 708s restantes, hors plage d'entrée",
-    "2026-12-21 01:33:12 UTC  ETH : 708s restantes, hors plage d'entrée",
-    "2026-12-21 01:34:12 UTC  — exécution — MODE : PAPER",
     "2026-12-21 01:34:12 UTC  BTC : 648s restantes, hors plage d'entrée",
     "2026-12-21 01:34:12 UTC  ETH : 648s restantes, hors plage d'entrée",
     "2026-12-21 01:35:12 UTC  — exécution — MODE : PAPER",
@@ -14339,7 +14367,13 @@
     "2026-12-21 03:07:13 UTC  ETH ouverture 1,496.57 spot 1,504.49 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.96, marché 0.83) | pas d'avantage suffisant (aucun prix)",
     "2026-12-21 03:08:12 UTC  — exécution — MODE : PAPER",
     "2026-12-21 03:08:13 UTC  BTC ouverture 45,577.99 spot 45,747.81 σ/min 0.088% → P(Up) modèle 0.95 (brut 0.96, marché 0.94) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-21 03:08:13 UTC  ETH ouverture 1,496.57 spot 1,504.60 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.97, marché 0.83) | pas d'avantage suffisant (aucun prix)"
+    "2026-12-21 03:08:13 UTC  ETH ouverture 1,496.57 spot 1,504.60 σ/min 0.115% → P(Up) modèle 0.90 (brut 0.97, marché 0.83) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-21 03:09:12 UTC  — exécution — MODE : PAPER",
+    "2026-12-21 03:09:13 UTC  BTC ouverture 45,577.99 spot 45,675.06 σ/min 0.089% → P(Up) modèle 0.89 (brut 0.85, marché 0.94) | pas d'avantage suffisant (+0.049 sur Up à 0.84)",
+    "2026-12-21 03:09:13 UTC  ETH ouverture 1,496.57 spot 1,502.94 σ/min 0.114% → P(Up) modèle 0.89 (brut 0.95, marché 0.83) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-21 03:10:12 UTC  — exécution — MODE : PAPER",
+    "2026-12-21 03:10:14 UTC  BTC ouverture 45,577.99 spot 45,639.52 σ/min 0.089% → P(Up) modèle 0.85 (brut 0.77, marché 0.94) | 🟢 ACHAT fictif 5.00 parts Up à 0.71 (coût 3.63 $, avantage +0.128, Kelly ¼ suggère 4.54 $) | baleines x0.6, funding bottom 25%",
+    "2026-12-21 03:10:14 UTC  ETH ouverture 1,496.57 spot 1,502.41 σ/min 0.114% → P(Up) modèle 0.97 (brut 0.95, marché 0.98) | pas d'avantage suffisant (aucun prix)"
   ],
   "halted": false,
   "last_report": "2026-12-20",
