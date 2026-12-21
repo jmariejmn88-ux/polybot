@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-21 01:01:12 UTC_
+_Mis à jour : 2026-12-21 01:05:13 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 35.66 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **37.66 $ (-62.3 %)** |
-| Paris réglés | 368 |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **35.66 $ (-64.3 %)** |
+| Paris réglés | 369 |
 | Taux de réussite | 36 % |
-| Gain net cumulé | -62.34 $ |
+| Gain net cumulé | -64.34 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-21 00:52 | Bitcoin Up or Down - December 20, 7:45PM-8:00PM ET | Up | 0.21 | ❌ | -2.00 $ |
 | 2026-12-21 00:52 | Ethereum Up or Down - December 20, 7:45PM-8:00PM ET | Up | 0.29 | ❌ | -2.00 $ |
 | 2026-12-21 00:23 | Ethereum Up or Down - December 20, 7:15PM-7:30PM ET | Up | 0.28 | ❌ | -2.00 $ |
 | 2026-12-21 00:22 | Bitcoin Up or Down - December 20, 7:15PM-7:30PM ET | Up | 0.56 | ✅ | +2.11 $ |
@@ -31,25 +32,10 @@ _Mis à jour : 2026-12-21 01:01:12 UTC_
 | 2026-12-20 03:23 | Bitcoin Up or Down - December 19, 10:15PM-10:30PM ET | Down | 0.31 | ❌ | -2.00 $ |
 | 2026-12-20 03:20 | Ethereum Up or Down - December 19, 10:15PM-10:30PM ET | Down | 0.41 | ❌ | -2.13 $ |
 | 2026-12-20 02:50 | Bitcoin Up or Down - December 19, 9:45PM-10:00PM ET | Down | 0.54 | ✅ | +2.21 $ |
-| 2026-12-20 02:51 | Ethereum Up or Down - December 19, 9:45PM-10:00PM ET | Down | 0.57 | ✅ | +2.06 $ |
-| 2026-12-21 00:52 | Bitcoin Up or Down - December 20, 7:45PM-8:00PM ET | Up | 0.21 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-21 00:55:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 00:56:12 UTC  — exécution — MODE : PAPER
-2026-12-21 00:56:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 00:56:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 00:57:12 UTC  — exécution — MODE : PAPER
-2026-12-21 00:57:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 00:57:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 00:58:12 UTC  — exécution — MODE : PAPER
-2026-12-21 00:58:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 00:58:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 00:59:12 UTC  — exécution — MODE : PAPER
-2026-12-21 00:59:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 00:59:12 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-21 01:00:12 UTC  — exécution — MODE : PAPER
 2026-12-21 01:00:12 UTC  BTC : 888s restantes, hors plage d'entrée
 2026-12-21 01:00:12 UTC  ETH : 888s restantes, hors plage d'entrée
@@ -57,4 +43,17 @@ _Mis à jour : 2026-12-21 01:01:12 UTC_
 2026-12-21 01:01:12 UTC  ❌ PERDU Ethereum Up or Down - December 20, 7:45PM-8:00PM ET [Up] P&L -2.00 $ → capital 35.66 $
 2026-12-21 01:01:12 UTC  BTC : 828s restantes, hors plage d'entrée
 2026-12-21 01:01:12 UTC  ETH : 828s restantes, hors plage d'entrée
+2026-12-21 01:02:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:02:12 UTC  BTC : 768s restantes, hors plage d'entrée
+2026-12-21 01:02:12 UTC  ETH : 768s restantes, hors plage d'entrée
+2026-12-21 01:03:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:03:12 UTC  BTC : 708s restantes, hors plage d'entrée
+2026-12-21 01:03:12 UTC  ETH : 708s restantes, hors plage d'entrée
+2026-12-21 01:04:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:04:12 UTC  BTC : 648s restantes, hors plage d'entrée
+2026-12-21 01:04:12 UTC  ETH : 648s restantes, hors plage d'entrée
+2026-12-21 01:05:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:05:12 UTC  ❌ PERDU Bitcoin Up or Down - December 20, 7:45PM-8:00PM ET [Up] P&L -2.00 $ → capital 35.66 $
+2026-12-21 01:05:13 UTC  BTC ouverture 45,960.96 spot 45,785.94 σ/min 0.069% → P(Up) modèle 0.24 (brut 0.03, marché 0.46) | pas d'avantage suffisant (-0.103 sur Down à 0.85)
+2026-12-21 01:05:13 UTC  ETH ouverture 1,522.56 spot 1,512.96 σ/min 0.086% → P(Up) modèle 0.21 (brut 0.03, marché 0.40) | pas d'avantage suffisant (-0.156 sur Down à 0.94)
 ```
