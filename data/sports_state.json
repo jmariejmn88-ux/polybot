@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-21": 375
+  "2026-12-21": 378
  },
  "log": [
-  "2026-12-20T15:21:39Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Rayo Vallecano de Madrid vs. M\u00e1laga CF -1.00 $",
   "2026-12-20T15:25:48Z foot : 66 matchs Polymarket, 402 Pinnacle, 57 appari\u00e9s, 12 pistes",
   "2026-12-20T15:35:48Z foot : 65 matchs Polymarket, 383 Pinnacle, 56 appari\u00e9s, 11 pistes",
   "2026-12-20T15:45:48Z foot : 59 matchs Polymarket, 379 Pinnacle, 51 appari\u00e9s, 10 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-21T20:41:09Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-21T20:51:09Z foot : 22 matchs Polymarket, 388 Pinnacle, 19 appari\u00e9s, 5 pistes",
   "2026-12-21T21:01:09Z foot : 22 matchs Polymarket, 388 Pinnacle, 19 appari\u00e9s, 5 pistes",
-  "2026-12-21T21:11:09Z foot : 22 matchs Polymarket, 388 Pinnacle, 19 appari\u00e9s, 5 pistes"
+  "2026-12-21T21:11:09Z foot : 22 matchs Polymarket, 388 Pinnacle, 19 appari\u00e9s, 5 pistes",
+  "2026-12-21T21:21:08Z foot : 22 matchs Polymarket, 390 Pinnacle, 19 appari\u00e9s, 5 pistes"
  ],
- "last_scan": "2026-12-21T21:11:03Z",
+ "last_scan": "2026-12-21T21:21:03Z",
  "odds_remaining": 340,
  "odds_used": 160,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-21T21:11:09Z",
+   "at": "2026-12-21T21:21:08Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2717,14 +2717,14 @@
       "away": 0.055
      },
      "pin": {
-      "home": 0.8088,
-      "draw": 0.117,
-      "away": 0.0741
+      "home": 0.8081,
+      "draw": 0.1173,
+      "away": 0.0746
      },
      "edge": {
-      "home": -0.0234,
-      "draw": -0.003,
-      "away": 0.0165
+      "home": -0.0242,
+      "draw": -0.0028,
+      "away": 0.017
      },
      "tok": {
       "home": "1079429337290609911018527460339725148090394995809075409171299689814625878016",
@@ -2763,12 +2763,12 @@
         "under": 0.505
        },
        "pin": {
-        "over": 0.4877,
-        "under": 0.5123
+        "over": 0.491,
+        "under": 0.509
        },
        "edge": {
-        "over": -0.0198,
-        "under": -0.0052
+        "over": -0.0165,
+        "under": -0.0085
        },
        "mid": "7832681",
        "tok": {
@@ -3054,7 +3054,7 @@
      "start": "2026-12-22T12:00:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.054,
+      "home": 0.055,
       "draw": 0.125,
       "away": 0.825
      },
@@ -3064,7 +3064,7 @@
       "away": 0.7968
      },
      "edge": {
-      "home": 0.0164,
+      "home": 0.0154,
       "draw": -0.0002,
       "away": -0.0354
      },
@@ -3258,7 +3258,7 @@
      "start": "2026-12-22T18:00:00Z",
      "ligue": "Egypt - Premier League",
      "pm": {
-      "home": 0.535,
+      "home": 0.53,
       "draw": 0.285,
       "away": 0.19
      },
@@ -3268,7 +3268,7 @@
       "away": 0.1964
      },
      "edge": {
-      "home": -0.0204,
+      "home": -0.0154,
       "draw": -0.0186,
       "away": -0.0013
      },
@@ -3396,7 +3396,7 @@
      "pm": {
       "home": 0.575,
       "draw": 0.225,
-      "away": 0.195
+      "away": 0.205
      },
      "pin": {
       "home": 0.5601,
@@ -3406,7 +3406,7 @@
      "edge": {
       "home": -0.0272,
       "draw": -0.0004,
-      "away": 0.0037
+      "away": -0.0066
      },
      "tok": {
       "home": "960553061531467532965154138763362132451894246060401998422670663348519960576",
@@ -3672,9 +3672,9 @@
      "start": "2026-12-22T14:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.41,
+      "home": 0.405,
       "draw": 0.215,
-      "away": 0.24
+      "away": 0.25
      },
      "pin": {},
      "edge": {},
@@ -3697,8 +3697,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.47,
-        "away": 0.53
+        "home": 0.48,
+        "away": 0.52
        },
        "pin": {},
        "edge": {},
@@ -3711,8 +3711,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.5,
-        "under": 0.5
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {},
        "edge": {},
@@ -3807,7 +3807,7 @@
      "ligue": "Thailand - League 1",
      "pm": {
       "home": 0.41,
-      "draw": 0.26,
+      "draw": 0.265,
       "away": 0.325
      },
      "pin": {
@@ -3817,7 +3817,7 @@
      },
      "edge": {
       "home": -0.016,
-      "draw": -0.0035,
+      "draw": -0.0086,
       "away": -0.0082
      },
      "tok": {
@@ -3944,7 +3944,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-21T21:11:03Z",
+  "pinnfeed": "2026-12-21T21:21:03Z",
   "oddsapi": "2026-12-21T19:10:02Z"
  },
  "combo_bankroll": 95.3196,
@@ -6345,7 +6345,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-21T21:11:03Z",
+  "last_watch": "2026-12-21T21:21:03Z",
   "last_totals": "2026-12-21T21:03:03Z",
   "bilan": {
    "laliga_outsiders": {
