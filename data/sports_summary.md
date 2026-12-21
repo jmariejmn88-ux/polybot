@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-21T10:07:31Z
+Mis à jour : 2026-12-21T10:13:31Z
 
 - Bankroll disponible : **54.38 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.30 $
@@ -38,4 +38,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 177 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 344 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 343 / 500
