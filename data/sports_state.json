@@ -1593,8 +1593,6 @@
   "2026-12-20": 429
  },
  "log": [
-  "2026-12-19T18:48:40Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Empoli FC vs. UC Sampdoria +0.75 $",
-  "2026-12-19T18:59:37Z foot : 145 matchs Polymarket, 505 Pinnacle, 122 appari\u00e9s, 29 pistes",
   "2026-12-19T19:06:37Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 1 pistes",
   "2026-12-19T19:09:54Z foot : 148 matchs Polymarket, 495 Pinnacle, 125 appari\u00e9s, 36 pistes",
   "2026-12-19T19:19:54Z foot : 146 matchs Polymarket, 495 Pinnacle, 123 appari\u00e9s, 30 pistes",
@@ -1792,7 +1790,9 @@
   "2026-12-20T23:28:04Z COMBO 3 matchs : Thunder + Bucks + Pacers \u2014 cote 7.97, pr\u00e9diction 13%, prix 0.126, avantage +6%, mise 1.00 $",
   "2026-12-20T23:38:01Z foot : 23 matchs Polymarket, 328 Pinnacle, 21 appari\u00e9s, 9 pistes",
   "2026-12-20T23:48:17Z foot : 22 matchs Polymarket, 328 Pinnacle, 20 appari\u00e9s, 9 pistes",
-  "2026-12-20T23:59:18Z foot : 22 matchs Polymarket, 328 Pinnacle, 20 appari\u00e9s, 9 pistes"
+  "2026-12-20T23:59:18Z foot : 22 matchs Polymarket, 328 Pinnacle, 20 appari\u00e9s, 9 pistes",
+  "2026-12-21T00:00:13Z COMBO 2 matchs : Bucks + Pacers \u2014 cote 4.71, pr\u00e9diction 26%, prix 0.212, avantage +21%, mise 1.00 $",
+  "2026-12-21T00:00:13Z COMBO 3 matchs : Bucks + Pacers + Mardin 1969 Spor \u2014 cote 9.01, pr\u00e9diction 13%, prix 0.111, avantage +14%, mise 1.00 $"
  ],
  "last_scan": "2026-12-20T23:59:12Z",
  "odds_remaining": 347,
@@ -3787,7 +3787,7 @@
   "pinnfeed": "2026-12-20T23:59:12Z",
   "oddsapi": "2026-12-20T22:07:55Z"
  },
- "combo_bankroll": 97.3196,
+ "combo_bankroll": 95.3196,
  "combo_start": 100.0,
  "combos_open": [
   {
@@ -3890,6 +3890,110 @@
      "marche": "7626552",
      "prix": 0.64,
      "proba": 0.6318,
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "n": 2,
+   "prix": 0.2124,
+   "cote": 4.71,
+   "prediction": 0.2562,
+   "ev": 0.2061,
+   "mise": 1.0,
+   "parts": 4.7078,
+   "gain_potentiel": 3.71,
+   "ouvert_le": "2026-12-21T00:00:13Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "nba-gsw-mil-2026-12-20",
+     "match": "Warriors vs. Bucks",
+     "ligue": "NBA",
+     "start": "2026-12-21T01:00:00Z",
+     "role": "away",
+     "pick": "Bucks",
+     "type": "victoire",
+     "token": "708854338444120929302125306636199269966179365981801268625762715248512466945",
+     "marche": "7626544",
+     "prix": 0.3,
+     "proba": 0.4055,
+     "resultat": null
+    },
+    {
+     "slug": "nba-ind-lac-2026-12-20",
+     "match": "Pacers vs. Clippers",
+     "ligue": "NBA",
+     "start": "2026-12-21T03:00:00Z",
+     "role": "home",
+     "pick": "Pacers",
+     "type": "victoire",
+     "token": "867723859006581699770820094813981298413251670332241146592883579986609438720",
+     "marche": "7626552",
+     "prix": 0.64,
+     "proba": 0.6318,
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "n": 3,
+   "prix": 0.111,
+   "cote": 9.01,
+   "prediction": 0.127,
+   "ev": 0.1443,
+   "mise": 1.0,
+   "parts": 9.0103,
+   "gain_potentiel": 8.01,
+   "ouvert_le": "2026-12-21T00:00:13Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "nba-gsw-mil-2026-12-20",
+     "match": "Warriors vs. Bucks",
+     "ligue": "NBA",
+     "start": "2026-12-21T01:00:00Z",
+     "role": "away",
+     "pick": "Bucks",
+     "type": "victoire",
+     "token": "708854338444120929302125306636199269966179365981801268625762715248512466945",
+     "marche": "7626544",
+     "prix": 0.3,
+     "proba": 0.4055,
+     "resultat": null
+    },
+    {
+     "slug": "nba-ind-lac-2026-12-20",
+     "match": "Pacers vs. Clippers",
+     "ligue": "NBA",
+     "start": "2026-12-21T03:00:00Z",
+     "role": "home",
+     "pick": "Pacers",
+     "type": "victoire",
+     "token": "867723859006581699770820094813981298413251670332241146592883579986609438720",
+     "marche": "7626552",
+     "prix": 0.64,
+     "proba": 0.6318,
+     "resultat": null
+    },
+    {
+     "slug": "tur2-mar-pen-2026-12-21",
+     "match": "Mardin 1969 Spor vs. Pendikspor",
+     "ligue": "Turkey - 1st League",
+     "start": "2026-12-21T14:00:00Z",
+     "role": "home",
+     "pick": "Mardin 1969 Spor",
+     "type": "victoire",
+     "token": "1119573206317061062249881008615385263507245959690741969106972566829622362112",
+     "marche": "7893654",
+     "prix": 0.51,
+     "proba": 0.4957,
      "resultat": null
     }
    ]
@@ -4729,7 +4833,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-20T23:27:55Z",
+ "combo_try": "2026-12-20T23:59:12Z",
  "lab": {
   "open": [],
   "closed": [
