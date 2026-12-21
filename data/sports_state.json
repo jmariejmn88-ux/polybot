@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-21": 420
+  "2026-12-21": 423
  },
  "log": [
-  "2026-12-20T17:25:46Z foot : 35 matchs Polymarket, 338 Pinnacle, 30 appari\u00e9s, 8 pistes",
   "2026-12-20T17:35:47Z foot : 35 matchs Polymarket, 331 Pinnacle, 30 appari\u00e9s, 8 pistes",
   "2026-12-20T17:45:46Z foot : 31 matchs Polymarket, 334 Pinnacle, 28 appari\u00e9s, 7 pistes",
   "2026-12-20T17:55:45Z foot : 31 matchs Polymarket, 334 Pinnacle, 28 appari\u00e9s, 7 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-21T23:11:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes",
   "2026-12-21T23:21:23Z foot : 22 matchs Polymarket, 390 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-21T23:31:23Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 6 pistes",
-  "2026-12-21T23:41:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 6 pistes"
+  "2026-12-21T23:41:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 6 pistes",
+  "2026-12-21T23:51:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes"
  ],
- "last_scan": "2026-12-21T23:41:19Z",
+ "last_scan": "2026-12-21T23:51:19Z",
  "odds_remaining": 339,
  "odds_used": 161,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-21T23:41:24Z",
+   "at": "2026-12-21T23:51:24Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2504,7 +2504,7 @@
      "pm": {
       "home": 0.53,
       "draw": 0.26,
-      "away": 0.21
+      "away": 0.205
      },
      "pin": {
       "home": 0.523,
@@ -2514,7 +2514,7 @@
      "edge": {
       "home": -0.0195,
       "draw": -0.0072,
-      "away": -0.0037
+      "away": 0.0015
      },
      "tok": {
       "home": "977799933768565964620382670088633852372532554724157463541711969544273133568",
@@ -2712,7 +2712,7 @@
      "start": "2026-12-22T20:45:00Z",
      "ligue": "Portugal - Primeira Liga",
      "pm": {
-      "home": 0.835,
+      "home": 0.84,
       "draw": 0.105,
       "away": 0.055
      },
@@ -2722,7 +2722,7 @@
       "away": 0.0686
      },
      "edge": {
-      "home": -0.0215,
+      "home": -0.0263,
       "draw": 0.0014,
       "away": 0.011
      },
@@ -2788,7 +2788,7 @@
      "pm": {
       "home": 0.485,
       "draw": 0.27,
-      "away": 0.235
+      "away": 0.245
      },
      "pin": {
       "home": 0.4822,
@@ -2798,7 +2798,7 @@
      "edge": {
       "home": -0.0153,
       "draw": -0.0114,
-      "away": 0.0054
+      "away": -0.0048
      },
      "tok": {
       "home": "911465012504722351510045099116717241457486326788888137747467542891339972608",
@@ -3054,8 +3054,8 @@
      "start": "2026-12-22T12:00:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.088,
-      "draw": 0.145,
+      "home": 0.0905,
+      "draw": 0.15,
       "away": 0.765
      },
      "pin": {
@@ -3064,8 +3064,8 @@
       "away": 0.7222
      },
      "edge": {
-      "home": 0.0157,
-      "draw": 0.0189,
+      "home": 0.0131,
+      "draw": 0.0137,
       "away": -0.0518
      },
      "tok": {
@@ -3373,8 +3373,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.295,
-        "under": 0.705
+        "over": 0.29,
+        "under": 0.71
        },
        "pin": {},
        "edge": {},
@@ -3427,8 +3427,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.345,
-        "away": 0.655
+        "home": 0.35,
+        "away": 0.65
        },
        "pin": {},
        "edge": {},
@@ -3605,8 +3605,8 @@
      "ligue": "Indonesia - Super League",
      "pm": {
       "home": 0.335,
-      "draw": 0.285,
-      "away": 0.395
+      "draw": 0.28,
+      "away": 0.39
      },
      "pin": {
       "home": 0.3367,
@@ -3615,8 +3615,8 @@
      },
      "edge": {
       "home": -0.0095,
-      "draw": -0.0104,
-      "away": -0.0284
+      "draw": -0.0053,
+      "away": -0.0233
      },
      "tok": {
       "home": "928256453522110315234153747623524703207014814955356931700059505211985625088",
@@ -3637,8 +3637,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.2,
-        "away": 0.8
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -3944,7 +3944,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-21T23:41:19Z",
+  "pinnfeed": "2026-12-21T23:51:19Z",
   "oddsapi": "2026-12-21T22:10:03Z"
  },
  "combo_bankroll": 95.3196,
@@ -6345,7 +6345,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-21T23:41:19Z",
+  "last_watch": "2026-12-21T23:51:19Z",
   "last_totals": "2026-12-21T23:33:19Z",
   "bilan": {
    "laliga_outsiders": {
