@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-21 01:58:12 UTC_
+_Mis à jour : 2026-12-21 02:02:12 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 43.67 $ |
-| Engagé (paris en cours) | 4.00 $ |
-| **Valeur totale** | **47.67 $ (-52.3 %)** |
-| Paris réglés | 374 |
+| Engagé (paris en cours) | 2.00 $ |
+| **Valeur totale** | **45.67 $ (-54.3 %)** |
+| Paris réglés | 375 |
 | Taux de réussite | 36 % |
-| Gain net cumulé | -52.33 $ |
+| Gain net cumulé | -54.33 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-21 01:52 | Ethereum Up or Down - December 20, 8:45PM-9:00PM ET | Down | 0.29 | ❌ | -2.00 $ |
 | 2026-12-21 01:36 | Ethereum Up or Down - December 20, 8:30PM-8:45PM ET | Down | 0.34 | ✅ | +3.62 $ |
 | 2026-12-21 01:36 | Bitcoin Up or Down - December 20, 8:30PM-8:45PM ET | Down | 0.34 | ❌ | -2.00 $ |
 | 2026-12-21 01:20 | Bitcoin Up or Down - December 20, 8:15PM-8:30PM ET | Up | 0.48 | ✅ | +2.51 $ |
@@ -31,26 +32,11 @@ _Mis à jour : 2026-12-21 01:58:12 UTC_
 | 2026-12-20 04:22 | Ethereum Up or Down - December 19, 11:15PM-11:30PM ET | Down | 0.38 | ❌ | -2.00 $ |
 | 2026-12-20 04:21 | Bitcoin Up or Down - December 19, 11:15PM-11:30PM ET | Up | 0.36 | ❌ | -2.00 $ |
 | 2026-12-20 04:06 | Ethereum Up or Down - December 19, 11:00PM-11:15PM ET | Up | 0.20 | ❌ | -2.00 $ |
-| 2026-12-20 03:51 | Bitcoin Up or Down - December 19, 10:45PM-11:00PM ET | Down | 0.35 | ❌ | -2.00 $ |
 | 2026-12-21 01:51 | Bitcoin Up or Down - December 20, 8:45PM-9:00PM ET | Down | 0.36 | ⏳ | — |
-| 2026-12-21 01:52 | Ethereum Up or Down - December 20, 8:45PM-9:00PM ET | Down | 0.29 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-21 01:52:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:52:14 UTC  ETH ouverture 1,516.45 spot 1,517.74 σ/min 0.087% → P(Up) modèle 0.60 (brut 0.64, marché 0.56) | 🟢 ACHAT fictif 6.57 parts Down à 0.29 (coût 2.00 $, avantage +0.097, Kelly ¼ suggère 1.59 $) | baleines x0.84, funding bottom 25%
-2026-12-21 01:53:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:53:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:53:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:54:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:54:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:54:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:55:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:55:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:55:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:56:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:56:12 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-21 01:56:12 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-21 01:57:12 UTC  — exécution — MODE : PAPER
 2026-12-21 01:57:12 UTC  BTC : déjà positionné sur cette fenêtre
@@ -58,4 +44,17 @@ _Mis à jour : 2026-12-21 01:58:12 UTC_
 2026-12-21 01:58:12 UTC  — exécution — MODE : PAPER
 2026-12-21 01:58:12 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-21 01:58:12 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-21 01:59:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:59:12 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-21 01:59:12 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-21 02:00:12 UTC  — exécution — MODE : PAPER
+2026-12-21 02:00:12 UTC  BTC : 888s restantes, hors plage d'entrée
+2026-12-21 02:00:12 UTC  ETH : 888s restantes, hors plage d'entrée
+2026-12-21 02:01:12 UTC  — exécution — MODE : PAPER
+2026-12-21 02:01:12 UTC  BTC : 828s restantes, hors plage d'entrée
+2026-12-21 02:01:12 UTC  ETH : 828s restantes, hors plage d'entrée
+2026-12-21 02:02:12 UTC  — exécution — MODE : PAPER
+2026-12-21 02:02:12 UTC  ❌ PERDU Ethereum Up or Down - December 20, 8:45PM-9:00PM ET [Down] P&L -2.00 $ → capital 43.67 $
+2026-12-21 02:02:12 UTC  BTC : 768s restantes, hors plage d'entrée
+2026-12-21 02:02:12 UTC  ETH : 768s restantes, hors plage d'entrée
 ```
