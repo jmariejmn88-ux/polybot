@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-21 01:31:12 UTC_
+_Mis à jour : 2026-12-21 01:35:13 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 41.05 $ |
-| Engagé (paris en cours) | 2.49 $ |
-| **Valeur totale** | **43.53 $ (-56.5 %)** |
-| Paris réglés | 371 |
+| Capital disponible | 46.05 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **46.05 $ (-54.0 %)** |
+| Paris réglés | 372 |
 | Taux de réussite | 36 % |
-| Gain net cumulé | -56.47 $ |
+| Gain net cumulé | -53.95 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-21 01:20 | Bitcoin Up or Down - December 20, 8:15PM-8:30PM ET | Up | 0.48 | ✅ | +2.51 $ |
 | 2026-12-21 01:24 | Ethereum Up or Down - December 20, 8:15PM-8:30PM ET | Up | 0.26 | ✅ | +5.31 $ |
 | 2026-12-21 01:10 | Bitcoin Up or Down - December 20, 8:00PM-8:15PM ET | Down | 0.47 | ✅ | +2.56 $ |
 | 2026-12-21 00:52 | Bitcoin Up or Down - December 20, 7:45PM-8:00PM ET | Up | 0.21 | ❌ | -2.00 $ |
@@ -31,25 +32,10 @@ _Mis à jour : 2026-12-21 01:31:12 UTC_
 | 2026-12-20 03:51 | Bitcoin Up or Down - December 19, 10:45PM-11:00PM ET | Down | 0.35 | ❌ | -2.00 $ |
 | 2026-12-20 03:50 | Ethereum Up or Down - December 19, 10:45PM-11:00PM ET | Down | 0.37 | ❌ | -2.00 $ |
 | 2026-12-20 03:39 | Bitcoin Up or Down - December 19, 10:30PM-10:45PM ET | Up | 0.54 | ✅ | +2.21 $ |
-| 2026-12-20 03:23 | Bitcoin Up or Down - December 19, 10:15PM-10:30PM ET | Down | 0.31 | ❌ | -2.00 $ |
-| 2026-12-21 01:20 | Bitcoin Up or Down - December 20, 8:15PM-8:30PM ET | Up | 0.48 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-21 01:25:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:26:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:26:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:26:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:27:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:27:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:27:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:28:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:28:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:28:12 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-21 01:29:12 UTC  — exécution — MODE : PAPER
-2026-12-21 01:29:12 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-21 01:29:12 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-21 01:30:12 UTC  — exécution — MODE : PAPER
 2026-12-21 01:30:12 UTC  BTC : 888s restantes, hors plage d'entrée
 2026-12-21 01:30:12 UTC  ETH : 888s restantes, hors plage d'entrée
@@ -57,4 +43,17 @@ _Mis à jour : 2026-12-21 01:31:12 UTC_
 2026-12-21 01:31:12 UTC  ✅ GAGNÉ Ethereum Up or Down - December 20, 8:15PM-8:30PM ET [Up] P&L +5.31 $ → capital 41.05 $
 2026-12-21 01:31:12 UTC  BTC : 828s restantes, hors plage d'entrée
 2026-12-21 01:31:12 UTC  ETH : 828s restantes, hors plage d'entrée
+2026-12-21 01:32:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:32:12 UTC  BTC : 768s restantes, hors plage d'entrée
+2026-12-21 01:32:12 UTC  ETH : 768s restantes, hors plage d'entrée
+2026-12-21 01:33:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:33:12 UTC  BTC : 708s restantes, hors plage d'entrée
+2026-12-21 01:33:12 UTC  ETH : 708s restantes, hors plage d'entrée
+2026-12-21 01:34:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:34:12 UTC  BTC : 648s restantes, hors plage d'entrée
+2026-12-21 01:34:12 UTC  ETH : 648s restantes, hors plage d'entrée
+2026-12-21 01:35:12 UTC  — exécution — MODE : PAPER
+2026-12-21 01:35:12 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 20, 8:15PM-8:30PM ET [Up] P&L +2.51 $ → capital 46.05 $
+2026-12-21 01:35:13 UTC  BTC ouverture 45,926.35 spot 45,896.70 σ/min 0.071% → P(Up) modèle 0.45 (brut 0.38, marché 0.52) | pas d'avantage suffisant (+0.014 sur Down à 0.52)
+2026-12-21 01:35:13 UTC  ETH ouverture 1,516.79 spot 1,516.22 σ/min 0.085% → P(Up) modèle 0.45 (brut 0.44, marché 0.47) | pas d'avantage suffisant (+0.009 sur Down à 0.52)
 ```
