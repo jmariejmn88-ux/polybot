@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-21": 408
+  "2026-12-21": 411
  },
  "log": [
-  "2026-12-20T16:55:46Z foot : 43 matchs Polymarket, 339 Pinnacle, 37 appari\u00e9s, 8 pistes",
   "2026-12-20T17:05:47Z foot : 41 matchs Polymarket, 331 Pinnacle, 35 appari\u00e9s, 7 pistes",
   "2026-12-20T17:07:39Z PERDU US Castanet vs. Olympique de Marseille / Olympique de Marseille \u2014 NON : -2.00 $ \u2192 bankroll 54.38 $",
   "2026-12-20T17:15:46Z foot : 35 matchs Polymarket, 338 Pinnacle, 30 appari\u00e9s, 8 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-21T22:31:08Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes",
   "2026-12-21T22:41:09Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-21T22:51:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes",
-  "2026-12-21T23:01:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes"
+  "2026-12-21T23:01:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes",
+  "2026-12-21T23:11:24Z foot : 22 matchs Polymarket, 389 Pinnacle, 19 appari\u00e9s, 7 pistes"
  ],
- "last_scan": "2026-12-21T23:01:19Z",
+ "last_scan": "2026-12-21T23:11:19Z",
  "odds_remaining": 339,
  "odds_used": 161,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-21T23:01:24Z",
+   "at": "2026-12-21T23:11:24Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2504,7 +2504,7 @@
      "pm": {
       "home": 0.525,
       "draw": 0.265,
-      "away": 0.215
+      "away": 0.21
      },
      "pin": {
       "home": 0.5217,
@@ -2514,7 +2514,7 @@
      "edge": {
       "home": -0.0157,
       "draw": -0.0117,
-      "away": -0.0082
+      "away": -0.003
      },
      "tok": {
       "home": "977799933768565964620382670088633852372532554724157463541711969544273133568",
@@ -2649,14 +2649,14 @@
       "away": 0.105
      },
      "pin": {
-      "home": 0.6947,
-      "draw": 0.1928,
-      "away": 0.1125
+      "home": 0.6856,
+      "draw": 0.1975,
+      "away": 0.1169
      },
      "edge": {
-      "home": -0.0109,
-      "draw": -0.0101,
-      "away": 0.0028
+      "home": -0.02,
+      "draw": -0.0053,
+      "away": 0.0072
      },
      "tok": {
       "home": "927070902796272359576938712259430912218049058141488696458708369703790706688",
@@ -2677,8 +2677,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.435,
-        "away": 0.565
+        "home": 0.44,
+        "away": 0.56
        },
        "pin": {},
        "edge": {},
@@ -2717,14 +2717,14 @@
       "away": 0.055
      },
      "pin": {
-      "home": 0.8081,
-      "draw": 0.1173,
-      "away": 0.0746
+      "home": 0.8204,
+      "draw": 0.111,
+      "away": 0.0686
      },
      "edge": {
-      "home": -0.0435,
-      "draw": 0.0076,
-      "away": 0.017
+      "home": -0.0312,
+      "draw": 0.0014,
+      "away": 0.011
      },
      "tok": {
       "home": "1079429337290609911018527460339725148090394995809075409171299689814625878016",
@@ -2745,8 +2745,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.63,
-        "away": 0.37
+        "home": 0.625,
+        "away": 0.375
        },
        "pin": {},
        "edge": {},
@@ -2788,7 +2788,7 @@
      "pm": {
       "home": 0.485,
       "draw": 0.27,
-      "away": 0.245
+      "away": 0.24
      },
      "pin": {
       "home": 0.4822,
@@ -2798,7 +2798,7 @@
      "edge": {
       "home": -0.0153,
       "draw": -0.0114,
-      "away": -0.0048
+      "away": 0.0003
      },
      "tok": {
       "home": "911465012504722351510045099116717241457486326788888137747467542891339972608",
@@ -2959,8 +2959,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.63,
-        "under": 0.37
+        "over": 0.625,
+        "under": 0.375
        },
        "pin": {},
        "edge": {},
@@ -3013,8 +3013,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.44,
-        "away": 0.56
+        "home": 0.435,
+        "away": 0.565
        },
        "pin": {},
        "edge": {},
@@ -3169,8 +3169,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.365,
-        "under": 0.635
+        "over": 0.37,
+        "under": 0.63
        },
        "pin": {},
        "edge": {},
@@ -3672,7 +3672,7 @@
      "start": "2026-12-22T14:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.38,
+      "home": 0.375,
       "draw": 0.215,
       "away": 0.24
      },
@@ -3944,7 +3944,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-21T23:01:19Z",
+  "pinnfeed": "2026-12-21T23:11:19Z",
   "oddsapi": "2026-12-21T22:10:03Z"
  },
  "combo_bankroll": 95.3196,
@@ -6345,7 +6345,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-21T23:01:19Z",
+  "last_watch": "2026-12-21T23:11:19Z",
   "last_totals": "2026-12-21T23:03:19Z",
   "bilan": {
    "laliga_outsiders": {
