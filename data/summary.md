@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-21 22:48:02 UTC_
+_Mis à jour : 2026-12-21 22:49:19 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,8 +36,6 @@ _Mis à jour : 2026-12-21 22:48:02 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-21 22:39:02 UTC  — exécution — MODE : PAPER
-2026-12-21 22:39:02 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-21 22:40:02 UTC  — exécution — MODE : PAPER
 2026-12-21 22:40:02 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-21 22:41:02 UTC  — exécution — MODE : PAPER
@@ -56,4 +54,6 @@ _Mis à jour : 2026-12-21 22:48:02 UTC_
 2026-12-21 22:47:02 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-21 22:48:02 UTC  — exécution — MODE : PAPER
 2026-12-21 22:48:02 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-21 22:49:19 UTC  — exécution — MODE : PAPER
+2026-12-21 22:49:19 UTC  ⏸ nombre max de paris du jour atteint
 ```
