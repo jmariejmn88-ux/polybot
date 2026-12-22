@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-22": 36
+  "2026-12-22": 39
  },
  "log": [
-  "2026-12-20T19:16:01Z foot : 24 matchs Polymarket, 325 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-20T19:26:01Z foot : 24 matchs Polymarket, 325 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-20T19:36:02Z foot : 23 matchs Polymarket, 323 Pinnacle, 21 appari\u00e9s, 7 pistes",
   "2026-12-20T19:46:01Z foot : 20 matchs Polymarket, 325 Pinnacle, 19 appari\u00e9s, 6 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-22T01:22:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 6 pistes",
   "2026-12-22T01:33:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 6 pistes",
   "2026-12-22T01:43:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 6 pistes",
-  "2026-12-22T01:53:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 7 pistes"
+  "2026-12-22T01:53:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 7 pistes",
+  "2026-12-22T02:04:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 7 pistes"
  ],
- "last_scan": "2026-12-22T01:53:20Z",
+ "last_scan": "2026-12-22T02:04:19Z",
  "odds_remaining": 338,
  "odds_used": 162,
  "watch": {
@@ -2011,7 +2011,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-22T01:53:24Z",
+   "at": "2026-12-22T02:04:24Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2196,8 +2196,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.125,
-        "away": 0.875
+        "home": 0.13,
+        "away": 0.87
        },
        "pin": {},
        "edge": {},
@@ -2592,8 +2592,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.695,
-        "away": 0.305
+        "home": 0.69,
+        "away": 0.31
        },
        "pin": {},
        "edge": {},
@@ -2660,8 +2660,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.275,
-        "away": 0.725
+        "home": 0.27,
+        "away": 0.73
        },
        "pin": {},
        "edge": {},
@@ -2674,8 +2674,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.565,
-        "under": 0.435
+        "over": 0.57,
+        "under": 0.43
        },
        "pin": {},
        "edge": {},
@@ -2697,7 +2697,7 @@
      "pm": {
       "home": 0.405,
       "draw": 0.255,
-      "away": 0.33
+      "away": 0.335
      },
      "pin": {
       "home": 0.4042,
@@ -2707,7 +2707,7 @@
      "edge": {
       "home": -0.0129,
       "draw": -0.0014,
-      "away": -0.0083
+      "away": -0.0134
      },
      "tok": {
       "home": "965359187791091018657388601440441304771056095552219202484461872172167593984",
@@ -2728,8 +2728,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.205,
-        "away": 0.795
+        "home": 0.2,
+        "away": 0.8
        },
        "pin": {},
        "edge": {},
@@ -2796,8 +2796,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.435,
-        "away": 0.565
+        "home": 0.44,
+        "away": 0.56
        },
        "pin": {},
        "edge": {},
@@ -3420,8 +3420,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.2,
-        "away": 0.8
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -3795,7 +3795,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-22T01:53:20Z",
+  "pinnfeed": "2026-12-22T02:04:19Z",
   "oddsapi": "2026-12-22T01:10:20Z"
  },
  "combo_bankroll": 95.3196,
@@ -4843,7 +4843,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-22T01:53:20Z",
+ "combo_try": "2026-12-22T02:04:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6196,8 +6196,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-22T01:53:20Z",
-  "last_totals": "2026-12-22T01:33:26Z",
+  "last_watch": "2026-12-22T02:04:19Z",
+  "last_totals": "2026-12-22T02:04:27Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
