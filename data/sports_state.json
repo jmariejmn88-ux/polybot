@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-22": 51
+  "2026-12-22": 54
  },
  "log": [
-  "2026-12-20T19:56:01Z foot : 20 matchs Polymarket, 324 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-20T20:06:01Z foot : 20 matchs Polymarket, 318 Pinnacle, 19 appari\u00e9s, 6 pistes",
   "2026-12-20T20:16:01Z foot : 19 matchs Polymarket, 329 Pinnacle, 18 appari\u00e9s, 5 pistes",
   "2026-12-20T20:27:01Z foot : 19 matchs Polymarket, 329 Pinnacle, 18 appari\u00e9s, 6 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-22T02:14:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-22T02:24:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 6 pistes",
   "2026-12-22T02:35:25Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 6 pistes",
-  "2026-12-22T02:46:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 5 pistes"
+  "2026-12-22T02:46:24Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 5 pistes",
+  "2026-12-22T02:56:25Z foot : 26 matchs Polymarket, 391 Pinnacle, 22 appari\u00e9s, 5 pistes"
  ],
- "last_scan": "2026-12-22T02:46:19Z",
+ "last_scan": "2026-12-22T02:56:20Z",
  "odds_remaining": 338,
  "odds_used": 162,
  "watch": {
@@ -2011,7 +2011,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-22T02:46:24Z",
+   "at": "2026-12-22T02:56:25Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2089,9 +2089,9 @@
      "start": "2026-12-22T11:30:00Z",
      "ligue": "India - Super League",
      "pm": {
-      "home": 0.525,
+      "home": 0.52,
       "draw": 0.265,
-      "away": 0.205
+      "away": 0.21
      },
      "pin": {
       "home": 0.5152,
@@ -2099,9 +2099,9 @@
       "away": 0.2202
      },
      "edge": {
-      "home": -0.0223,
+      "home": -0.0173,
       "draw": -0.0101,
-      "away": 0.007
+      "away": 0.0019
      },
      "tok": {
       "home": "977799933768565964620382670088633852372532554724157463541711969544273133568",
@@ -2122,8 +2122,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.28,
-        "away": 0.72
+        "home": 0.27,
+        "away": 0.73
        },
        "pin": {},
        "edge": {},
@@ -2264,8 +2264,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.44,
-        "away": 0.56
+        "home": 0.435,
+        "away": 0.565
        },
        "pin": {},
        "edge": {},
@@ -2884,8 +2884,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.66,
-        "under": 0.34
+        "over": 0.665,
+        "under": 0.335
        },
        "pin": {},
        "edge": {},
@@ -3224,8 +3224,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.645,
-        "under": 0.355
+        "over": 0.65,
+        "under": 0.35
        },
        "pin": {},
        "edge": {},
@@ -3245,7 +3245,7 @@
      "start": "2026-12-22T08:30:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.51,
+      "home": 0.515,
       "draw": 0.255,
       "away": 0.235
      },
@@ -3255,7 +3255,7 @@
       "away": 0.2349
      },
      "edge": {
-      "home": -0.0152,
+      "home": -0.0202,
       "draw": -0.0067,
       "away": -0.009
      },
@@ -3630,16 +3630,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.48,
-        "under": 0.52
+        "over": 0.475,
+        "under": 0.525
        },
        "pin": {
         "over": 0.4801,
         "under": 0.5199
        },
        "edge": {
-        "over": -0.0124,
-        "under": -0.0126
+        "over": -0.0074,
+        "under": -0.0176
        },
        "mid": "7961056",
        "tok": {
@@ -3795,7 +3795,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-22T02:46:19Z",
+  "pinnfeed": "2026-12-22T02:56:20Z",
   "oddsapi": "2026-12-22T01:10:20Z"
  },
  "combo_bankroll": 95.3196,
@@ -4843,7 +4843,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-22T02:46:19Z",
+ "combo_try": "2026-12-22T02:56:20Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6196,7 +6196,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-22T02:46:19Z",
+  "last_watch": "2026-12-22T02:56:20Z",
   "last_totals": "2026-12-22T02:35:28Z",
   "bilan": {
    "laliga_outsiders": {
