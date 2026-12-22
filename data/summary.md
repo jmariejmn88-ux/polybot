@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-22 04:14:19 UTC_
+_Mis à jour : 2026-12-22 04:19:19 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -37,16 +37,6 @@ _Mis à jour : 2026-12-22 04:14:19 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-22 04:06:19 UTC  BTC ouverture 45,785.99 spot 45,726.19 σ/min 0.080% → P(Up) modèle 0.33 (brut 0.28, marché 0.38) | pas d'avantage suffisant (-0.017 sur Up à 0.33)
-2026-12-22 04:06:20 UTC  ETH ouverture 1,506.37 spot 1,503.46 σ/min 0.084% → P(Up) modèle 0.25 (brut 0.21, marché 0.28) | pas d'avantage suffisant (-0.096 sur Down à 0.84)
-2026-12-22 04:07:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:07:19 UTC  BTC ouverture 45,785.99 spot 45,735.00 σ/min 0.080% → P(Up) modèle 0.34 (brut 0.30, marché 0.38) | pas d'avantage suffisant (+0.017 sur Down à 0.63)
-2026-12-22 04:07:20 UTC  ETH ouverture 1,506.37 spot 1,503.76 σ/min 0.084% → P(Up) modèle 0.25 (brut 0.22, marché 0.28) | pas d'avantage suffisant (-0.110 sur Down à 0.85)
-2026-12-22 04:08:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:08:21 UTC  BTC ouverture 45,785.99 spot 45,813.38 σ/min 0.080% → P(Up) modèle 0.50 (brut 0.62, marché 0.38) | 🟢 ACHAT fictif 7.05 parts Down à 0.27 (coût 2.00 $, avantage +0.219, Kelly ¼ suggère 4.07 $) | baleines x1.09, funding typical
-2026-12-22 04:08:21 UTC  ETH ouverture 1,506.37 spot 1,505.02 σ/min 0.084% → P(Up) modèle 0.31 (brut 0.33, marché 0.28) | pas d'avantage suffisant (-0.003 sur Down à 0.68)
-2026-12-22 04:09:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:09:19 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 04:10:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:10:19 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 04:11:19 UTC  — exécution — MODE : PAPER
@@ -57,4 +47,14 @@ _Mis à jour : 2026-12-22 04:14:19 UTC_
 2026-12-22 04:13:19 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 04:14:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:14:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:15:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:15:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:16:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:16:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:17:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:17:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:18:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:18:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:19:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:19:19 UTC  ⏸ nombre max de paris du jour atteint
 ```
