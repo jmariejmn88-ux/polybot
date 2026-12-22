@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-22 04:19:19 UTC_
+_Mis à jour : 2026-12-22 04:21:19 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
 | Capital disponible | 51.32 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **53.32 $ (-46.7 %)** |
-| Paris réglés | 403 |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **51.32 $ (-48.7 %)** |
+| Paris réglés | 404 |
 | Taux de réussite | 36 % |
-| Gain net cumulé | -46.68 $ |
+| Gain net cumulé | -48.68 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-22 04:08 | Bitcoin Up or Down - December 21, 11:00PM-11:15PM ET | Down | 0.27 | ❌ | -2.00 $ |
 | 2026-12-22 03:51 | Ethereum Up or Down - December 21, 10:45PM-11:00PM ET | Down | 0.21 | ❌ | -2.00 $ |
 | 2026-12-22 03:37 | Ethereum Up or Down - December 21, 10:30PM-10:45PM ET | Down | 0.36 | ✅ | +3.12 $ |
 | 2026-12-22 03:35 | Bitcoin Up or Down - December 21, 10:30PM-10:45PM ET | Up | 0.33 | ✅ | +3.79 $ |
@@ -31,17 +32,10 @@ _Mis à jour : 2026-12-22 04:19:19 UTC_
 | 2026-12-22 01:23 | Ethereum Up or Down - December 21, 8:15PM-8:30PM ET | Up | 0.28 | ❌ | -2.00 $ |
 | 2026-12-22 00:51 | Ethereum Up or Down - December 21, 7:45PM-8:00PM ET | Down | 0.32 | ✅ | +3.97 $ |
 | 2026-12-22 00:51 | Bitcoin Up or Down - December 21, 7:45PM-8:00PM ET | Down | 0.34 | ✅ | +3.62 $ |
-| 2026-12-22 00:37 | Ethereum Up or Down - December 21, 7:30PM-7:45PM ET | Up | 0.47 | ✅ | +2.56 $ |
-| 2026-12-22 04:08 | Bitcoin Up or Down - December 21, 11:00PM-11:15PM ET | Down | 0.27 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-22 04:10:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:10:19 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 04:11:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:11:19 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 04:12:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:12:19 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 04:13:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:13:19 UTC  ⏸ nombre max de paris du jour atteint
@@ -57,4 +51,9 @@ _Mis à jour : 2026-12-22 04:19:19 UTC_
 2026-12-22 04:18:19 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 04:19:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:19:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:20:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:20:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:21:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:21:19 UTC  ❌ PERDU Bitcoin Up or Down - December 21, 11:00PM-11:15PM ET [Down] P&L -2.00 $ → capital 51.32 $
+2026-12-22 04:21:19 UTC  ⏸ nombre max de paris du jour atteint
 ```
