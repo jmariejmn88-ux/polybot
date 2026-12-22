@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-22 04:08:21 UTC_
+_Mis à jour : 2026-12-22 04:14:19 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -37,18 +37,6 @@ _Mis à jour : 2026-12-22 04:08:21 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-22 04:02:19 UTC  ETH : 761s restantes, hors plage d'entrée
-2026-12-22 04:03:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:03:19 UTC  BTC : 701s restantes, hors plage d'entrée
-2026-12-22 04:03:19 UTC  ETH : 701s restantes, hors plage d'entrée
-2026-12-22 04:04:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:04:19 UTC  BTC : 641s restantes, hors plage d'entrée
-2026-12-22 04:04:19 UTC  ETH : 641s restantes, hors plage d'entrée
-2026-12-22 04:05:19 UTC  — exécution — MODE : PAPER
-2026-12-22 04:05:19 UTC  ❌ PERDU Ethereum Up or Down - December 21, 10:45PM-11:00PM ET [Down] P&L -2.00 $ → capital 53.32 $
-2026-12-22 04:05:19 UTC  BTC ouverture 45,785.99 spot 45,731.07 σ/min 0.080% → P(Up) modèle 0.42 (brut 0.31, marché 0.53) | pas d'avantage suffisant (+0.010 sur Up à 0.39)
-2026-12-22 04:05:20 UTC  ETH ouverture 1,506.37 spot 1,504.09 σ/min 0.084% → P(Up) modèle 0.28 (brut 0.27, marché 0.28) | pas d'avantage suffisant (+0.027 sur Up à 0.24)
-2026-12-22 04:06:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:06:19 UTC  BTC ouverture 45,785.99 spot 45,726.19 σ/min 0.080% → P(Up) modèle 0.33 (brut 0.28, marché 0.38) | pas d'avantage suffisant (-0.017 sur Up à 0.33)
 2026-12-22 04:06:20 UTC  ETH ouverture 1,506.37 spot 1,503.46 σ/min 0.084% → P(Up) modèle 0.25 (brut 0.21, marché 0.28) | pas d'avantage suffisant (-0.096 sur Down à 0.84)
 2026-12-22 04:07:19 UTC  — exécution — MODE : PAPER
@@ -57,4 +45,16 @@ _Mis à jour : 2026-12-22 04:08:21 UTC_
 2026-12-22 04:08:19 UTC  — exécution — MODE : PAPER
 2026-12-22 04:08:21 UTC  BTC ouverture 45,785.99 spot 45,813.38 σ/min 0.080% → P(Up) modèle 0.50 (brut 0.62, marché 0.38) | 🟢 ACHAT fictif 7.05 parts Down à 0.27 (coût 2.00 $, avantage +0.219, Kelly ¼ suggère 4.07 $) | baleines x1.09, funding typical
 2026-12-22 04:08:21 UTC  ETH ouverture 1,506.37 spot 1,505.02 σ/min 0.084% → P(Up) modèle 0.31 (brut 0.33, marché 0.28) | pas d'avantage suffisant (-0.003 sur Down à 0.68)
+2026-12-22 04:09:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:09:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:10:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:10:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:11:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:11:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:12:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:12:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:13:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:13:19 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 04:14:19 UTC  — exécution — MODE : PAPER
+2026-12-22 04:14:19 UTC  ⏸ nombre max de paris du jour atteint
 ```
