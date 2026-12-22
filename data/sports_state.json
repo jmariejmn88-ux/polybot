@@ -1590,10 +1590,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-22": 18
+  "2026-12-22": 21
  },
  "log": [
-  "2026-12-20T18:36:01Z foot : 26 matchs Polymarket, 323 Pinnacle, 24 appari\u00e9s, 7 pistes",
   "2026-12-20T18:46:01Z foot : 25 matchs Polymarket, 325 Pinnacle, 23 appari\u00e9s, 7 pistes",
   "2026-12-20T18:47:55Z LABO PERDU Serie B \u2013 moins de 2,5 buts : Palermo FC vs. Virtus Entella -1.00 $",
   "2026-12-20T18:56:01Z foot : 25 matchs Polymarket, 325 Pinnacle, 23 appari\u00e9s, 6 pistes",
@@ -1792,9 +1791,10 @@
   "2026-12-22T00:21:24Z foot : 23 matchs Polymarket, 389 Pinnacle, 20 appari\u00e9s, 5 pistes",
   "2026-12-22T00:32:24Z foot : 23 matchs Polymarket, 389 Pinnacle, 20 appari\u00e9s, 6 pistes",
   "2026-12-22T00:42:24Z foot : 23 matchs Polymarket, 389 Pinnacle, 20 appari\u00e9s, 7 pistes",
-  "2026-12-22T00:52:24Z foot : 25 matchs Polymarket, 389 Pinnacle, 22 appari\u00e9s, 7 pistes"
+  "2026-12-22T00:52:24Z foot : 25 matchs Polymarket, 389 Pinnacle, 22 appari\u00e9s, 7 pistes",
+  "2026-12-22T01:02:24Z foot : 26 matchs Polymarket, 388 Pinnacle, 22 appari\u00e9s, 7 pistes"
  ],
- "last_scan": "2026-12-22T00:52:19Z",
+ "last_scan": "2026-12-22T01:02:19Z",
  "odds_remaining": 339,
  "odds_used": 161,
  "watch": {
@@ -2424,7 +2424,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-22T00:52:24Z",
+   "at": "2026-12-22T01:02:24Z",
    "games": [
     {
      "slug": "el1-man-ley-2026-09-26",
@@ -2646,7 +2646,7 @@
      "pm": {
       "home": 0.695,
       "draw": 0.195,
-      "away": 0.105
+      "away": 0.115
      },
      "pin": {
       "home": 0.6856,
@@ -2656,7 +2656,7 @@
      "edge": {
       "home": -0.02,
       "draw": -0.0053,
-      "away": 0.0072
+      "away": -0.0032
      },
      "tok": {
       "home": "927070902796272359576938712259430912218049058141488696458708369703790706688",
@@ -2717,14 +2717,14 @@
       "away": 0.055
      },
      "pin": {
-      "home": 0.8217,
-      "draw": 0.1103,
-      "away": 0.0681
+      "home": 0.8185,
+      "draw": 0.1118,
+      "away": 0.0697
      },
      "edge": {
-      "home": -0.0202,
-      "draw": 0.0006,
-      "away": 0.0105
+      "home": -0.0234,
+      "draw": 0.0021,
+      "away": 0.0121
      },
      "tok": {
       "home": "1079429337290609911018527460339725148090394995809075409171299689814625878016",
@@ -2745,8 +2745,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.625,
-        "away": 0.375
+        "home": 0.63,
+        "away": 0.37
        },
        "pin": {},
        "edge": {},
@@ -2763,12 +2763,12 @@
         "under": 0.505
        },
        "pin": {
-        "over": 0.4955,
-        "under": 0.5045
+        "over": 0.4932,
+        "under": 0.5068
        },
        "edge": {
-        "over": -0.012,
-        "under": -0.013
+        "over": -0.0143,
+        "under": -0.0107
        },
        "mid": "7832681",
        "tok": {
@@ -2973,6 +2973,66 @@
      }
     },
     {
+     "slug": "grc-ari-gnv-2026-12-23",
+     "match": "AS \u00c1ris Thessalon\u00edkis vs. GS N\u00edki V\u00f3lou",
+     "t1": "AS \u00c1ris Thessalon\u00edkis",
+     "t2": "GS N\u00edki V\u00f3lou",
+     "start": "2026-12-23T13:00:00Z",
+     "ligue": "soccer-grc",
+     "pm": {
+      "home": 0.82,
+      "draw": 0.145,
+      "away": 0.09
+     },
+     "pin": {},
+     "edge": {},
+     "tok": {
+      "home": "1040511893543185462816721182150656484552205783177785362035462782109649731584",
+      "draw": "1040511893543185462816721182150656484552205783177785362035462782109649731840",
+      "away": "1040511893543185462816721182150656484552205783177785362035462782109649732096"
+     },
+     "mid": {
+      "home": "7862217",
+      "draw": "7862218",
+      "away": "7862219"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.695,
+        "away": 0.305
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7862788",
+       "tok": {
+        "home": "466423463318172040620640355957468584292611831591858397668363278435775152128",
+        "away": "466423463318172040620640355957468584292611831591858397668363278435775152129"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.62,
+        "under": 0.38
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7862810",
+       "tok": {
+        "over": "669595152207104915280066952349059291531242351462472314211774284732712353792",
+        "under": "669595152207104915280066952349059291531242351462472314211774284732712353793"
+       }
+      }
+     }
+    },
+    {
      "slug": "uae1-hat-dub-2026-12-23",
      "match": "Hatta SC vs. Dubai United FC",
      "t1": "Hatta SC",
@@ -2980,9 +3040,9 @@
      "start": "2026-12-23T12:50:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.29,
+      "home": 0.28,
       "draw": 0.25,
-      "away": 0.46
+      "away": 0.465
      },
      "pin": {
       "home": 0.287,
@@ -2990,9 +3050,9 @@
       "away": 0.4592
      },
      "edge": {
-      "home": -0.0133,
+      "home": -0.0031,
       "draw": -0.0056,
-      "away": -0.0132
+      "away": -0.0182
      },
      "tok": {
       "home": "1339370108883130480810804821267120196991713729151367038564928441238991929344",
@@ -3013,8 +3073,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.275,
-        "away": 0.725
+        "home": 0.27,
+        "away": 0.73
        },
        "pin": {},
        "edge": {},
@@ -3027,8 +3087,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.565,
-        "under": 0.435
+        "over": 0.57,
+        "under": 0.43
        },
        "pin": {},
        "edge": {},
@@ -3049,7 +3109,7 @@
      "ligue": "UAE - Pro League",
      "pm": {
       "home": 0.395,
-      "draw": 0.255,
+      "draw": 0.25,
       "away": 0.335
      },
      "pin": {
@@ -3059,7 +3119,7 @@
      },
      "edge": {
       "home": -0.0091,
-      "draw": -0.0004,
+      "draw": 0.0048,
       "away": -0.0082
      },
      "tok": {
@@ -3081,8 +3141,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.205,
-        "away": 0.795
+        "home": 0.2,
+        "away": 0.8
        },
        "pin": {},
        "edge": {},
@@ -3668,7 +3728,7 @@
      "pm": {
       "home": 0.455,
       "draw": 0.285,
-      "away": 0.265
+      "away": 0.27
      },
      "pin": {
       "home": 0.4488,
@@ -3678,7 +3738,7 @@
      "edge": {
       "home": -0.0186,
       "draw": -0.014,
-      "away": -0.0047
+      "away": -0.0098
      },
      "tok": {
       "home": "1314135961802835908629543030641461275849078798973110333873211797340550070272",
@@ -3773,8 +3833,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.2,
-        "away": 0.8
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -4148,7 +4208,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-22T00:52:19Z",
+  "pinnfeed": "2026-12-22T01:02:19Z",
   "oddsapi": "2026-12-21T22:10:03Z"
  },
  "combo_bankroll": 95.3196,
@@ -5196,7 +5256,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-22T00:52:19Z",
+ "combo_try": "2026-12-22T01:02:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6549,8 +6609,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-22T00:52:19Z",
-  "last_totals": "2026-12-22T00:33:19Z",
+  "last_watch": "2026-12-22T01:02:19Z",
+  "last_totals": "2026-12-22T01:03:19Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",

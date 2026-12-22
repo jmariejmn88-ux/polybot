@@ -1,22 +1,23 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-22 01:01:19 UTC_
+_Mis à jour : 2026-12-22 01:05:20 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 45.40 $ |
-| Engagé (paris en cours) | 2.00 $ |
-| **Valeur totale** | **47.40 $ (-52.6 %)** |
-| Paris réglés | 390 |
+| Capital disponible | 51.37 $ |
+| Engagé (paris en cours) | 0.00 $ |
+| **Valeur totale** | **51.37 $ (-48.6 %)** |
+| Paris réglés | 391 |
 | Taux de réussite | 36 % |
-| Gain net cumulé | -52.60 $ |
+| Gain net cumulé | -48.63 $ |
 | Statut | 🟢 actif |
 
 ## Derniers paris
 
 | Date | Marché | Côté | Prix | Résultat | Gain |
 |---|---|---|---|---|---|
+| 2026-12-22 00:51 | Ethereum Up or Down - December 21, 7:45PM-8:00PM ET | Down | 0.32 | ✅ | +3.97 $ |
 | 2026-12-22 00:51 | Bitcoin Up or Down - December 21, 7:45PM-8:00PM ET | Down | 0.34 | ✅ | +3.62 $ |
 | 2026-12-22 00:37 | Ethereum Up or Down - December 21, 7:30PM-7:45PM ET | Up | 0.47 | ✅ | +2.56 $ |
 | 2026-12-22 00:35 | Bitcoin Up or Down - December 21, 7:30PM-7:45PM ET | Up | 0.29 | ✅ | +4.57 $ |
@@ -31,25 +32,10 @@ _Mis à jour : 2026-12-22 01:01:19 UTC_
 | 2026-12-21 02:20 | Ethereum Up or Down - December 20, 9:15PM-9:30PM ET | Down | 0.33 | ✅ | +3.79 $ |
 | 2026-12-21 02:24 | Bitcoin Up or Down - December 20, 9:15PM-9:30PM ET | Up | 0.49 | ❌ | -2.54 $ |
 | 2026-12-21 02:05 | Ethereum Up or Down - December 20, 9:00PM-9:15PM ET | Up | 0.27 | ❌ | -2.00 $ |
-| 2026-12-21 01:51 | Bitcoin Up or Down - December 20, 8:45PM-9:00PM ET | Down | 0.36 | ❌ | -2.00 $ |
-| 2026-12-22 00:51 | Ethereum Up or Down - December 21, 7:45PM-8:00PM ET | Down | 0.32 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-22 00:55:19 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-22 00:56:19 UTC  — exécution — MODE : PAPER
-2026-12-22 00:56:19 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-22 00:56:19 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-22 00:57:19 UTC  — exécution — MODE : PAPER
-2026-12-22 00:57:19 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-22 00:57:19 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-22 00:58:19 UTC  — exécution — MODE : PAPER
-2026-12-22 00:58:19 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-22 00:58:19 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-22 00:59:19 UTC  — exécution — MODE : PAPER
-2026-12-22 00:59:19 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-22 00:59:19 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-22 01:00:19 UTC  — exécution — MODE : PAPER
 2026-12-22 01:00:19 UTC  BTC : 881s restantes, hors plage d'entrée
 2026-12-22 01:00:19 UTC  ETH : 881s restantes, hors plage d'entrée
@@ -57,4 +43,17 @@ _Mis à jour : 2026-12-22 01:01:19 UTC_
 2026-12-22 01:01:19 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 21, 7:45PM-8:00PM ET [Down] P&L +3.62 $ → capital 45.40 $
 2026-12-22 01:01:19 UTC  BTC : 821s restantes, hors plage d'entrée
 2026-12-22 01:01:19 UTC  ETH : 821s restantes, hors plage d'entrée
+2026-12-22 01:02:19 UTC  — exécution — MODE : PAPER
+2026-12-22 01:02:19 UTC  BTC : 761s restantes, hors plage d'entrée
+2026-12-22 01:02:19 UTC  ETH : 761s restantes, hors plage d'entrée
+2026-12-22 01:03:19 UTC  — exécution — MODE : PAPER
+2026-12-22 01:03:19 UTC  BTC : 701s restantes, hors plage d'entrée
+2026-12-22 01:03:19 UTC  ETH : 701s restantes, hors plage d'entrée
+2026-12-22 01:04:19 UTC  — exécution — MODE : PAPER
+2026-12-22 01:04:19 UTC  BTC : 641s restantes, hors plage d'entrée
+2026-12-22 01:04:19 UTC  ETH : 641s restantes, hors plage d'entrée
+2026-12-22 01:05:19 UTC  — exécution — MODE : PAPER
+2026-12-22 01:05:19 UTC  ✅ GAGNÉ Ethereum Up or Down - December 21, 7:45PM-8:00PM ET [Down] P&L +3.97 $ → capital 51.37 $
+2026-12-22 01:05:19 UTC  BTC ouverture 44,987.77 spot 44,828.61 σ/min 0.062% → P(Up) modèle 0.11 (brut 0.03, marché 0.20) | pas d'avantage suffisant (aucun prix)
+2026-12-22 01:05:20 UTC  ETH ouverture 1,483.54 spot 1,478.32 σ/min 0.064% → P(Up) modèle 0.03 (brut 0.03, marché 0.04) | pas d'avantage suffisant (aucun prix)
 ```
