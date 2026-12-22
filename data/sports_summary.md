@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-22T13:06:53Z
+Mis à jour : 2026-12-22T13:11:03Z
 
-- Bankroll disponible : **54.38 $** (départ 100 $)
-- En jeu : 2 pari(s), 3.30 $
+- Bankroll disponible : **52.38 $** (départ 100 $)
+- En jeu : 3 pari(s), 5.30 $
 - Réglés : 70 (gagnés 17, perdus 53)
 - Résultat réel : **-42.32 $** (ROI -29.2%)
 - Résultat « attendu » selon Pinnacle : +24.45 $
@@ -16,6 +16,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
+| Maghreb AS de Fès vs. Moghreb Athletic Tétouan (2026-12-23T18:00) | Maghreb AS de Fès — NON | 0.26 | 30% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -37,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 | Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 234 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 237 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 335 / 500
