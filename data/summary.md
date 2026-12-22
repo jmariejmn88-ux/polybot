@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-22 22:48:26 UTC_
+_Mis à jour : 2026-12-22 22:53:26 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,16 +36,6 @@ _Mis à jour : 2026-12-22 22:48:26 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-22 22:39:26 UTC  — exécution — MODE : PAPER
-2026-12-22 22:39:26 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 22:40:26 UTC  — exécution — MODE : PAPER
-2026-12-22 22:40:26 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 22:41:26 UTC  — exécution — MODE : PAPER
-2026-12-22 22:41:26 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 22:42:26 UTC  — exécution — MODE : PAPER
-2026-12-22 22:42:26 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-22 22:43:26 UTC  — exécution — MODE : PAPER
-2026-12-22 22:43:26 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 22:44:26 UTC  — exécution — MODE : PAPER
 2026-12-22 22:44:26 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 22:45:26 UTC  — exécution — MODE : PAPER
@@ -56,4 +46,14 @@ _Mis à jour : 2026-12-22 22:48:26 UTC_
 2026-12-22 22:47:26 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-22 22:48:26 UTC  — exécution — MODE : PAPER
 2026-12-22 22:48:26 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 22:49:26 UTC  — exécution — MODE : PAPER
+2026-12-22 22:49:26 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 22:50:26 UTC  — exécution — MODE : PAPER
+2026-12-22 22:50:26 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 22:51:26 UTC  — exécution — MODE : PAPER
+2026-12-22 22:51:26 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 22:52:26 UTC  — exécution — MODE : PAPER
+2026-12-22 22:52:26 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-22 22:53:26 UTC  — exécution — MODE : PAPER
+2026-12-22 22:53:26 UTC  ⏸ nombre max de paris du jour atteint
 ```
