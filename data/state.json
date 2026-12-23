@@ -15187,8 +15187,6 @@
     }
   ],
   "log": [
-    "2026-12-23 01:21:26 UTC  — exécution — MODE : PAPER",
-    "2026-12-23 01:21:26 UTC  ❌ PERDU Bitcoin Up or Down - December 22, 8:00PM-8:15PM ET [Up] P&L -2.00 $ → capital 44.36 $",
     "2026-12-23 01:21:27 UTC  BTC ouverture 47,364.01 spot 47,433.90 σ/min 0.101% → P(Up) modèle 0.70 (brut 0.70, marché 0.70) | pas d'avantage suffisant (+0.035 sur Down à 0.25)",
     "2026-12-23 01:21:27 UTC  ETH ouverture 1,523.03 spot 1,525.07 σ/min 0.105% → P(Up) modèle 0.69 (brut 0.68, marché 0.70) | pas d'avantage suffisant (+0.015 sur Down à 0.28)",
     "2026-12-23 01:22:26 UTC  — exécution — MODE : PAPER",
@@ -15486,7 +15484,9 @@
     "2026-12-23 03:33:26 UTC  — exécution — MODE : PAPER",
     "2026-12-23 03:33:26 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain",
     "2026-12-23 03:34:26 UTC  — exécution — MODE : PAPER",
-    "2026-12-23 03:34:26 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain"
+    "2026-12-23 03:34:26 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain",
+    "2026-12-23 03:36:02 UTC  — exécution — MODE : PAPER",
+    "2026-12-23 03:36:02 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain"
   ],
   "halted": false,
   "last_report": "2026-12-22",
