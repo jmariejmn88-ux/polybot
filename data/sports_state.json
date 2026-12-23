@@ -1612,10 +1612,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 355
+  "2026-12-23": 358
  },
  "log": [
-  "2026-12-22T12:30:58Z foot : 32 matchs Polymarket, 403 Pinnacle, 24 appari\u00e9s, 11 pistes",
   "2026-12-22T12:40:59Z foot : 32 matchs Polymarket, 403 Pinnacle, 24 appari\u00e9s, 12 pistes",
   "2026-12-22T12:50:59Z foot : 32 matchs Polymarket, 402 Pinnacle, 24 appari\u00e9s, 10 pistes",
   "2026-12-22T13:00:59Z foot : 32 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 11 pistes",
@@ -1814,9 +1813,10 @@
   "2026-12-23T19:21:39Z foot : 16 matchs Polymarket, 410 Pinnacle, 10 appari\u00e9s, 5 pistes",
   "2026-12-23T19:31:39Z foot : 16 matchs Polymarket, 409 Pinnacle, 10 appari\u00e9s, 5 pistes",
   "2026-12-23T19:41:39Z foot : 16 matchs Polymarket, 409 Pinnacle, 10 appari\u00e9s, 5 pistes",
-  "2026-12-23T19:51:39Z foot : 13 matchs Polymarket, 402 Pinnacle, 9 appari\u00e9s, 2 pistes"
+  "2026-12-23T19:51:39Z foot : 13 matchs Polymarket, 402 Pinnacle, 9 appari\u00e9s, 2 pistes",
+  "2026-12-23T20:01:40Z foot : 12 matchs Polymarket, 398 Pinnacle, 9 appari\u00e9s, 2 pistes"
  ],
- "last_scan": "2026-12-23T19:51:34Z",
+ "last_scan": "2026-12-23T20:01:34Z",
  "odds_remaining": 324,
  "odds_used": 176,
  "watch": {
@@ -2756,68 +2756,8 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T19:51:39Z",
+   "at": "2026-12-23T20:01:40Z",
    "games": [
-    {
-     "slug": "pt2-ton-ben-2026-12-23",
-     "match": "CD Tondela vs. SL Benfica B",
-     "t1": "CD Tondela",
-     "t2": "SL Benfica B",
-     "start": "2026-12-23T20:15:00Z",
-     "ligue": "pt2-games",
-     "pm": {
-      "home": 0.395,
-      "draw": 0.265,
-      "away": 0.345
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "908409184453373521446789098840408510337348777000475392476949416650720935936",
-      "draw": "908409184453373521446789098840408510337348777000475392476949416650720936192",
-      "away": "908409184453373521446789098840408510337348777000475392476949416650720936448"
-     },
-     "mid": {
-      "home": "7873100",
-      "draw": "7873101",
-      "away": "7873102"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.19,
-        "away": 0.81
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7873396",
-       "tok": {
-        "home": "898941949115808655047674608352855021711880061901890256438139854724280614912",
-        "away": "898941949115808655047674608352855021711880061901890256438139854724280614913"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.565,
-        "under": 0.435
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7873408",
-       "tok": {
-        "over": "632000376084121822797550616772416042209521114657173560680544568681680601088",
-        "under": "632000376084121822797550616772416042209521114657173560680544568681680601089"
-       }
-      }
-     }
-    },
     {
      "slug": "mar1-rca-wac-2026-12-24",
      "match": "Raja Club Athletic vs. Wydad Athletic Club",
@@ -3543,8 +3483,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.37,
-        "under": 0.63
+        "over": 0.375,
+        "under": 0.625
        },
        "pin": {},
        "edge": {},
@@ -3566,7 +3506,7 @@
      "pm": {
       "home": 0.18,
       "draw": 0.18,
-      "away": 0.695
+      "away": 0.665
      },
      "pin": {},
      "edge": {},
@@ -3603,8 +3543,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.425,
-        "under": 0.575
+        "over": 0.505,
+        "under": 0.495
        },
        "pin": {},
        "edge": {},
@@ -3620,7 +3560,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T19:51:34Z",
+  "pinnfeed": "2026-12-23T20:01:34Z",
   "oddsapi": "2026-12-23T19:13:34Z"
  },
  "combo_bankroll": 95.3196,
@@ -4668,7 +4608,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T19:51:34Z",
+ "combo_try": "2026-12-23T20:01:34Z",
  "lab": {
   "open": [],
   "closed": [
@@ -6021,7 +5961,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T19:51:34Z",
+  "last_watch": "2026-12-23T20:01:34Z",
   "last_totals": "2026-12-23T19:42:34Z",
   "bilan": {
    "laliga_outsiders": {
