@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-23 15:29:34 UTC_
+_Mis à jour : 2026-12-23 15:35:34 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-23 15:29:34 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-23 15:20:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:20:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
-2026-12-23 15:21:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:21:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
-2026-12-23 15:22:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:22:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
-2026-12-23 15:23:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:23:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
-2026-12-23 15:24:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:24:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
-2026-12-23 15:25:34 UTC  — exécution — MODE : PAPER
-2026-12-23 15:25:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
 2026-12-23 15:26:34 UTC  — exécution — MODE : PAPER
 2026-12-23 15:26:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
 2026-12-23 15:27:34 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-23 15:29:34 UTC_
 2026-12-23 15:28:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
 2026-12-23 15:29:34 UTC  — exécution — MODE : PAPER
 2026-12-23 15:29:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:30:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:30:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:31:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:31:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:32:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:32:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:33:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:33:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:34:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:34:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
+2026-12-23 15:35:34 UTC  — exécution — MODE : PAPER
+2026-12-23 15:35:34 UTC  ⏸ perte du jour -10.33 $ ≥ limite : pause jusqu'à demain
 ```
