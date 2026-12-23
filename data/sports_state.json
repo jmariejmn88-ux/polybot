@@ -1612,10 +1612,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 385
+  "2026-12-23": 388
  },
  "log": [
-  "2026-12-22T14:00:59Z foot : 33 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 9 pistes",
   "2026-12-22T14:11:00Z foot : 33 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 9 pistes",
   "2026-12-22T14:20:58Z foot : 33 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 9 pistes",
   "2026-12-22T14:30:59Z foot : 33 matchs Polymarket, 394 Pinnacle, 24 appari\u00e9s, 7 pistes",
@@ -1814,9 +1813,10 @@
   "2026-12-23T21:02:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
   "2026-12-23T21:12:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
   "2026-12-23T21:22:59Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
-  "2026-12-23T21:32:57Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes"
+  "2026-12-23T21:32:57Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
+  "2026-12-23T21:42:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-12-23T21:32:52Z",
+ "last_scan": "2026-12-23T21:42:52Z",
  "odds_remaining": 324,
  "odds_used": 176,
  "watch": {
@@ -2756,7 +2756,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T21:32:57Z",
+   "at": "2026-12-23T21:42:58Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -3505,7 +3505,7 @@
      "ligue": "aze2-games",
      "pm": {
       "home": 0.165,
-      "draw": 0.2,
+      "draw": 0.205,
       "away": 0.63
      },
      "pin": {},
@@ -3560,7 +3560,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T21:32:52Z",
+  "pinnfeed": "2026-12-23T21:42:52Z",
   "oddsapi": "2026-12-23T19:13:34Z"
  },
  "combo_bankroll": 95.3196,
@@ -4608,7 +4608,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T21:32:52Z",
+ "combo_try": "2026-12-23T21:42:52Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5961,8 +5961,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T21:32:52Z",
-  "last_totals": "2026-12-23T21:13:00Z",
+  "last_watch": "2026-12-23T21:42:52Z",
+  "last_totals": "2026-12-23T21:43:01Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
