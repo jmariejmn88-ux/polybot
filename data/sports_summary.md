@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-23T22:08:52Z
+Mis à jour : 2026-12-23T22:13:58Z
 
 - Bankroll disponible : **52.38 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.30 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 394 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 324 / 500
+PinnFeed (foot) — requêtes aujourd'hui : 397 / 1 000
+The Odds API (nba) — crédits restants ce mois-ci : 323 / 500
