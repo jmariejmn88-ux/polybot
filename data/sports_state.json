@@ -1,5 +1,5 @@
 {
- "bankroll": 52.3776,
+ "bankroll": 50.3176,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -42,6 +42,28 @@
    "avantage": 0.1106,
    "kelly": 0.0793,
    "ouvert_le": "2026-12-19T04:17:19Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": ""
+  },
+  {
+   "id": "S179806637873",
+   "sport": "foot",
+   "ligue": "Club Friendlies",
+   "match": "Venados vs. Club America",
+   "evt": "clf-vena-cfa-2026-12-23",
+   "coup_envoi": "2026-12-24T01:00:00Z",
+   "selection": "Club America \u2014 NON",
+   "token": "946527325295288117834631107990776840658024492911443711876033467466234462721",
+   "marche": "7990198",
+   "prix": 0.4,
+   "cout_part": 0.412,
+   "parts": 5.0,
+   "mise": 2.06,
+   "proba_pinnacle": 0.4436,
+   "avantage": 0.0316,
+   "kelly": 0.0134,
+   "ouvert_le": "2026-12-23T22:52:58Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1612,11 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 406
+  "2026-12-23": 409
  },
  "log": [
-  "2026-12-22T15:20:58Z foot : 30 matchs Polymarket, 383 Pinnacle, 21 appari\u00e9s, 9 pistes",
-  "2026-12-22T15:30:58Z foot : 30 matchs Polymarket, 380 Pinnacle, 21 appari\u00e9s, 9 pistes",
   "2026-12-22T15:40:58Z foot : 30 matchs Polymarket, 380 Pinnacle, 21 appari\u00e9s, 9 pistes",
   "2026-12-22T15:50:59Z foot : 30 matchs Polymarket, 385 Pinnacle, 21 appari\u00e9s, 9 pistes",
   "2026-12-22T16:00:58Z foot : 30 matchs Polymarket, 385 Pinnacle, 21 appari\u00e9s, 8 pistes",
@@ -1814,9 +1834,11 @@
   "2026-12-23T22:13:55Z nba : 15 matchs Polymarket, 15 Pinnacle, 15 appari\u00e9s, 0 pistes",
   "2026-12-23T22:22:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
   "2026-12-23T22:32:58Z foot : 12 matchs Polymarket, 409 Pinnacle, 9 appari\u00e9s, 3 pistes",
-  "2026-12-23T22:42:58Z foot : 12 matchs Polymarket, 416 Pinnacle, 9 appari\u00e9s, 3 pistes"
+  "2026-12-23T22:42:58Z foot : 12 matchs Polymarket, 416 Pinnacle, 9 appari\u00e9s, 3 pistes",
+  "2026-12-23T22:52:58Z foot : 12 matchs Polymarket, 416 Pinnacle, 9 appari\u00e9s, 3 pistes",
+  "2026-12-23T22:52:58Z PARI foot Venados vs. Club America / Club America \u2014 NON @ 0.400 (Pinnacle 44.4%, avantage +3.2%) mise 2.06 $"
  ],
- "last_scan": "2026-12-23T22:42:52Z",
+ "last_scan": "2026-12-23T22:52:52Z",
  "odds_remaining": 323,
  "odds_used": 177,
  "watch": {
@@ -2756,7 +2778,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T22:42:58Z",
+   "at": "2026-12-23T22:52:58Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -2873,8 +2895,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.65,
-        "under": 0.35
+        "over": 0.645,
+        "under": 0.355
        },
        "pin": {},
        "edge": {},
@@ -3242,7 +3264,7 @@
      "pm": {
       "home": 0.19,
       "draw": 0.205,
-      "away": 0.6
+      "away": 0.605
      },
      "pin": {
       "home": 0.2158,
@@ -3252,7 +3274,7 @@
      "edge": {
       "home": 0.0181,
       "draw": 0.0146,
-      "away": -0.0556
+      "away": -0.0605
      },
      "tok": {
       "home": "946527325295288117834631107990776840658024492911443711876033467466234462208",
@@ -3445,8 +3467,8 @@
      "ligue": "aze2-games",
      "pm": {
       "home": 0.39,
-      "draw": 0.28,
-      "away": 0.325
+      "draw": 0.285,
+      "away": 0.31
      },
      "pin": {},
      "edge": {},
@@ -3560,7 +3582,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T22:42:52Z",
+  "pinnfeed": "2026-12-23T22:52:52Z",
   "oddsapi": "2026-12-23T22:13:52Z"
  },
  "combo_bankroll": 95.3196,
@@ -4608,7 +4630,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T22:42:52Z",
+ "combo_try": "2026-12-23T22:52:52Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5961,7 +5983,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T22:42:52Z",
+  "last_watch": "2026-12-23T22:52:52Z",
   "last_totals": "2026-12-23T22:44:52Z",
   "bilan": {
    "laliga_outsiders": {
