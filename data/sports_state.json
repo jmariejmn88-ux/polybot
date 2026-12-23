@@ -45,28 +45,6 @@
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
-  },
-  {
-   "id": "S179794505972",
-   "sport": "foot",
-   "ligue": "Morocco - Botola Pro",
-   "match": "Maghreb AS de F\u00e8s vs. Moghreb Athletic T\u00e9touan",
-   "evt": "mar1-mad-mat-2026-12-23",
-   "coup_envoi": "2026-12-23T18:00:00Z",
-   "selection": "Maghreb AS de F\u00e8s \u2014 NON",
-   "token": "1052371725837290544518567365113423384715146090677038315583726100225804206081",
-   "marche": "7867739",
-   "prix": 0.26,
-   "cout_part": 0.2696,
-   "parts": 7.4178,
-   "mise": 2.0,
-   "proba_pinnacle": 0.3003,
-   "avantage": 0.0306,
-   "kelly": 0.0105,
-   "ouvert_le": "2026-12-22T13:10:59Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
   }
  ],
  "closed": [
@@ -1609,14 +1587,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-20T17:07:39Z"
+  },
+  {
+   "id": "S179794505972",
+   "sport": "foot",
+   "ligue": "Morocco - Botola Pro",
+   "match": "Maghreb AS de F\u00e8s vs. Moghreb Athletic T\u00e9touan",
+   "evt": "mar1-mad-mat-2026-12-23",
+   "coup_envoi": "2026-12-23T18:00:00Z",
+   "selection": "Maghreb AS de F\u00e8s \u2014 NON",
+   "token": "1052371725837290544518567365113423384715146090677038315583726100225804206081",
+   "marche": "7867739",
+   "prix": 0.26,
+   "cout_part": 0.2696,
+   "parts": 7.4178,
+   "mise": 2.0,
+   "proba_pinnacle": 0.3003,
+   "avantage": 0.0306,
+   "kelly": 0.0105,
+   "ouvert_le": "2026-12-22T13:10:59Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-23T20:33:34Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 364
+  "2026-12-23": 367
  },
  "log": [
-  "2026-12-22T13:00:59Z foot : 32 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 11 pistes",
-  "2026-12-22T13:10:58Z foot : 34 matchs Polymarket, 395 Pinnacle, 26 appari\u00e9s, 11 pistes",
   "2026-12-22T13:10:59Z PARI foot Maghreb AS de F\u00e8s vs. Moghreb Athletic T\u00e9touan / Maghreb AS de F\u00e8s \u2014 NON @ 0.260 (Pinnacle 30.0%, avantage +3.1%) mise 2.00 $",
   "2026-12-22T13:11:53Z nba : 3 matchs Polymarket, 3 Pinnacle, 3 appari\u00e9s, 0 pistes",
   "2026-12-22T13:20:59Z foot : 34 matchs Polymarket, 398 Pinnacle, 25 appari\u00e9s, 9 pistes",
@@ -1814,9 +1812,11 @@
   "2026-12-23T19:51:39Z foot : 13 matchs Polymarket, 402 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-23T20:01:40Z foot : 12 matchs Polymarket, 398 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-23T20:11:39Z foot : 12 matchs Polymarket, 398 Pinnacle, 9 appari\u00e9s, 3 pistes",
-  "2026-12-23T20:21:39Z foot : 12 matchs Polymarket, 401 Pinnacle, 9 appari\u00e9s, 3 pistes"
+  "2026-12-23T20:21:39Z foot : 12 matchs Polymarket, 401 Pinnacle, 9 appari\u00e9s, 3 pistes",
+  "2026-12-23T20:31:39Z foot : 12 matchs Polymarket, 401 Pinnacle, 9 appari\u00e9s, 2 pistes",
+  "2026-12-23T20:33:34Z PERDU Maghreb AS de F\u00e8s vs. Moghreb Athletic T\u00e9touan / Maghreb AS de F\u00e8s \u2014 NON : -2.00 $ \u2192 bankroll 52.38 $"
  ],
- "last_scan": "2026-12-23T20:21:34Z",
+ "last_scan": "2026-12-23T20:31:34Z",
  "odds_remaining": 324,
  "odds_used": 176,
  "watch": {
@@ -2756,7 +2756,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T20:21:39Z",
+   "at": "2026-12-23T20:31:39Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -3240,19 +3240,19 @@
      "start": "2026-12-24T01:00:00Z",
      "ligue": "Club Friendlies",
      "pm": {
-      "home": 0.17,
-      "draw": 0.195,
-      "away": 0.625
+      "home": 0.2,
+      "draw": 0.21,
+      "away": 0.585
      },
      "pin": {
-      "home": 0.189,
-      "draw": 0.2147,
-      "away": 0.5963
+      "home": 0.2173,
+      "draw": 0.2289,
+      "away": 0.5537
      },
      "edge": {
-      "home": 0.012,
-      "draw": 0.0118,
-      "away": -0.0404
+      "home": 0.0093,
+      "draw": 0.0106,
+      "away": -0.0434
      },
      "tok": {
       "home": "946527325295288117834631107990776840658024492911443711876033467466234462208",
@@ -3273,8 +3273,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.06,
-        "away": 0.94
+        "home": 0.065,
+        "away": 0.935
        },
        "pin": {},
        "edge": {},
@@ -3287,8 +3287,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.675,
-        "under": 0.325
+        "over": 0.665,
+        "under": 0.335
        },
        "pin": {},
        "edge": {},
@@ -3506,7 +3506,7 @@
      "pm": {
       "home": 0.155,
       "draw": 0.18,
-      "away": 0.685
+      "away": 0.655
      },
      "pin": {},
      "edge": {},
@@ -3543,8 +3543,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.465,
-        "under": 0.535
+        "over": 0.445,
+        "under": 0.555
        },
        "pin": {},
        "edge": {},
@@ -3560,7 +3560,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T20:21:34Z",
+  "pinnfeed": "2026-12-23T20:31:34Z",
   "oddsapi": "2026-12-23T19:13:34Z"
  },
  "combo_bankroll": 95.3196,
@@ -4608,7 +4608,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T20:21:34Z",
+ "combo_try": "2026-12-23T20:31:34Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5961,7 +5961,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T20:21:34Z",
+  "last_watch": "2026-12-23T20:31:34Z",
   "last_totals": "2026-12-23T20:12:34Z",
   "bilan": {
    "laliga_outsiders": {

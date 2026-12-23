@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-23T20:29:34Z
+Mis à jour : 2026-12-23T20:33:34Z
 
 - Bankroll disponible : **52.38 $** (départ 100 $)
-- En jeu : 3 pari(s), 5.30 $
-- Réglés : 70 (gagnés 17, perdus 53)
-- Résultat réel : **-42.32 $** (ROI -29.2%)
-- Résultat « attendu » selon Pinnacle : +24.45 $
+- En jeu : 2 pari(s), 3.30 $
+- Réglés : 71 (gagnés 17, perdus 54)
+- Résultat réel : **-44.32 $** (ROI -30.1%)
+- Résultat « attendu » selon Pinnacle : +24.68 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,12 +16,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
-| Maghreb AS de Fès vs. Moghreb Athletic Tétouan (2026-12-23T18:00) | Maghreb AS de Fès — NON | 0.26 | 30% | 2.00 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Maghreb AS de Fès vs. Moghreb Athletic Tétouan | Maghreb AS de Fès — NON | perdu | -2.00 $ |
 | US Castanet vs. Olympique de Marseille | Olympique de Marseille — NON | perdu | -2.00 $ |
 | FC Vizela vs. FC Penafiel | FC Penafiel — OUI | perdu | -2.00 $ |
 | Buriram United vs. Lamphun Warriors FC | Buriram United — NON | perdu | -0.51 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 | Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
-| Semen Padang FC vs. PSGC Ciamis | Semen Padang FC — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 364 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 367 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 324 / 500
