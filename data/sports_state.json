@@ -1612,10 +1612,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 376
+  "2026-12-23": 379
  },
  "log": [
-  "2026-12-22T13:30:59Z foot : 34 matchs Polymarket, 396 Pinnacle, 25 appari\u00e9s, 10 pistes",
   "2026-12-22T13:40:59Z foot : 34 matchs Polymarket, 395 Pinnacle, 25 appari\u00e9s, 13 pistes",
   "2026-12-22T13:50:59Z foot : 32 matchs Polymarket, 396 Pinnacle, 24 appari\u00e9s, 11 pistes",
   "2026-12-22T14:00:59Z foot : 33 matchs Polymarket, 395 Pinnacle, 24 appari\u00e9s, 9 pistes",
@@ -1814,9 +1813,10 @@
   "2026-12-23T20:33:34Z PERDU Maghreb AS de F\u00e8s vs. Moghreb Athletic T\u00e9touan / Maghreb AS de F\u00e8s \u2014 NON : -2.00 $ \u2192 bankroll 52.38 $",
   "2026-12-23T20:41:39Z foot : 12 matchs Polymarket, 401 Pinnacle, 9 appari\u00e9s, 3 pistes",
   "2026-12-23T20:51:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
-  "2026-12-23T21:02:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes"
+  "2026-12-23T21:02:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes",
+  "2026-12-23T21:12:58Z foot : 12 matchs Polymarket, 404 Pinnacle, 9 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-12-23T21:02:52Z",
+ "last_scan": "2026-12-23T21:12:52Z",
  "odds_remaining": 324,
  "odds_used": 176,
  "watch": {
@@ -2756,7 +2756,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T21:02:58Z",
+   "at": "2026-12-23T21:12:58Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -3504,9 +3504,9 @@
      "start": "2026-12-24T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.205,
-      "draw": 0.18,
-      "away": 0.65
+      "home": 0.165,
+      "draw": 0.195,
+      "away": 0.645
      },
      "pin": {},
      "edge": {},
@@ -3543,8 +3543,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.455,
-        "under": 0.545
+        "over": 0.49,
+        "under": 0.51
        },
        "pin": {},
        "edge": {},
@@ -3560,7 +3560,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T21:02:52Z",
+  "pinnfeed": "2026-12-23T21:12:52Z",
   "oddsapi": "2026-12-23T19:13:34Z"
  },
  "combo_bankroll": 95.3196,
@@ -4608,7 +4608,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T21:02:52Z",
+ "combo_try": "2026-12-23T21:12:52Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5961,8 +5961,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T21:02:52Z",
-  "last_totals": "2026-12-23T20:42:34Z",
+  "last_watch": "2026-12-23T21:12:52Z",
+  "last_totals": "2026-12-23T21:13:00Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
