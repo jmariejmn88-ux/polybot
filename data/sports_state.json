@@ -1612,10 +1612,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 147
+  "2026-12-23": 150
  },
  "log": [
-  "2026-12-22T00:42:24Z foot : 23 matchs Polymarket, 389 Pinnacle, 20 appari\u00e9s, 7 pistes",
   "2026-12-22T00:52:24Z foot : 25 matchs Polymarket, 389 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-22T01:02:24Z foot : 26 matchs Polymarket, 388 Pinnacle, 22 appari\u00e9s, 7 pistes",
   "2026-12-22T01:10:22Z nba : 4 matchs Polymarket, 9 Pinnacle, 2 appari\u00e9s, 0 pistes",
@@ -1814,9 +1813,10 @@
   "2026-12-23T07:41:09Z foot : 31 matchs Polymarket, 394 Pinnacle, 23 appari\u00e9s, 12 pistes",
   "2026-12-23T07:51:09Z foot : 31 matchs Polymarket, 397 Pinnacle, 23 appari\u00e9s, 12 pistes",
   "2026-12-23T08:01:09Z foot : 31 matchs Polymarket, 398 Pinnacle, 23 appari\u00e9s, 15 pistes",
-  "2026-12-23T08:11:09Z foot : 31 matchs Polymarket, 402 Pinnacle, 23 appari\u00e9s, 11 pistes"
+  "2026-12-23T08:11:09Z foot : 31 matchs Polymarket, 402 Pinnacle, 23 appari\u00e9s, 11 pistes",
+  "2026-12-23T08:21:09Z foot : 30 matchs Polymarket, 403 Pinnacle, 22 appari\u00e9s, 11 pistes"
  ],
- "last_scan": "2026-12-23T08:11:02Z",
+ "last_scan": "2026-12-23T08:21:02Z",
  "odds_remaining": 328,
  "odds_used": 172,
  "watch": {
@@ -2720,7 +2720,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T08:11:09Z",
+   "at": "2026-12-23T08:21:09Z",
    "games": [
     {
      "slug": "grc-ari-gnv-2026-12-23",
@@ -2732,7 +2732,7 @@
      "pm": {
       "home": 0.855,
       "draw": 0.11,
-      "away": 0.036
+      "away": 0.0355
      },
      "pin": {
       "home": 0.8313,
@@ -2742,7 +2742,7 @@
      "edge": {
       "home": -0.0299,
       "draw": 0.0065,
-      "away": 0.0096
+      "away": 0.0101
      },
      "tok": {
       "home": "1040511893543185462816721182150656484552205783177785362035462782109649731584",
@@ -2777,8 +2777,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.56,
-        "under": 0.44
+        "over": 0.565,
+        "under": 0.435
        },
        "pin": {},
        "edge": {},
@@ -2979,8 +2979,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.515,
-        "under": 0.485
+        "over": 0.51,
+        "under": 0.49
        },
        "pin": {},
        "edge": {},
@@ -3355,14 +3355,14 @@
       "away": 0.305
      },
      "pin": {
-      "home": 0.3922,
-      "draw": 0.3087,
-      "away": 0.2991
+      "home": 0.3935,
+      "draw": 0.3105,
+      "away": 0.296
      },
      "edge": {
-      "home": -0.0147,
-      "draw": -0.0069,
-      "away": -0.0165
+      "home": -0.0134,
+      "draw": -0.0051,
+      "away": -0.0196
      },
      "tok": {
       "home": "1012821161623148348953743773751528616068978917622412539555395927481360842752",
@@ -3667,80 +3667,6 @@
      }
     },
     {
-     "slug": "idn1-mau-per-2026-12-23",
-     "match": "Madura United vs. Persita Tangerang",
-     "t1": "Madura United",
-     "t2": "Persita Tangerang",
-     "start": "2026-12-23T08:30:00Z",
-     "ligue": "Indonesia - Super League",
-     "pm": {
-      "home": 0.325,
-      "draw": 0.265,
-      "away": 0.415
-     },
-     "pin": {
-      "home": 0.3408,
-      "draw": 0.2667,
-      "away": 0.3925
-     },
-     "edge": {
-      "home": 0.0048,
-      "draw": -0.008,
-      "away": -0.0347
-     },
-     "tok": {
-      "home": "928256453522110315234153747623524703207014814955356931700059505211985625088",
-      "draw": "928256453522110315234153747623524703207014814955356931700059505211985625344",
-      "away": "928256453522110315234153747623524703207014814955356931700059505211985625600"
-     },
-     "mid": {
-      "home": "7906834",
-      "draw": "7906835",
-      "away": "7906836"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.13,
-        "away": 0.87
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7907216",
-       "tok": {
-        "home": "526384761124655297686180340945258385100220712444891587168362376874552197120",
-        "away": "526384761124655297686180340945258385100220712444891587168362376874552197121"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.515,
-        "under": 0.485
-       },
-       "pin": {
-        "over": 0.5164,
-        "under": 0.4836
-       },
-       "edge": {
-        "over": -0.0111,
-        "under": -0.0139
-       },
-       "mid": "7907234",
-       "tok": {
-        "over": "597460716781339354253013465714235798206940380773360094473676836294243647488",
-        "under": "597460716781339354253013465714235798206940380773360094473676836294243647489"
-       }
-      }
-     }
-    },
-    {
      "slug": "egy1-ems-egs-2026-12-23",
      "match": "El Masry SC vs. El Gouna SC",
      "t1": "El Masry SC",
@@ -3889,14 +3815,14 @@
       "away": 0.625
      },
      "pin": {
-      "home": 0.1304,
-      "draw": 0.2591,
-      "away": 0.6105
+      "home": 0.1306,
+      "draw": 0.259,
+      "away": 0.6104
      },
      "edge": {
-      "home": -0.0,
-      "draw": -0.0156,
-      "away": -0.0262
+      "home": 0.0001,
+      "draw": -0.0157,
+      "away": -0.0263
      },
      "tok": {
       "home": "1010235148626558571089575335905064265190069871700626309524255098516692533248",
@@ -3917,8 +3843,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.027,
-        "away": 0.973
+        "home": 0.029,
+        "away": 0.971
        },
        "pin": {},
        "edge": {},
@@ -4636,9 +4562,9 @@
      "start": "2026-12-23T20:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.305,
-      "draw": 0.23,
-      "away": 0.15
+      "home": 0.275,
+      "draw": 0.225,
+      "away": 0.17
      },
      "pin": {},
      "edge": {},
@@ -4721,8 +4647,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.285,
-        "away": 0.715
+        "home": 0.28,
+        "away": 0.72
        },
        "pin": {},
        "edge": {},
@@ -4752,7 +4678,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T08:11:02Z",
+  "pinnfeed": "2026-12-23T08:21:02Z",
   "oddsapi": "2026-12-23T07:13:02Z"
  },
  "combo_bankroll": 95.3196,
@@ -5800,7 +5726,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T08:11:02Z",
+ "combo_try": "2026-12-23T08:21:02Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7153,7 +7079,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T08:11:02Z",
+  "last_watch": "2026-12-23T08:21:02Z",
   "last_totals": "2026-12-23T08:12:02Z",
   "bilan": {
    "laliga_outsiders": {
