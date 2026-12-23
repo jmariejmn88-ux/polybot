@@ -1612,10 +1612,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-23": 192
+  "2026-12-23": 195
  },
  "log": [
-  "2026-12-22T03:17:24Z foot : 29 matchs Polymarket, 391 Pinnacle, 24 appari\u00e9s, 8 pistes",
   "2026-12-22T03:27:24Z foot : 29 matchs Polymarket, 391 Pinnacle, 24 appari\u00e9s, 6 pistes",
   "2026-12-22T03:37:26Z foot : 30 matchs Polymarket, 391 Pinnacle, 25 appari\u00e9s, 6 pistes",
   "2026-12-22T03:48:24Z foot : 30 matchs Polymarket, 391 Pinnacle, 25 appari\u00e9s, 6 pistes",
@@ -1814,9 +1813,10 @@
   "2026-12-23T10:13:19Z nba : 15 matchs Polymarket, 9 Pinnacle, 9 appari\u00e9s, 1 pistes",
   "2026-12-23T10:21:25Z foot : 30 matchs Polymarket, 447 Pinnacle, 22 appari\u00e9s, 8 pistes",
   "2026-12-23T10:31:24Z foot : 30 matchs Polymarket, 446 Pinnacle, 22 appari\u00e9s, 10 pistes",
-  "2026-12-23T10:41:24Z foot : 30 matchs Polymarket, 447 Pinnacle, 22 appari\u00e9s, 8 pistes"
+  "2026-12-23T10:41:24Z foot : 30 matchs Polymarket, 447 Pinnacle, 22 appari\u00e9s, 8 pistes",
+  "2026-12-23T10:51:24Z foot : 29 matchs Polymarket, 447 Pinnacle, 21 appari\u00e9s, 7 pistes"
  ],
- "last_scan": "2026-12-23T10:41:18Z",
+ "last_scan": "2026-12-23T10:51:18Z",
  "odds_remaining": 327,
  "odds_used": 173,
  "watch": {
@@ -2720,7 +2720,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-23T10:41:24Z",
+   "at": "2026-12-23T10:51:24Z",
    "games": [
     {
      "slug": "grc-ari-gnv-2026-12-23",
@@ -2732,7 +2732,7 @@
      "pm": {
       "home": 0.855,
       "draw": 0.115,
-      "away": 0.033
+      "away": 0.0345
      },
      "pin": {
       "home": 0.8265,
@@ -2742,7 +2742,7 @@
      "edge": {
       "home": -0.0347,
       "draw": 0.0048,
-      "away": 0.014
+      "away": 0.0124
      },
      "tok": {
       "home": "1040511893543185462816721182150656484552205783177785362035462782109649731584",
@@ -2763,8 +2763,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.625,
-        "away": 0.375
+        "home": 0.62,
+        "away": 0.38
        },
        "pin": {},
        "edge": {},
@@ -2777,8 +2777,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.575,
-        "under": 0.425
+        "over": 0.555,
+        "under": 0.445
        },
        "pin": {},
        "edge": {},
@@ -2866,19 +2866,19 @@
      "start": "2026-12-23T12:50:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.425,
+      "home": 0.415,
       "draw": 0.275,
       "away": 0.315
      },
      "pin": {
-      "home": 0.4233,
-      "draw": 0.265,
-      "away": 0.3116
+      "home": 0.423,
+      "draw": 0.2656,
+      "away": 0.3114
      },
      "edge": {
-      "home": -0.0139,
-      "draw": -0.0199,
-      "away": -0.0141
+      "home": -0.0041,
+      "draw": -0.0194,
+      "away": -0.0144
      },
      "tok": {
       "home": "965359187791091018657388601440441304771056095552219202484461872172167593984",
@@ -2913,16 +2913,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.525,
-        "under": 0.475
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {
         "over": 0.5198,
         "under": 0.4802
        },
        "edge": {
-        "over": -0.0177,
-        "under": -0.0073
+        "over": -0.0276,
+        "under": 0.0028
        },
        "mid": "7864844",
        "tok": {
@@ -4277,74 +4277,6 @@
      }
     },
     {
-     "slug": "tha1-ras-pra-2026-12-23",
-     "match": "Rasisalai United vs. Prachuap FC",
-     "t1": "Rasisalai United",
-     "t2": "Prachuap FC",
-     "start": "2026-12-23T11:00:00Z",
-     "ligue": "Thailand - League 1",
-     "pm": {
-      "home": 0.185,
-      "draw": 0.225,
-      "away": 0.595
-     },
-     "pin": {
-      "home": 0.1995,
-      "draw": 0.2424,
-      "away": 0.5581
-     },
-     "edge": {
-      "home": 0.007,
-      "draw": 0.0087,
-      "away": -0.049
-     },
-     "tok": {
-      "home": "1023868470483876620190914830170412480917907063951267911119409638301681844224",
-      "draw": "1023868470483876620190914830170412480917907063951267911119409638301681844480",
-      "away": "1023868470483876620190914830170412480917907063951267911119409638301681844736"
-     },
-     "mid": {
-      "home": "7981884",
-      "draw": "7981885",
-      "away": "7981886"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.065,
-        "away": 0.935
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7982045",
-       "tok": {
-        "home": "870820402257404925119532695670370854374723865257099568347940852425188966400",
-        "away": "870820402257404925119532695670370854374723865257099568347940852425188966401"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.615,
-        "under": 0.385
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7982057",
-       "tok": {
-        "over": "833737744080206203095021459720272027875392409704588531526023153950700601344",
-        "under": "833737744080206203095021459720272027875392409704588531526023153950700601345"
-       }
-      }
-     }
-    },
-    {
      "slug": "tha1-suk-pau-2026-12-23",
      "match": "Sukhothai FC vs. BG Pathum United",
      "t1": "Sukhothai FC",
@@ -4352,19 +4284,19 @@
      "start": "2026-12-23T11:30:00Z",
      "ligue": "Thailand - League 1",
      "pm": {
-      "home": 0.265,
+      "home": 0.275,
       "draw": 0.265,
-      "away": 0.475
+      "away": 0.465
      },
      "pin": {
-      "home": 0.2744,
-      "draw": 0.2545,
-      "away": 0.4711
+      "home": 0.2783,
+      "draw": 0.26,
+      "away": 0.4617
      },
      "edge": {
-      "home": -0.0003,
-      "draw": -0.0202,
-      "away": -0.0164
+      "home": -0.0066,
+      "draw": -0.0147,
+      "away": -0.0158
      },
      "tok": {
       "home": "984857693260169640153345289285361087778037823788231529870862695548984492032",
@@ -4385,8 +4317,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.1,
-        "away": 0.9
+        "home": 0.105,
+        "away": 0.895
        },
        "pin": {},
        "edge": {},
@@ -4399,16 +4331,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {
-        "over": 0.5186,
-        "under": 0.4814
+        "over": 0.5154,
+        "under": 0.4846
        },
        "edge": {
-        "over": -0.0239,
-        "under": -0.0011
+        "over": -0.0221,
+        "under": -0.0029
        },
        "mid": "7983285",
        "tok": {
@@ -4562,8 +4494,8 @@
      "start": "2026-12-23T20:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.315,
-      "draw": 0.265,
+      "home": 0.345,
+      "draw": 0.285,
       "away": 0.235
      },
      "pin": {},
@@ -4624,7 +4556,7 @@
      "pm": {
       "home": 0.245,
       "draw": 0.225,
-      "away": 0.59
+      "away": 0.6
      },
      "pin": {},
      "edge": {},
@@ -4678,7 +4610,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-23T10:41:18Z",
+  "pinnfeed": "2026-12-23T10:51:18Z",
   "oddsapi": "2026-12-23T10:13:18Z"
  },
  "combo_bankroll": 95.3196,
@@ -5726,7 +5658,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-23T10:41:18Z",
+ "combo_try": "2026-12-23T10:51:18Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7079,7 +7011,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-23T10:41:18Z",
+  "last_watch": "2026-12-23T10:51:18Z",
   "last_totals": "2026-12-23T10:42:18Z",
   "bilan": {
    "laliga_outsiders": {
