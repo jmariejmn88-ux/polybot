@@ -45,28 +45,6 @@
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
-  },
-  {
-   "id": "S179806637873",
-   "sport": "foot",
-   "ligue": "Club Friendlies",
-   "match": "Venados vs. Club America",
-   "evt": "clf-vena-cfa-2026-12-23",
-   "coup_envoi": "2026-12-24T01:00:00Z",
-   "selection": "Club America \u2014 NON",
-   "token": "946527325295288117834631107990776840658024492911443711876033467466234462721",
-   "marche": "7990198",
-   "prix": 0.4,
-   "cout_part": 0.412,
-   "parts": 5.0,
-   "mise": 2.06,
-   "proba_pinnacle": 0.4436,
-   "avantage": 0.0316,
-   "kelly": 0.0134,
-   "ouvert_le": "2026-12-23T22:52:58Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
   }
  ],
  "closed": [
@@ -1631,14 +1609,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-23T20:33:34Z"
+  },
+  {
+   "id": "S179806637873",
+   "sport": "foot",
+   "ligue": "Club Friendlies",
+   "match": "Venados vs. Club America",
+   "evt": "clf-vena-cfa-2026-12-23",
+   "coup_envoi": "2026-12-24T01:00:00Z",
+   "selection": "Club America \u2014 NON",
+   "token": "946527325295288117834631107990776840658024492911443711876033467466234462721",
+   "marche": "7990198",
+   "prix": 0.4,
+   "cout_part": 0.412,
+   "parts": 5.0,
+   "mise": 2.06,
+   "proba_pinnacle": 0.4436,
+   "avantage": 0.0316,
+   "kelly": 0.0134,
+   "ouvert_le": "2026-12-23T22:52:58Z",
+   "statut": "perdu",
+   "gain": -2.06,
+   "regle_le": "2026-12-24T03:42:21Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-24": 63
+  "2026-12-24": 66
  },
  "log": [
-  "2026-12-22T20:11:16Z foot : 25 matchs Polymarket, 379 Pinnacle, 17 appari\u00e9s, 10 pistes",
-  "2026-12-22T20:21:16Z foot : 25 matchs Polymarket, 382 Pinnacle, 17 appari\u00e9s, 9 pistes",
   "2026-12-22T20:31:16Z foot : 25 matchs Polymarket, 382 Pinnacle, 17 appari\u00e9s, 8 pistes",
   "2026-12-22T20:41:16Z foot : 25 matchs Polymarket, 382 Pinnacle, 17 appari\u00e9s, 8 pistes",
   "2026-12-22T20:51:16Z foot : 25 matchs Polymarket, 382 Pinnacle, 17 appari\u00e9s, 9 pistes",
@@ -1836,9 +1834,11 @@
   "2026-12-24T02:59:26Z foot : 12 matchs Polymarket, 423 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-24T03:09:27Z foot : 12 matchs Polymarket, 423 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-24T03:20:28Z foot : 12 matchs Polymarket, 423 Pinnacle, 9 appari\u00e9s, 2 pistes",
-  "2026-12-24T03:31:26Z foot : 12 matchs Polymarket, 423 Pinnacle, 9 appari\u00e9s, 2 pistes"
+  "2026-12-24T03:31:26Z foot : 12 matchs Polymarket, 423 Pinnacle, 9 appari\u00e9s, 2 pistes",
+  "2026-12-24T03:41:27Z foot : 13 matchs Polymarket, 423 Pinnacle, 10 appari\u00e9s, 2 pistes",
+  "2026-12-24T03:42:21Z PERDU Venados vs. Club America / Club America \u2014 NON : -2.06 $ \u2192 bankroll 50.32 $"
  ],
- "last_scan": "2026-12-24T03:31:20Z",
+ "last_scan": "2026-12-24T03:41:21Z",
  "odds_remaining": 322,
  "odds_used": 178,
  "watch": {
@@ -2096,7 +2096,7 @@
    ]
   },
   "foot": {
-   "at": "2026-12-24T03:31:26Z",
+   "at": "2026-12-24T03:41:27Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -2131,8 +2131,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.11,
-        "away": 0.89
+        "home": 0.105,
+        "away": 0.895
        },
        "pin": {},
        "edge": {},
@@ -2234,19 +2234,19 @@
      "start": "2026-12-24T15:35:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.235,
-      "draw": 0.24,
-      "away": 0.52
+      "home": 0.24,
+      "draw": 0.235,
+      "away": 0.525
      },
      "pin": {
-      "home": 0.2422,
-      "draw": 0.2379,
-      "away": 0.5198
+      "home": 0.242,
+      "draw": 0.2378,
+      "away": 0.5202
      },
      "edge": {
-      "home": -0.0018,
-      "draw": -0.0112,
-      "away": -0.0126
+      "home": -0.0071,
+      "draw": -0.0062,
+      "away": -0.0173
      },
      "tok": {
       "home": "1017160148332165962254629239992459966741657754619294587149948231625654403072",
@@ -2358,6 +2358,74 @@
        "tok": {
         "over": "745599130872482175647865604004902975131192532516696213947683858828511674368",
         "under": "745599130872482175647865604004902975131192532516696213947683858828511674369"
+       }
+      }
+     }
+    },
+    {
+     "slug": "uae1-sah-alw-2026-12-25",
+     "match": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
+     "t1": "Shabab Al Ahli Dubai",
+     "t2": "Al Wahda FC (UAE)",
+     "start": "2026-12-25T15:35:00Z",
+     "ligue": "UAE - Pro League",
+     "pm": {
+      "home": 0.455,
+      "draw": 0.245,
+      "away": 0.3
+     },
+     "pin": {
+      "home": 0.4507,
+      "draw": 0.2434,
+      "away": 0.3059
+     },
+     "edge": {
+      "home": -0.0167,
+      "draw": -0.0108,
+      "away": -0.0046
+     },
+     "tok": {
+      "home": "1192210695443044869523823088251093591114987035205849499619692271057227481088",
+      "draw": "1192210695443044869523823088251093591114987035205849499619692271057227481344",
+      "away": "1192210695443044869523823088251093591114987035205849499619692271057227481600"
+     },
+     "mid": {
+      "home": "7906812",
+      "draw": "7906813",
+      "away": "7906814"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.235,
+        "away": 0.765
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7907136",
+       "tok": {
+        "home": "897682079901101294723779434937587977365294754592261564211733938461606936576",
+        "away": "897682079901101294723779434937587977365294754592261564211733938461606936577"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.57,
+        "under": 0.43
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "7907148",
+       "tok": {
+        "over": "718610078900636196677237847933850281272406136330670319469137141060956323840",
+        "under": "718610078900636196677237847933850281272406136330670319469137141060956323841"
        }
       }
      }
@@ -2650,7 +2718,7 @@
      "pm": {
       "home": 0.27,
       "draw": 0.245,
-      "away": 0.48
+      "away": 0.485
      },
      "pin": {
       "home": 0.274,
@@ -2660,7 +2728,7 @@
      "edge": {
       "home": -0.0058,
       "draw": -0.0024,
-      "away": -0.0184
+      "away": -0.0234
      },
      "tok": {
       "home": "1211983350739410164604749092847441598305656246772223816816812024729593446400",
@@ -2716,19 +2784,19 @@
      "start": "2026-12-24T12:00:00Z",
      "ligue": "Thailand - League 1",
      "pm": {
-      "home": 0.26,
+      "home": 0.255,
       "draw": 0.255,
-      "away": 0.485
+      "away": 0.495
      },
      "pin": {
-      "home": 0.2641,
-      "draw": 0.2561,
-      "away": 0.4798
+      "home": 0.2604,
+      "draw": 0.2554,
+      "away": 0.4841
      },
      "edge": {
-      "home": -0.0055,
-      "draw": -0.0084,
-      "away": -0.0177
+      "home": -0.0041,
+      "draw": -0.0091,
+      "away": -0.0234
      },
      "tok": {
       "home": "983098200071141422361927525558253478527571055309904486863570985750294953984",
@@ -2784,7 +2852,7 @@
      "start": "2026-12-24T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.41,
+      "home": 0.415,
       "draw": 0.275,
       "away": 0.305
      },
@@ -2844,8 +2912,8 @@
      "start": "2026-12-24T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.14,
-      "draw": 0.19,
+      "home": 0.15,
+      "draw": 0.21,
       "away": 0.625
      },
      "pin": {},
@@ -2900,7 +2968,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-24T03:31:20Z",
+  "pinnfeed": "2026-12-24T03:41:21Z",
   "oddsapi": "2026-12-24T01:13:52Z"
  },
  "combo_bankroll": 94.3196,
@@ -3994,7 +4062,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T03:31:20Z",
+ "combo_try": "2026-12-24T03:41:21Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5347,7 +5415,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T03:31:20Z",
+  "last_watch": "2026-12-24T03:41:21Z",
   "last_totals": "2026-12-24T03:16:20Z",
   "bilan": {
    "laliga_outsiders": {

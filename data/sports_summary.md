@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-24T03:37:21Z
+Mis à jour : 2026-12-24T03:42:21Z
 
 - Bankroll disponible : **50.32 $** (départ 100 $)
-- En jeu : 3 pari(s), 5.36 $
-- Réglés : 71 (gagnés 17, perdus 54)
-- Résultat réel : **-44.32 $** (ROI -30.1%)
-- Résultat « attendu » selon Pinnacle : +24.68 $
+- En jeu : 2 pari(s), 3.30 $
+- Réglés : 72 (gagnés 17, perdus 55)
+- Résultat réel : **-46.38 $** (ROI -31.1%)
+- Résultat « attendu » selon Pinnacle : +24.84 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,12 +16,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
-| Venados vs. Club America (2026-12-24T01:00) | Club America — NON | 0.40 | 44% | 2.06 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Venados vs. Club America | Club America — NON | perdu | -2.06 $ |
 | Maghreb AS de Fès vs. Moghreb Athletic Tétouan | Maghreb AS de Fès — NON | perdu | -2.00 $ |
 | US Castanet vs. Olympique de Marseille | Olympique de Marseille — NON | perdu | -2.00 $ |
 | FC Vizela vs. FC Penafiel | FC Penafiel — OUI | perdu | -2.00 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
-| Stade Bordelais vs. FC Lorient | FC Lorient — NON | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 63 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 66 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 322 / 500
