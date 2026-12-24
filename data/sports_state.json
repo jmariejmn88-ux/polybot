@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-24": 189
+  "2026-12-24": 192
  },
  "log": [
-  "2026-12-23T03:41:09Z foot : 28 matchs Polymarket, 398 Pinnacle, 20 appari\u00e9s, 7 pistes",
   "2026-12-23T03:51:08Z foot : 28 matchs Polymarket, 404 Pinnacle, 20 appari\u00e9s, 7 pistes",
   "2026-12-23T04:01:08Z foot : 28 matchs Polymarket, 352 Pinnacle, 7 appari\u00e9s, 5 pistes",
   "2026-12-23T04:11:08Z foot : 28 matchs Polymarket, 362 Pinnacle, 11 appari\u00e9s, 8 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-24T10:14:40Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
   "2026-12-24T10:17:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-24T10:27:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 2 pistes",
-  "2026-12-24T10:37:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 4 pistes"
+  "2026-12-24T10:37:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 4 pistes",
+  "2026-12-24T10:47:44Z foot : 10 matchs Polymarket, 488 Pinnacle, 8 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2026-12-24T10:37:39Z",
+ "last_scan": "2026-12-24T10:47:39Z",
  "odds_remaining": 322,
  "odds_used": 178,
  "watch": {
   "foot": {
-   "at": "2026-12-24T10:37:44Z",
+   "at": "2026-12-24T10:47:44Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -1986,14 +1986,14 @@
       "away": 0.525
      },
      "pin": {
-      "home": 0.2417,
-      "draw": 0.2375,
-      "away": 0.5208
+      "home": 0.2412,
+      "draw": 0.2377,
+      "away": 0.5211
      },
      "edge": {
-      "home": -0.0023,
-      "draw": -0.0116,
-      "away": -0.0167
+      "home": -0.0027,
+      "draw": -0.0115,
+      "away": -0.0164
      },
      "tok": {
       "home": "1017160148332165962254629239992459966741657754619294587149948231625654403072",
@@ -2117,9 +2117,9 @@
      "start": "2026-12-25T15:35:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.455,
-      "draw": 0.24,
-      "away": 0.3
+      "home": 0.46,
+      "draw": 0.245,
+      "away": 0.295
      },
      "pin": {
       "home": 0.4507,
@@ -2127,9 +2127,9 @@
       "away": 0.3059
      },
      "edge": {
-      "home": -0.0167,
-      "draw": -0.0057,
-      "away": -0.0046
+      "home": -0.0217,
+      "draw": -0.0108,
+      "away": 0.0005
      },
      "tok": {
       "home": "1192210695443044869523823088251093591114987035205849499619692271057227481088",
@@ -2318,14 +2318,14 @@
       "away": 0.395
      },
      "pin": {
-      "home": 0.2892,
-      "draw": 0.3169,
-      "away": 0.3939
+      "home": 0.2839,
+      "draw": 0.3158,
+      "away": 0.4003
      },
      "edge": {
-      "home": -0.006,
-      "draw": -0.0088,
-      "away": -0.0131
+      "home": -0.0113,
+      "draw": -0.01,
+      "away": -0.0066
      },
      "tok": {
       "home": "1224295415199208493076930345747632330681046901077725945535438731563805704192",
@@ -2448,74 +2448,6 @@
      }
     },
     {
-     "slug": "tha1-pat-cho-2026-12-24",
-     "match": "Pattani FC vs. Chonburi FC",
-     "t1": "Pattani FC",
-     "t2": "Chonburi FC",
-     "start": "2026-12-24T11:00:00Z",
-     "ligue": "Thailand - League 1",
-     "pm": {
-      "home": 0.205,
-      "draw": 0.225,
-      "away": 0.565
-     },
-     "pin": {
-      "home": 0.2267,
-      "draw": 0.2251,
-      "away": 0.5482
-     },
-     "edge": {
-      "home": 0.0136,
-      "draw": -0.0086,
-      "away": -0.0291
-     },
-     "tok": {
-      "home": "1211983350739410164604749092847441598305656246772223816816812024729593446400",
-      "draw": "1211983350739410164604749092847441598305656246772223816816812024729593446656",
-      "away": "1211983350739410164604749092847441598305656246772223816816812024729593446912"
-     },
-     "mid": {
-      "home": "8008695",
-      "draw": "8008696",
-      "away": "8008697"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.075,
-        "away": 0.925
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8009987",
-       "tok": {
-        "home": "642337265850947664344515891184315487419049696703514551810628700576312983552",
-        "away": "642337265850947664344515891184315487419049696703514551810628700576312983553"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.585,
-        "under": 0.415
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8009999",
-       "tok": {
-        "over": "563788158902107707488151510160441327323770818008859767260699796463434072064",
-        "under": "563788158902107707488151510160441327323770818008859767260699796463434072065"
-       }
-      }
-     }
-    },
-    {
      "slug": "tha1-lam-rat-2026-12-24",
      "match": "Lamphun Warriors FC vs. Ratchaburi FC",
      "t1": "Lamphun Warriors FC",
@@ -2587,7 +2519,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-24T10:37:39Z",
+  "pinnfeed": "2026-12-24T10:47:39Z",
   "oddsapi": "2026-12-24T10:14:40Z"
  },
  "combo_bankroll": 94.3196,
@@ -3681,7 +3613,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T10:37:39Z",
+ "combo_try": "2026-12-24T10:47:39Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5034,8 +4966,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T10:37:39Z",
-  "last_totals": "2026-12-24T10:17:45Z",
+  "last_watch": "2026-12-24T10:47:39Z",
+  "last_totals": "2026-12-24T10:47:45Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
