@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-24": 132
+  "2026-12-24": 135
  },
  "log": [
-  "2026-12-23T00:27:32Z foot : 25 matchs Polymarket, 384 Pinnacle, 17 appari\u00e9s, 8 pistes",
   "2026-12-23T00:37:32Z foot : 25 matchs Polymarket, 393 Pinnacle, 17 appari\u00e9s, 8 pistes",
   "2026-12-23T00:47:31Z foot : 25 matchs Polymarket, 395 Pinnacle, 17 appari\u00e9s, 8 pistes",
   "2026-12-23T00:57:32Z foot : 26 matchs Polymarket, 395 Pinnacle, 18 appari\u00e9s, 8 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-24T07:03:26Z foot : 13 matchs Polymarket, 432 Pinnacle, 10 appari\u00e9s, 3 pistes",
   "2026-12-24T07:13:26Z foot : 13 matchs Polymarket, 432 Pinnacle, 10 appari\u00e9s, 2 pistes",
   "2026-12-24T07:14:20Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
-  "2026-12-24T07:23:25Z foot : 13 matchs Polymarket, 432 Pinnacle, 10 appari\u00e9s, 2 pistes"
+  "2026-12-24T07:23:25Z foot : 13 matchs Polymarket, 432 Pinnacle, 10 appari\u00e9s, 2 pistes",
+  "2026-12-24T07:33:26Z foot : 13 matchs Polymarket, 432 Pinnacle, 10 appari\u00e9s, 2 pistes"
  ],
- "last_scan": "2026-12-24T07:23:20Z",
+ "last_scan": "2026-12-24T07:33:20Z",
  "odds_remaining": 322,
  "odds_used": 178,
  "watch": {
   "foot": {
-   "at": "2026-12-24T07:23:25Z",
+   "at": "2026-12-24T07:33:26Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -1981,7 +1981,7 @@
      "start": "2026-12-24T15:35:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.235,
+      "home": 0.24,
       "draw": 0.245,
       "away": 0.525
      },
@@ -1991,7 +1991,7 @@
       "away": 0.5192
      },
      "edge": {
-      "home": -0.0015,
+      "home": -0.0066,
       "draw": -0.016,
       "away": -0.0183
      },
@@ -2190,14 +2190,14 @@
       "away": 0.165
      },
      "pin": {
-      "home": 0.6012,
-      "draw": 0.2237,
-      "away": 0.1751
+      "home": 0.6022,
+      "draw": 0.223,
+      "away": 0.1747
      },
      "edge": {
-      "home": -0.0256,
-      "draw": -0.0101,
-      "away": 0.0033
+      "home": -0.0246,
+      "draw": -0.0107,
+      "away": 0.0029
      },
      "tok": {
       "home": "1344460845555754308778573543639306732422405903153292770712476850783218827264",
@@ -2368,8 +2368,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.415,
-        "under": 0.585
+        "over": 0.405,
+        "under": 0.595
        },
        "pin": {},
        "edge": {},
@@ -2510,8 +2510,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.555,
-        "under": 0.445
+        "over": 0.56,
+        "under": 0.44
        },
        "pin": {},
        "edge": {},
@@ -2599,8 +2599,8 @@
      "start": "2026-12-24T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.35,
-      "draw": 0.295,
+      "home": 0.345,
+      "draw": 0.29,
       "away": 0.355
      },
      "pin": {},
@@ -2665,9 +2665,9 @@
      "start": "2026-12-24T10:00:00Z",
      "ligue": "aze2-games",
      "pm": {
-      "home": 0.155,
+      "home": 0.12,
       "draw": 0.2,
-      "away": 0.68
+      "away": 0.67
      },
      "pin": {},
      "edge": {},
@@ -2690,8 +2690,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.227,
-        "away": 0.773
+        "home": 0.1215,
+        "away": 0.8785
        },
        "pin": {},
        "edge": {},
@@ -2721,7 +2721,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-24T07:23:20Z",
+  "pinnfeed": "2026-12-24T07:33:20Z",
   "oddsapi": "2026-12-24T07:14:20Z"
  },
  "combo_bankroll": 94.3196,
@@ -3815,7 +3815,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T07:23:20Z",
+ "combo_try": "2026-12-24T07:33:20Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5168,7 +5168,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T07:23:20Z",
+  "last_watch": "2026-12-24T07:33:20Z",
   "last_totals": "2026-12-24T07:16:20Z",
   "bilan": {
    "laliga_outsiders": {
