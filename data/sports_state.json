@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-24": 360
+  "2026-12-24": 363
  },
  "log": [
-  "2026-12-23T13:11:24Z foot : 25 matchs Polymarket, 427 Pinnacle, 18 appari\u00e9s, 7 pistes",
   "2026-12-23T13:13:20Z nba : 15 matchs Polymarket, 15 Pinnacle, 15 appari\u00e9s, 0 pistes",
   "2026-12-23T13:21:24Z foot : 25 matchs Polymarket, 430 Pinnacle, 18 appari\u00e9s, 7 pistes",
   "2026-12-23T13:31:24Z foot : 25 matchs Polymarket, 430 Pinnacle, 18 appari\u00e9s, 8 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-24T19:41:00Z foot : 3 matchs Polymarket, 471 Pinnacle, 2 appari\u00e9s, 2 pistes",
   "2026-12-24T19:51:01Z foot : 3 matchs Polymarket, 471 Pinnacle, 2 appari\u00e9s, 2 pistes",
   "2026-12-24T20:01:18Z foot : 3 matchs Polymarket, 467 Pinnacle, 2 appari\u00e9s, 2 pistes",
-  "2026-12-24T20:12:18Z foot : 3 matchs Polymarket, 467 Pinnacle, 2 appari\u00e9s, 2 pistes"
+  "2026-12-24T20:12:18Z foot : 3 matchs Polymarket, 467 Pinnacle, 2 appari\u00e9s, 2 pistes",
+  "2026-12-24T20:23:18Z foot : 3 matchs Polymarket, 467 Pinnacle, 2 appari\u00e9s, 2 pistes"
  ],
- "last_scan": "2026-12-24T20:12:14Z",
+ "last_scan": "2026-12-24T20:23:14Z",
  "odds_remaining": 321,
  "odds_used": 179,
  "watch": {
   "foot": {
-   "at": "2026-12-24T20:12:18Z",
+   "at": "2026-12-24T20:23:18Z",
    "games": [
     {
      "slug": "uae1-jaz-ald-2026-12-25",
@@ -2112,7 +2112,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-24T20:12:14Z",
+  "pinnfeed": "2026-12-24T20:23:14Z",
   "oddsapi": "2026-12-24T19:14:56Z"
  },
  "combo_bankroll": 94.3196,
@@ -3206,7 +3206,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T20:12:14Z",
+ "combo_try": "2026-12-24T20:23:14Z",
  "lab": {
   "open": [],
   "closed": [
@@ -4559,8 +4559,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T20:12:14Z",
-  "last_totals": "2026-12-24T19:51:56Z",
+  "last_watch": "2026-12-24T20:23:14Z",
+  "last_totals": "2026-12-24T20:22:14Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
