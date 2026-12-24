@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-24": 297
+  "2026-12-24": 300
  },
  "log": [
-  "2026-12-23T09:41:24Z foot : 30 matchs Polymarket, 419 Pinnacle, 22 appari\u00e9s, 8 pistes",
   "2026-12-23T09:51:24Z foot : 30 matchs Polymarket, 451 Pinnacle, 22 appari\u00e9s, 8 pistes",
   "2026-12-23T10:01:24Z foot : 30 matchs Polymarket, 447 Pinnacle, 22 appari\u00e9s, 8 pistes",
   "2026-12-23T10:11:24Z foot : 30 matchs Polymarket, 447 Pinnacle, 22 appari\u00e9s, 9 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-24T16:14:56Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
   "2026-12-24T16:21:01Z foot : 6 matchs Polymarket, 472 Pinnacle, 4 appari\u00e9s, 2 pistes",
   "2026-12-24T16:31:01Z foot : 6 matchs Polymarket, 472 Pinnacle, 4 appari\u00e9s, 2 pistes",
-  "2026-12-24T16:41:01Z foot : 6 matchs Polymarket, 472 Pinnacle, 4 appari\u00e9s, 2 pistes"
+  "2026-12-24T16:41:01Z foot : 6 matchs Polymarket, 472 Pinnacle, 4 appari\u00e9s, 2 pistes",
+  "2026-12-24T16:51:00Z foot : 6 matchs Polymarket, 472 Pinnacle, 4 appari\u00e9s, 2 pistes"
  ],
- "last_scan": "2026-12-24T16:40:56Z",
+ "last_scan": "2026-12-24T16:50:56Z",
  "odds_remaining": 322,
  "odds_used": 178,
  "watch": {
   "foot": {
-   "at": "2026-12-24T16:41:01Z",
+   "at": "2026-12-24T16:51:00Z",
    "games": [
     {
      "slug": "mar1-rca-wac-2026-12-24",
@@ -1878,8 +1878,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.115,
-        "away": 0.885
+        "home": 0.12,
+        "away": 0.88
        },
        "pin": {},
        "edge": {},
@@ -1892,8 +1892,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.335,
-        "under": 0.665
+        "over": 0.325,
+        "under": 0.675
        },
        "pin": {},
        "edge": {},
@@ -2109,19 +2109,19 @@
      "start": "2026-12-24T18:00:00Z",
      "ligue": "Egypt - Premier League",
      "pm": {
-      "home": 0.265,
+      "home": 0.27,
       "draw": 0.315,
       "away": 0.415
      },
      "pin": {
-      "home": 0.2703,
-      "draw": 0.3137,
-      "away": 0.416
+      "home": 0.2741,
+      "draw": 0.3136,
+      "away": 0.4123
      },
      "edge": {
-      "home": -0.0044,
-      "draw": -0.0121,
-      "away": -0.0111
+      "home": -0.0058,
+      "draw": -0.0122,
+      "away": -0.0148
      },
      "tok": {
       "home": "1224295415199208493076930345747632330681046901077725945535438731563805704192",
@@ -2182,14 +2182,14 @@
       "away": 0.505
      },
      "pin": {
-      "home": 0.2281,
-      "draw": 0.2778,
-      "away": 0.494
+      "home": 0.2251,
+      "draw": 0.275,
+      "away": 0.4999
      },
      "edge": {
-      "home": 0.0047,
-      "draw": -0.0071,
-      "away": -0.0234
+      "home": 0.0016,
+      "draw": -0.0099,
+      "away": -0.0176
      },
      "tok": {
       "home": "1049391698726152990635668188918184957665573090495188955497833448502129065984",
@@ -2228,12 +2228,12 @@
         "under": 0.535
        },
        "pin": {
-        "over": 0.4675,
-        "under": 0.5325
+        "over": 0.4684,
+        "under": 0.5316
        },
        "edge": {
-        "over": -0.0099,
-        "under": -0.0149
+        "over": -0.009,
+        "under": -0.0158
        },
        "mid": "7964099",
        "tok": {
@@ -2247,7 +2247,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-24T16:40:56Z",
+  "pinnfeed": "2026-12-24T16:50:56Z",
   "oddsapi": "2026-12-24T16:14:56Z"
  },
  "combo_bankroll": 94.3196,
@@ -3341,7 +3341,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T16:40:56Z",
+ "combo_try": "2026-12-24T16:50:56Z",
  "lab": {
   "open": [],
   "closed": [
@@ -4694,8 +4694,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T16:40:56Z",
-  "last_totals": "2026-12-24T16:21:02Z",
+  "last_watch": "2026-12-24T16:50:56Z",
+  "last_totals": "2026-12-24T16:51:02Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
