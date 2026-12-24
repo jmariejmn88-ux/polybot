@@ -1637,7 +1637,6 @@
   "2026-12-24": 180
  },
  "log": [
-  "2026-12-23T03:00:35Z foot : 27 matchs Polymarket, 398 Pinnacle, 19 appari\u00e9s, 7 pistes",
   "2026-12-23T03:10:32Z foot : 27 matchs Polymarket, 398 Pinnacle, 19 appari\u00e9s, 7 pistes",
   "2026-12-23T03:20:31Z foot : 27 matchs Polymarket, 398 Pinnacle, 19 appari\u00e9s, 7 pistes",
   "2026-12-23T03:30:32Z foot : 27 matchs Polymarket, 398 Pinnacle, 19 appari\u00e9s, 7 pistes",
@@ -1836,9 +1835,10 @@
   "2026-12-24T09:34:44Z foot : 13 matchs Polymarket, 490 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-24T09:45:44Z foot : 11 matchs Polymarket, 490 Pinnacle, 9 appari\u00e9s, 2 pistes",
   "2026-12-24T09:56:44Z foot : 11 matchs Polymarket, 489 Pinnacle, 9 appari\u00e9s, 2 pistes",
-  "2026-12-24T10:06:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 2 pistes"
+  "2026-12-24T10:06:44Z foot : 11 matchs Polymarket, 488 Pinnacle, 9 appari\u00e9s, 2 pistes",
+  "2026-12-24T10:14:40Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)"
  ],
- "last_scan": "2026-12-24T10:06:40Z",
+ "last_scan": "2026-12-24T10:14:40Z",
  "odds_remaining": 322,
  "odds_used": 178,
  "watch": {
@@ -2588,7 +2588,7 @@
  },
  "last_scan_src": {
   "pinnfeed": "2026-12-24T10:06:40Z",
-  "oddsapi": "2026-12-24T07:14:20Z"
+  "oddsapi": "2026-12-24T10:14:40Z"
  },
  "combo_bankroll": 94.3196,
  "combo_start": 100.0,
@@ -3681,7 +3681,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-24T10:06:40Z",
+ "combo_try": "2026-12-24T10:14:40Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5034,7 +5034,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-24T10:06:40Z",
+  "last_watch": "2026-12-24T10:14:40Z",
   "last_totals": "2026-12-24T09:46:40Z",
   "bilan": {
    "laliga_outsiders": {
