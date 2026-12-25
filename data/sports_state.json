@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-25": 42
+  "2026-12-25": 43
  },
  "log": [
-  "2026-12-23T19:13:36Z nba : 15 matchs Polymarket, 15 Pinnacle, 15 appari\u00e9s, 0 pistes",
   "2026-12-23T19:21:39Z foot : 16 matchs Polymarket, 410 Pinnacle, 10 appari\u00e9s, 5 pistes",
   "2026-12-23T19:31:39Z foot : 16 matchs Polymarket, 409 Pinnacle, 10 appari\u00e9s, 5 pistes",
   "2026-12-23T19:41:39Z foot : 16 matchs Polymarket, 409 Pinnacle, 10 appari\u00e9s, 5 pistes",
@@ -1836,7 +1835,8 @@
   "2026-12-25T01:48:39Z foot : 19 matchs Polymarket, 486 Pinnacle, 17 appari\u00e9s, 4 pistes",
   "2026-12-25T01:58:38Z foot : 19 matchs Polymarket, 486 Pinnacle, 17 appari\u00e9s, 5 pistes",
   "2026-12-25T02:08:42Z foot : 20 matchs Polymarket, 486 Pinnacle, 18 appari\u00e9s, 4 pistes",
-  "2026-12-25T02:18:41Z foot : 20 matchs Polymarket, 498 Pinnacle, 18 appari\u00e9s, 4 pistes"
+  "2026-12-25T02:18:41Z foot : 20 matchs Polymarket, 498 Pinnacle, 18 appari\u00e9s, 4 pistes",
+  "2026-12-25T02:23:34Z LABO Serie B \u2013 moins de 2,5 buts : US Avellino 1912 vs. SS Juve Stabia / Moins de 2,5 buts @ 0.480 (pas de cote Pinnacle)"
  ],
  "last_scan": "2026-12-25T02:18:32Z",
  "odds_remaining": 319,
@@ -4513,7 +4513,29 @@
  ],
  "combo_try": "2026-12-25T02:18:32Z",
  "lab": {
-  "open": [],
+  "open": [
+   {
+    "id": "L65",
+    "strategie": "serieb_under25",
+    "slug": "itsb-ave-sta-2026-12-26-more-markets",
+    "match": "US Avellino 1912 vs. SS Juve Stabia",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-26T16:15:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "680379650533611202699208803570878405168552184860337517501203558585558106113",
+    "marche": "7994033",
+    "prix": 0.48,
+    "cout_part": 0.4925,
+    "parts": 2.0305,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-25T02:23:34Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   }
+  ],
   "closed": [
    {
     "id": "L4",
@@ -5865,7 +5887,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-25T02:18:32Z",
-  "last_totals": "2026-12-25T01:53:32Z",
+  "last_totals": "2026-12-25T02:23:32Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -5877,7 +5899,7 @@
    },
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
-    "paris": 50,
+    "paris": 51,
     "regles": 50,
     "gagnes": 26,
     "gain": -1.01,
