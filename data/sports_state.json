@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-25": 364
+  "2026-12-25": 367
  },
  "log": [
-  "2026-12-24T12:59:43Z foot : 8 matchs Polymarket, 478 Pinnacle, 6 appari\u00e9s, 4 pistes",
   "2026-12-24T13:09:43Z foot : 8 matchs Polymarket, 476 Pinnacle, 6 appari\u00e9s, 2 pistes",
   "2026-12-24T13:14:40Z recherche : pas de match Polymarket dans les 24 h pour nba (aucun cr\u00e9dit utilis\u00e9)",
   "2026-12-24T13:19:44Z foot : 8 matchs Polymarket, 481 Pinnacle, 6 appari\u00e9s, 2 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-25T19:39:53Z foot : 98 matchs Polymarket, 506 Pinnacle, 96 appari\u00e9s, 9 pistes",
   "2026-12-25T19:49:56Z foot : 98 matchs Polymarket, 506 Pinnacle, 96 appari\u00e9s, 10 pistes",
   "2026-12-25T19:59:54Z foot : 98 matchs Polymarket, 506 Pinnacle, 96 appari\u00e9s, 9 pistes",
-  "2026-12-25T20:09:56Z foot : 98 matchs Polymarket, 506 Pinnacle, 96 appari\u00e9s, 10 pistes"
+  "2026-12-25T20:09:56Z foot : 98 matchs Polymarket, 506 Pinnacle, 96 appari\u00e9s, 10 pistes",
+  "2026-12-25T20:20:55Z foot : 98 matchs Polymarket, 507 Pinnacle, 96 appari\u00e9s, 9 pistes"
  ],
- "last_scan": "2026-12-25T20:09:39Z",
+ "last_scan": "2026-12-25T20:20:38Z",
  "odds_remaining": 313,
  "odds_used": 187,
  "watch": {
   "foot": {
-   "at": "2026-12-25T20:09:56Z",
+   "at": "2026-12-25T20:20:55Z",
    "games": [
     {
      "slug": "aus-wsw-new-2026-12-26",
@@ -3033,7 +3033,7 @@
      "start": "2026-12-26T15:00:00Z",
      "ligue": "England - National League",
      "pm": {
-      "home": 0.31,
+      "home": 0.315,
       "draw": 0.265,
       "away": 0.425
      },
@@ -3043,7 +3043,7 @@
       "away": 0.4288
      },
      "edge": {
-      "home": -0.0075,
+      "home": -0.0126,
       "draw": -0.0167,
       "away": -0.0084
      },
@@ -3148,8 +3148,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.595,
-        "under": 0.405
+        "over": 0.6,
+        "under": 0.4
        },
        "pin": {},
        "edge": {},
@@ -4434,8 +4434,8 @@
      "ligue": "England - League 2",
      "pm": {
       "home": 0.475,
-      "draw": 0.265,
-      "away": 0.26
+      "draw": 0.275,
+      "away": 0.255
      },
      "pin": {
       "home": 0.471,
@@ -4444,8 +4444,8 @@
      },
      "edge": {
       "home": -0.0165,
-      "draw": -0.0029,
-      "away": -0.0125
+      "draw": -0.0131,
+      "away": -0.0073
      },
      "tok": {
       "home": "937874707498967993213469003148387798530233952792676470207373414154891165696",
@@ -4645,7 +4645,7 @@
      "pm": {
       "home": 0.345,
       "draw": 0.265,
-      "away": 0.395
+      "away": 0.39
      },
      "pin": {
       "home": 0.3411,
@@ -4655,7 +4655,7 @@
      "edge": {
       "home": -0.0152,
       "draw": -0.0043,
-      "away": -0.0185
+      "away": -0.0134
      },
      "tok": {
       "home": "1355920443845034853178514629153264187363267308093971940256836171885082312704",
@@ -4676,8 +4676,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.165,
-        "away": 0.835
+        "home": 0.155,
+        "away": 0.845
        },
        "pin": {},
        "edge": {},
@@ -4832,16 +4832,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {
         "over": 0.5279,
         "under": 0.4721
        },
        "edge": {
-        "over": -0.0146,
-        "under": -0.0104
+        "over": -0.0096,
+        "under": -0.0154
        },
        "mid": "7938743",
        "tok": {
@@ -5088,8 +5088,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0245,
-        "away": 0.9755
+        "home": 0.0225,
+        "away": 0.9775
        },
        "pin": {},
        "edge": {},
@@ -5267,7 +5267,7 @@
      "pm": {
       "home": 0.52,
       "draw": 0.26,
-      "away": 0.22
+      "away": 0.225
      },
      "pin": {
       "home": 0.5143,
@@ -5277,7 +5277,7 @@
      "edge": {
       "home": -0.0182,
       "draw": -0.0128,
-      "away": 0.0004
+      "away": -0.0048
      },
      "tok": {
       "home": "1164885088592751700475675069355034270792158843705791184425191210032639770624",
@@ -5477,7 +5477,7 @@
      "pm": {
       "home": 0.65,
       "draw": 0.2,
-      "away": 0.15
+      "away": 0.155
      },
      "pin": {
       "home": 0.6378,
@@ -5487,7 +5487,7 @@
      "edge": {
       "home": -0.0236,
       "draw": -0.005,
-      "away": 0.0029
+      "away": -0.0023
      },
      "tok": {
       "home": "931209141696288267597282167848681399159640782452396936753691117809779605504",
@@ -8317,9 +8317,9 @@
      "start": "2026-12-26T12:00:00Z",
      "ligue": "Indonesia - Super League",
      "pm": {
-      "home": 0.485,
+      "home": 0.475,
       "draw": 0.245,
-      "away": 0.265
+      "away": 0.285
      },
      "pin": {
       "home": 0.4711,
@@ -8327,9 +8327,9 @@
       "away": 0.2849
      },
      "edge": {
-      "home": -0.0264,
+      "home": -0.0164,
       "draw": -0.0102,
-      "away": 0.0102
+      "away": -0.0103
      },
      "tok": {
       "home": "1168068367652488953827542845886118764659206457312771825323462341729508655104",
@@ -8350,8 +8350,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.245,
+        "away": 0.755
        },
        "pin": {},
        "edge": {},
@@ -8871,7 +8871,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-25T20:09:39Z",
+  "pinnfeed": "2026-12-25T20:20:38Z",
   "oddsapi": "2026-12-25T19:16:38Z"
  },
  "combo_bankroll": 94.3196,
@@ -9964,7 +9964,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-25T20:09:39Z",
+ "combo_try": "2026-12-25T20:20:38Z",
  "lab": {
   "open": [
    {
@@ -11339,7 +11339,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-25T20:09:39Z",
+  "last_watch": "2026-12-25T20:20:38Z",
   "last_totals": "2026-12-25T19:55:38Z",
   "bilan": {
    "laliga_outsiders": {
