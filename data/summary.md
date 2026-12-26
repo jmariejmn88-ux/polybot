@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-26 02:01:53 UTC_
+_Mis à jour : 2026-12-26 02:07:54 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 34.39 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 32.39 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **34.39 $ (-65.6 %)** |
 | Paris réglés | 447 |
 | Taux de réussite | 36 % |
@@ -32,28 +32,29 @@ _Mis à jour : 2026-12-26 02:01:53 UTC_
 | 2026-12-25 00:50 | Ethereum Up or Down - December 24, 7:45PM-8:00PM ET | Down | 0.31 | ❌ | -2.00 $ |
 | 2026-12-25 00:35 | Bitcoin Up or Down - December 24, 7:30PM-7:45PM ET | Down | 0.29 | ❌ | -2.00 $ |
 | 2026-12-25 00:07 | Bitcoin Up or Down - December 24, 7:00PM-7:15PM ET | Up | 0.28 | ❌ | -2.00 $ |
+| 2026-12-26 02:07 | Bitcoin Up or Down - December 25, 9:00PM-9:15PM ET | Up | 0.34 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-26 01:56:53 UTC  — exécution — MODE : PAPER
-2026-12-26 01:56:53 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-26 01:56:53 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-26 01:57:53 UTC  — exécution — MODE : PAPER
-2026-12-26 01:57:53 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-26 01:57:53 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-26 01:58:53 UTC  — exécution — MODE : PAPER
-2026-12-26 01:58:53 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-26 01:58:53 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-26 01:59:53 UTC  — exécution — MODE : PAPER
-2026-12-26 01:59:53 UTC  BTC : déjà positionné sur cette fenêtre
-2026-12-26 01:59:53 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-26 02:00:53 UTC  — exécution — MODE : PAPER
-2026-12-26 02:00:53 UTC  ❌ PERDU Ethereum Up or Down - December 25, 8:45PM-9:00PM ET [Up] P&L -2.00 $ → capital 28.43 $
-2026-12-26 02:00:53 UTC  BTC : 847s restantes, hors plage d'entrée
-2026-12-26 02:00:53 UTC  ETH : 847s restantes, hors plage d'entrée
-2026-12-26 02:01:53 UTC  — exécution — MODE : PAPER
-2026-12-26 02:01:53 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 25, 8:45PM-9:00PM ET [Down] P&L +3.97 $ → capital 34.39 $
 2026-12-26 02:01:53 UTC  BTC : 787s restantes, hors plage d'entrée
 2026-12-26 02:01:53 UTC  ETH : 787s restantes, hors plage d'entrée
+2026-12-26 02:02:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:02:53 UTC  BTC : 727s restantes, hors plage d'entrée
+2026-12-26 02:02:53 UTC  ETH : 727s restantes, hors plage d'entrée
+2026-12-26 02:03:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:03:53 UTC  BTC : 667s restantes, hors plage d'entrée
+2026-12-26 02:03:53 UTC  ETH : 667s restantes, hors plage d'entrée
+2026-12-26 02:04:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:04:53 UTC  BTC : 607s restantes, hors plage d'entrée
+2026-12-26 02:04:53 UTC  ETH : 607s restantes, hors plage d'entrée
+2026-12-26 02:05:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:05:53 UTC  BTC ouverture 49,971.68 spot 49,971.79 σ/min 0.051% → P(Up) modèle 0.53 (brut 0.50, marché 0.56) | pas d'avantage suffisant (+0.015 sur Up à 0.50)
+2026-12-26 02:05:53 UTC  ETH ouverture 1,589.02 spot 1,588.68 σ/min 0.055% → P(Up) modèle 0.39 (brut 0.45, marché 0.33) | pas d'avantage suffisant (-0.010 sur Up à 0.38)
+2026-12-26 02:06:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:06:53 UTC  BTC ouverture 49,971.68 spot 49,961.00 σ/min 0.051% → P(Up) modèle 0.50 (brut 0.44, marché 0.56) | pas d'avantage suffisant (+0.005 sur Up à 0.48)
+2026-12-26 02:06:53 UTC  ETH ouverture 1,589.02 spot 1,588.17 σ/min 0.054% → P(Up) modèle 0.34 (brut 0.36, marché 0.33) | pas d'avantage suffisant (+0.028 sur Up à 0.30)
+2026-12-26 02:07:53 UTC  — exécution — MODE : PAPER
+2026-12-26 02:07:53 UTC  BTC ouverture 49,971.68 spot 49,943.58 σ/min 0.051% → P(Up) modèle 0.45 (brut 0.33, marché 0.56) | 🟢 ACHAT fictif 5.62 parts Up à 0.34 (coût 2.00 $, avantage +0.093, Kelly ¼ suggère 1.24 $) | baleines x1.09, funding bottom 25%
+2026-12-26 02:07:54 UTC  ETH ouverture 1,589.02 spot 1,587.65 σ/min 0.054% → P(Up) modèle 0.30 (brut 0.27, marché 0.33) | pas d'avantage suffisant (-0.135 sur Down à 0.83)
 ```
