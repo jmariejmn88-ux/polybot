@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-26 04:19:53 UTC_
+_Mis à jour : 2026-12-26 04:20:55 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 40.70 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 36.70 $ |
+| Engagé (paris en cours) | 4.00 $ |
 | **Valeur totale** | **40.70 $ (-59.3 %)** |
 | Paris réglés | 454 |
 | Taux de réussite | 36 % |
@@ -32,13 +32,12 @@ _Mis à jour : 2026-12-26 04:19:53 UTC_
 | 2026-12-26 00:20 | Ethereum Up or Down - December 25, 7:15PM-7:30PM ET | Down | 0.24 | ❌ | -2.00 $ |
 | 2026-12-26 00:25 | Bitcoin Up or Down - December 25, 7:15PM-7:30PM ET | Up | 0.29 | ✅ | +4.57 $ |
 | 2026-12-26 00:05 | Bitcoin Up or Down - December 25, 7:00PM-7:15PM ET | Up | 0.28 | ❌ | -2.00 $ |
+| 2026-12-26 04:20 | Bitcoin Up or Down - December 25, 11:15PM-11:30PM ET | Up | 0.21 | ⏳ | — |
+| 2026-12-26 04:20 | Ethereum Up or Down - December 25, 11:15PM-11:30PM ET | Up | 0.21 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-26 04:13:53 UTC  BTC : 67s restantes, hors plage d'entrée
-2026-12-26 04:13:53 UTC  ETH : 67s restantes, hors plage d'entrée
-2026-12-26 04:14:53 UTC  — exécution — MODE : PAPER
 2026-12-26 04:14:53 UTC  BTC : 7s restantes, hors plage d'entrée
 2026-12-26 04:14:53 UTC  ETH : 7s restantes, hors plage d'entrée
 2026-12-26 04:15:53 UTC  — exécution — MODE : PAPER
@@ -56,4 +55,7 @@ _Mis à jour : 2026-12-26 04:19:53 UTC_
 2026-12-26 04:19:53 UTC  — exécution — MODE : PAPER
 2026-12-26 04:19:53 UTC  BTC : 607s restantes, hors plage d'entrée
 2026-12-26 04:19:53 UTC  ETH : 607s restantes, hors plage d'entrée
+2026-12-26 04:20:53 UTC  — exécution — MODE : PAPER
+2026-12-26 04:20:53 UTC  BTC ouverture 48,901.18 spot 48,805.08 σ/min 0.096% → P(Up) modèle 0.31 (brut 0.24, marché 0.38) | 🟢 ACHAT fictif 9.02 parts Up à 0.21 (coût 2.00 $, avantage +0.087, Kelly ¼ suggère 1.13 $) | baleines x1.23, funding bottom 25%
+2026-12-26 04:20:55 UTC  ETH ouverture 1,558.89 spot 1,556.07 σ/min 0.097% → P(Up) modèle 0.32 (brut 0.26, marché 0.38) | 🟢 ACHAT fictif 9.02 parts Up à 0.21 (coût 2.00 $, avantage +0.096, Kelly ¼ suggère 1.19 $) | baleines x1.36, funding typical
 ```
