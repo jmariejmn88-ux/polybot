@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-26 01:49:53 UTC_
+_Mis à jour : 2026-12-26 01:50:54 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 32.43 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 30.43 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **32.43 $ (-67.6 %)** |
 | Paris réglés | 445 |
 | Taux de réussite | 36 % |
@@ -32,13 +32,11 @@ _Mis à jour : 2026-12-26 01:49:53 UTC_
 | 2026-12-25 00:07 | Bitcoin Up or Down - December 24, 7:00PM-7:15PM ET | Up | 0.28 | ❌ | -2.00 $ |
 | 2026-12-24 04:50 | Ethereum Up or Down - December 23, 11:45PM-12:00AM ET | Up | 0.25 | ❌ | -2.00 $ |
 | 2026-12-24 04:37 | Bitcoin Up or Down - December 23, 11:30PM-11:45PM ET | Up | 0.20 | ❌ | -2.00 $ |
+| 2026-12-26 01:50 | Bitcoin Up or Down - December 25, 8:45PM-9:00PM ET | Down | 0.32 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-26 01:43:53 UTC  ETH : 67s restantes, hors plage d'entrée
-2026-12-26 01:44:53 UTC  — exécution — MODE : PAPER
-2026-12-26 01:44:53 UTC  BTC : déjà positionné sur cette fenêtre
 2026-12-26 01:44:53 UTC  ETH : 7s restantes, hors plage d'entrée
 2026-12-26 01:45:53 UTC  — exécution — MODE : PAPER
 2026-12-26 01:45:53 UTC  BTC : 847s restantes, hors plage d'entrée
@@ -56,4 +54,7 @@ _Mis à jour : 2026-12-26 01:49:53 UTC_
 2026-12-26 01:49:53 UTC  ✅ GAGNÉ Bitcoin Up or Down - December 25, 8:30PM-8:45PM ET [Down] P&L +4.15 $ → capital 32.43 $
 2026-12-26 01:49:53 UTC  BTC : 607s restantes, hors plage d'entrée
 2026-12-26 01:49:53 UTC  ETH : 607s restantes, hors plage d'entrée
+2026-12-26 01:50:53 UTC  — exécution — MODE : PAPER
+2026-12-26 01:50:54 UTC  BTC ouverture 49,974.44 spot 50,004.76 σ/min 0.051% → P(Up) modèle 0.53 (brut 0.66, marché 0.40) | 🟢 ACHAT fictif 5.97 parts Down à 0.32 (coût 2.00 $, avantage +0.138, Kelly ¼ suggère 1.69 $) | baleines x1.09, funding bottom 25%
+2026-12-26 01:50:54 UTC  ETH ouverture 1,590.50 spot 1,590.82 σ/min 0.055% → P(Up) modèle 0.52 (brut 0.55, marché 0.49) | pas d'avantage suffisant (+0.020 sur Down à 0.44)
 ```
