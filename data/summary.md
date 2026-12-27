@@ -1,12 +1,12 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-26 23:59:03 UTC_
+_Mis à jour : 2026-12-27 00:05:04 UTC_
 
 | Indicateur | Valeur |
 |---|---|
 | Capital de départ | 100.00 $ |
-| Capital disponible | 32.70 $ |
-| Engagé (paris en cours) | 0.00 $ |
+| Capital disponible | 30.70 $ |
+| Engagé (paris en cours) | 2.00 $ |
 | **Valeur totale** | **32.70 $ (-67.3 %)** |
 | Paris réglés | 458 |
 | Taux de réussite | 36 % |
@@ -32,28 +32,29 @@ _Mis à jour : 2026-12-26 23:59:03 UTC_
 | 2026-12-26 01:52 | Ethereum Up or Down - December 25, 8:45PM-9:00PM ET | Up | 0.30 | ❌ | -2.00 $ |
 | 2026-12-26 01:35 | Bitcoin Up or Down - December 25, 8:30PM-8:45PM ET | Down | 0.31 | ✅ | +4.15 $ |
 | 2026-12-26 00:55 | Ethereum Up or Down - December 25, 7:45PM-8:00PM ET | Down | 0.23 | ❌ | -1.21 $ |
+| 2026-12-27 00:05 | Bitcoin Up or Down - December 26, 7:00PM-7:15PM ET | Up | 0.35 | ⏳ | — |
 
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-26 23:50:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:50:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:51:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:51:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:52:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:52:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:53:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:53:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:54:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:54:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:55:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:55:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:56:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:56:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:57:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:57:03 UTC  ⏸ nombre max de paris du jour atteint
-2026-12-26 23:58:03 UTC  — exécution — MODE : PAPER
-2026-12-26 23:58:03 UTC  ⏸ nombre max de paris du jour atteint
 2026-12-26 23:59:03 UTC  — exécution — MODE : PAPER
 2026-12-26 23:59:03 UTC  ⏸ nombre max de paris du jour atteint
+2026-12-27 00:00:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:00:03 UTC  BTC : 897s restantes, hors plage d'entrée
+2026-12-27 00:00:03 UTC  ETH : 897s restantes, hors plage d'entrée
+2026-12-27 00:01:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:01:03 UTC  BTC : 837s restantes, hors plage d'entrée
+2026-12-27 00:01:03 UTC  ETH : 837s restantes, hors plage d'entrée
+2026-12-27 00:02:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:02:03 UTC  BTC : 777s restantes, hors plage d'entrée
+2026-12-27 00:02:03 UTC  ETH : 777s restantes, hors plage d'entrée
+2026-12-27 00:03:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:03:03 UTC  BTC : 717s restantes, hors plage d'entrée
+2026-12-27 00:03:03 UTC  ETH : 717s restantes, hors plage d'entrée
+2026-12-27 00:04:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:04:03 UTC  BTC : 657s restantes, hors plage d'entrée
+2026-12-27 00:04:03 UTC  ETH : 657s restantes, hors plage d'entrée
+2026-12-27 00:05:03 UTC  — exécution — MODE : PAPER
+2026-12-27 00:05:04 UTC  BTC ouverture 49,288.17 spot 49,270.53 σ/min 0.046% → P(Up) modèle 0.43 (brut 0.40, marché 0.47) | 🟢 ACHAT fictif 5.47 parts Up à 0.35 (coût 2.00 $, avantage +0.066, Kelly ¼ suggère 0.85 $) | baleines x0.7, funding typical
+2026-12-27 00:05:04 UTC  ETH ouverture 1,577.66 spot 1,576.86 σ/min 0.046% → P(Up) modèle 0.35 (brut 0.36, marché 0.34) | pas d'avantage suffisant (-0.014 sur Up à 0.35)
 ```
