@@ -1637,7 +1637,6 @@
   "2026-12-27": 252
  },
  "log": [
-  "2026-12-26T06:32:25Z foot : 127 matchs Polymarket, 581 Pinnacle, 120 appari\u00e9s, 14 pistes",
   "2026-12-26T06:42:25Z foot : 127 matchs Polymarket, 581 Pinnacle, 120 appari\u00e9s, 14 pistes",
   "2026-12-26T06:52:28Z foot : 127 matchs Polymarket, 581 Pinnacle, 120 appari\u00e9s, 14 pistes",
   "2026-12-26T07:02:25Z foot : 128 matchs Polymarket, 579 Pinnacle, 121 appari\u00e9s, 13 pistes",
@@ -1836,7 +1835,8 @@
   "2026-12-27T13:27:42Z foot : 55 matchs Polymarket, 434 Pinnacle, 51 appari\u00e9s, 6 pistes",
   "2026-12-27T13:37:42Z foot : 55 matchs Polymarket, 434 Pinnacle, 51 appari\u00e9s, 5 pistes",
   "2026-12-27T13:47:41Z foot : 47 matchs Polymarket, 435 Pinnacle, 43 appari\u00e9s, 5 pistes",
-  "2026-12-27T13:57:41Z foot : 47 matchs Polymarket, 435 Pinnacle, 43 appari\u00e9s, 5 pistes"
+  "2026-12-27T13:57:41Z foot : 47 matchs Polymarket, 435 Pinnacle, 43 appari\u00e9s, 5 pistes",
+  "2026-12-27T14:01:33Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Modena FC 2018 vs. Palermo FC +0.99 $"
  ],
  "last_scan": "2026-12-27T13:57:33Z",
  "odds_remaining": 299,
@@ -6937,27 +6937,6 @@
  "lab": {
   "open": [
    {
-    "id": "L66",
-    "strategie": "serieb_under25",
-    "slug": "itsb-mod-pal-2026-12-27-more-markets",
-    "match": "Modena FC 2018 vs. Palermo FC",
-    "ligue": "Italy - Serie B",
-    "coup_envoi": "2026-12-27T11:30:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "782529584550046266861136673992638480006360622226558439658099163415013490689",
-    "marche": "8017030",
-    "prix": 0.49,
-    "cout_part": 0.5025,
-    "parts": 1.9901,
-    "mise": 1.0,
-    "proba_pinnacle": 0.488,
-    "ecart_pinnacle": -0.0145,
-    "ouvert_le": "2026-12-25T21:55:41Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
-   {
     "id": "L67",
     "strategie": "serieb_under25",
     "slug": "itsb-sud-car-2026-12-27-more-markets",
@@ -8491,6 +8470,27 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-26T18:45:49Z"
+   },
+   {
+    "id": "L66",
+    "strategie": "serieb_under25",
+    "slug": "itsb-mod-pal-2026-12-27-more-markets",
+    "match": "Modena FC 2018 vs. Palermo FC",
+    "ligue": "Italy - Serie B",
+    "coup_envoi": "2026-12-27T11:30:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "782529584550046266861136673992638480006360622226558439658099163415013490689",
+    "marche": "8017030",
+    "prix": 0.49,
+    "cout_part": 0.5025,
+    "parts": 1.9901,
+    "mise": 1.0,
+    "proba_pinnacle": 0.488,
+    "ecart_pinnacle": -0.0145,
+    "ouvert_le": "2026-12-25T21:55:41Z",
+    "statut": "gagn\u00e9",
+    "gain": 0.9901,
+    "regle_le": "2026-12-27T14:01:33Z"
    }
   ],
   "strategies": {
@@ -8498,7 +8498,7 @@
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
   "last_watch": "2026-12-27T13:57:33Z",
-  "last_totals": "2026-12-27T13:32:33Z",
+  "last_totals": "2026-12-27T14:02:33Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
@@ -8511,9 +8511,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 60,
-    "regles": 51,
-    "gagnes": 26,
-    "gain": -2.01,
+    "regles": 52,
+    "gagnes": 27,
+    "gain": -1.02,
     "ecart_moyen": -0.024
    }
   }
