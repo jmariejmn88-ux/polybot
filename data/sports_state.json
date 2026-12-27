@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-27": 429
+  "2026-12-27": 432
  },
  "log": [
-  "2026-12-26T17:52:28Z foot : 41 matchs Polymarket, 405 Pinnacle, 36 appari\u00e9s, 3 pistes",
   "2026-12-26T18:02:56Z foot : 41 matchs Polymarket, 403 Pinnacle, 36 appari\u00e9s, 3 pistes",
   "2026-12-26T18:12:56Z foot : 41 matchs Polymarket, 405 Pinnacle, 36 appari\u00e9s, 4 pistes",
   "2026-12-26T18:22:58Z foot : 41 matchs Polymarket, 405 Pinnacle, 36 appari\u00e9s, 4 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-27T23:19:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 6 pistes",
   "2026-12-27T23:29:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 6 pistes",
   "2026-12-27T23:39:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 4 pistes",
-  "2026-12-27T23:49:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 4 pistes"
+  "2026-12-27T23:49:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 4 pistes",
+  "2026-12-27T23:59:24Z foot : 32 matchs Polymarket, 408 Pinnacle, 32 appari\u00e9s, 4 pistes"
  ],
- "last_scan": "2026-12-27T23:49:18Z",
+ "last_scan": "2026-12-27T23:59:18Z",
  "odds_remaining": 296,
  "odds_used": 204,
  "watch": {
   "foot": {
-   "at": "2026-12-27T23:49:24Z",
+   "at": "2026-12-27T23:59:24Z",
    "games": [
     {
      "slug": "aus-syd-mac-2026-12-28",
@@ -1900,8 +1900,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.56,
-        "under": 0.44
+        "over": 0.565,
+        "under": 0.435
        },
        "pin": {},
        "edge": {},
@@ -3041,17 +3041,17 @@
      "pm": {
       "home": 0.685,
       "draw": 0.205,
-      "away": 0.1
+      "away": 0.105
      },
      "pin": {
-      "home": 0.6809,
-      "draw": 0.2128,
-      "away": 0.1063
+      "home": 0.6707,
+      "draw": 0.2182,
+      "away": 0.1111
      },
      "edge": {
-      "home": -0.0148,
-      "draw": -0.0004,
-      "away": 0.0018
+      "home": -0.0251,
+      "draw": 0.005,
+      "away": 0.0014
      },
      "tok": {
       "home": "932674074570691956076529415266407291766310920445196878239847345802717429760",
@@ -3072,8 +3072,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.42,
-        "away": 0.58
+        "home": 0.415,
+        "away": 0.585
        },
        "pin": {},
        "edge": {},
@@ -3086,16 +3086,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.505,
-        "under": 0.495
+        "over": 0.495,
+        "under": 0.505
        },
        "pin": {
-        "over": 0.4956,
-        "under": 0.5044
+        "over": 0.4912,
+        "under": 0.5088
        },
        "edge": {
-        "over": -0.0219,
-        "under": -0.0031
+        "over": -0.0163,
+        "under": -0.0087
        },
        "mid": "8035700",
        "tok": {
@@ -3784,8 +3784,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.575,
-        "under": 0.425
+        "over": 0.58,
+        "under": 0.42
        },
        "pin": {},
        "edge": {},
@@ -4772,7 +4772,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-27T23:49:18Z",
+  "pinnfeed": "2026-12-27T23:59:18Z",
   "oddsapi": "2026-12-27T22:19:02Z"
  },
  "combo_bankroll": 94.3196,
@@ -5865,7 +5865,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-27T23:49:18Z",
+ "combo_try": "2026-12-27T23:59:18Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7428,7 +7428,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-27T23:49:18Z",
+  "last_watch": "2026-12-27T23:59:18Z",
   "last_totals": "2026-12-27T23:34:18Z",
   "bilan": {
    "laliga_outsiders": {
