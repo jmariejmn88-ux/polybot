@@ -1,6 +1,6 @@
 {
   "start_bankroll": 100.0,
-  "bankroll": 27.0016,
+  "bankroll": 25.0016,
   "created": "2026-11-24 18:46:36 UTC",
   "open": [
     {
@@ -35,6 +35,39 @@
       },
       "reason": "modèle 0.32 vs prix 0.23 → avantage +0.080",
       "opened_at": "2026-12-27 01:05:05 UTC"
+    },
+    {
+      "slug": "btc-updown-15m-1798334100",
+      "title": "Bitcoin Up or Down - December 26, 8:15PM-8:30PM ET",
+      "asset": "btc",
+      "side": "Down",
+      "price": 0.21,
+      "shares": 9.0247,
+      "cost": 2.0,
+      "model_p": 0.2921,
+      "edge": 0.0705,
+      "model_raw": 0.1591,
+      "secs_left": 597,
+      "spot": 49224.23,
+      "open_price": 49169.05,
+      "sigma_min": 0.000369,
+      "fee": 0.1048,
+      "mode": "PAPER",
+      "kelly_f": 0.0905,
+      "kelly_stake": 0.61,
+      "sizing": "fixe",
+      "ctx": {
+        "whale_mult": 0.68,
+        "whale_net24_usd": 135449839,
+        "whale_buyshare24": 0.597,
+        "funding": 4.722514449016555e-05,
+        "funding_pct": 75,
+        "funding_band": "typical",
+        "oi_pct": 25,
+        "oi_band": "bottom 25%"
+      },
+      "reason": "modèle 0.29 vs prix 0.21 → avantage +0.070",
+      "opened_at": "2026-12-27 01:20:04 UTC"
     }
   ],
   "closed": [
@@ -17182,15 +17215,6 @@
     }
   ],
   "log": [
-    "2026-12-26 23:29:49 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-26 23:30:49 UTC  — exécution — MODE : PAPER",
-    "2026-12-26 23:30:49 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-26 23:31:49 UTC  — exécution — MODE : PAPER",
-    "2026-12-26 23:31:49 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-26 23:32:49 UTC  — exécution — MODE : PAPER",
-    "2026-12-26 23:32:49 UTC  ⏸ nombre max de paris du jour atteint",
-    "2026-12-26 23:33:49 UTC  — exécution — MODE : PAPER",
-    "2026-12-26 23:33:49 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-26 23:34:49 UTC  — exécution — MODE : PAPER",
     "2026-12-26 23:34:49 UTC  ⏸ nombre max de paris du jour atteint",
     "2026-12-26 23:35:49 UTC  — exécution — MODE : PAPER",
@@ -17481,7 +17505,16 @@
     "2026-12-27 01:16:03 UTC  ETH : 837s restantes, hors plage d'entrée",
     "2026-12-27 01:17:03 UTC  — exécution — MODE : PAPER",
     "2026-12-27 01:17:03 UTC  BTC : 777s restantes, hors plage d'entrée",
-    "2026-12-27 01:17:03 UTC  ETH : 777s restantes, hors plage d'entrée"
+    "2026-12-27 01:17:03 UTC  ETH : 777s restantes, hors plage d'entrée",
+    "2026-12-27 01:18:03 UTC  — exécution — MODE : PAPER",
+    "2026-12-27 01:18:03 UTC  BTC : 717s restantes, hors plage d'entrée",
+    "2026-12-27 01:18:03 UTC  ETH : 717s restantes, hors plage d'entrée",
+    "2026-12-27 01:19:03 UTC  — exécution — MODE : PAPER",
+    "2026-12-27 01:19:03 UTC  BTC : 657s restantes, hors plage d'entrée",
+    "2026-12-27 01:19:03 UTC  ETH : 657s restantes, hors plage d'entrée",
+    "2026-12-27 01:20:03 UTC  — exécution — MODE : PAPER",
+    "2026-12-27 01:20:04 UTC  BTC ouverture 49,169.05 spot 49,224.23 σ/min 0.037% → P(Up) modèle 0.71 (brut 0.84, marché 0.57) | 🟢 ACHAT fictif 9.02 parts Down à 0.21 (coût 2.00 $, avantage +0.070, Kelly ¼ suggère 0.61 $) | baleines x0.68, funding typical",
+    "2026-12-27 01:20:04 UTC  ETH ouverture 1,575.42 spot 1,578.16 σ/min 0.036% → P(Up) modèle 0.73 (brut 0.94, marché 0.52) | pas d'avantage suffisant (-0.193 sur Up à 0.92)"
   ],
   "halted": false,
   "last_report": "2026-12-26",
