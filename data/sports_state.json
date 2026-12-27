@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-27": 201
+  "2026-12-27": 204
  },
  "log": [
-  "2026-12-26T03:52:10Z foot : 116 matchs Polymarket, 559 Pinnacle, 113 appari\u00e9s, 11 pistes",
   "2026-12-26T04:02:10Z foot : 117 matchs Polymarket, 559 Pinnacle, 113 appari\u00e9s, 11 pistes",
   "2026-12-26T04:12:09Z foot : 117 matchs Polymarket, 559 Pinnacle, 113 appari\u00e9s, 10 pistes",
   "2026-12-26T04:16:53Z nba : 8 matchs Polymarket, 8 Pinnacle, 7 appari\u00e9s, 0 pistes",
@@ -1836,14 +1835,15 @@
   "2026-12-27T10:37:24Z foot : 52 matchs Polymarket, 459 Pinnacle, 46 appari\u00e9s, 6 pistes",
   "2026-12-27T10:47:24Z foot : 49 matchs Polymarket, 459 Pinnacle, 43 appari\u00e9s, 6 pistes",
   "2026-12-27T10:57:23Z foot : 49 matchs Polymarket, 458 Pinnacle, 43 appari\u00e9s, 6 pistes",
-  "2026-12-27T11:07:24Z foot : 49 matchs Polymarket, 452 Pinnacle, 43 appari\u00e9s, 6 pistes"
+  "2026-12-27T11:07:24Z foot : 49 matchs Polymarket, 452 Pinnacle, 43 appari\u00e9s, 6 pistes",
+  "2026-12-27T11:17:42Z foot : 59 matchs Polymarket, 452 Pinnacle, 53 appari\u00e9s, 6 pistes"
  ],
- "last_scan": "2026-12-27T11:07:17Z",
+ "last_scan": "2026-12-27T11:17:33Z",
  "odds_remaining": 300,
  "odds_used": 200,
  "watch": {
   "foot": {
-   "at": "2026-12-27T11:07:24Z",
+   "at": "2026-12-27T11:17:42Z",
    "games": [
     {
      "slug": "aus-syd-mac-2026-12-28",
@@ -1854,7 +1854,7 @@
      "ligue": "Australia - A League",
      "pm": {
       "home": 0.515,
-      "draw": 0.255,
+      "draw": 0.25,
       "away": 0.235
      },
      "pin": {
@@ -1864,7 +1864,7 @@
      },
      "edge": {
       "home": -0.0183,
-      "draw": -0.0128,
+      "draw": -0.0077,
       "away": -0.0048
      },
      "tok": {
@@ -2727,17 +2727,17 @@
      "pm": {
       "home": 0.245,
       "draw": 0.31,
-      "away": 0.45
+      "away": 0.445
      },
      "pin": {
-      "home": 0.2475,
-      "draw": 0.3079,
-      "away": 0.4447
+      "home": 0.247,
+      "draw": 0.3102,
+      "away": 0.4429
      },
      "edge": {
-      "home": -0.0068,
-      "draw": -0.0128,
-      "away": -0.0177
+      "home": -0.0073,
+      "draw": -0.0105,
+      "away": -0.0145
      },
      "tok": {
       "home": "1135408684408054879879910297105115983483584733194085095453809182711975247872",
@@ -2772,8 +2772,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.375,
-        "under": 0.625
+        "over": 0.365,
+        "under": 0.635
        },
        "pin": {},
        "edge": {},
@@ -2878,14 +2878,14 @@
       "away": 0.115
      },
      "pin": {
-      "home": 0.7085,
-      "draw": 0.1689,
-      "away": 0.1226
+      "home": 0.7076,
+      "draw": 0.1692,
+      "away": 0.1232
      },
      "edge": {
-      "home": -0.0167,
-      "draw": -0.003,
-      "away": 0.0025
+      "home": -0.0176,
+      "draw": -0.0027,
+      "away": 0.0031
      },
      "tok": {
       "home": "983039749643332007857986542538757888224466252123009993139575428888307695616",
@@ -2910,12 +2910,12 @@
         "away": 0.515
        },
        "pin": {
-        "home": 0.4907,
-        "away": 0.5093
+        "home": 0.4884,
+        "away": 0.5116
        },
        "edge": {
-        "home": -0.0068,
-        "away": -0.0182
+        "home": -0.0091,
+        "away": -0.0159
        },
        "mid": "7953018",
        "tok": {
@@ -2930,12 +2930,12 @@
         "under": 0.525
        },
        "pin": {
-        "over": 0.4762,
-        "under": 0.5238
+        "over": 0.475,
+        "under": 0.525
        },
        "edge": {
-        "over": -0.0113,
-        "under": -0.0137
+        "over": -0.0125,
+        "under": -0.0125
        },
        "mid": "7953031",
        "tok": {
@@ -3238,7 +3238,7 @@
      "ligue": "England - National League",
      "pm": {
       "home": 0.415,
-      "draw": 0.24,
+      "draw": 0.245,
       "away": 0.335
      },
      "pin": {
@@ -3248,7 +3248,7 @@
      },
      "edge": {
       "home": -0.0104,
-      "draw": 0.0014,
+      "draw": -0.0038,
       "away": -0.0133
      },
      "tok": {
@@ -3374,7 +3374,7 @@
      "ligue": "England - National League",
      "pm": {
       "home": 0.24,
-      "draw": 0.25,
+      "draw": 0.255,
       "away": 0.51
      },
      "pin": {
@@ -3384,7 +3384,7 @@
      },
      "edge": {
       "home": -0.0085,
-      "draw": -0.0031,
+      "draw": -0.0082,
       "away": -0.0194
      },
      "tok": {
@@ -3570,80 +3570,6 @@
      }
     },
     {
-     "slug": "itsb-mod-pal-2026-12-27",
-     "match": "Modena FC 2018 vs. Palermo FC",
-     "t1": "Modena FC 2018",
-     "t2": "Palermo FC",
-     "start": "2026-12-27T11:30:00Z",
-     "ligue": "Italy - Serie B",
-     "pm": {
-      "home": 0.415,
-      "draw": 0.305,
-      "away": 0.275
-     },
-     "pin": {
-      "home": 0.4128,
-      "draw": 0.2994,
-      "away": 0.2878
-     },
-     "edge": {
-      "home": -0.0144,
-      "draw": -0.0162,
-      "away": 0.0029
-     },
-     "tok": {
-      "home": "1264653175128129383478896423292291905279442493637235709032861175475179880448",
-      "draw": "1264653175128129383478896423292291905279442493637235709032861175475179880704",
-      "away": "1264653175128129383478896423292291905279442493637235709032861175475179880960"
-     },
-     "mid": {
-      "home": "8008012",
-      "draw": "8008013",
-      "away": "8008014"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.205,
-        "away": 0.795
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8017018",
-       "tok": {
-        "home": "476229990181733193087493041869965764333993310544579390615353390545105846272",
-        "away": "476229990181733193087493041869965764333993310544579390615353390545105846273"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {
-        "over": 0.5183,
-        "under": 0.4817
-       },
-       "edge": {
-        "over": -0.0192,
-        "under": -0.0058
-       },
-       "mid": "8017030",
-       "tok": {
-        "over": "782529584550046266861136673992638480006360622226558439658099163415013490688",
-        "under": "782529584550046266861136673992638480006360622226558439658099163415013490689"
-       }
-      }
-     }
-    },
-    {
      "slug": "scop-hmi-hib-2026-12-27",
      "match": "Heart of Midlothian FC vs. Hibernian FC",
      "t1": "Heart of Midlothian FC",
@@ -3676,8 +3602,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.37,
-        "away": 0.63
+        "home": 0.375,
+        "away": 0.625
        },
        "pin": {},
        "edge": {},
@@ -3690,8 +3616,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.585,
-        "under": 0.415
+        "over": 0.605,
+        "under": 0.395
        },
        "pin": {},
        "edge": {},
@@ -3784,14 +3710,14 @@
       "away": 0.215
      },
      "pin": {
-      "home": 0.5305,
-      "draw": 0.2503,
-      "away": 0.2192
+      "home": 0.5321,
+      "draw": 0.2508,
+      "away": 0.2171
      },
      "edge": {
-      "home": -0.017,
-      "draw": -0.0142,
-      "away": -0.0042
+      "home": -0.0154,
+      "draw": -0.0137,
+      "away": -0.0063
      },
      "tok": {
       "home": "1003875504908591384470994350982673559445919728242401584491483865249929494528",
@@ -3852,14 +3778,14 @@
       "away": 0.125
      },
      "pin": {
-      "home": 0.6681,
-      "draw": 0.2017,
-      "away": 0.1302
+      "home": 0.6689,
+      "draw": 0.2013,
+      "away": 0.1298
      },
      "edge": {
-      "home": -0.0179,
-      "draw": -0.0114,
-      "away": -0.0002
+      "home": -0.0171,
+      "draw": -0.0119,
+      "away": -0.0006
      },
      "tok": {
       "home": "1081487813929141343927417006639076758513680132343389418162440791055117844480",
@@ -3920,14 +3846,14 @@
       "away": 0.235
      },
      "pin": {
-      "home": 0.4917,
-      "draw": 0.2655,
-      "away": 0.2429
+      "home": 0.4895,
+      "draw": 0.2663,
+      "away": 0.2442
      },
      "edge": {
-      "home": -0.0158,
-      "draw": -0.0093,
-      "away": -0.0011
+      "home": -0.018,
+      "draw": -0.0084,
+      "away": 0.0002
      },
      "tok": {
       "home": "998874653259475732270925934824120658106569598806748560362444680976364732416",
@@ -3988,14 +3914,14 @@
       "away": 0.255
      },
      "pin": {
-      "home": 0.431,
-      "draw": 0.3069,
-      "away": 0.2621
+      "home": 0.4344,
+      "draw": 0.3066,
+      "away": 0.259
      },
      "edge": {
-      "home": -0.0163,
-      "draw": -0.0087,
-      "away": -0.0024
+      "home": -0.0129,
+      "draw": -0.009,
+      "away": -0.0055
      },
      "tok": {
       "home": "1053260387042018140842313212909684368616804819703132983441446904884623310848",
@@ -4121,7 +4047,7 @@
      "pm": {
       "home": 0.275,
       "draw": 0.355,
-      "away": 0.375
+      "away": 0.38
      },
      "pin": {
       "home": 0.2605,
@@ -4131,7 +4057,7 @@
      "edge": {
       "home": -0.0245,
       "draw": 0.004,
-      "away": -0.0177
+      "away": -0.0227
      },
      "tok": {
       "home": "917901048950931542537705379878112929426079190887560936741350841640502165504",
@@ -4532,14 +4458,14 @@
       "away": 0.095
      },
      "pin": {
-      "home": 0.7026,
-      "draw": 0.1859,
-      "away": 0.1116
+      "home": 0.7028,
+      "draw": 0.1858,
+      "away": 0.1114
      },
      "edge": {
-      "home": -0.0422,
-      "draw": 0.0037,
-      "away": 0.0123
+      "home": -0.0419,
+      "draw": 0.0036,
+      "away": 0.0121
      },
      "tok": {
       "home": "906877918167171806265075005903475226254183243644888235974103413427659603968",
@@ -4564,12 +4490,12 @@
         "away": 0.525
        },
        "pin": {
-        "home": 0.4799,
-        "away": 0.5201
+        "home": 0.4812,
+        "away": 0.5189
        },
        "edge": {
-        "home": -0.0076,
-        "away": -0.0174
+        "home": -0.0063,
+        "away": -0.0186
        },
        "mid": "8016625",
        "tok": {
@@ -4867,7 +4793,7 @@
      "pm": {
       "home": 0.355,
       "draw": 0.325,
-      "away": 0.32
+      "away": 0.325
      },
      "pin": {
       "home": 0.356,
@@ -4877,7 +4803,7 @@
      "edge": {
       "home": -0.0105,
       "draw": -0.0183,
-      "away": -0.0045
+      "away": -0.0096
      },
      "tok": {
       "home": "1049520449366152521814698634764506075810931542206269806293360759936122880000",
@@ -4994,7 +4920,7 @@
      "ligue": "Indonesia - Super League",
      "pm": {
       "home": 0.3,
-      "draw": 0.25,
+      "draw": 0.255,
       "away": 0.445
      },
      "pin": {
@@ -5004,7 +4930,7 @@
      },
      "edge": {
       "home": -0.0101,
-      "draw": -0.0027,
+      "draw": -0.0078,
       "away": -0.0144
      },
      "tok": {
@@ -5054,74 +4980,6 @@
      }
     },
     {
-     "slug": "tha1-sis-pat-2026-12-27",
-     "match": "Sisaket United FC vs. Pattani FC",
-     "t1": "Sisaket United FC",
-     "t2": "Pattani FC",
-     "start": "2026-12-27T11:30:00Z",
-     "ligue": "Thailand - League 1",
-     "pm": {
-      "home": 0.615,
-      "draw": 0.225,
-      "away": 0.165
-     },
-     "pin": {
-      "home": 0.6077,
-      "draw": 0.2204,
-      "away": 0.1719
-     },
-     "edge": {
-      "home": -0.0191,
-      "draw": -0.0133,
-      "away": 0.0
-     },
-     "tok": {
-      "home": "1063994719903935173987466054877151332032710737027574525881628186837348515840",
-      "draw": "1063994719903935173987466054877151332032710737027574525881628186837348516096",
-      "away": "1063994719903935173987466054877151332032710737027574525881628186837348516352"
-     },
-     "mid": {
-      "home": "8051679",
-      "draw": "8051680",
-      "away": "8051681"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.365,
-        "away": 0.635
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8052786",
-       "tok": {
-        "home": "608864013212032882603783988478079000144960511134902165856988830953369501696",
-        "away": "608864013212032882603783988478079000144960511134902165856988830953369501697"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.575,
-        "under": 0.425
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8052799",
-       "tok": {
-        "over": "519865889267641332938806556155079958044090148009145998320886301615139586048",
-        "under": "519865889267641332938806556155079958044090148009145998320886301615139586049"
-       }
-      }
-     }
-    },
-    {
      "slug": "tha1-pau-lam-2026-12-27",
      "match": "BG Pathum United vs. Lamphun Warriors FC",
      "t1": "BG Pathum United",
@@ -5134,14 +4992,14 @@
       "away": 0.185
      },
      "pin": {
-      "home": 0.563,
-      "draw": 0.2395,
-      "away": 0.1975
+      "home": 0.5639,
+      "draw": 0.2392,
+      "away": 0.1969
      },
      "edge": {
-      "home": -0.0242,
-      "draw": -0.0147,
-      "away": 0.005
+      "home": -0.0233,
+      "draw": -0.015,
+      "away": 0.0043
      },
      "tok": {
       "home": "1248316391000172221001627721945422664729224476599565096486732913451087167488",
@@ -5188,6 +5046,186 @@
        }
       }
      }
+    },
+    {
+     "slug": "nls-tot-far-2026-12-28",
+     "match": "AFC Totton vs. Farnborough FC",
+     "t1": "AFC Totton",
+     "t2": "Farnborough FC",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-bil-cc-2026-12-28",
+     "match": "Billericay Town vs. Chelmsford City",
+     "t1": "Billericay Town",
+     "t2": "Chelmsford City",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-bra-fol-2026-12-28",
+     "match": "Braintree Town FC vs. Folkestone Invicta",
+     "t1": "Braintree Town FC",
+     "t2": "Folkestone Invicta",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-che-slo-2026-12-28",
+     "match": "Chesham United vs. Slough Town",
+     "t1": "Chesham United",
+     "t2": "Slough Town",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-dag-mai-2026-12-28",
+     "match": "Dagenham and Redbridge FC vs. Maidstone United FC",
+     "t1": "Dagenham and Redbridge FC",
+     "t2": "Maidstone United FC",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-dov-ebb-2026-12-28",
+     "match": "Dover Athletic FC vs. Ebbsfleet United FC",
+     "t1": "Dover Athletic FC",
+     "t2": "Ebbsfleet United FC",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-ft-dor-2026-12-28",
+     "match": "Farnham Town vs. Dorking Wanderers",
+     "t1": "Farnham Town",
+     "t2": "Dorking Wanderers",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-ham-hht-2026-12-28",
+     "match": "Hampton & Richmond Borough vs. Hemel Hempstead Town",
+     "t1": "Hampton & Richmond Borough",
+     "t2": "Hemel Hempstead Town",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-hfc-ton-2026-12-28",
+     "match": "Horsham FC vs. Tonbridge Angels",
+     "t1": "Horsham FC",
+     "t2": "Tonbridge Angels",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-mu-wal-2026-12-28",
+     "match": "Maidenhead United FC vs. Walton and Hersham FC",
+     "t1": "Maidenhead United FC",
+     "t2": "Walton and Hersham FC",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-tor-sal-2026-12-28",
+     "match": "Torquay United vs. Salisbury FC",
+     "t1": "Torquay United",
+     "t2": "Salisbury FC",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
+    },
+    {
+     "slug": "nls-wsm-tru-2026-12-28",
+     "match": "Weston-super-Mare vs. Truro City",
+     "t1": "Weston-super-Mare",
+     "t2": "Truro City",
+     "start": "2026-12-28T15:00:00Z",
+     "ligue": "England - National League South",
+     "pm": {},
+     "pin": {},
+     "edge": {},
+     "tok": {},
+     "mid": {},
+     "rate": {},
+     "lines": {}
     }
    ]
   },
@@ -5918,7 +5956,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-27T11:07:17Z",
+  "pinnfeed": "2026-12-27T11:17:33Z",
   "oddsapi": "2026-12-27T10:18:17Z"
  },
  "combo_bankroll": 94.3196,
@@ -7011,7 +7049,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-27T11:07:17Z",
+ "combo_try": "2026-12-27T11:17:33Z",
  "lab": {
   "open": [
    {
@@ -8575,7 +8613,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-27T11:07:17Z",
+  "last_watch": "2026-12-27T11:17:33Z",
   "last_totals": "2026-12-27T11:02:17Z",
   "bilan": {
    "laliga_outsiders": {
