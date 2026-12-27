@@ -1634,11 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-27": 288
+  "2026-12-27": 291
  },
  "log": [
-  "2026-12-26T08:32:25Z foot : 127 matchs Polymarket, 574 Pinnacle, 120 appari\u00e9s, 10 pistes",
-  "2026-12-26T08:42:24Z foot : 127 matchs Polymarket, 573 Pinnacle, 120 appari\u00e9s, 11 pistes",
   "2026-12-26T08:52:27Z foot : 127 matchs Polymarket, 573 Pinnacle, 120 appari\u00e9s, 12 pistes",
   "2026-12-26T09:02:26Z foot : 127 matchs Polymarket, 576 Pinnacle, 120 appari\u00e9s, 11 pistes",
   "2026-12-26T09:12:26Z foot : 127 matchs Polymarket, 577 Pinnacle, 120 appari\u00e9s, 11 pistes",
@@ -1836,14 +1834,16 @@
   "2026-12-27T15:27:41Z foot : 44 matchs Polymarket, 428 Pinnacle, 40 appari\u00e9s, 4 pistes",
   "2026-12-27T15:37:41Z foot : 44 matchs Polymarket, 426 Pinnacle, 40 appari\u00e9s, 4 pistes",
   "2026-12-27T15:47:41Z foot : 43 matchs Polymarket, 427 Pinnacle, 40 appari\u00e9s, 4 pistes",
-  "2026-12-27T15:57:41Z foot : 43 matchs Polymarket, 427 Pinnacle, 40 appari\u00e9s, 4 pistes"
+  "2026-12-27T15:57:41Z foot : 43 matchs Polymarket, 427 Pinnacle, 40 appari\u00e9s, 4 pistes",
+  "2026-12-27T16:06:33Z LABO PERDU Serie B \u2013 moins de 2,5 buts : FC S\u00fcdtirol vs. Carrarese Calcio -1.00 $",
+  "2026-12-27T16:07:40Z foot : 42 matchs Polymarket, 422 Pinnacle, 39 appari\u00e9s, 4 pistes"
  ],
- "last_scan": "2026-12-27T15:57:33Z",
+ "last_scan": "2026-12-27T16:07:33Z",
  "odds_remaining": 299,
  "odds_used": 201,
  "watch": {
   "foot": {
-   "at": "2026-12-27T15:57:41Z",
+   "at": "2026-12-27T16:07:40Z",
    "games": [
     {
      "slug": "aus-syd-mac-2026-12-28",
@@ -1926,14 +1926,14 @@
       "away": 0.255
      },
      "pin": {
-      "home": 0.4936,
-      "draw": 0.2532,
-      "away": 0.2532
+      "home": 0.4939,
+      "draw": 0.2527,
+      "away": 0.2534
      },
      "edge": {
-      "home": -0.0139,
-      "draw": -0.0113,
-      "away": -0.0113
+      "home": -0.0136,
+      "draw": -0.0118,
+      "away": -0.0111
      },
      "tok": {
       "home": "1200399828837118405056838557272773747992783766496166398665077218257802362880",
@@ -1968,8 +1968,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.595,
-        "under": 0.405
+        "over": 0.605,
+        "under": 0.395
        },
        "pin": {},
        "edge": {},
@@ -1990,18 +1990,18 @@
      "ligue": "England - Premier League",
      "pm": {
       "home": 0.105,
-      "draw": 0.195,
+      "draw": 0.185,
       "away": 0.705
      },
      "pin": {
-      "home": 0.1116,
-      "draw": 0.193,
-      "away": 0.6953
+      "home": 0.1084,
+      "draw": 0.1878,
+      "away": 0.7037
      },
      "edge": {
-      "home": 0.0019,
-      "draw": -0.0098,
-      "away": -0.0201
+      "home": -0.0013,
+      "draw": -0.0047,
+      "away": -0.0117
      },
      "tok": {
       "home": "1326496644523141207073729577492564624836469972637674421400272723650881257472",
@@ -2178,18 +2178,18 @@
      "ligue": "Portugal - Primeira Liga",
      "pm": {
       "home": 0.195,
-      "draw": 0.245,
+      "draw": 0.255,
       "away": 0.555
      },
      "pin": {
-      "home": 0.2003,
-      "draw": 0.255,
-      "away": 0.5447
+      "home": 0.188,
+      "draw": 0.249,
+      "away": 0.563
      },
      "edge": {
-      "home": -0.0026,
-      "draw": 0.0008,
-      "away": -0.0226
+      "home": -0.0148,
+      "draw": -0.0155,
+      "away": -0.0044
      },
      "tok": {
       "home": "968770489090208531565107220932631461416571361592114018626889158537424928768",
@@ -2228,12 +2228,12 @@
         "under": 0.485
        },
        "pin": {
-        "over": 0.4978,
-        "under": 0.5022
+        "over": 0.5044,
+        "under": 0.4955
        },
        "edge": {
-        "over": -0.0297,
-        "under": 0.0047
+        "over": -0.0231,
+        "under": -0.002
        },
        "mid": "7961325",
        "tok": {
@@ -2319,19 +2319,19 @@
      "start": "2026-12-27T17:30:00Z",
      "ligue": "Belgium - Pro League",
      "pm": {
-      "home": 0.595,
+      "home": 0.585,
       "draw": 0.235,
       "away": 0.175
      },
      "pin": {
-      "home": 0.5773,
-      "draw": 0.2331,
-      "away": 0.1897
+      "home": 0.579,
+      "draw": 0.232,
+      "away": 0.189
      },
      "edge": {
-      "home": -0.0298,
-      "draw": -0.0109,
-      "away": 0.0075
+      "home": -0.0181,
+      "draw": -0.012,
+      "away": 0.0068
      },
      "tok": {
       "home": "1281971223634645920036892624109736031034841124077212627868504993802487857152",
@@ -2389,17 +2389,17 @@
      "pm": {
       "home": 0.305,
       "draw": 0.275,
-      "away": 0.415
+      "away": 0.425
      },
      "pin": {
-      "home": 0.3024,
-      "draw": 0.2773,
-      "away": 0.4202
+      "home": 0.3019,
+      "draw": 0.2768,
+      "away": 0.4213
      },
      "edge": {
-      "home": -0.0132,
-      "draw": -0.0076,
-      "away": -0.0069
+      "home": -0.0137,
+      "draw": -0.0081,
+      "away": -0.0159
      },
      "tok": {
       "home": "1345299788385536955608092442136282791693273252172143320543613707670161195008",
@@ -2461,19 +2461,19 @@
      "start": "2026-12-27T20:00:00Z",
      "ligue": "Morocco - Botola Pro",
      "pm": {
-      "home": 0.2,
+      "home": 0.195,
       "draw": 0.295,
-      "away": 0.505
+      "away": 0.515
      },
      "pin": {
-      "home": 0.2109,
-      "draw": 0.2827,
-      "away": 0.5064
+      "home": 0.2032,
+      "draw": 0.2788,
+      "away": 0.518
      },
      "edge": {
-      "home": 0.0029,
-      "draw": -0.0227,
-      "away": -0.0111
+      "home": 0.0004,
+      "draw": -0.0266,
+      "away": -0.0095
      },
      "tok": {
       "home": "1135408684408054879879910297105115983483584733194085095453809182711975247872",
@@ -2531,7 +2531,7 @@
      "pm": {
       "home": 0.885,
       "draw": 0.085,
-      "away": 0.036
+      "away": 0.0365
      },
      "pin": {
       "home": 0.8541,
@@ -2541,7 +2541,7 @@
      "edge": {
       "home": -0.036,
       "draw": 0.0067,
-      "away": 0.0126
+      "away": 0.0121
      },
      "tok": {
       "home": "1345978237114782712779707342849217609388601806393530296463041370309854756864",
@@ -3226,80 +3226,6 @@
      }
     },
     {
-     "slug": "itsb-ces-pis-2026-12-27",
-     "match": "Cesena FC vs. Pisa SC",
-     "t1": "Cesena FC",
-     "t2": "Pisa SC",
-     "start": "2026-12-27T16:15:00Z",
-     "ligue": "Italy - Serie B",
-     "pm": {
-      "home": 0.335,
-      "draw": 0.295,
-      "away": 0.365
-     },
-     "pin": {
-      "home": 0.3392,
-      "draw": 0.2975,
-      "away": 0.3633
-     },
-     "edge": {
-      "home": -0.007,
-      "draw": -0.0078,
-      "away": -0.0133
-     },
-     "tok": {
-      "home": "1132703676138321088658564160909258721769191014551932471378034386827833507840",
-      "draw": "1132703676138321088658564160909258721769191014551932471378034386827833508096",
-      "away": "1132703676138321088658564160909258721769191014551932471378034386827833508352"
-     },
-     "mid": {
-      "home": "8013063",
-      "draw": "8013064",
-      "away": "8013065"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.15,
-        "away": 0.85
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8016759",
-       "tok": {
-        "home": "602782359214011079057107154945624001365591568320935573399010126423843143680",
-        "away": "602782359214011079057107154945624001365591568320935573399010126423843143681"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.515,
-        "under": 0.485
-       },
-       "pin": {
-        "over": 0.5171,
-        "under": 0.4829
-       },
-       "edge": {
-        "over": -0.0104,
-        "under": -0.0146
-       },
-       "mid": "8016771",
-       "tok": {
-        "over": "475880241308361369616478965274847465756023715099869071894229238986204774400",
-        "under": "475880241308361369616478965274847465756023715099869071894229238986204774401"
-       }
-      }
-     }
-    },
-    {
      "slug": "egy1-pyf-zas-2026-12-27",
      "match": "Pyramids FC vs. Zamalek SC",
      "t1": "Pyramids FC",
@@ -3307,19 +3233,19 @@
      "start": "2026-12-27T18:00:00Z",
      "ligue": "Egypt - Premier League",
      "pm": {
-      "home": 0.59,
+      "home": 0.595,
       "draw": 0.265,
-      "away": 0.155
+      "away": 0.15
      },
      "pin": {
-      "home": 0.5799,
-      "draw": 0.2621,
-      "away": 0.158
+      "home": 0.5823,
+      "draw": 0.2633,
+      "away": 0.1545
      },
      "edge": {
-      "home": -0.0222,
-      "draw": -0.0126,
-      "away": -0.0036
+      "home": -0.0248,
+      "draw": -0.0115,
+      "away": -0.0019
      },
      "tok": {
       "home": "1081373617159118149017258470856638192750955042186538081855385122772845854720",
@@ -3408,8 +3334,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.19,
-        "away": 0.81
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -3448,14 +3374,14 @@
       "away": 0.355
      },
      "pin": {
-      "home": 0.3183,
-      "draw": 0.3247,
-      "away": 0.3569
+      "home": 0.3172,
+      "draw": 0.3246,
+      "away": 0.3582
      },
      "edge": {
-      "home": -0.0176,
-      "draw": -0.0112,
-      "away": -0.0095
+      "home": -0.0188,
+      "draw": -0.0113,
+      "away": -0.0083
      },
      "tok": {
       "home": "1060393873754583671396811686335521404011401232048762047393319937540270063616",
@@ -3512,8 +3438,8 @@
      "ligue": "clf-games",
      "pm": {
       "home": 0.49,
-      "draw": 0.5,
-      "away": 0.5
+      "draw": 0.49,
+      "away": 0.49
      },
      "pin": {},
      "edge": {},
@@ -4168,8 +4094,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.61,
-        "under": 0.39
+        "over": 0.605,
+        "under": 0.395
        },
        "pin": {},
        "edge": {},
@@ -4432,8 +4358,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.27,
-        "away": 0.73
+        "home": 0.275,
+        "away": 0.725
        },
        "pin": {},
        "edge": {},
@@ -5570,7 +5496,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-27T15:57:33Z",
+  "pinnfeed": "2026-12-27T16:07:33Z",
   "oddsapi": "2026-12-27T13:18:33Z"
  },
  "combo_bankroll": 94.3196,
@@ -6663,30 +6589,9 @@
    ]
   }
  ],
- "combo_try": "2026-12-27T15:57:33Z",
+ "combo_try": "2026-12-27T16:07:33Z",
  "lab": {
   "open": [
-   {
-    "id": "L67",
-    "strategie": "serieb_under25",
-    "slug": "itsb-sud-car-2026-12-27-more-markets",
-    "match": "FC S\u00fcdtirol vs. Carrarese Calcio",
-    "ligue": "Serie B",
-    "coup_envoi": "2026-12-27T14:00:00Z",
-    "selection": "Moins de 2,5 buts",
-    "token": "892154939061713683389926334652542874098789014571785009037378594625418166273",
-    "marche": "8016808",
-    "prix": 0.58,
-    "cout_part": 0.5922,
-    "parts": 1.6887,
-    "mise": 1.0,
-    "proba_pinnacle": null,
-    "ecart_pinnacle": null,
-    "ouvert_le": "2026-12-26T00:26:41Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L68",
     "strategie": "serieb_under25",
@@ -8221,13 +8126,34 @@
     "statut": "gagn\u00e9",
     "gain": 0.9901,
     "regle_le": "2026-12-27T14:01:33Z"
+   },
+   {
+    "id": "L67",
+    "strategie": "serieb_under25",
+    "slug": "itsb-sud-car-2026-12-27-more-markets",
+    "match": "FC S\u00fcdtirol vs. Carrarese Calcio",
+    "ligue": "Serie B",
+    "coup_envoi": "2026-12-27T14:00:00Z",
+    "selection": "Moins de 2,5 buts",
+    "token": "892154939061713683389926334652542874098789014571785009037378594625418166273",
+    "marche": "8016808",
+    "prix": 0.58,
+    "cout_part": 0.5922,
+    "parts": 1.6887,
+    "mise": 1.0,
+    "proba_pinnacle": null,
+    "ecart_pinnacle": null,
+    "ouvert_le": "2026-12-26T00:26:41Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2026-12-27T16:06:33Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-27T15:57:33Z",
+  "last_watch": "2026-12-27T16:07:33Z",
   "last_totals": "2026-12-27T16:02:34Z",
   "bilan": {
    "laliga_outsiders": {
@@ -8241,9 +8167,9 @@
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
     "paris": 60,
-    "regles": 52,
+    "regles": 53,
     "gagnes": 27,
-    "gain": -1.02,
+    "gain": -2.02,
     "ecart_moyen": -0.024
    }
   }
