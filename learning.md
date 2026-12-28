@@ -94,3 +94,14 @@ Le bot ajoute ici un bilan chiffré chaque lundi. Toi, tu écris la leçon en un
   - Côté Up : 46 paris, réussite 37 %
   - Côté Down : 53 paris, réussite 30 %
 - Leçon de la semaine : _à compléter (une seule règle, un seul changement testé)_
+
+### Semaine 2026-W53 (bilan automatique)
+
+- Paris réglés : 108 — réussite 34 %
+- Gain net : -16.69 $ — ROI -7.3 % par dollar misé
+- Capital : 19.39 $
+  - BTC : 57 paris, +12.75 $
+  - ETH : 51 paris, -29.44 $
+  - Côté Up : 65 paris, réussite 26 %
+  - Côté Down : 43 paris, réussite 47 %
+- Leçon de la semaine : _à compléter (une seule règle, un seul changement testé)_
