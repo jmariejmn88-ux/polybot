@@ -1634,10 +1634,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-28": 348
+  "2026-12-28": 351
  },
  "log": [
-  "2026-12-27T13:37:42Z foot : 55 matchs Polymarket, 434 Pinnacle, 51 appari\u00e9s, 5 pistes",
   "2026-12-27T13:47:41Z foot : 47 matchs Polymarket, 435 Pinnacle, 43 appari\u00e9s, 5 pistes",
   "2026-12-27T13:57:41Z foot : 47 matchs Polymarket, 435 Pinnacle, 43 appari\u00e9s, 5 pistes",
   "2026-12-27T14:01:33Z LABO GAGN\u00c9 Serie B \u2013 moins de 2,5 buts : Modena FC 2018 vs. Palermo FC +0.99 $",
@@ -1836,14 +1835,15 @@
   "2026-12-28T19:05:23Z foot : 62 matchs Polymarket, 381 Pinnacle, 61 appari\u00e9s, 6 pistes",
   "2026-12-28T19:15:22Z foot : 62 matchs Polymarket, 381 Pinnacle, 61 appari\u00e9s, 6 pistes",
   "2026-12-28T19:20:15Z nba : 4 matchs Polymarket, 4 Pinnacle, 4 appari\u00e9s, 0 pistes",
-  "2026-12-28T19:25:22Z foot : 62 matchs Polymarket, 381 Pinnacle, 61 appari\u00e9s, 6 pistes"
+  "2026-12-28T19:25:22Z foot : 62 matchs Polymarket, 381 Pinnacle, 61 appari\u00e9s, 6 pistes",
+  "2026-12-28T19:35:21Z foot : 62 matchs Polymarket, 381 Pinnacle, 61 appari\u00e9s, 9 pistes"
  ],
- "last_scan": "2026-12-28T19:25:14Z",
+ "last_scan": "2026-12-28T19:35:14Z",
  "odds_remaining": 289,
  "odds_used": 211,
  "watch": {
   "foot": {
-   "at": "2026-12-28T19:25:22Z",
+   "at": "2026-12-28T19:35:21Z",
    "games": [
     {
      "slug": "aus-vic-wel-2026-12-29",
@@ -1929,7 +1929,7 @@
      "pm": {
       "home": 0.885,
       "draw": 0.085,
-      "away": 0.0305
+      "away": 0.0295
      },
      "pin": {
       "home": 0.8636,
@@ -1939,7 +1939,7 @@
      "edge": {
       "home": -0.0265,
       "draw": 0.003,
-      "away": 0.0125
+      "away": 0.0135
      },
      "tok": {
       "home": "1345978237114782712779707342849217609388601806393530296463041370309854756864",
@@ -2064,18 +2064,18 @@
      "ligue": "England - Premier League",
      "pm": {
       "home": 0.325,
-      "draw": 0.275,
+      "draw": 0.285,
       "away": 0.395
      },
      "pin": {
-      "home": 0.3302,
-      "draw": 0.2847,
-      "away": 0.3852
+      "home": 0.3264,
+      "draw": 0.2843,
+      "away": 0.3893
      },
      "edge": {
-      "home": -0.0058,
-      "draw": -0.0003,
-      "away": -0.0218
+      "home": -0.0096,
+      "draw": -0.0109,
+      "away": -0.0176
      },
      "tok": {
       "home": "1065837461615838619062571336532349901378433266517198050883962525074363252736",
@@ -2278,14 +2278,14 @@
       "away": 0.605
      },
      "pin": {
-      "home": 0.1852,
-      "draw": 0.2172,
-      "away": 0.5976
+      "home": 0.1877,
+      "draw": 0.2187,
+      "away": 0.5935
      },
      "edge": {
-      "home": 0.0029,
-      "draw": -0.0165,
-      "away": -0.0193
+      "home": 0.0055,
+      "draw": -0.015,
+      "away": -0.0234
      },
      "tok": {
       "home": "1227926172852894338120792445718144657819956027063781591504502559086051590144",
@@ -2346,14 +2346,14 @@
       "away": 0.415
      },
      "pin": {
-      "home": 0.3217,
-      "draw": 0.2713,
-      "away": 0.407
+      "home": 0.3227,
+      "draw": 0.2705,
+      "away": 0.4068
      },
      "edge": {
-      "home": -0.0041,
-      "draw": -0.0085,
-      "away": -0.0202
+      "home": -0.0031,
+      "draw": -0.0094,
+      "away": -0.0203
      },
      "tok": {
       "home": "939707949242027950146145586295344910543682451609699560241396026544085794816",
@@ -2409,7 +2409,7 @@
      "start": "2026-12-29T17:30:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.42,
+      "home": 0.425,
       "draw": 0.285,
       "away": 0.295
      },
@@ -2419,7 +2419,7 @@
       "away": 0.3143
      },
      "edge": {
-      "home": -0.0163,
+      "home": -0.0213,
       "draw": -0.0254,
       "away": 0.0089
      },
@@ -2699,7 +2699,7 @@
      "start": "2026-12-29T19:45:00Z",
      "ligue": "England - League 2",
      "pm": {
-      "home": 0.48,
+      "home": 0.485,
       "draw": 0.275,
       "away": 0.25
      },
@@ -2709,7 +2709,7 @@
       "away": 0.256
      },
      "edge": {
-      "home": -0.0168,
+      "home": -0.0218,
       "draw": -0.0166,
       "away": -0.0034
      },
@@ -3189,7 +3189,7 @@
      "pm": {
       "home": 0.265,
       "draw": 0.255,
-      "away": 0.485
+      "away": 0.475
      },
      "pin": {
       "home": 0.2753,
@@ -3199,7 +3199,7 @@
      "edge": {
       "home": 0.0006,
       "draw": -0.0107,
-      "away": -0.0266
+      "away": -0.0166
      },
      "tok": {
       "home": "1163830678001470872657743418042119314845866867000798898176701139527053344768",
@@ -3547,7 +3547,7 @@
      "pm": {
       "home": 0.22,
       "draw": 0.24,
-      "away": 0.54
+      "away": 0.545
      },
      "pin": {
       "home": 0.2285,
@@ -3557,7 +3557,7 @@
      "edge": {
       "home": -0.0001,
       "draw": 0.0007,
-      "away": -0.0307
+      "away": -0.0357
      },
      "tok": {
       "home": "1235484169069161136901132503683092888381742351586662928514763951810447147008",
@@ -3646,8 +3646,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.305,
+        "away": 0.695
        },
        "pin": {},
        "edge": {},
@@ -4087,7 +4087,7 @@
      "start": "2026-12-29T19:45:00Z",
      "ligue": "England - League 1",
      "pm": {
-      "home": 0.25,
+      "home": 0.255,
       "draw": 0.245,
       "away": 0.505
      },
@@ -4097,7 +4097,7 @@
       "away": 0.4988
      },
      "edge": {
-      "home": -0.0031,
+      "home": -0.0083,
       "draw": -0.0093,
       "away": -0.0187
      },
@@ -4298,7 +4298,7 @@
      "ligue": "England - League 1",
      "pm": {
       "home": 0.455,
-      "draw": 0.28,
+      "draw": 0.285,
       "away": 0.265
      },
      "pin": {
@@ -4308,7 +4308,7 @@
      },
      "edge": {
       "home": -0.0131,
-      "draw": -0.0067,
+      "draw": -0.0118,
       "away": -0.0125
      },
      "tok": {
@@ -4373,7 +4373,7 @@
      "pm": {
       "home": 0.165,
       "draw": 0.205,
-      "away": 0.625
+      "away": 0.63
      },
      "pin": {
       "home": 0.1802,
@@ -4383,7 +4383,7 @@
      "edge": {
       "home": 0.0083,
       "draw": -0.0109,
-      "away": -0.0191
+      "away": -0.0241
      },
      "tok": {
       "home": "1281549709823074962458391985080452634460501549932028591657541748873744089088",
@@ -5213,19 +5213,19 @@
      "start": "2026-12-29T19:45:00Z",
      "ligue": "England - Championship",
      "pm": {
-      "home": 0.705,
-      "draw": 0.195,
-      "away": 0.105
+      "home": 0.695,
+      "draw": 0.205,
+      "away": 0.115
      },
      "pin": {
-      "home": 0.6849,
-      "draw": 0.198,
-      "away": 0.1171
+      "home": 0.6615,
+      "draw": 0.2063,
+      "away": 0.1322
      },
      "edge": {
-      "home": -0.0305,
-      "draw": -0.0049,
-      "away": 0.0074
+      "home": -0.0441,
+      "draw": -0.0068,
+      "away": 0.0121
      },
      "tok": {
       "home": "1099911096338032047641840898228093783707105155669339133151760514353247289344",
@@ -5628,7 +5628,7 @@
      "start": "2026-12-29T19:45:00Z",
      "ligue": "Northern Ireland - Premiership",
      "pm": {
-      "home": 0.4,
+      "home": 0.405,
       "draw": 0.245,
       "away": 0.36
      },
@@ -5638,7 +5638,7 @@
       "away": 0.3556
      },
      "edge": {
-      "home": -0.0144,
+      "home": -0.0194,
       "draw": -0.0075,
       "away": -0.0159
      },
@@ -6081,7 +6081,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-28T19:25:14Z",
+  "pinnfeed": "2026-12-28T19:35:14Z",
   "oddsapi": "2026-12-28T19:20:14Z"
  },
  "combo_bankroll": 97.3279,
@@ -7219,7 +7219,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-28T19:25:14Z",
+ "combo_try": "2026-12-28T19:35:14Z",
  "lab": {
   "open": [],
   "closed": [
@@ -8782,8 +8782,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-28T19:25:14Z",
-  "last_totals": "2026-12-28T19:06:14Z",
+  "last_watch": "2026-12-28T19:35:14Z",
+  "last_totals": "2026-12-28T19:36:14Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
