@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-28 04:26:18 UTC_
+_Mis à jour : 2026-12-28 04:27:43 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,9 +36,6 @@ _Mis à jour : 2026-12-28 04:26:18 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-28 04:20:18 UTC  BTC ouverture 48,400.33 spot 48,260.02 σ/min 0.062% → P(Up) modèle 0.27 (brut 0.06, marché 0.47) | pas d'avantage suffisant (-0.189 sur Down à 0.92)
-2026-12-28 04:20:18 UTC  ETH ouverture 1,559.13 spot 1,553.13 σ/min 0.065% → P(Up) modèle 0.24 (brut 0.03, marché 0.45) | pas d'avantage suffisant (aucun prix)
-2026-12-28 04:21:17 UTC  — exécution — MODE : PAPER
 2026-12-28 04:21:18 UTC  BTC ouverture 48,400.33 spot 48,260.00 σ/min 0.062% → P(Up) modèle 0.07 (brut 0.05, marché 0.08) | pas d'avantage suffisant (-0.006 sur Down à 0.94)
 2026-12-28 04:21:18 UTC  ETH ouverture 1,559.13 spot 1,552.73 σ/min 0.065% → P(Up) modèle 0.03 (brut 0.03, marché 0.03) | pas d'avantage suffisant (aucun prix)
 2026-12-28 04:22:17 UTC  — exécution — MODE : PAPER
@@ -56,4 +53,7 @@ _Mis à jour : 2026-12-28 04:26:18 UTC_
 2026-12-28 04:26:17 UTC  — exécution — MODE : PAPER
 2026-12-28 04:26:18 UTC  BTC ouverture 48,400.33 spot 48,250.99 σ/min 0.062% → P(Up) modèle 0.03 (brut 0.03, marché 0.03) | pas d'avantage suffisant (aucun prix)
 2026-12-28 04:26:18 UTC  ETH ouverture 1,559.13 spot 1,554.01 σ/min 0.062% → P(Up) modèle 0.03 (brut 0.03, marché 0.02) | pas d'avantage suffisant (aucun prix)
+2026-12-28 04:27:42 UTC  — exécution — MODE : PAPER
+2026-12-28 04:27:43 UTC  BTC ouverture 48,400.33 spot 48,243.61 σ/min 0.059% → P(Up) modèle 0.02 (brut 0.03, marché 0.02) | pas d'avantage suffisant (aucun prix)
+2026-12-28 04:27:43 UTC  ETH ouverture 1,559.13 spot 1,554.23 σ/min 0.060% → P(Up) modèle 0.02 (brut 0.03, marché 0.01) | pas d'avantage suffisant (aucun prix)
 ```
