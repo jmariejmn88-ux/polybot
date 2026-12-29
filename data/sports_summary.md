@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-29T16:47:22Z
+Mis à jour : 2026-12-29T16:53:37Z
 
-- Bankroll disponible : **50.32 $** (départ 100 $)
-- En jeu : 2 pari(s), 3.30 $
+- Bankroll disponible : **48.32 $** (départ 100 $)
+- En jeu : 3 pari(s), 5.30 $
 - Réglés : 72 (gagnés 17, perdus 55)
 - Résultat réel : **-46.38 $** (ROI -31.1%)
 - Résultat « attendu » selon Pinnacle : +24.84 $
@@ -16,6 +16,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
+| Rangers FC vs. Dundee FC (2026-12-30T19:45) | Rangers FC — NON | 0.14 | 18% | 2.00 $ |
 
 ## 15 derniers résultats
 
@@ -37,5 +38,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 297 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 300 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 282 / 500
