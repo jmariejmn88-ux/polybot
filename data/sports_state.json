@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-29": 357
+  "2026-12-29": 360
  },
  "log": [
-  "2026-12-29T09:22:13Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T09:22:13Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-29T09:32:13Z foot : 89 matchs Polymarket, 425 Pinnacle, 83 appari\u00e9s, 8 pistes",
   "2026-12-29T09:32:13Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T09:32:14Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T09:42:13Z foot : 89 matchs Polymarket, 427 Pinnacle, 83 appari\u00e9s, 7 pistes",
@@ -1880,14 +1877,17 @@
   "2026-12-29T20:03:34Z foot : 33 matchs Polymarket, 358 Pinnacle, 27 appari\u00e9s, 9 pistes",
   "2026-12-29T20:03:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T20:03:34Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-29T20:03:34Z PARI foot Central Coast Mariners FC vs. Melbourne City FC / Central Coast Mariners FC \u2014 OUI @ 0.190 (Pinnacle 26.9%, avantage +7.1%) mise 2.00 $"
+  "2026-12-29T20:03:34Z PARI foot Central Coast Mariners FC vs. Melbourne City FC / Central Coast Mariners FC \u2014 OUI @ 0.190 (Pinnacle 26.9%, avantage +7.1%) mise 2.00 $",
+  "2026-12-29T20:13:34Z foot : 33 matchs Polymarket, 399 Pinnacle, 26 appari\u00e9s, 7 pistes",
+  "2026-12-29T20:13:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-29T20:13:34Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-29T20:03:22Z",
+ "last_scan": "2026-12-29T20:13:22Z",
  "odds_remaining": 281,
  "odds_used": 219,
  "watch": {
   "foot": {
-   "at": "2026-12-29T20:03:34Z",
+   "at": "2026-12-29T20:13:34Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -1964,80 +1964,6 @@
      }
     },
     {
-     "slug": "aus-ccm-mct-2026-12-31",
-     "match": "Central Coast Mariners FC vs. Melbourne City FC",
-     "t1": "Central Coast Mariners FC",
-     "t2": "Melbourne City FC",
-     "start": "2026-12-31T08:00:00Z",
-     "ligue": "Australia - A League Women",
-     "pm": {
-      "home": 0.185,
-      "draw": 0.225,
-      "away": 0.585
-     },
-     "pin": {
-      "home": 0.2686,
-      "draw": 0.2521,
-      "away": 0.4793
-     },
-     "edge": {
-      "home": 0.0761,
-      "draw": 0.0183,
-      "away": -0.1178
-     },
-     "tok": {
-      "home": "1348783746456002938474655688314157521294801983724658731157442800966103465984",
-      "draw": "1348783746456002938474655688314157521294801983724658731157442800966103466240",
-      "away": "1348783746456002938474655688314157521294801983724658731157442800966103466496"
-     },
-     "mid": {
-      "home": "7890272",
-      "draw": "7890273",
-      "away": "7890274"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.06,
-        "away": 0.94
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7906410",
-       "tok": {
-        "home": "872396425829243552773177952463831303197797223277953355622982780431540158464",
-        "away": "872396425829243552773177952463831303197797223277953355622982780431540158465"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.565,
-        "under": 0.435
-       },
-       "pin": {
-        "over": 0.5181,
-        "under": 0.4819
-       },
-       "edge": {
-        "over": -0.0592,
-        "under": 0.0346
-       },
-       "mid": "7906422",
-       "tok": {
-        "over": "547948656264978425776377623232328913757812844593376356261685088927187206144",
-        "under": "547948656264978425776377623232328913757812844593376356261685088927187206145"
-       }
-      }
-     }
-    },
-    {
      "slug": "por-ben-spo-2026-12-29",
      "match": "Sport Lisboa e Benfica vs. Sporting CP",
      "t1": "Sport Lisboa e Benfica",
@@ -2050,14 +1976,14 @@
       "away": 0.185
      },
      "pin": {
-      "home": 0.5804,
+      "home": 0.5818,
       "draw": 0.2388,
-      "away": 0.1808
+      "away": 0.1794
      },
      "edge": {
-      "home": -0.0168,
-      "draw": -0.0051,
-      "away": -0.0117
+      "home": -0.0154,
+      "draw": -0.0052,
+      "away": -0.0131
      },
      "tok": {
       "home": "1038323199792090453802254072123001715086527943439351347841336301028789714944",
@@ -2078,8 +2004,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.335,
-        "away": 0.665
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -2092,8 +2018,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.615,
-        "under": 0.385
+        "over": 0.625,
+        "under": 0.375
        },
        "pin": {},
        "edge": {},
@@ -2737,7 +2663,7 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.135,
+      "home": 0.125,
       "draw": 0.215,
       "away": 0.665
      },
@@ -2747,7 +2673,7 @@
       "away": 0.6465
      },
      "edge": {
-      "home": 0.0006,
+      "home": 0.0109,
       "draw": -0.0114,
       "away": -0.0296
      },
@@ -2811,7 +2737,7 @@
      "start": "2026-12-30T18:30:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.505,
+      "home": 0.5,
       "draw": 0.235,
       "away": 0.265
      },
@@ -2821,7 +2747,7 @@
       "away": 0.2641
      },
      "edge": {
-      "home": -0.0174,
+      "home": -0.0124,
       "draw": -0.0081,
       "away": -0.0107
      },
@@ -2844,8 +2770,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.285,
-        "away": 0.715
+        "home": 0.29,
+        "away": 0.71
        },
        "pin": {},
        "edge": {},
@@ -2879,9 +2805,9 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.445,
-      "draw": 0.26,
-      "away": 0.28
+      "home": 0.44,
+      "draw": 0.265,
+      "away": 0.275
      },
      "pin": {},
      "edge": {},
@@ -2904,8 +2830,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.22,
-        "away": 0.78
+        "home": 0.225,
+        "away": 0.775
        },
        "pin": {},
        "edge": {},
@@ -3546,14 +3472,14 @@
       "away": 0.205
      },
      "pin": {
-      "home": 0.5625,
-      "draw": 0.2311,
-      "away": 0.2063
+      "home": 0.5579,
+      "draw": 0.2324,
+      "away": 0.2096
      },
      "edge": {
-      "home": -0.0147,
-      "draw": -0.0129,
-      "away": -0.0068
+      "home": -0.0193,
+      "draw": -0.0116,
+      "away": -0.0035
      },
      "tok": {
       "home": "965368131266462047110852863055396122965607337265086926774346079892542586880",
@@ -3642,8 +3568,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.16,
-        "away": 0.84
+        "home": 0.165,
+        "away": 0.835
        },
        "pin": {},
        "edge": {},
@@ -3702,8 +3628,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.08,
-        "away": 0.92
+        "home": 0.075,
+        "away": 0.925
        },
        "pin": {},
        "edge": {},
@@ -3739,7 +3665,7 @@
      "pm": {
       "home": 0.325,
       "draw": 0.305,
-      "away": 0.365
+      "away": 0.37
      },
      "pin": {
       "home": 0.3212,
@@ -3749,7 +3675,7 @@
      "edge": {
       "home": -0.0147,
       "draw": -0.0041,
-      "away": -0.0093
+      "away": -0.0144
      },
      "tok": {
       "home": "963504147900194109337123358215923029313001019965791627049607737103400042496",
@@ -4640,7 +4566,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-29T20:03:22Z",
+  "pinnfeed": "2026-12-29T20:13:22Z",
   "oddsapi": "2026-12-29T19:21:22Z"
  },
  "combo_bankroll": 97.3279,
@@ -5778,7 +5704,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-29T20:03:22Z",
+ "combo_try": "2026-12-29T20:13:22Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7341,8 +7267,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-29T20:03:22Z",
-  "last_totals": "2026-12-29T19:45:22Z",
+  "last_watch": "2026-12-29T20:13:22Z",
+  "last_totals": "2026-12-29T20:15:22Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
