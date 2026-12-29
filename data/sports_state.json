@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-29": 414
+  "2026-12-29": 417
  },
  "log": [
-  "2026-12-29T12:33:12Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T12:33:12Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-29T12:43:13Z foot : 88 matchs Polymarket, 416 Pinnacle, 82 appari\u00e9s, 11 pistes",
   "2026-12-29T12:43:14Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T12:43:14Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T12:53:17Z foot : 88 matchs Polymarket, 415 Pinnacle, 82 appari\u00e9s, 10 pistes",
@@ -1880,14 +1877,17 @@
   "2026-12-29T23:04:09Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T23:14:08Z foot : 33 matchs Polymarket, 403 Pinnacle, 25 appari\u00e9s, 6 pistes",
   "2026-12-29T23:14:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T23:14:09Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-29T23:14:09Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-29T23:24:08Z foot : 33 matchs Polymarket, 403 Pinnacle, 25 appari\u00e9s, 6 pistes",
+  "2026-12-29T23:24:08Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-29T23:24:08Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-29T23:14:00Z",
+ "last_scan": "2026-12-29T23:24:00Z",
  "odds_remaining": 280,
  "odds_used": 220,
  "watch": {
   "foot": {
-   "at": "2026-12-29T23:14:08Z",
+   "at": "2026-12-29T23:24:08Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -1899,7 +1899,7 @@
      "pm": {
       "home": 0.525,
       "draw": 0.255,
-      "away": 0.235
+      "away": 0.225
      },
      "pin": {
       "home": 0.2446,
@@ -1909,7 +1909,7 @@
      "edge": {
       "home": -0.2929,
       "draw": 0.0034,
-      "away": 0.2436
+      "away": 0.2538
      },
      "tok": {
       "home": "922948825395258658611533818727025645456208507508974205551324086394213629952",
@@ -3331,7 +3331,7 @@
      "start": "2026-12-30T19:45:00Z",
      "ligue": "Scotland - Premiership",
      "pm": {
-      "home": 0.435,
+      "home": 0.445,
       "draw": 0.255,
       "away": 0.305
      },
@@ -3341,7 +3341,7 @@
       "away": 0.3084
      },
      "edge": {
-      "home": -0.0124,
+      "home": -0.0225,
       "draw": -0.0078,
       "away": -0.0072
      },
@@ -3467,9 +3467,9 @@
      "start": "2026-12-31T11:00:00Z",
      "ligue": "soccer-ptc",
      "pm": {
-      "home": 0.3,
+      "home": 0.305,
       "draw": 0.275,
-      "away": 0.425
+      "away": 0.42
      },
      "pin": {},
      "edge": {},
@@ -3597,7 +3597,7 @@
      "pm": {
       "home": 0.275,
       "draw": 0.305,
-      "away": 0.425
+      "away": 0.43
      },
      "pin": {},
      "edge": {},
@@ -3927,7 +3927,7 @@
      "pm": {
       "home": 0.25,
       "draw": 0.275,
-      "away": 0.48
+      "away": 0.475
      },
      "pin": {
       "home": 0.2599,
@@ -3937,7 +3937,7 @@
      "edge": {
       "home": 0.0005,
       "draw": -0.0114,
-      "away": -0.026
+      "away": -0.021
      },
      "tok": {
       "home": "1290524317563799472850301875429825524476325569619564134479371701318976536576",
@@ -4558,7 +4558,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-29T23:14:00Z",
+  "pinnfeed": "2026-12-29T23:24:00Z",
   "oddsapi": "2026-12-29T22:22:00Z"
  },
  "combo_bankroll": 97.3279,
@@ -5696,7 +5696,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-29T23:14:00Z",
+ "combo_try": "2026-12-29T23:24:00Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7259,7 +7259,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-29T23:14:00Z",
+  "last_watch": "2026-12-29T23:24:00Z",
   "last_totals": "2026-12-29T23:16:00Z",
   "bilan": {
    "laliga_outsiders": {
