@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-29 00:21:29 UTC_
+_Mis à jour : 2026-12-29 00:27:27 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -38,24 +38,24 @@ _Mis à jour : 2026-12-29 00:21:29 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-29 00:16:27 UTC  — exécution — MODE : PAPER
-2026-12-29 00:16:27 UTC  BTC : 813s restantes, hors plage d'entrée
-2026-12-29 00:16:27 UTC  ETH : 813s restantes, hors plage d'entrée
-2026-12-29 00:17:27 UTC  — exécution — MODE : PAPER
-2026-12-29 00:17:27 UTC  BTC : 753s restantes, hors plage d'entrée
-2026-12-29 00:17:27 UTC  ETH : 753s restantes, hors plage d'entrée
-2026-12-29 00:18:27 UTC  — exécution — MODE : PAPER
-2026-12-29 00:18:27 UTC  ❌ PERDU Ethereum Up or Down - December 28, 7:00PM-7:15PM ET [Up] P&L -3.28 $ → capital 35.19 $
-2026-12-29 00:18:27 UTC  ❌ PERDU Bitcoin Up or Down - December 28, 7:00PM-7:15PM ET [Up] P&L -2.00 $ → capital 35.19 $
-2026-12-29 00:18:27 UTC  BTC : 693s restantes, hors plage d'entrée
-2026-12-29 00:18:27 UTC  ETH : 693s restantes, hors plage d'entrée
-2026-12-29 00:19:27 UTC  — exécution — MODE : PAPER
-2026-12-29 00:19:27 UTC  BTC : 633s restantes, hors plage d'entrée
-2026-12-29 00:19:27 UTC  ETH : 633s restantes, hors plage d'entrée
-2026-12-29 00:20:27 UTC  — exécution — MODE : PAPER
-2026-12-29 00:20:28 UTC  BTC ouverture 48,955.33 spot 48,913.11 σ/min 0.084% → P(Up) modèle 0.40 (brut 0.37, marché 0.42) | pas d'avantage suffisant (+0.039 sur Up à 0.34)
-2026-12-29 00:20:29 UTC  ETH ouverture 1,572.79 spot 1,570.94 σ/min 0.087% → P(Up) modèle 0.35 (brut 0.33, marché 0.37) | 🟢 ACHAT fictif 9.02 parts Up à 0.21 (coût 2.00 $, avantage +0.126, Kelly ¼ suggère 1.43 $) | baleines x0.45, funding typical
-2026-12-29 00:21:27 UTC  — exécution — MODE : PAPER
 2026-12-29 00:21:29 UTC  BTC ouverture 48,955.33 spot 48,900.25 σ/min 0.084% → P(Up) modèle 0.37 (brut 0.32, marché 0.42) | 🟢 ACHAT fictif 6.57 parts Up à 0.29 (coût 2.00 $, avantage +0.066, Kelly ¼ suggère 0.79 $) | baleines x0.81, funding bottom 25%
 2026-12-29 00:21:29 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:22:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:22:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:22:27 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:23:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:23:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:23:27 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:24:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:24:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:24:27 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:25:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:25:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:25:27 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:26:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:26:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:26:27 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-29 00:27:27 UTC  — exécution — MODE : PAPER
+2026-12-29 00:27:27 UTC  BTC : déjà positionné sur cette fenêtre
+2026-12-29 00:27:27 UTC  ETH : déjà positionné sur cette fenêtre
 ```
