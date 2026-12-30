@@ -1,9 +1,9 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-30T13:39:48Z
+Mis à jour : 2026-12-30T13:43:57Z
 
-- Bankroll disponible : **46.32 $** (départ 100 $)
-- En jeu : 4 pari(s), 7.30 $
+- Bankroll disponible : **44.26 $** (départ 100 $)
+- En jeu : 5 pari(s), 9.36 $
 - Réglés : 72 (gagnés 17, perdus 55)
 - Résultat réel : **-46.38 $** (ROI -31.1%)
 - Résultat « attendu » selon Pinnacle : +24.84 $
@@ -18,6 +18,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | Rangers FC vs. Dundee FC (2026-12-30T19:45) | Rangers FC — NON | 0.14 | 18% | 2.00 $ |
 | Central Coast Mariners FC vs. Melbourne City FC (2026-12-31T08:00) | Central Coast Mariners FC — OUI | 0.19 | 27% | 2.00 $ |
+| Club Tijuana vs. FC Juarez (2026-12-30T18:00) | Club Tijuana — NON | 0.40 | 44% | 2.06 $ |
 
 ## 15 derniers résultats
 
@@ -39,5 +40,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 240 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 243 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 275 / 500
