@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-30T02:16:00Z
+Mis à jour : 2026-12-30T02:19:09Z
 
 - Bankroll disponible : **46.32 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.30 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 | CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 39 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 42 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 279 / 500
