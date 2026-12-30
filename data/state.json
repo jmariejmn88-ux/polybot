@@ -18699,12 +18699,6 @@
     }
   ],
   "log": [
-    "2026-12-30 00:50:00 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 00:50:00 UTC  ❌ PERDU Ethereum Up or Down - December 29, 7:30PM-7:45PM ET [Down] P&L -2.00 $ → capital 21.11 $",
-    "2026-12-30 00:50:01 UTC  BTC ouverture 48,129.44 spot 48,062.28 σ/min 0.046% → P(Up) modèle 0.31 (brut 0.16, marché 0.47) | 🟢 ACHAT fictif 8.25 parts Up à 0.23 (coût 2.00 $, avantage +0.069, Kelly ¼ suggère 0.48 $) | baleines x0.97, funding typical",
-    "2026-12-30 00:50:02 UTC  ETH ouverture 1,541.05 spot 1,538.96 σ/min 0.049% → P(Up) modèle 0.16 (brut 0.18, marché 0.14) | pas d'avantage suffisant (-0.041 sur Down à 0.87)",
-    "2026-12-30 00:51:00 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 00:51:00 UTC  BTC : déjà positionné sur cette fenêtre",
     "2026-12-30 00:51:00 UTC  ETH ouverture 1,541.05 spot 1,539.08 σ/min 0.048% → P(Up) modèle 0.16 (brut 0.18, marché 0.14) | pas d'avantage suffisant (-0.031 sur Down à 0.86)",
     "2026-12-30 00:52:00 UTC  — exécution — MODE : PAPER",
     "2026-12-30 00:52:00 UTC  BTC : déjà positionné sur cette fenêtre",
@@ -18998,7 +18992,13 @@
     "2026-12-30 02:26:00 UTC  ETH : déjà positionné sur cette fenêtre",
     "2026-12-30 02:27:00 UTC  — exécution — MODE : PAPER",
     "2026-12-30 02:27:00 UTC  BTC ouverture 48,155.06 spot 48,306.04 σ/min 0.054% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)",
-    "2026-12-30 02:27:00 UTC  ETH : déjà positionné sur cette fenêtre"
+    "2026-12-30 02:27:00 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-30 02:28:00 UTC  — exécution — MODE : PAPER",
+    "2026-12-30 02:28:00 UTC  BTC ouverture 48,155.06 spot 48,354.26 σ/min 0.054% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-30 02:28:00 UTC  ETH : déjà positionné sur cette fenêtre",
+    "2026-12-30 02:29:00 UTC  — exécution — MODE : PAPER",
+    "2026-12-30 02:29:00 UTC  BTC : 60s restantes, hors plage d'entrée",
+    "2026-12-30 02:29:00 UTC  ETH : déjà positionné sur cette fenêtre"
   ],
   "halted": false,
   "last_report": "2026-12-29",

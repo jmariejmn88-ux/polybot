@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-30 02:27:00 UTC_
+_Mis à jour : 2026-12-30 02:29:00 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -37,12 +37,6 @@ _Mis à jour : 2026-12-30 02:27:00 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-30 02:21:00 UTC  BTC ouverture 48,155.06 spot 48,174.14 σ/min 0.053% → P(Up) modèle 0.62 (brut 0.60, marché 0.65) | pas d'avantage suffisant (+0.010 sur Down à 0.35)
-2026-12-30 02:21:02 UTC  ETH ouverture 1,539.81 spot 1,541.00 σ/min 0.053% → P(Up) modèle 0.64 (brut 0.69, marché 0.58) | 🟢 ACHAT fictif 6.80 parts Down à 0.28 (coût 2.00 $, avantage +0.067, Kelly ¼ suggère 0.79 $) | baleines x0.93, funding bottom 25%
-2026-12-30 02:22:00 UTC  — exécution — MODE : PAPER
-2026-12-30 02:22:00 UTC  BTC ouverture 48,155.06 spot 48,189.74 σ/min 0.053% → P(Up) modèle 0.67 (brut 0.69, marché 0.65) | pas d'avantage suffisant (+0.037 sur Down à 0.28)
-2026-12-30 02:22:00 UTC  ETH : déjà positionné sur cette fenêtre
-2026-12-30 02:23:00 UTC  — exécution — MODE : PAPER
 2026-12-30 02:23:00 UTC  BTC ouverture 48,155.06 spot 48,244.67 σ/min 0.054% → P(Up) modèle 0.78 (brut 0.91, marché 0.65) | pas d'avantage suffisant (-0.126 sur Up à 0.90)
 2026-12-30 02:23:00 UTC  ETH : déjà positionné sur cette fenêtre
 2026-12-30 02:24:00 UTC  — exécution — MODE : PAPER
@@ -57,4 +51,10 @@ _Mis à jour : 2026-12-30 02:27:00 UTC_
 2026-12-30 02:27:00 UTC  — exécution — MODE : PAPER
 2026-12-30 02:27:00 UTC  BTC ouverture 48,155.06 spot 48,306.04 σ/min 0.054% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
 2026-12-30 02:27:00 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-30 02:28:00 UTC  — exécution — MODE : PAPER
+2026-12-30 02:28:00 UTC  BTC ouverture 48,155.06 spot 48,354.26 σ/min 0.054% → P(Up) modèle 0.97 (brut 0.97, marché 0.98) | pas d'avantage suffisant (aucun prix)
+2026-12-30 02:28:00 UTC  ETH : déjà positionné sur cette fenêtre
+2026-12-30 02:29:00 UTC  — exécution — MODE : PAPER
+2026-12-30 02:29:00 UTC  BTC : 60s restantes, hors plage d'entrée
+2026-12-30 02:29:00 UTC  ETH : déjà positionné sur cette fenêtre
 ```

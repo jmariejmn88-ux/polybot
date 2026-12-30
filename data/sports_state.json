@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 42
+  "2026-12-30": 45
  },
  "log": [
-  "2026-12-29T15:43:34Z foot : 87 matchs Polymarket, 416 Pinnacle, 81 appari\u00e9s, 12 pistes",
-  "2026-12-29T15:43:35Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T15:43:35Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T15:53:34Z foot : 87 matchs Polymarket, 415 Pinnacle, 81 appari\u00e9s, 13 pistes",
   "2026-12-29T15:53:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T15:53:35Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1880,14 +1877,17 @@
   "2026-12-30T02:08:10Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T02:19:08Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 6 pistes",
   "2026-12-30T02:19:08Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-30T02:19:08Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-30T02:19:08Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T02:29:08Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 5 pistes",
+  "2026-12-30T02:29:08Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-30T02:29:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-30T02:19:00Z",
+ "last_scan": "2026-12-30T02:29:00Z",
  "odds_remaining": 279,
  "odds_used": 221,
  "watch": {
   "foot": {
-   "at": "2026-12-30T02:19:08Z",
+   "at": "2026-12-30T02:29:08Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -1899,7 +1899,7 @@
      "pm": {
       "home": 0.525,
       "draw": 0.255,
-      "away": 0.23
+      "away": 0.225
      },
      "pin": {
       "home": 0.2366,
@@ -1909,7 +1909,7 @@
      "edge": {
       "home": -0.3008,
       "draw": 0.0003,
-      "away": 0.2597
+      "away": 0.2649
      },
      "tok": {
       "home": "922948825395258658611533818727025645456208507508974205551324086394213629952",
@@ -2208,8 +2208,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.08,
-        "away": 0.92
+        "home": 0.075,
+        "away": 0.925
        },
        "pin": {},
        "edge": {},
@@ -2276,8 +2276,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.23,
-        "away": 0.77
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -2529,7 +2529,7 @@
      "pm": {
       "home": 0.26,
       "draw": 0.26,
-      "away": 0.485
+      "away": 0.48
      },
      "pin": {
       "home": 0.2613,
@@ -2539,7 +2539,7 @@
      "edge": {
       "home": -0.0083,
       "draw": -0.0112,
-      "away": -0.0172
+      "away": -0.0122
      },
      "tok": {
       "home": "1137801034912937539547214438959182266863257479439198124921053481683679969280",
@@ -2669,7 +2669,7 @@
      "start": "2026-12-30T18:30:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.505,
+      "home": 0.5,
       "draw": 0.235,
       "away": 0.26
      },
@@ -2679,7 +2679,7 @@
       "away": 0.262
      },
      "edge": {
-      "home": -0.015,
+      "home": -0.01,
       "draw": -0.0085,
       "away": -0.0076
      },
@@ -2737,8 +2737,8 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.44,
-      "draw": 0.25,
+      "home": 0.445,
+      "draw": 0.255,
       "away": 0.28
      },
      "pin": {},
@@ -2762,8 +2762,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.225,
-        "away": 0.775
+        "home": 0.22,
+        "away": 0.78
        },
        "pin": {},
        "edge": {},
@@ -2995,7 +2995,7 @@
      "pm": {
       "home": 0.69,
       "draw": 0.185,
-      "away": 0.12
+      "away": 0.125
      },
      "pin": {
       "home": 0.6787,
@@ -3005,7 +3005,7 @@
      "edge": {
       "home": -0.0219,
       "draw": -0.0045,
-      "away": 0.008
+      "away": 0.0028
      },
      "tok": {
       "home": "1143630912721895705737360759786229967973796660550920937383661099863311908864",
@@ -3198,18 +3198,18 @@
      "ligue": "Scotland - Premiership",
      "pm": {
       "home": 0.165,
-      "draw": 0.19,
+      "draw": 0.195,
       "away": 0.645
      },
      "pin": {
-      "home": 0.1706,
-      "draw": 0.2001,
-      "away": 0.6293
+      "home": 0.1701,
+      "draw": 0.1993,
+      "away": 0.6306
      },
      "edge": {
-      "home": -0.0013,
-      "draw": 0.0024,
-      "away": -0.0272
+      "home": -0.0018,
+      "draw": -0.0035,
+      "away": -0.0258
      },
      "tok": {
       "home": "1030529892199006169345606800450791238743169464667262590954716826579465404416",
@@ -3244,16 +3244,16 @@
       "total": {
        "line": 3.5,
        "pm": {
-        "over": 0.485,
-        "under": 0.515
+        "over": 0.49,
+        "under": 0.51
        },
        "pin": {
         "over": 0.4819,
         "under": 0.5181
        },
        "edge": {
-        "over": -0.0156,
-        "under": -0.0094
+        "over": -0.0206,
+        "under": -0.0044
        },
        "mid": "8064339",
        "tok": {
@@ -3469,7 +3469,7 @@
      "pm": {
       "home": 0.3,
       "draw": 0.275,
-      "away": 0.42
+      "away": 0.425
      },
      "pin": {},
      "edge": {},
@@ -3663,9 +3663,9 @@
      "start": "2026-12-30T16:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.265,
+      "home": 0.27,
       "draw": 0.31,
-      "away": 0.425
+      "away": 0.43
      },
      "pin": {},
      "edge": {},
@@ -3688,8 +3688,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.075,
-        "away": 0.925
+        "home": 0.08,
+        "away": 0.92
        },
        "pin": {},
        "edge": {},
@@ -3724,7 +3724,7 @@
      "ligue": "Morocco - Botola Pro",
      "pm": {
       "home": 0.32,
-      "draw": 0.305,
+      "draw": 0.315,
       "away": 0.37
      },
      "pin": {
@@ -3734,7 +3734,7 @@
      },
      "edge": {
       "home": -0.0132,
-      "draw": -0.0033,
+      "draw": -0.0135,
       "away": -0.0117
      },
      "tok": {
@@ -3838,8 +3838,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.33,
-        "under": 0.67
+        "over": 0.325,
+        "under": 0.675
        },
        "pin": {},
        "edge": {},
@@ -3859,9 +3859,9 @@
      "start": "2026-12-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.495,
+      "home": 0.5,
       "draw": 0.495,
-      "away": 0.495
+      "away": 0.5
      },
      "pin": {},
      "edge": {},
@@ -3884,8 +3884,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.48,
-        "away": 0.52
+        "home": 0.485,
+        "away": 0.515
        },
        "pin": {},
        "edge": {},
@@ -3919,7 +3919,7 @@
      "start": "2026-12-30T11:00:00Z",
      "ligue": "Thailand - League 1",
      "pm": {
-      "home": 0.725,
+      "home": 0.715,
       "draw": 0.185,
       "away": 0.095
      },
@@ -3929,7 +3929,7 @@
       "away": 0.116
      },
      "edge": {
-      "home": -0.0381,
+      "home": -0.0283,
       "draw": -0.0054,
       "away": 0.0167
      },
@@ -3987,19 +3987,19 @@
      "start": "2026-12-30T11:00:00Z",
      "ligue": "Thailand - League 1",
      "pm": {
-      "home": 0.245,
+      "home": 0.25,
       "draw": 0.275,
       "away": 0.475
      },
      "pin": {
-      "home": 0.2606,
-      "draw": 0.2752,
-      "away": 0.4642
+      "home": 0.2608,
+      "draw": 0.2746,
+      "away": 0.4646
      },
      "edge": {
-      "home": 0.0064,
-      "draw": -0.0097,
-      "away": -0.0233
+      "home": 0.0014,
+      "draw": -0.0103,
+      "away": -0.0229
      },
      "tok": {
       "home": "1290524317563799472850301875429825524476325569619564134479371701318976536576",
@@ -4034,16 +4034,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.485,
-        "under": 0.515
+        "over": 0.5,
+        "under": 0.5
        },
        "pin": {
-        "over": 0.5043,
-        "under": 0.4957
+        "over": 0.5064,
+        "under": 0.4936
        },
        "edge": {
-        "over": 0.0068,
-        "under": -0.0318
+        "over": -0.0061,
+        "under": -0.0189
        },
        "mid": "8112686",
        "tok": {
@@ -4387,7 +4387,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T02:19:00Z",
+  "pinnfeed": "2026-12-30T02:29:00Z",
   "oddsapi": "2026-12-30T01:22:01Z"
  },
  "combo_bankroll": 95.3279,
@@ -7193,7 +7193,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T02:19:00Z",
+  "last_watch": "2026-12-30T02:29:00Z",
   "last_totals": "2026-12-30T02:18:00Z",
   "bilan": {
    "laliga_outsiders": {
