@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 21
+  "2026-12-30": 24
  },
  "log": [
-  "2026-12-29T14:23:13Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-29T14:33:13Z foot : 89 matchs Polymarket, 417 Pinnacle, 83 appari\u00e9s, 11 pistes",
-  "2026-12-29T14:33:13Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T14:33:13Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T14:43:14Z foot : 89 matchs Polymarket, 417 Pinnacle, 83 appari\u00e9s, 11 pistes",
   "2026-12-29T14:43:14Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
@@ -1880,14 +1877,17 @@
   "2026-12-30T00:54:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T01:05:10Z foot : 33 matchs Polymarket, 408 Pinnacle, 25 appari\u00e9s, 7 pistes",
   "2026-12-30T01:05:10Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-30T01:05:10Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-30T01:05:10Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T01:16:08Z foot : 34 matchs Polymarket, 408 Pinnacle, 26 appari\u00e9s, 6 pistes",
+  "2026-12-30T01:16:08Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-30T01:16:08Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-30T01:05:01Z",
+ "last_scan": "2026-12-30T01:16:00Z",
  "odds_remaining": 280,
  "odds_used": 220,
  "watch": {
   "foot": {
-   "at": "2026-12-30T01:05:10Z",
+   "at": "2026-12-30T01:16:08Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -2018,8 +2018,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.525,
-        "under": 0.475
+        "over": 0.515,
+        "under": 0.485
        },
        "pin": {},
        "edge": {},
@@ -2595,7 +2595,7 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "Israel - Premier League",
      "pm": {
-      "home": 0.125,
+      "home": 0.135,
       "draw": 0.215,
       "away": 0.665
      },
@@ -2605,7 +2605,7 @@
       "away": 0.6465
      },
      "edge": {
-      "home": 0.0109,
+      "home": 0.0006,
       "draw": -0.0114,
       "away": -0.0296
      },
@@ -2628,8 +2628,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.033,
-        "away": 0.967
+        "home": 0.035,
+        "away": 0.965
        },
        "pin": {},
        "edge": {},
@@ -2995,7 +2995,7 @@
      "pm": {
       "home": 0.705,
       "draw": 0.185,
-      "away": 0.12
+      "away": 0.125
      },
      "pin": {
       "home": 0.6828,
@@ -3005,7 +3005,7 @@
      "edge": {
       "home": -0.0325,
       "draw": -0.0077,
-      "away": 0.0071
+      "away": 0.0019
      },
      "tok": {
       "home": "1143630912721895705737360759786229967973796660550920937383661099863311908864",
@@ -3040,8 +3040,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.605,
-        "under": 0.395
+        "over": 0.6,
+        "under": 0.4
        },
        "pin": {},
        "edge": {},
@@ -3520,6 +3520,74 @@
      }
     },
     {
+     "slug": "spl-ett-fay-2026-12-31",
+     "match": "Al Ettifaq Saudi Club vs. Al Fayha Saudi Club",
+     "t1": "Al Ettifaq Saudi Club",
+     "t2": "Al Fayha Saudi Club",
+     "start": "2026-12-31T13:10:00Z",
+     "ligue": "Saudi Arabia - Pro League",
+     "pm": {
+      "home": 0.5,
+      "draw": 0.25,
+      "away": 0.25
+     },
+     "pin": {
+      "home": 0.4934,
+      "draw": 0.2461,
+      "away": 0.2605
+     },
+     "edge": {
+      "home": -0.0191,
+      "draw": -0.0132,
+      "away": 0.0011
+     },
+     "tok": {
+      "home": "1180380085642093949128247187984504238022020444255589346141515821347690774528",
+      "draw": "1180380085642093949128247187984504238022020444255589346141515821347690774784",
+      "away": "1180380085642093949128247187984504238022020444255589346141515821347690775040"
+     },
+     "mid": {
+      "home": "8073676",
+      "draw": "8073677",
+      "away": "8073678"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.265,
+        "away": 0.735
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8083233",
+       "tok": {
+        "home": "532940410333414127589505330432299684284890125356213459492211645703207780352",
+        "away": "532940410333414127589505330432299684284890125356213459492211645703207780353"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.545,
+        "under": 0.455
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8083245",
+       "tok": {
+        "over": "831969468302298607968648565088891770049281474411083433053906157597284630528",
+        "under": "831969468302298607968648565088891770049281474411083433053906157597284630529"
+       }
+      }
+     }
+    },
+    {
      "slug": "nirl1-car-gle-2026-12-30",
      "match": "Carrick Rangers vs. Glentoran FC",
      "t1": "Carrick Rangers",
@@ -3597,7 +3665,7 @@
      "pm": {
       "home": 0.265,
       "draw": 0.31,
-      "away": 0.43
+      "away": 0.425
      },
      "pin": {},
      "edge": {},
@@ -3620,8 +3688,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.08,
-        "away": 0.92
+        "home": 0.075,
+        "away": 0.925
        },
        "pin": {},
        "edge": {},
@@ -4552,7 +4620,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T01:05:01Z",
+  "pinnfeed": "2026-12-30T01:16:00Z",
   "oddsapi": "2026-12-29T22:22:00Z"
  },
  "combo_bankroll": 95.3279,
@@ -7358,8 +7426,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T01:05:01Z",
-  "last_totals": "2026-12-30T00:46:00Z",
+  "last_watch": "2026-12-30T01:16:00Z",
+  "last_totals": "2026-12-30T01:16:09Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
