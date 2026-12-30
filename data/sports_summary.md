@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-30T22:10:19Z
+Mis à jour : 2026-12-30T22:16:19Z
 
 - Bankroll disponible : **44.26 $** (départ 100 $)
-- En jeu : 5 pari(s), 9.36 $
-- Réglés : 72 (gagnés 17, perdus 55)
-- Résultat réel : **-46.38 $** (ROI -31.1%)
-- Résultat « attendu » selon Pinnacle : +24.84 $
+- En jeu : 4 pari(s), 7.36 $
+- Réglés : 73 (gagnés 17, perdus 56)
+- Résultat réel : **-48.38 $** (ROI -32.0%)
+- Résultat « attendu » selon Pinnacle : +25.25 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,7 +16,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
-| Rangers FC vs. Dundee FC (2026-12-30T19:45) | Rangers FC — NON | 0.14 | 18% | 2.00 $ |
 | Central Coast Mariners FC vs. Melbourne City FC (2026-12-31T08:00) | Central Coast Mariners FC — OUI | 0.19 | 27% | 2.00 $ |
 | Club Tijuana vs. FC Juarez (2026-12-30T18:00) | Club Tijuana — NON | 0.40 | 44% | 2.06 $ |
 
@@ -24,6 +23,7 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Rangers FC vs. Dundee FC | Rangers FC — NON | perdu | -2.00 $ |
 | Venados vs. Club America | Club America — NON | perdu | -2.06 $ |
 | Maghreb AS de Fès vs. Moghreb Athletic Tétouan | Maghreb AS de Fès — NON | perdu | -2.00 $ |
 | US Castanet vs. Olympique de Marseille | Olympique de Marseille — NON | perdu | -2.00 $ |
@@ -38,7 +38,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
-| CA Pontarlier vs. AS Saint-Étienne | CA Pontarlier — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 393 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 396 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 273 / 500

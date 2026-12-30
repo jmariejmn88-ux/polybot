@@ -47,28 +47,6 @@
    "regle_le": ""
   },
   {
-   "id": "S179856321474",
-   "sport": "foot",
-   "ligue": "Scotland - Premiership",
-   "match": "Rangers FC vs. Dundee FC",
-   "evt": "scop-ran-dfc-2026-12-30",
-   "coup_envoi": "2026-12-30T19:45:00Z",
-   "selection": "Rangers FC \u2014 NON",
-   "token": "1177566429619834910411700148163369720880228280277137247716703417433673695233",
-   "marche": "8059684",
-   "prix": 0.14,
-   "cout_part": 0.146,
-   "parts": 13.6968,
-   "mise": 2.0,
-   "proba_pinnacle": 0.1762,
-   "avantage": 0.0302,
-   "kelly": 0.0088,
-   "ouvert_le": "2026-12-29T16:53:34Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
    "id": "S179857461475",
    "sport": "foot",
    "ligue": "Australia - A League Women",
@@ -1697,14 +1675,34 @@
    "statut": "perdu",
    "gain": -2.06,
    "regle_le": "2026-12-24T03:42:21Z"
+  },
+  {
+   "id": "S179856321474",
+   "sport": "foot",
+   "ligue": "Scotland - Premiership",
+   "match": "Rangers FC vs. Dundee FC",
+   "evt": "scop-ran-dfc-2026-12-30",
+   "coup_envoi": "2026-12-30T19:45:00Z",
+   "selection": "Rangers FC \u2014 NON",
+   "token": "1177566429619834910411700148163369720880228280277137247716703417433673695233",
+   "marche": "8059684",
+   "prix": 0.14,
+   "cout_part": 0.146,
+   "parts": 13.6968,
+   "mise": 2.0,
+   "proba_pinnacle": 0.1762,
+   "avantage": 0.0302,
+   "kelly": 0.0088,
+   "ouvert_le": "2026-12-29T16:53:34Z",
+   "statut": "perdu",
+   "gain": -2.0,
+   "regle_le": "2026-12-30T22:16:19Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 393
+  "2026-12-30": 396
  },
  "log": [
-  "2026-12-30T00:34:10Z foot : 33 matchs Polymarket, 404 Pinnacle, 25 appari\u00e9s, 8 pistes",
-  "2026-12-30T00:34:10Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-30T00:34:11Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T00:44:08Z foot : 33 matchs Polymarket, 405 Pinnacle, 25 appari\u00e9s, 7 pistes",
   "2026-12-30T00:44:08Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
@@ -1902,14 +1900,16 @@
   "2026-12-30T21:34:23Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T21:44:23Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T21:54:22Z foot : 8 matchs Polymarket, 404 Pinnacle, 7 appari\u00e9s, 0 pistes",
-  "2026-12-30T22:04:22Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes"
+  "2026-12-30T22:04:22Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
+  "2026-12-30T22:14:23Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
+  "2026-12-30T22:16:19Z PERDU Rangers FC vs. Dundee FC / Rangers FC \u2014 NON : -2.00 $ \u2192 bankroll 44.26 $"
  ],
- "last_scan": "2026-12-30T22:04:19Z",
+ "last_scan": "2026-12-30T22:14:19Z",
  "odds_remaining": 273,
  "odds_used": 227,
  "watch": {
   "foot": {
-   "at": "2026-12-30T22:04:22Z",
+   "at": "2026-12-30T22:14:23Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2102,8 +2102,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.405,
-        "under": 0.595
+        "over": 0.41,
+        "under": 0.59
        },
        "pin": {},
        "edge": {},
@@ -2766,7 +2766,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T22:04:19Z",
+  "pinnfeed": "2026-12-30T22:14:19Z",
   "oddsapi": "2026-12-30T19:24:05Z"
  },
  "combo_bankroll": 95.3279,
@@ -5571,7 +5571,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T22:04:19Z",
+  "last_watch": "2026-12-30T22:14:19Z",
   "last_totals": "2026-12-30T21:53:19Z",
   "bilan": {
    "laliga_outsiders": {
