@@ -1678,14 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-29": 426
+  "2026-12-30": 3
  },
  "log": [
-  "2026-12-29T13:13:13Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T13:13:14Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-29T13:21:01Z nba : 9 matchs Polymarket, 9 Pinnacle, 9 appari\u00e9s, 2 pistes",
-  "2026-12-29T13:23:17Z foot : 89 matchs Polymarket, 416 Pinnacle, 83 appari\u00e9s, 12 pistes",
-  "2026-12-29T13:23:17Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T13:23:17Z ignor\u00e9 (avantage 22% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T13:33:17Z foot : 89 matchs Polymarket, 416 Pinnacle, 83 appari\u00e9s, 12 pistes",
   "2026-12-29T13:33:17Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
@@ -1880,14 +1875,19 @@
   "2026-12-29T23:44:09Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T23:54:09Z foot : 33 matchs Polymarket, 403 Pinnacle, 25 appari\u00e9s, 7 pistes",
   "2026-12-29T23:54:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T23:54:09Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-29T23:54:09Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T00:04:09Z foot : 33 matchs Polymarket, 403 Pinnacle, 25 appari\u00e9s, 7 pistes",
+  "2026-12-30T00:04:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-30T00:04:10Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T00:04:12Z COMBO 2 matchs : Mavericks + Grizzlies \u2014 cote 6.42, pr\u00e9diction 18%, prix 0.156, avantage +18%, mise 1.00 $",
+  "2026-12-30T00:04:13Z COMBO 3 matchs : Mavericks + Liverpool FC + Grizzlies \u2014 cote 16.83, pr\u00e9diction 7%, prix 0.059, avantage +15%, mise 1.00 $"
  ],
- "last_scan": "2026-12-29T23:54:00Z",
+ "last_scan": "2026-12-30T00:04:00Z",
  "odds_remaining": 280,
  "odds_used": 220,
  "watch": {
   "foot": {
-   "at": "2026-12-29T23:54:09Z",
+   "at": "2026-12-30T00:04:09Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -2529,7 +2529,7 @@
      "pm": {
       "home": 0.26,
       "draw": 0.26,
-      "away": 0.485
+      "away": 0.48
      },
      "pin": {
       "home": 0.2613,
@@ -2539,7 +2539,7 @@
      "edge": {
       "home": -0.0083,
       "draw": -0.0112,
-      "away": -0.0172
+      "away": -0.0122
      },
      "tok": {
       "home": "1137801034912937539547214438959182266863257479439198124921053481683679969280",
@@ -2925,7 +2925,7 @@
      "start": "2026-12-30T20:15:00Z",
      "ligue": "Portugal - Liga 2",
      "pm": {
-      "home": 0.42,
+      "home": 0.415,
       "draw": 0.275,
       "away": 0.305
      },
@@ -2935,7 +2935,7 @@
       "away": 0.2984
      },
      "edge": {
-      "home": -0.0182,
+      "home": -0.0132,
       "draw": 0.0027,
       "away": -0.0172
      },
@@ -3467,9 +3467,9 @@
      "start": "2026-12-31T11:00:00Z",
      "ligue": "soccer-ptc",
      "pm": {
-      "home": 0.3,
+      "home": 0.305,
       "draw": 0.275,
-      "away": 0.42
+      "away": 0.425
      },
      "pin": {},
      "edge": {},
@@ -3596,8 +3596,8 @@
      "ligue": "morocco-1",
      "pm": {
       "home": 0.265,
-      "draw": 0.305,
-      "away": 0.435
+      "draw": 0.31,
+      "away": 0.425
      },
      "pin": {},
      "edge": {},
@@ -3620,8 +3620,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.08,
-        "away": 0.92
+        "home": 0.075,
+        "away": 0.925
        },
        "pin": {},
        "edge": {},
@@ -3770,8 +3770,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.325,
-        "under": 0.675
+        "over": 0.33,
+        "under": 0.67
        },
        "pin": {},
        "edge": {},
@@ -3791,7 +3791,7 @@
      "start": "2026-12-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.5,
+      "home": 0.495,
       "draw": 0.495,
       "away": 0.5
      },
@@ -4558,12 +4558,117 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-29T23:54:00Z",
+  "pinnfeed": "2026-12-30T00:04:00Z",
   "oddsapi": "2026-12-29T22:22:00Z"
  },
- "combo_bankroll": 97.3279,
+ "combo_bankroll": 95.3279,
  "combo_start": 100.0,
- "combos_open": [],
+ "combos_open": [
+  {
+   "id": "C23",
+   "n": 2,
+   "prix": 0.1557,
+   "cote": 6.42,
+   "prediction": 0.1832,
+   "ev": 0.1764,
+   "mise": 1.0,
+   "parts": 6.4228,
+   "gain_potentiel": 5.42,
+   "ouvert_le": "2026-12-30T00:04:12Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "nba-mia-dal-2026-12-29",
+     "match": "Heat vs. Mavericks",
+     "ligue": "NBA",
+     "start": "2026-12-30T01:00:00Z",
+     "role": "away",
+     "pick": "Mavericks",
+     "type": "victoire",
+     "token": "527394949350200082819320860826861657432026682499029754149279254443898961921",
+     "marche": "7830979",
+     "prix": 0.45,
+     "proba": 0.467,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-mem-2026-12-29",
+     "match": "Spurs vs. Grizzlies",
+     "ligue": "NBA",
+     "start": "2026-12-30T01:00:00Z",
+     "role": "away",
+     "pick": "Grizzlies",
+     "type": "victoire",
+     "token": "659876539090623486717849696710450947574906423635202918627555665725165142017",
+     "marche": "7830983",
+     "prix": 0.31,
+     "proba": 0.3922,
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C24",
+   "n": 3,
+   "prix": 0.0594,
+   "cote": 16.83,
+   "prediction": 0.0683,
+   "ev": 0.1497,
+   "mise": 1.0,
+   "parts": 16.8288,
+   "gain_potentiel": 15.83,
+   "ouvert_le": "2026-12-30T00:04:13Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "nba-mia-dal-2026-12-29",
+     "match": "Heat vs. Mavericks",
+     "ligue": "NBA",
+     "start": "2026-12-30T01:00:00Z",
+     "role": "away",
+     "pick": "Mavericks",
+     "type": "victoire",
+     "token": "527394949350200082819320860826861657432026682499029754149279254443898961921",
+     "marche": "7830979",
+     "prix": 0.45,
+     "proba": 0.467,
+     "resultat": null
+    },
+    {
+     "slug": "epl-ast-liv-2026-12-30",
+     "match": "Aston Villa FC vs. Liverpool FC",
+     "ligue": "England - Premier League",
+     "start": "2026-12-30T20:15:00Z",
+     "role": "away",
+     "pick": "Liverpool FC",
+     "type": "victoire",
+     "token": "1252925080554872703035542194822115848059114244512852445344885593455483421184",
+     "marche": "7991777",
+     "prix": 0.37,
+     "proba": 0.373,
+     "resultat": null
+    },
+    {
+     "slug": "nba-sas-mem-2026-12-29",
+     "match": "Spurs vs. Grizzlies",
+     "ligue": "NBA",
+     "start": "2026-12-30T01:00:00Z",
+     "role": "away",
+     "pick": "Grizzlies",
+     "type": "victoire",
+     "token": "659876539090623486717849696710450947574906423635202918627555665725165142017",
+     "marche": "7830983",
+     "prix": 0.31,
+     "proba": 0.3922,
+     "resultat": null
+    }
+   ]
+  }
+ ],
  "combos_closed": [
   {
    "id": "C3",
@@ -5696,7 +5801,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-29T23:54:00Z",
+ "combo_try": "2026-12-30T00:04:00Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7259,7 +7364,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-29T23:54:00Z",
+  "last_watch": "2026-12-30T00:04:00Z",
   "last_totals": "2026-12-29T23:46:00Z",
   "bilan": {
    "laliga_outsiders": {
