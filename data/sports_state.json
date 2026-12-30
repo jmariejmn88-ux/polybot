@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 45
+  "2026-12-30": 48
  },
  "log": [
-  "2026-12-29T15:53:34Z foot : 87 matchs Polymarket, 415 Pinnacle, 81 appari\u00e9s, 13 pistes",
-  "2026-12-29T15:53:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T15:53:35Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T16:03:34Z foot : 87 matchs Polymarket, 414 Pinnacle, 81 appari\u00e9s, 13 pistes",
   "2026-12-29T16:03:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T16:03:34Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1880,14 +1877,17 @@
   "2026-12-30T02:19:08Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T02:29:08Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 5 pistes",
   "2026-12-30T02:29:08Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-30T02:29:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-30T02:29:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T02:39:24Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 5 pistes",
+  "2026-12-30T02:39:24Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-30T02:39:24Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-30T02:29:00Z",
+ "last_scan": "2026-12-30T02:39:18Z",
  "odds_remaining": 279,
  "odds_used": 221,
  "watch": {
   "foot": {
-   "at": "2026-12-30T02:29:08Z",
+   "at": "2026-12-30T02:39:24Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -1897,9 +1897,9 @@
      "start": "2026-12-30T08:40:00Z",
      "ligue": "Australia - A League Women",
      "pm": {
-      "home": 0.525,
+      "home": 0.515,
       "draw": 0.255,
-      "away": 0.225
+      "away": 0.235
      },
      "pin": {
       "home": 0.2366,
@@ -1907,9 +1907,9 @@
       "away": 0.4986
      },
      "edge": {
-      "home": -0.3008,
+      "home": -0.2909,
       "draw": 0.0003,
-      "away": 0.2649
+      "away": 0.2546
      },
      "tok": {
       "home": "922948825395258658611533818727025645456208507508974205551324086394213629952",
@@ -1930,8 +1930,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.285,
-        "away": 0.715
+        "home": 0.27,
+        "away": 0.73
        },
        "pin": {},
        "edge": {},
@@ -1976,14 +1976,14 @@
       "away": 0.655
      },
      "pin": {
-      "home": 0.1462,
+      "home": 0.146,
       "draw": 0.2162,
-      "away": 0.6376
+      "away": 0.6378
      },
      "edge": {
-      "home": 0.0054,
-      "draw": -0.0073,
-      "away": -0.0287
+      "home": 0.0052,
+      "draw": -0.0072,
+      "away": -0.0285
      },
      "tok": {
       "home": "909804343802975889451868866623548222978166769485987854337268787258794704896",
@@ -2112,14 +2112,14 @@
       "away": 0.165
      },
      "pin": {
-      "home": 0.6063,
-      "draw": 0.214,
-      "away": 0.1798
+      "home": 0.6074,
+      "draw": 0.2129,
+      "away": 0.1797
      },
      "edge": {
-      "home": -0.0206,
-      "draw": -0.0095,
-      "away": 0.0079
+      "home": -0.0195,
+      "draw": -0.0105,
+      "away": 0.0078
      },
      "tok": {
       "home": "1102015065735551348579300139346973817710409995842778884700898918575120580608",
@@ -2737,7 +2737,7 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.445,
+      "home": 0.44,
       "draw": 0.255,
       "away": 0.28
      },
@@ -2762,8 +2762,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.22,
-        "away": 0.78
+        "home": 0.225,
+        "away": 0.775
        },
        "pin": {},
        "edge": {},
@@ -3061,7 +3061,7 @@
      "start": "2026-12-30T15:45:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.705,
+      "home": 0.7,
       "draw": 0.195,
       "away": 0.115
      },
@@ -3071,7 +3071,7 @@
       "away": 0.1366
      },
      "edge": {
-      "home": -0.0439,
+      "home": -0.039,
       "draw": -0.011,
       "away": 0.0166
      },
@@ -3198,7 +3198,7 @@
      "ligue": "Scotland - Premiership",
      "pm": {
       "home": 0.165,
-      "draw": 0.195,
+      "draw": 0.19,
       "away": 0.645
      },
      "pin": {
@@ -3208,7 +3208,7 @@
      },
      "edge": {
       "home": -0.0018,
-      "draw": -0.0035,
+      "draw": 0.0016,
       "away": -0.0258
      },
      "tok": {
@@ -3244,16 +3244,16 @@
       "total": {
        "line": 3.5,
        "pm": {
-        "over": 0.49,
-        "under": 0.51
+        "over": 0.485,
+        "under": 0.515
        },
        "pin": {
         "over": 0.4819,
         "under": 0.5181
        },
        "edge": {
-        "over": -0.0206,
-        "under": -0.0044
+        "over": -0.0156,
+        "under": -0.0094
        },
        "mid": "8064339",
        "tok": {
@@ -3467,9 +3467,9 @@
      "start": "2026-12-31T11:00:00Z",
      "ligue": "soccer-ptc",
      "pm": {
-      "home": 0.3,
+      "home": 0.305,
       "draw": 0.275,
-      "away": 0.425
+      "away": 0.42
      },
      "pin": {},
      "edge": {},
@@ -3665,7 +3665,7 @@
      "pm": {
       "home": 0.27,
       "draw": 0.31,
-      "away": 0.43
+      "away": 0.425
      },
      "pin": {},
      "edge": {},
@@ -3688,8 +3688,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.08,
-        "away": 0.92
+        "home": 0.09,
+        "away": 0.91
        },
        "pin": {},
        "edge": {},
@@ -3792,7 +3792,7 @@
      "ligue": "Morocco - Botola Pro",
      "pm": {
       "home": 0.26,
-      "draw": 0.335,
+      "draw": 0.33,
       "away": 0.415
      },
      "pin": {
@@ -3802,7 +3802,7 @@
      },
      "edge": {
       "home": -0.0062,
-      "draw": -0.0192,
+      "draw": -0.0142,
       "away": -0.0174
      },
      "tok": {
@@ -3838,8 +3838,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.325,
-        "under": 0.675
+        "over": 0.33,
+        "under": 0.67
        },
        "pin": {},
        "edge": {},
@@ -3859,7 +3859,7 @@
      "start": "2026-12-30T20:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.5,
+      "home": 0.495,
       "draw": 0.495,
       "away": 0.5
      },
@@ -3989,7 +3989,7 @@
      "pm": {
       "home": 0.25,
       "draw": 0.275,
-      "away": 0.475
+      "away": 0.48
      },
      "pin": {
       "home": 0.2608,
@@ -3999,7 +3999,7 @@
      "edge": {
       "home": 0.0014,
       "draw": -0.0103,
-      "away": -0.0229
+      "away": -0.0279
      },
      "tok": {
       "home": "1290524317563799472850301875429825524476325569619564134479371701318976536576",
@@ -4034,16 +4034,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.5,
-        "under": 0.5
+        "over": 0.505,
+        "under": 0.495
        },
        "pin": {
         "over": 0.5064,
         "under": 0.4936
        },
        "edge": {
-        "over": -0.0061,
-        "under": -0.0189
+        "over": -0.0111,
+        "under": -0.0139
        },
        "mid": "8112686",
        "tok": {
@@ -4387,7 +4387,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T02:29:00Z",
+  "pinnfeed": "2026-12-30T02:39:18Z",
   "oddsapi": "2026-12-30T01:22:01Z"
  },
  "combo_bankroll": 95.3279,
@@ -7193,7 +7193,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T02:29:00Z",
+  "last_watch": "2026-12-30T02:39:18Z",
   "last_totals": "2026-12-30T02:18:00Z",
   "bilan": {
    "laliga_outsiders": {
