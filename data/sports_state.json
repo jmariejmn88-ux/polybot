@@ -1678,10 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 105
+  "2026-12-30": 108
  },
  "log": [
-  "2026-12-29T19:03:37Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T19:13:35Z foot : 77 matchs Polymarket, 404 Pinnacle, 70 appari\u00e9s, 8 pistes",
   "2026-12-29T19:13:35Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T19:13:35Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1880,14 +1879,15 @@
   "2026-12-30T05:47:23Z foot : 36 matchs Polymarket, 414 Pinnacle, 28 appari\u00e9s, 4 pistes",
   "2026-12-30T05:47:23Z ignor\u00e9 (avantage 24% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-30T05:47:23Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-30T05:57:24Z foot : 36 matchs Polymarket, 413 Pinnacle, 28 appari\u00e9s, 4 pistes"
+  "2026-12-30T05:57:24Z foot : 36 matchs Polymarket, 413 Pinnacle, 28 appari\u00e9s, 4 pistes",
+  "2026-12-30T06:08:23Z foot : 36 matchs Polymarket, 415 Pinnacle, 30 appari\u00e9s, 4 pistes"
  ],
- "last_scan": "2026-12-30T05:57:18Z",
+ "last_scan": "2026-12-30T06:08:17Z",
  "odds_remaining": 278,
  "odds_used": 222,
  "watch": {
   "foot": {
-   "at": "2026-12-30T05:57:24Z",
+   "at": "2026-12-30T06:08:23Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -1902,14 +1902,14 @@
       "away": 0.235
      },
      "pin": {
-      "home": 0.5092,
-      "draw": 0.2488,
-      "away": 0.242
+      "home": 0.5095,
+      "draw": 0.249,
+      "away": 0.2415
      },
      "edge": {
-      "home": -0.0183,
-      "draw": -0.0157,
-      "away": -0.002
+      "home": -0.018,
+      "draw": -0.0155,
+      "away": -0.0025
      },
      "tok": {
       "home": "922948825395258658611533818727025645456208507508974205551324086394213629952",
@@ -1998,8 +1998,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.036,
-        "away": 0.964
+        "home": 0.0355,
+        "away": 0.9645
        },
        "pin": {},
        "edge": {},
@@ -2248,14 +2248,14 @@
       "away": 0.265
      },
      "pin": {
-      "home": 0.4747,
-      "draw": 0.2705,
-      "away": 0.2548
+      "home": 0.464,
+      "draw": 0.2732,
+      "away": 0.2628
      },
      "edge": {
-      "home": -0.0028,
-      "draw": -0.0145,
-      "away": -0.0199
+      "home": -0.0134,
+      "draw": -0.0118,
+      "away": -0.0119
      },
      "tok": {
       "home": "1339050427447206095016763997054643978607379487662752702427299416638631182336",
@@ -2294,12 +2294,12 @@
         "under": 0.475
        },
        "pin": {
-        "over": 0.5138,
-        "under": 0.4862
+        "over": 0.5115,
+        "under": 0.4885
        },
        "edge": {
-        "over": -0.0237,
-        "under": -0.0013
+        "over": -0.026,
+        "under": 0.001
        },
        "mid": "7990273",
        "tok": {
@@ -2600,14 +2600,14 @@
       "away": 0.665
      },
      "pin": {
-      "home": 0.1396,
-      "draw": 0.2108,
-      "away": 0.6497
+      "home": 0.1388,
+      "draw": 0.2106,
+      "away": 0.6506
      },
      "edge": {
-      "home": 0.0091,
-      "draw": -0.0127,
-      "away": -0.0265
+      "home": 0.0083,
+      "draw": -0.0128,
+      "away": -0.0255
      },
      "tok": {
       "home": "1204920417003991328751796894434883151675422656214964525727311333150743855104",
@@ -2646,12 +2646,12 @@
         "under": 0.48
        },
        "pin": {
-        "over": 0.5183,
-        "under": 0.4817
+        "over": 0.5186,
+        "under": 0.4814
        },
        "edge": {
-        "over": -0.0142,
-        "under": -0.0108
+        "over": -0.0139,
+        "under": -0.0111
        },
        "mid": "8014497",
        "tok": {
@@ -2735,14 +2735,22 @@
      "t1": "Club Tijuana",
      "t2": "FC Juarez",
      "start": "2026-12-30T18:00:00Z",
-     "ligue": "clf-games",
+     "ligue": "Club Friendlies",
      "pm": {
-      "home": 0.445,
+      "home": 0.465,
       "draw": 0.255,
-      "away": 0.28
+      "away": 0.255
      },
-     "pin": {},
-     "edge": {},
+     "pin": {
+      "home": 0.4651,
+      "draw": 0.2706,
+      "away": 0.2643
+     },
+     "edge": {
+      "home": -0.0123,
+      "draw": 0.0061,
+      "away": -0.0002
+     },
      "tok": {
       "home": "1348371810410216397027348119680529789623388689911639121639787235045013454848",
       "draw": "1348371810410216397027348119680529789623388689911639121639787235045013455104",
@@ -2762,8 +2770,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.215,
-        "away": 0.785
+        "home": 0.25,
+        "away": 0.75
        },
        "pin": {},
        "edge": {},
@@ -2779,8 +2787,14 @@
         "over": 0.535,
         "under": 0.465
        },
-       "pin": {},
-       "edge": {},
+       "pin": {
+        "over": 0.5167,
+        "under": 0.4833
+       },
+       "edge": {
+        "over": -0.0307,
+        "under": 0.0059
+       },
        "mid": "8015933",
        "tok": {
         "over": "563402423929596240712737903783614720723340507098992849686877387020398755840",
@@ -2857,19 +2871,19 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "Portugal - Liga 2",
      "pm": {
-      "home": 0.2,
+      "home": 0.205,
       "draw": 0.285,
       "away": 0.52
      },
      "pin": {
-      "home": 0.2084,
-      "draw": 0.2764,
-      "away": 0.5152
+      "home": 0.2081,
+      "draw": 0.2769,
+      "away": 0.515
      },
      "edge": {
-      "home": 0.0004,
-      "draw": -0.0188,
-      "away": -0.0173
+      "home": -0.005,
+      "draw": -0.0183,
+      "away": -0.0175
      },
      "tok": {
       "home": "1320911063772495700056386951009320612549068669966629766012641653763455582208",
@@ -2904,8 +2918,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.42,
-        "under": 0.58
+        "over": 0.425,
+        "under": 0.575
        },
        "pin": {},
        "edge": {},
@@ -2998,14 +3012,14 @@
       "away": 0.12
      },
      "pin": {
-      "home": 0.6787,
-      "draw": 0.188,
-      "away": 0.1332
+      "home": 0.6794,
+      "draw": 0.1876,
+      "away": 0.133
      },
      "edge": {
-      "home": -0.0219,
-      "draw": -0.0045,
-      "away": 0.008
+      "home": -0.0213,
+      "draw": -0.0049,
+      "away": 0.0077
      },
      "tok": {
       "home": "1143630912721895705737360759786229967973796660550920937383661099863311908864",
@@ -3094,8 +3108,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.43,
-        "away": 0.57
+        "home": 0.44,
+        "away": 0.56
        },
        "pin": {},
        "edge": {},
@@ -3108,8 +3122,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.57,
-        "under": 0.43
+        "over": 0.575,
+        "under": 0.425
        },
        "pin": {},
        "edge": {},
@@ -3310,8 +3324,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.635,
-        "under": 0.365
+        "over": 0.645,
+        "under": 0.355
        },
        "pin": {},
        "edge": {},
@@ -3465,14 +3479,22 @@
      "t1": "FC Felgueiras",
      "t2": "CF Estrela da Amadora",
      "start": "2026-12-31T11:00:00Z",
-     "ligue": "soccer-ptc",
+     "ligue": "Portugal - Cup",
      "pm": {
-      "home": 0.25,
-      "draw": 0.265,
-      "away": 0.47
+      "home": 0.305,
+      "draw": 0.295,
+      "away": 0.415
      },
-     "pin": {},
-     "edge": {},
+     "pin": {
+      "home": 0.3002,
+      "draw": 0.2829,
+      "away": 0.4168
+     },
+     "edge": {
+      "home": -0.0154,
+      "draw": -0.0225,
+      "away": -0.0103
+     },
      "tok": {
       "home": "937090879660052007059181981357701844252935477899360448196691719678068785152",
       "draw": "937090879660052007059181981357701844252935477899360448196691719678068785408",
@@ -3492,8 +3514,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.425,
-        "away": 0.575
+        "home": 0.135,
+        "away": 0.865
        },
        "pin": {},
        "edge": {},
@@ -3506,8 +3528,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.505,
-        "under": 0.495
+        "over": 0.445,
+        "under": 0.555
        },
        "pin": {},
        "edge": {},
@@ -3928,7 +3950,7 @@
      "ligue": "Morocco - Botola Pro",
      "pm": {
       "home": 0.255,
-      "draw": 0.325,
+      "draw": 0.335,
       "away": 0.41
      },
      "pin": {
@@ -3938,7 +3960,7 @@
      },
      "edge": {
       "home": -0.0011,
-      "draw": -0.0091,
+      "draw": -0.0192,
       "away": -0.0124
      },
      "tok": {
@@ -4500,7 +4522,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T05:57:18Z",
+  "pinnfeed": "2026-12-30T06:08:17Z",
   "oddsapi": "2026-12-30T04:22:18Z"
  },
  "combo_bankroll": 95.3279,
@@ -7305,7 +7327,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T05:57:18Z",
+  "last_watch": "2026-12-30T06:08:17Z",
   "last_totals": "2026-12-30T05:50:17Z",
   "bilan": {
    "laliga_outsiders": {
