@@ -1678,12 +1678,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-30": 72
+  "2026-12-30": 75
  },
  "log": [
-  "2026-12-29T17:23:34Z foot : 85 matchs Polymarket, 421 Pinnacle, 78 appari\u00e9s, 8 pistes",
-  "2026-12-29T17:23:34Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-29T17:23:35Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-29T17:33:36Z foot : 84 matchs Polymarket, 405 Pinnacle, 77 appari\u00e9s, 8 pistes",
   "2026-12-29T17:33:36Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-29T17:33:36Z ignor\u00e9 (avantage 23% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1880,14 +1877,17 @@
   "2026-12-30T03:52:25Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 95.33 $",
   "2026-12-30T04:03:23Z foot : 35 matchs Polymarket, 411 Pinnacle, 27 appari\u00e9s, 8 pistes",
   "2026-12-30T04:03:23Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
-  "2026-12-30T04:03:23Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
+  "2026-12-30T04:03:23Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
+  "2026-12-30T04:13:24Z foot : 35 matchs Polymarket, 413 Pinnacle, 27 appari\u00e9s, 8 pistes",
+  "2026-12-30T04:13:24Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
+  "2026-12-30T04:13:24Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI"
  ],
- "last_scan": "2026-12-30T04:03:17Z",
+ "last_scan": "2026-12-30T04:13:17Z",
  "odds_remaining": 279,
  "odds_used": 221,
  "watch": {
   "foot": {
-   "at": "2026-12-30T04:03:23Z",
+   "at": "2026-12-30T04:13:24Z",
    "games": [
     {
      "slug": "aus-bri-per-2026-12-30",
@@ -2004,8 +2004,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.0345,
-        "away": 0.9655
+        "home": 0.036,
+        "away": 0.964
        },
        "pin": {},
        "edge": {},
@@ -2737,7 +2737,7 @@
      "start": "2026-12-30T18:00:00Z",
      "ligue": "clf-games",
      "pm": {
-      "home": 0.445,
+      "home": 0.44,
       "draw": 0.25,
       "away": 0.28
      },
@@ -2762,8 +2762,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.22,
-        "away": 0.78
+        "home": 0.225,
+        "away": 0.775
        },
        "pin": {},
        "edge": {},
@@ -2776,8 +2776,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.55,
-        "under": 0.45
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {},
        "edge": {},
@@ -2822,8 +2822,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.2,
-        "away": 0.8
+        "home": 0.195,
+        "away": 0.805
        },
        "pin": {},
        "edge": {},
@@ -2836,8 +2836,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.55,
-        "under": 0.45
+        "over": 0.555,
+        "under": 0.445
        },
        "pin": {},
        "edge": {},
@@ -2858,7 +2858,7 @@
      "ligue": "Portugal - Liga 2",
      "pm": {
       "home": 0.205,
-      "draw": 0.28,
+      "draw": 0.275,
       "away": 0.52
      },
      "pin": {
@@ -2868,7 +2868,7 @@
      },
      "edge": {
       "home": -0.0048,
-      "draw": -0.0137,
+      "draw": -0.0085,
       "away": -0.0173
      },
      "tok": {
@@ -2904,8 +2904,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.43,
-        "under": 0.57
+        "over": 0.425,
+        "under": 0.575
        },
        "pin": {},
        "edge": {},
@@ -3162,8 +3162,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.22,
-        "away": 0.78
+        "home": 0.215,
+        "away": 0.785
        },
        "pin": {},
        "edge": {},
@@ -3310,8 +3310,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.625,
-        "under": 0.375
+        "over": 0.635,
+        "under": 0.365
        },
        "pin": {},
        "edge": {},
@@ -3432,8 +3432,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.305,
+        "away": 0.695
        },
        "pin": {},
        "edge": {},
@@ -3467,9 +3467,9 @@
      "start": "2026-12-31T11:00:00Z",
      "ligue": "soccer-ptc",
      "pm": {
-      "home": 0.305,
+      "home": 0.3,
       "draw": 0.275,
-      "away": 0.425
+      "away": 0.42
      },
      "pin": {},
      "edge": {},
@@ -3731,7 +3731,7 @@
      "start": "2026-12-30T16:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.27,
+      "home": 0.275,
       "draw": 0.305,
       "away": 0.43
      },
@@ -3756,8 +3756,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.09,
-        "away": 0.91
+        "home": 0.095,
+        "away": 0.905
        },
        "pin": {},
        "edge": {},
@@ -4055,7 +4055,7 @@
      "start": "2026-12-30T11:00:00Z",
      "ligue": "Thailand - League 1",
      "pm": {
-      "home": 0.26,
+      "home": 0.255,
       "draw": 0.275,
       "away": 0.475
      },
@@ -4065,7 +4065,7 @@
       "away": 0.4646
      },
      "edge": {
-      "home": -0.0088,
+      "home": -0.0037,
       "draw": -0.0103,
       "away": -0.0229
      },
@@ -4455,7 +4455,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-30T04:03:17Z",
+  "pinnfeed": "2026-12-30T04:13:17Z",
   "oddsapi": "2026-12-30T01:22:01Z"
  },
  "combo_bankroll": 95.3279,
@@ -7260,7 +7260,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-30T04:03:17Z",
+  "last_watch": "2026-12-30T04:13:17Z",
   "last_totals": "2026-12-30T03:48:18Z",
   "bilan": {
    "laliga_outsiders": {
