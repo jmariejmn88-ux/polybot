@@ -1,5 +1,5 @@
 {
- "bankroll": 44.2576,
+ "bankroll": 49.2576,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -64,28 +64,6 @@
    "avantage": 0.0709,
    "kelly": 0.0221,
    "ouvert_le": "2026-12-29T20:03:34Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179863823776",
-   "sport": "foot",
-   "ligue": "Club Friendlies",
-   "match": "Club Tijuana vs. FC Juarez",
-   "evt": "clf-ctj-fcj-2026-12-30",
-   "coup_envoi": "2026-12-30T18:00:00Z",
-   "selection": "Club Tijuana \u2014 NON",
-   "token": "1348371810410216397027348119680529789623388689911639121639787235045013454849",
-   "marche": "8015651",
-   "prix": 0.4,
-   "cout_part": 0.412,
-   "parts": 5.0,
-   "mise": 2.06,
-   "proba_pinnacle": 0.4434,
-   "avantage": 0.0314,
-   "kelly": 0.0134,
-   "ouvert_le": "2026-12-30T13:43:57Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1697,14 +1675,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-30T22:16:19Z"
+  },
+  {
+   "id": "S179863823776",
+   "sport": "foot",
+   "ligue": "Club Friendlies",
+   "match": "Club Tijuana vs. FC Juarez",
+   "evt": "clf-ctj-fcj-2026-12-30",
+   "coup_envoi": "2026-12-30T18:00:00Z",
+   "selection": "Club Tijuana \u2014 NON",
+   "token": "1348371810410216397027348119680529789623388689911639121639787235045013454849",
+   "marche": "8015651",
+   "prix": 0.4,
+   "cout_part": 0.412,
+   "parts": 5.0,
+   "mise": 2.06,
+   "proba_pinnacle": 0.4434,
+   "avantage": 0.0314,
+   "kelly": 0.0134,
+   "ouvert_le": "2026-12-30T13:43:57Z",
+   "statut": "gagn\u00e9",
+   "gain": 2.94,
+   "regle_le": "2026-12-31T02:48:33Z"
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 48
+  "2026-12-31": 51
  },
  "log": [
-  "2026-12-30T02:08:10Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
-  "2026-12-30T02:19:08Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 6 pistes",
   "2026-12-30T02:19:08Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-30T02:19:08Z ignor\u00e9 (avantage 25% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T02:29:08Z foot : 34 matchs Polymarket, 410 Pinnacle, 26 appari\u00e9s, 5 pistes",
@@ -1902,14 +1900,16 @@
   "2026-12-31T02:08:38Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes",
   "2026-12-31T02:18:38Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes",
   "2026-12-31T02:28:38Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes",
-  "2026-12-31T02:38:39Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes"
+  "2026-12-31T02:38:39Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes",
+  "2026-12-31T02:48:33Z GAGN\u00c9 Club Tijuana vs. FC Juarez / Club Tijuana \u2014 NON : +2.94 $ \u2192 bankroll 49.26 $",
+  "2026-12-31T02:48:38Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-31T02:38:33Z",
+ "last_scan": "2026-12-31T02:48:33Z",
  "odds_remaining": 271,
  "odds_used": 229,
  "watch": {
   "foot": {
-   "at": "2026-12-31T02:38:39Z",
+   "at": "2026-12-31T02:48:38Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2156,8 +2156,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.27,
-        "away": 0.73
+        "home": 0.275,
+        "away": 0.725
        },
        "pin": {},
        "edge": {},
@@ -3114,7 +3114,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T02:38:33Z",
+  "pinnfeed": "2026-12-31T02:48:33Z",
   "oddsapi": "2026-12-31T01:24:19Z"
  },
  "combo_bankroll": 95.3279,
@@ -4356,7 +4356,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T02:38:33Z",
+ "combo_try": "2026-12-31T02:48:33Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5919,7 +5919,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T02:38:33Z",
+  "last_watch": "2026-12-31T02:48:33Z",
   "last_totals": "2026-12-31T02:24:33Z",
   "bilan": {
    "laliga_outsiders": {

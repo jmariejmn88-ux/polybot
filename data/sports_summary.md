@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-31T02:44:33Z
+Mis à jour : 2026-12-31T02:48:40Z
 
-- Bankroll disponible : **44.26 $** (départ 100 $)
-- En jeu : 4 pari(s), 7.36 $
-- Réglés : 73 (gagnés 17, perdus 56)
-- Résultat réel : **-48.38 $** (ROI -32.0%)
-- Résultat « attendu » selon Pinnacle : +25.25 $
+- Bankroll disponible : **49.26 $** (départ 100 $)
+- En jeu : 3 pari(s), 5.30 $
+- Réglés : 74 (gagnés 18, perdus 56)
+- Résultat réel : **-45.44 $** (ROI -29.6%)
+- Résultat « attendu » selon Pinnacle : +25.41 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -17,12 +17,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
 | Central Coast Mariners FC vs. Melbourne City FC (2026-12-31T08:00) | Central Coast Mariners FC — OUI | 0.19 | 27% | 2.00 $ |
-| Club Tijuana vs. FC Juarez (2026-12-30T18:00) | Club Tijuana — NON | 0.40 | 44% | 2.06 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Club Tijuana vs. FC Juarez | Club Tijuana — NON | gagné | +2.94 $ |
 | Rangers FC vs. Dundee FC | Rangers FC — NON | perdu | -2.00 $ |
 | Venados vs. Club America | Club America — NON | perdu | -2.06 $ |
 | Maghreb AS de Fès vs. Moghreb Athletic Tétouan | Maghreb AS de Fès — NON | perdu | -2.00 $ |
@@ -37,7 +37,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
 | Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
-| Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 48 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 51 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 271 / 500
