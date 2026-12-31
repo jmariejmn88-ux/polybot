@@ -1700,10 +1700,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 6
+  "2026-12-31": 9
  },
  "log": [
-  "2026-12-30T01:22:02Z nba : 6 matchs Polymarket, 9 Pinnacle, 3 appari\u00e9s, 0 pistes",
   "2026-12-30T01:26:09Z foot : 34 matchs Polymarket, 408 Pinnacle, 26 appari\u00e9s, 6 pistes",
   "2026-12-30T01:26:09Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-30T01:26:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1902,14 +1901,15 @@
   "2026-12-30T23:44:23Z foot : 8 matchs Polymarket, 413 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T23:54:23Z foot : 8 matchs Polymarket, 413 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-31T00:04:23Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes",
-  "2026-12-31T00:14:23Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes"
+  "2026-12-31T00:14:23Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes",
+  "2026-12-31T00:24:24Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-31T00:14:19Z",
+ "last_scan": "2026-12-31T00:24:20Z",
  "odds_remaining": 272,
  "odds_used": 228,
  "watch": {
   "foot": {
-   "at": "2026-12-31T00:14:23Z",
+   "at": "2026-12-31T00:24:24Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2332,14 +2332,14 @@
       "away": 0.385
      },
      "pin": {
-      "home": 0.2806,
-      "draw": 0.3381,
-      "away": 0.3812
+      "home": 0.2867,
+      "draw": 0.342,
+      "away": 0.3712
      },
      "edge": {
-      "home": -0.0146,
-      "draw": 0.0022,
-      "away": -0.0156
+      "home": -0.0084,
+      "draw": 0.0061,
+      "away": -0.0256
      },
      "tok": {
       "home": "917839346301281104196191824555619813930000098039680103378247596097578991616",
@@ -2874,7 +2874,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T00:14:19Z",
+  "pinnfeed": "2026-12-31T00:24:20Z",
   "oddsapi": "2026-12-30T22:24:19Z"
  },
  "combo_bankroll": 95.3279,
@@ -4116,7 +4116,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T00:14:19Z",
+ "combo_try": "2026-12-31T00:24:20Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5679,8 +5679,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T00:14:19Z",
-  "last_totals": "2026-12-30T23:53:19Z",
+  "last_watch": "2026-12-31T00:24:20Z",
+  "last_totals": "2026-12-31T00:23:20Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
