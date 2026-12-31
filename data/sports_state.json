@@ -1700,10 +1700,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 15
+  "2026-12-31": 18
  },
  "log": [
-  "2026-12-30T01:26:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
   "2026-12-30T01:36:09Z foot : 34 matchs Polymarket, 408 Pinnacle, 26 appari\u00e9s, 6 pistes",
   "2026-12-30T01:36:09Z ignor\u00e9 (avantage 27% suspect) : Brisbane Roar FC vs. Perth Glory FC / Brisbane Roar FC \u2014 NON",
   "2026-12-30T01:36:09Z ignor\u00e9 (avantage 26% suspect) : Brisbane Roar FC vs. Perth Glory FC / Perth Glory FC \u2014 OUI",
@@ -1902,14 +1901,15 @@
   "2026-12-31T00:14:23Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-31T00:24:24Z foot : 8 matchs Polymarket, 412 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-31T00:35:24Z foot : 9 matchs Polymarket, 412 Pinnacle, 8 appari\u00e9s, 0 pistes",
-  "2026-12-31T00:46:23Z foot : 9 matchs Polymarket, 412 Pinnacle, 8 appari\u00e9s, 0 pistes"
+  "2026-12-31T00:46:23Z foot : 9 matchs Polymarket, 412 Pinnacle, 8 appari\u00e9s, 0 pistes",
+  "2026-12-31T00:56:23Z foot : 10 matchs Polymarket, 412 Pinnacle, 9 appari\u00e9s, 0 pistes"
  ],
- "last_scan": "2026-12-31T00:46:19Z",
+ "last_scan": "2026-12-31T00:56:19Z",
  "odds_remaining": 272,
  "odds_used": 228,
  "watch": {
   "foot": {
-   "at": "2026-12-31T00:46:23Z",
+   "at": "2026-12-31T00:56:23Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2102,8 +2102,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.41,
-        "under": 0.59
+        "over": 0.415,
+        "under": 0.585
        },
        "pin": {},
        "edge": {},
@@ -2260,7 +2260,7 @@
      "ligue": "Saudi Arabia - Pro League",
      "pm": {
       "home": 0.645,
-      "draw": 0.205,
+      "draw": 0.195,
       "away": 0.155
      },
      "pin": {
@@ -2270,7 +2270,7 @@
      },
      "edge": {
       "home": -0.0175,
-      "draw": -0.0125,
+      "draw": -0.0022,
       "away": -0.0011
      },
      "tok": {
@@ -2292,8 +2292,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.395,
-        "away": 0.605
+        "home": 0.4,
+        "away": 0.6
        },
        "pin": {},
        "edge": {},
@@ -2315,6 +2315,80 @@
        "tok": {
         "over": "784514817020045081677927698386193420296101346734839866565517120849024385024",
         "under": "784514817020045081677927698386193420296101346734839866565517120849024385025"
+       }
+      }
+     }
+    },
+    {
+     "slug": "spl-abh-fat-2027-01-01",
+     "match": "Abha Saudi Club vs. Al Fateh Saudi Club",
+     "t1": "Abha Saudi Club",
+     "t2": "Al Fateh Saudi Club",
+     "start": "2027-01-01T12:50:00Z",
+     "ligue": "Saudi Arabia - Pro League",
+     "pm": {
+      "home": 0.37,
+      "draw": 0.28,
+      "away": 0.345
+     },
+     "pin": {
+      "home": 0.3777,
+      "draw": 0.2726,
+      "away": 0.3497
+     },
+     "edge": {
+      "home": -0.0039,
+      "draw": -0.0175,
+      "away": -0.0066
+     },
+     "tok": {
+      "home": "1264327091280324901422571651176805895941947448332285579114056856510048239616",
+      "draw": "1264327091280324901422571651176805895941947448332285579114056856510048239872",
+      "away": "1264327091280324901422571651176805895941947448332285579114056856510048240128"
+     },
+     "mid": {
+      "home": "8090006",
+      "draw": "8090007",
+      "away": "8090008"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.16,
+        "away": 0.84
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8103432",
+       "tok": {
+        "home": "534517751821383229125874075772084456146164557377627224519880933924312973312",
+        "away": "534517751821383229125874075772084456146164557377627224519880933924312973313"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.51,
+        "under": 0.49
+       },
+       "pin": {
+        "over": 0.5064,
+        "under": 0.4936
+       },
+       "edge": {
+        "over": -0.0161,
+        "under": -0.0089
+       },
+       "mid": "8103444",
+       "tok": {
+        "over": "721384198216463597336901578461811014813165650247277796043727742175381815296",
+        "under": "721384198216463597336901578461811014813165650247277796043727742175381815297"
        }
       }
      }
@@ -2368,17 +2442,17 @@
      "pm": {
       "home": 0.305,
       "draw": 0.325,
-      "away": 0.365
+      "away": 0.355
      },
      "pin": {
-      "home": 0.2986,
-      "draw": 0.3423,
-      "away": 0.359
+      "home": 0.301,
+      "draw": 0.3431,
+      "away": 0.3559
      },
      "edge": {
-      "home": -0.017,
-      "draw": 0.0064,
-      "away": -0.0176
+      "home": -0.0146,
+      "draw": 0.0071,
+      "away": -0.0106
      },
      "tok": {
       "home": "917839346301281104196191824555619813930000098039680103378247596097578991616",
@@ -2913,7 +2987,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T00:46:19Z",
+  "pinnfeed": "2026-12-31T00:56:19Z",
   "oddsapi": "2026-12-30T22:24:19Z"
  },
  "combo_bankroll": 95.3279,
@@ -4155,7 +4229,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T00:46:19Z",
+ "combo_try": "2026-12-31T00:56:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -5718,7 +5792,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T00:46:19Z",
+  "last_watch": "2026-12-31T00:56:19Z",
   "last_totals": "2026-12-31T00:54:19Z",
   "bilan": {
    "laliga_outsiders": {
