@@ -1722,10 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 375
+  "2026-12-31": 378
  },
  "log": [
-  "2026-12-30T14:04:12Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 1 pistes",
   "2026-12-30T14:14:11Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:24:12Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:34:12Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
@@ -1924,14 +1923,15 @@
   "2026-12-31T20:39:28Z foot : 38 matchs Polymarket, 538 Pinnacle, 37 appari\u00e9s, 1 pistes",
   "2026-12-31T20:49:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 38 appari\u00e9s, 3 pistes",
   "2026-12-31T20:49:28Z PARI foot Sydney FC vs. Brisbane Roar FC / Sydney FC \u2014 NON @ 0.460 (Pinnacle 56.0%, avantage +8.7%) mise 2.36 $",
-  "2026-12-31T20:49:30Z COMBO 3 matchs : Crewe Alexandra FC + Heat + Knicks \u2014 cote 11.67, pr\u00e9diction 10%, prix 0.086, avantage +16%, mise 1.00 $"
+  "2026-12-31T20:49:30Z COMBO 3 matchs : Crewe Alexandra FC + Heat + Knicks \u2014 cote 11.67, pr\u00e9diction 10%, prix 0.086, avantage +16%, mise 1.00 $",
+  "2026-12-31T20:59:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
  ],
- "last_scan": "2026-12-31T20:49:19Z",
+ "last_scan": "2026-12-31T20:59:19Z",
  "odds_remaining": 265,
  "odds_used": 235,
  "watch": {
   "foot": {
-   "at": "2026-12-31T20:49:28Z",
+   "at": "2026-12-31T20:59:28Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2133,74 +2133,6 @@
        "tok": {
         "over": "705328397216318956828561645546487909993985684120999505780624773846384246784",
         "under": "705328397216318956828561645546487909993985684120999505780624773846384246785"
-       }
-      }
-     }
-    },
-    {
-     "slug": "aus-syd-bri-2027-01-02",
-     "match": "Sydney FC vs. Brisbane Roar FC",
-     "t1": "Sydney FC",
-     "t2": "Brisbane Roar FC",
-     "start": "2027-01-02T08:40:00Z",
-     "ligue": "Australia - A League Women",
-     "pm": {
-      "home": 0.55,
-      "draw": 0.245,
-      "away": 0.195
-     },
-     "pin": {
-      "home": 0.4403,
-      "draw": 0.2467,
-      "away": 0.313
-     },
-     "edge": {
-      "home": -0.1221,
-      "draw": -0.0076,
-      "away": 0.1102
-     },
-     "tok": {
-      "home": "1263892926660557874103639410946525449015779095197321260994231736200798928896",
-      "draw": "1263892926660557874103639410946525449015779095197321260994231736200798929152",
-      "away": "1263892926660557874103639410946525449015779095197321260994231736200798929408"
-     },
-     "mid": {
-      "home": "7930609",
-      "draw": "7930610",
-      "away": "7930611"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.305,
-        "away": 0.695
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7948382",
-       "tok": {
-        "home": "679981907296994409602165284011212515081016703000485656167704313182252171264",
-        "away": "679981907296994409602165284011212515081016703000485656167704313182252171265"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.53,
-        "under": 0.47
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "7948424",
-       "tok": {
-        "over": "738832762813704492172281863565593426969444808639155230121269723560899772416",
-        "under": "738832762813704492172281863565593426969444808639155230121269723560899772417"
        }
       }
      }
@@ -5154,7 +5086,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T20:49:19Z",
+  "pinnfeed": "2026-12-31T20:59:19Z",
   "oddsapi": "2026-12-31T19:25:19Z"
  },
  "combo_bankroll": 94.3279,
@@ -6456,7 +6388,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T20:49:19Z",
+ "combo_try": "2026-12-31T20:59:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -8019,8 +7951,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T20:49:19Z",
-  "last_totals": "2026-12-31T20:26:19Z",
+  "last_watch": "2026-12-31T20:59:19Z",
+  "last_totals": "2026-12-31T20:56:19Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
