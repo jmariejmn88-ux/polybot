@@ -19331,18 +19331,6 @@
     }
   ],
   "log": [
-    "2026-12-31 17:30:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:30:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
-    "2026-12-31 17:31:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:31:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
-    "2026-12-31 17:32:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:32:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
-    "2026-12-31 17:33:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:33:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
-    "2026-12-31 17:34:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:34:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
-    "2026-12-31 17:35:07 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 17:35:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2026-12-31 17:36:07 UTC  — exécution — MODE : PAPER",
     "2026-12-31 17:36:07 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2026-12-31 17:37:07 UTC  — exécution — MODE : PAPER",
@@ -19630,10 +19618,22 @@
     "2026-12-31 19:58:19 UTC  — exécution — MODE : PAPER",
     "2026-12-31 19:58:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2026-12-31 19:59:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-31 19:59:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement"
+    "2026-12-31 19:59:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:00:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:00:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:01:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:01:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:02:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:02:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:03:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:03:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:04:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:04:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2026-12-31 20:05:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 20:05:19 UTC  ⛔ capital sous le minimum : bot arrêté définitivement"
   ],
   "halted": true,
-  "last_report": "2026-12-30",
+  "last_report": "2026-12-31",
   "paused_day": "2026-12-30",
   "last_review": "2026-W53"
 }
