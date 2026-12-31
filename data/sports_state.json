@@ -1722,10 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 408
+  "2026-12-31": 411
  },
  "log": [
-  "2026-12-30T16:04:13Z foot : 33 matchs Polymarket, 420 Pinnacle, 26 appari\u00e9s, 0 pistes",
   "2026-12-30T16:14:14Z foot : 33 matchs Polymarket, 422 Pinnacle, 26 appari\u00e9s, 0 pistes",
   "2026-12-30T16:24:14Z foot : 33 matchs Polymarket, 422 Pinnacle, 26 appari\u00e9s, 0 pistes",
   "2026-12-30T16:24:14Z nba : 6 matchs Polymarket, 6 Pinnacle, 6 appari\u00e9s, 1 pistes",
@@ -1924,14 +1923,15 @@
   "2026-12-31T22:19:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 2 pistes",
   "2026-12-31T22:25:20Z nba : 5 matchs Polymarket, 5 Pinnacle, 4 appari\u00e9s, 0 pistes",
   "2026-12-31T22:29:37Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 2 pistes",
-  "2026-12-31T22:39:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 2 pistes"
+  "2026-12-31T22:39:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 2 pistes",
+  "2026-12-31T22:49:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
  ],
- "last_scan": "2026-12-31T22:39:19Z",
+ "last_scan": "2026-12-31T22:49:19Z",
  "odds_remaining": 264,
  "odds_used": 236,
  "watch": {
   "foot": {
-   "at": "2026-12-31T22:39:28Z",
+   "at": "2026-12-31T22:49:28Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -3737,7 +3737,7 @@
      "start": "2027-01-01T15:00:00Z",
      "ligue": "England - Championship",
      "pm": {
-      "home": 0.485,
+      "home": 0.495,
       "draw": 0.225,
       "away": 0.285
      },
@@ -3747,7 +3747,7 @@
       "away": 0.2858
      },
      "edge": {
-      "home": -0.0088,
+      "home": -0.0188,
       "draw": -0.0082,
       "away": -0.0094
      },
@@ -4015,7 +4015,7 @@
      "start": "2027-01-01T15:00:00Z",
      "ligue": "England - Championship",
      "pm": {
-      "home": 0.745,
+      "home": 0.735,
       "draw": 0.165,
       "away": 0.095
      },
@@ -4025,7 +4025,7 @@
       "away": 0.1132
      },
      "edge": {
-      "home": -0.0302,
+      "home": -0.0204,
       "draw": -0.0094,
       "away": 0.0139
      },
@@ -4089,7 +4089,7 @@
      "start": "2027-01-01T15:00:00Z",
      "ligue": "England - Championship",
      "pm": {
-      "home": 0.55,
+      "home": 0.555,
       "draw": 0.255,
       "away": 0.195
      },
@@ -4099,7 +4099,7 @@
       "away": 0.1965
      },
      "edge": {
-      "home": -0.0163,
+      "home": -0.0213,
       "draw": -0.007,
       "away": -0.0063
      },
@@ -4865,7 +4865,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T22:39:19Z",
+  "pinnfeed": "2026-12-31T22:49:19Z",
   "oddsapi": "2026-12-31T22:25:19Z"
  },
  "combo_bankroll": 94.3279,
@@ -6167,7 +6167,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T22:39:19Z",
+ "combo_try": "2026-12-31T22:49:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7730,7 +7730,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T22:39:19Z",
+  "last_watch": "2026-12-31T22:49:19Z",
   "last_totals": "2026-12-31T22:26:19Z",
   "bilan": {
    "laliga_outsiders": {
