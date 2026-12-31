@@ -19217,15 +19217,6 @@
     }
   ],
   "log": [
-    "2026-12-30 23:44:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-30 23:45:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 23:45:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-30 23:46:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 23:46:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-30 23:47:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 23:47:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-30 23:48:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 23:48:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
     "2026-12-30 23:49:19 UTC  — exécution — MODE : PAPER",
     "2026-12-30 23:49:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
     "2026-12-30 23:50:19 UTC  — exécution — MODE : PAPER",
@@ -19516,7 +19507,16 @@
     "2026-12-31 01:26:19 UTC  ETH ouverture 1,646.08 spot 1,655.17 σ/min 0.163% → P(Up) modèle 0.97 (brut 0.97, marché 0.97) | pas d'avantage suffisant (aucun prix)",
     "2026-12-31 01:27:19 UTC  — exécution — MODE : PAPER",
     "2026-12-31 01:27:19 UTC  BTC : déjà positionné sur cette fenêtre",
-    "2026-12-31 01:27:19 UTC  ETH ouverture 1,646.08 spot 1,654.17 σ/min 0.163% → P(Up) modèle 0.97 (brut 0.97, marché 0.97) | pas d'avantage suffisant (aucun prix)"
+    "2026-12-31 01:27:19 UTC  ETH ouverture 1,646.08 spot 1,654.17 σ/min 0.163% → P(Up) modèle 0.97 (brut 0.97, marché 0.97) | pas d'avantage suffisant (aucun prix)",
+    "2026-12-31 01:28:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 01:28:19 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-31 01:28:19 UTC  ETH : 101s restantes, hors plage d'entrée",
+    "2026-12-31 01:29:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 01:29:19 UTC  BTC : déjà positionné sur cette fenêtre",
+    "2026-12-31 01:29:19 UTC  ETH : 41s restantes, hors plage d'entrée",
+    "2026-12-31 01:30:19 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 01:30:19 UTC  BTC : 881s restantes, hors plage d'entrée",
+    "2026-12-31 01:30:19 UTC  ETH : 881s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-30",
