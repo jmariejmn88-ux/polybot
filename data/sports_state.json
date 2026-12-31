@@ -1722,10 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 387
+  "2026-12-31": 390
  },
  "log": [
-  "2026-12-30T14:44:12Z foot : 34 matchs Polymarket, 425 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:54:12Z foot : 34 matchs Polymarket, 425 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T15:04:13Z foot : 34 matchs Polymarket, 424 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T15:14:12Z foot : 34 matchs Polymarket, 425 Pinnacle, 26 appari\u00e9s, 2 pistes",
@@ -1924,14 +1923,15 @@
   "2026-12-31T20:59:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes",
   "2026-12-31T21:09:27Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes",
   "2026-12-31T21:19:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes",
-  "2026-12-31T21:29:29Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
+  "2026-12-31T21:29:29Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes",
+  "2026-12-31T21:39:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
  ],
- "last_scan": "2026-12-31T21:29:19Z",
+ "last_scan": "2026-12-31T21:39:19Z",
  "odds_remaining": 265,
  "odds_used": 235,
  "watch": {
   "foot": {
-   "at": "2026-12-31T21:29:29Z",
+   "at": "2026-12-31T21:39:28Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -5086,7 +5086,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T21:29:19Z",
+  "pinnfeed": "2026-12-31T21:39:19Z",
   "oddsapi": "2026-12-31T19:25:19Z"
  },
  "combo_bankroll": 94.3279,
@@ -6388,7 +6388,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T21:29:19Z",
+ "combo_try": "2026-12-31T21:39:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7951,7 +7951,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T21:29:19Z",
+  "last_watch": "2026-12-31T21:39:19Z",
   "last_totals": "2026-12-31T21:26:19Z",
   "bilan": {
    "laliga_outsiders": {
