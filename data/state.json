@@ -19217,9 +19217,6 @@
     }
   ],
   "log": [
-    "2026-12-30 23:49:19 UTC  — exécution — MODE : PAPER",
-    "2026-12-30 23:49:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
-    "2026-12-30 23:50:19 UTC  — exécution — MODE : PAPER",
     "2026-12-30 23:50:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
     "2026-12-30 23:51:19 UTC  — exécution — MODE : PAPER",
     "2026-12-30 23:51:19 UTC  ⏸ perte du jour -12.10 $ ≥ limite : pause jusqu'à demain",
@@ -19516,7 +19513,10 @@
     "2026-12-31 01:29:19 UTC  ETH : 41s restantes, hors plage d'entrée",
     "2026-12-31 01:30:19 UTC  — exécution — MODE : PAPER",
     "2026-12-31 01:30:19 UTC  BTC : 881s restantes, hors plage d'entrée",
-    "2026-12-31 01:30:19 UTC  ETH : 881s restantes, hors plage d'entrée"
+    "2026-12-31 01:30:19 UTC  ETH : 881s restantes, hors plage d'entrée",
+    "2026-12-31 01:31:33 UTC  — exécution — MODE : PAPER",
+    "2026-12-31 01:31:33 UTC  BTC : 807s restantes, hors plage d'entrée",
+    "2026-12-31 01:31:33 UTC  ETH : 807s restantes, hors plage d'entrée"
   ],
   "halted": false,
   "last_report": "2026-12-30",
