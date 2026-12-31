@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-31T04:18:42Z
+Mis à jour : 2026-12-31T04:24:36Z
 
 - Bankroll disponible : **49.26 $** (départ 100 $)
 - En jeu : 3 pari(s), 5.30 $
@@ -39,4 +39,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 78 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 271 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 270 / 500
