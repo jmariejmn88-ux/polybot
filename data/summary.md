@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2026-12-31 08:52:53 UTC_
+_Mis à jour : 2026-12-31 08:58:53 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,18 +36,6 @@ _Mis à jour : 2026-12-31 08:52:53 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2026-12-31 08:43:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:43:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2026-12-31 08:44:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:44:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2026-12-31 08:45:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:45:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2026-12-31 08:46:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:46:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2026-12-31 08:47:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:47:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2026-12-31 08:48:53 UTC  — exécution — MODE : PAPER
-2026-12-31 08:48:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2026-12-31 08:49:53 UTC  — exécution — MODE : PAPER
 2026-12-31 08:49:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2026-12-31 08:50:53 UTC  — exécution — MODE : PAPER
@@ -56,4 +44,16 @@ _Mis à jour : 2026-12-31 08:52:53 UTC_
 2026-12-31 08:51:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2026-12-31 08:52:53 UTC  — exécution — MODE : PAPER
 2026-12-31 08:52:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:53:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:53:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:54:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:54:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:55:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:55:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:56:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:56:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:57:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:57:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2026-12-31 08:58:53 UTC  — exécution — MODE : PAPER
+2026-12-31 08:58:53 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 ```
