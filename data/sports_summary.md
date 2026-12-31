@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2026-12-31T01:11:20Z
+Mis à jour : 2026-12-31T01:17:25Z
 
 - Bankroll disponible : **44.26 $** (départ 100 $)
 - En jeu : 4 pari(s), 7.36 $
@@ -39,5 +39,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Chiangrai United vs. Rasisalai United | Chiangrai United — NON | gagné | +6.75 $ |
 | Melbourne City FC vs. Melbourne Victory FC | Melbourne City FC — OUI | perdu | -2.00 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 21 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 24 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 272 / 500
