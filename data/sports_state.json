@@ -1722,10 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2026-12-31": 378
+  "2026-12-31": 381
  },
  "log": [
-  "2026-12-30T14:14:11Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:24:12Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:34:12Z foot : 34 matchs Polymarket, 423 Pinnacle, 26 appari\u00e9s, 2 pistes",
   "2026-12-30T14:44:12Z foot : 34 matchs Polymarket, 425 Pinnacle, 26 appari\u00e9s, 2 pistes",
@@ -1924,14 +1923,15 @@
   "2026-12-31T20:49:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 38 appari\u00e9s, 3 pistes",
   "2026-12-31T20:49:28Z PARI foot Sydney FC vs. Brisbane Roar FC / Sydney FC \u2014 NON @ 0.460 (Pinnacle 56.0%, avantage +8.7%) mise 2.36 $",
   "2026-12-31T20:49:30Z COMBO 3 matchs : Crewe Alexandra FC + Heat + Knicks \u2014 cote 11.67, pr\u00e9diction 10%, prix 0.086, avantage +16%, mise 1.00 $",
-  "2026-12-31T20:59:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
+  "2026-12-31T20:59:28Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes",
+  "2026-12-31T21:09:27Z foot : 39 matchs Polymarket, 539 Pinnacle, 37 appari\u00e9s, 1 pistes"
  ],
- "last_scan": "2026-12-31T20:59:19Z",
+ "last_scan": "2026-12-31T21:09:19Z",
  "odds_remaining": 265,
  "odds_used": 235,
  "watch": {
   "foot": {
-   "at": "2026-12-31T20:59:28Z",
+   "at": "2026-12-31T21:09:27Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -3447,7 +3447,7 @@
      "start": "2027-01-01T15:00:00Z",
      "ligue": "England - League 2",
      "pm": {
-      "home": 0.39,
+      "home": 0.395,
       "draw": 0.295,
       "away": 0.305
      },
@@ -3457,7 +3457,7 @@
       "away": 0.3071
      },
      "edge": {
-      "home": -0.0133,
+      "home": -0.0183,
       "draw": -0.0012,
       "away": -0.0084
      },
@@ -3597,7 +3597,7 @@
      "pm": {
       "home": 0.275,
       "draw": 0.265,
-      "away": 0.455
+      "away": 0.465
      },
      "pin": {
       "home": 0.2754,
@@ -3607,7 +3607,7 @@
      "edge": {
       "home": -0.0096,
       "draw": -0.007,
-      "away": -0.0106
+      "away": -0.0206
      },
      "tok": {
       "home": "1297083646027991532001454142410749804585635597136995471391008864217560252416",
@@ -5086,7 +5086,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2026-12-31T20:59:19Z",
+  "pinnfeed": "2026-12-31T21:09:19Z",
   "oddsapi": "2026-12-31T19:25:19Z"
  },
  "combo_bankroll": 94.3279,
@@ -6388,7 +6388,7 @@
    ]
   }
  ],
- "combo_try": "2026-12-31T20:59:19Z",
+ "combo_try": "2026-12-31T21:09:19Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7951,7 +7951,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2026-12-31T20:59:19Z",
+  "last_watch": "2026-12-31T21:09:19Z",
   "last_totals": "2026-12-31T20:56:19Z",
   "bilan": {
    "laliga_outsiders": {
