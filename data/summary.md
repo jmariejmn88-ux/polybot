@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2027-01-01 23:32:09 UTC_
+_Mis à jour : 2027-01-01 23:33:21 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,8 +36,6 @@ _Mis à jour : 2027-01-01 23:32:09 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2027-01-01 23:23:09 UTC  — exécution — MODE : PAPER
-2027-01-01 23:23:09 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 23:24:09 UTC  — exécution — MODE : PAPER
 2027-01-01 23:24:09 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 23:25:09 UTC  — exécution — MODE : PAPER
@@ -56,4 +54,6 @@ _Mis à jour : 2027-01-01 23:32:09 UTC_
 2027-01-01 23:31:09 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 23:32:09 UTC  — exécution — MODE : PAPER
 2027-01-01 23:32:09 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-01 23:33:21 UTC  — exécution — MODE : PAPER
+2027-01-01 23:33:21 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 ```
