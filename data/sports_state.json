@@ -1722,11 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2027-01-01": 306
+  "2027-01-01": 309
  },
  "log": [
-  "2026-12-31T10:28:58Z foot : 41 matchs Polymarket, 512 Pinnacle, 40 appari\u00e9s, 3 pistes",
-  "2026-12-31T10:38:58Z foot : 41 matchs Polymarket, 512 Pinnacle, 40 appari\u00e9s, 4 pistes",
   "2026-12-31T10:48:59Z foot : 40 matchs Polymarket, 512 Pinnacle, 39 appari\u00e9s, 4 pistes",
   "2026-12-31T10:58:58Z foot : 40 matchs Polymarket, 512 Pinnacle, 39 appari\u00e9s, 4 pistes",
   "2026-12-31T11:08:59Z foot : 40 matchs Polymarket, 512 Pinnacle, 39 appari\u00e9s, 4 pistes",
@@ -1924,14 +1922,16 @@
   "2027-01-01T16:37:13Z foot : 101 matchs Polymarket, 504 Pinnacle, 91 appari\u00e9s, 10 pistes",
   "2027-01-01T16:47:12Z foot : 101 matchs Polymarket, 505 Pinnacle, 91 appari\u00e9s, 11 pistes",
   "2027-01-01T16:57:11Z foot : 101 matchs Polymarket, 505 Pinnacle, 91 appari\u00e9s, 11 pistes",
-  "2027-01-01T17:07:12Z foot : 102 matchs Polymarket, 505 Pinnacle, 92 appari\u00e9s, 13 pistes"
+  "2027-01-01T17:07:12Z foot : 102 matchs Polymarket, 505 Pinnacle, 92 appari\u00e9s, 13 pistes",
+  "2027-01-01T17:16:00Z COMBO PERDU (1/2 bons) : -1.00 $ \u2192 cagnotte combos 93.33 $",
+  "2027-01-01T17:17:11Z foot : 101 matchs Polymarket, 504 Pinnacle, 91 appari\u00e9s, 10 pistes"
  ],
- "last_scan": "2027-01-01T17:07:00Z",
+ "last_scan": "2027-01-01T17:17:00Z",
  "odds_remaining": 494,
  "odds_used": 6,
  "watch": {
   "foot": {
-   "at": "2027-01-01T17:07:12Z",
+   "at": "2027-01-01T17:17:11Z",
    "games": [
     {
      "slug": "aus-wel-new-2027-01-01",
@@ -2572,18 +2572,18 @@
      "ligue": "England - Premier League",
      "pm": {
       "home": 0.615,
-      "draw": 0.225,
+      "draw": 0.215,
       "away": 0.165
      },
      "pin": {
-      "home": 0.6115,
-      "draw": 0.2173,
-      "away": 0.1712
+      "home": 0.6187,
+      "draw": 0.2147,
+      "away": 0.1666
      },
      "edge": {
-      "home": -0.0153,
-      "draw": -0.0164,
-      "away": -0.0007
+      "home": -0.0082,
+      "draw": -0.0087,
+      "away": -0.0053
      },
      "tok": {
       "home": "1253150416046057954301893588571382030880814191889795174299658027643554496512",
@@ -2604,8 +2604,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.375,
-        "away": 0.625
+        "home": 0.385,
+        "away": 0.615
        },
        "pin": {},
        "edge": {},
@@ -2917,7 +2917,7 @@
      "pm": {
       "home": 0.675,
       "draw": 0.165,
-      "away": 0.165
+      "away": 0.16
      },
      "pin": {
       "home": 0.6633,
@@ -2927,7 +2927,7 @@
      "edge": {
       "home": -0.0226,
       "draw": -0.005,
-      "away": -0.0021
+      "away": 0.0031
      },
      "tok": {
       "home": "1006036291944514846913697787755663477685598048928931032797460754069320630272",
@@ -2968,8 +2968,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.835,
-        "under": 0.165
+        "over": 0.83,
+        "under": 0.17
        },
        "pin": {},
        "edge": {},
@@ -3842,8 +3842,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.165,
-        "away": 0.835
+        "home": 0.17,
+        "away": 0.83
        },
        "pin": {},
        "edge": {},
@@ -4247,7 +4247,7 @@
      "start": "2027-01-02T15:00:00Z",
      "ligue": "England - National League",
      "pm": {
-      "home": 0.455,
+      "home": 0.47,
       "draw": 0.255,
       "away": 0.29
      },
@@ -4257,7 +4257,7 @@
       "away": 0.2914
      },
      "edge": {
-      "home": -0.0157,
+      "home": -0.0308,
       "draw": -0.0076,
       "away": -0.0088
      },
@@ -4280,8 +4280,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.245,
-        "away": 0.755
+        "home": 0.325,
+        "away": 0.675
        },
        "pin": {},
        "edge": {},
@@ -4294,8 +4294,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.59,
-        "under": 0.41
+        "over": 0.575,
+        "under": 0.425
        },
        "pin": {},
        "edge": {},
@@ -4525,9 +4525,9 @@
      "start": "2027-01-02T15:00:00Z",
      "ligue": "England - National League",
      "pm": {
-      "home": 0.345,
+      "home": 0.355,
       "draw": 0.28,
-      "away": 0.37
+      "away": 0.38
      },
      "pin": {
       "home": 0.3484,
@@ -4535,9 +4535,9 @@
       "away": 0.3658
      },
      "edge": {
-      "home": -0.0079,
+      "home": -0.018,
       "draw": -0.0043,
-      "away": -0.0159
+      "away": -0.026
      },
      "tok": {
       "home": "927749754313260724720584966061767428447132802581289200428865402084840701952",
@@ -4558,8 +4558,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.145,
-        "away": 0.855
+        "home": 0.165,
+        "away": 0.835
        },
        "pin": {},
        "edge": {},
@@ -4572,16 +4572,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.485,
-        "under": 0.515
+        "over": 0.51,
+        "under": 0.49
        },
        "pin": {
         "over": 0.486,
         "under": 0.514
        },
        "edge": {
-        "over": -0.0115,
-        "under": -0.0135
+        "over": -0.0365,
+        "under": 0.0115
        },
        "mid": "8072282",
        "tok": {
@@ -4700,8 +4700,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.41,
-        "away": 0.59
+        "home": 0.405,
+        "away": 0.595
        },
        "pin": {},
        "edge": {},
@@ -4918,8 +4918,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.59,
-        "under": 0.41
+        "over": 0.585,
+        "under": 0.415
        },
        "pin": {},
        "edge": {},
@@ -5114,8 +5114,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.55,
-        "away": 0.45
+        "home": 0.545,
+        "away": 0.455
        },
        "pin": {},
        "edge": {},
@@ -5128,8 +5128,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.655,
-        "under": 0.345
+        "over": 0.65,
+        "under": 0.35
        },
        "pin": {},
        "edge": {},
@@ -5602,8 +5602,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.395,
-        "under": 0.605
+        "over": 0.4,
+        "under": 0.6
        },
        "pin": {},
        "edge": {},
@@ -5670,16 +5670,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {
         "over": 0.5267,
         "under": 0.4733
        },
        "edge": {
-        "over": -0.0158,
-        "under": -0.0092
+        "over": -0.0108,
+        "under": -0.0142
        },
        "mid": "8057870",
        "tok": {
@@ -5744,8 +5744,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.53,
-        "under": 0.47
+        "over": 0.525,
+        "under": 0.475
        },
        "pin": {},
        "edge": {},
@@ -6066,80 +6066,6 @@
      }
     },
     {
-     "slug": "elc-bur-she-2027-01-01",
-     "match": "Burnley FC vs. Sheffield United FC",
-     "t1": "Burnley FC",
-     "t2": "Sheffield United FC",
-     "start": "2027-01-01T17:30:00Z",
-     "ligue": "England - Championship",
-     "pm": {
-      "home": 0.305,
-      "draw": 0.285,
-      "away": 0.405
-     },
-     "pin": {
-      "home": 0.303,
-      "draw": 0.2844,
-      "away": 0.4126
-     },
-     "edge": {
-      "home": -0.0126,
-      "draw": -0.0108,
-      "away": -0.0044
-     },
-     "tok": {
-      "home": "911144975321377004138500052212241881515712872256735752688997691752619966464",
-      "draw": "911144975321377004138500052212241881515712872256735752688997691752619966720",
-      "away": "911144975321377004138500052212241881515712872256735752688997691752619966976"
-     },
-     "mid": {
-      "home": "8095459",
-      "draw": "8095460",
-      "away": "8095461"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.125,
-        "away": 0.875
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8161535",
-       "tok": {
-        "home": "715112476809662949986011407668419497217945763033020536497112401272704598016",
-        "away": "715112476809662949986011407668419497217945763033020536497112401272704598017"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "edge": {
-        "over": -0.0125,
-        "under": -0.0125
-       },
-       "mid": "8161547",
-       "tok": {
-        "over": "697258309967084238369476345542717149312689308107208938883631125228337233920",
-        "under": "697258309967084238369476345542717149312689308107208938883631125228337233921"
-       }
-      }
-     }
-    },
-    {
      "slug": "scop-dfc-dun-2027-01-02",
      "match": "Dundee FC vs. Dundee United FC",
      "t1": "Dundee FC",
@@ -6215,19 +6141,19 @@
      "start": "2027-01-02T13:00:00Z",
      "ligue": "Spain - Segunda Division",
      "pm": {
-      "home": 0.565,
+      "home": 0.575,
       "draw": 0.235,
       "away": 0.195
      },
      "pin": {
-      "home": 0.5615,
-      "draw": 0.2354,
-      "away": 0.2031
+      "home": 0.5661,
+      "draw": 0.2335,
+      "away": 0.2004
      },
      "edge": {
-      "home": -0.0157,
-      "draw": -0.0086,
-      "away": 0.0002
+      "home": -0.0211,
+      "draw": -0.0105,
+      "away": -0.0024
      },
      "tok": {
       "home": "1121596049224474732559398885697826004911504067438322153759933968128300548096",
@@ -6248,8 +6174,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.33,
+        "away": 0.67
        },
        "pin": {},
        "edge": {},
@@ -6555,7 +6481,7 @@
      "pm": {
       "home": 0.725,
       "draw": 0.165,
-      "away": 0.105
+      "away": 0.11
      },
      "pin": {},
      "edge": {},
@@ -7183,7 +7109,7 @@
      "pm": {
       "home": 0.345,
       "draw": 0.275,
-      "away": 0.375
+      "away": 0.385
      },
      "pin": {
       "home": 0.3406,
@@ -7193,7 +7119,7 @@
      "edge": {
       "home": -0.0157,
       "draw": -0.0087,
-      "away": -0.0035
+      "away": -0.0137
      },
      "tok": {
       "home": "1240116587593993756485306111295034936688144726623908907966065768428191350784",
@@ -7324,7 +7250,7 @@
      "ligue": "France - Ligue 2",
      "pm": {
       "home": 0.355,
-      "draw": 0.28,
+      "draw": 0.285,
       "away": 0.365
      },
      "pin": {
@@ -7334,7 +7260,7 @@
      },
      "edge": {
       "home": -0.0232,
-      "draw": 0.0025,
+      "draw": -0.0027,
       "away": -0.0123
      },
      "tok": {
@@ -7784,16 +7710,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.505,
-        "under": 0.495
+        "over": 0.5,
+        "under": 0.5
        },
        "pin": {
         "over": 0.5044,
         "under": 0.4956
        },
        "edge": {
-        "over": -0.0131,
-        "under": -0.0119
+        "over": -0.0081,
+        "under": -0.0169
        },
        "mid": "8141642",
        "tok": {
@@ -8204,8 +8130,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.545,
-        "under": 0.455
+        "over": 0.55,
+        "under": 0.45
        },
        "pin": {},
        "edge": {},
@@ -8272,8 +8198,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.625,
-        "under": 0.375
+        "over": 0.63,
+        "under": 0.37
        },
        "pin": {},
        "edge": {},
@@ -8408,16 +8334,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.495,
-        "under": 0.505
+        "over": 0.5,
+        "under": 0.5
        },
        "pin": {
         "over": 0.4978,
         "under": 0.5022
        },
        "edge": {
-        "over": -0.0097,
-        "under": -0.0153
+        "over": -0.0147,
+        "under": -0.0103
        },
        "mid": "8164810",
        "tok": {
@@ -8624,8 +8550,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.625,
-        "under": 0.375
+        "over": 0.63,
+        "under": 0.37
        },
        "pin": {},
        "edge": {},
@@ -8692,16 +8618,16 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.525,
-        "under": 0.475
+        "over": 0.535,
+        "under": 0.465
        },
        "pin": {
         "over": 0.5195,
         "under": 0.4804
        },
        "edge": {
-        "over": -0.018,
-        "under": -0.0071
+        "over": -0.0279,
+        "under": 0.003
        },
        "mid": "8164659",
        "tok": {
@@ -8721,7 +8647,7 @@
      "pm": {
       "home": 0.53,
       "draw": 0.24,
-      "away": 0.22
+      "away": 0.215
      },
      "pin": {
       "home": 0.5258,
@@ -8731,7 +8657,7 @@
      "edge": {
       "home": -0.0167,
       "draw": -0.0069,
-      "away": 0.0035
+      "away": 0.0086
      },
      "tok": {
       "home": "1284159372260968942897090090559896166894509025669721930838353021333617508352",
@@ -8766,8 +8692,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.55,
-        "under": 0.45
+        "over": 0.56,
+        "under": 0.44
        },
        "pin": {},
        "edge": {},
@@ -8855,9 +8781,9 @@
      "start": "2027-01-02T15:30:00Z",
      "ligue": "Spain - Primera Federacion",
      "pm": {
-      "home": 0.495,
-      "draw": 0.495,
-      "away": 0.505
+      "home": 0.595,
+      "draw": 0.235,
+      "away": 0.16
      },
      "pin": {
       "home": 0.5864,
@@ -8865,9 +8791,9 @@
       "away": 0.1749
      },
      "edge": {
-      "home": 0.0789,
-      "draw": -0.2688,
-      "away": -0.3426
+      "home": -0.0206,
+      "draw": -0.0053,
+      "away": 0.0081
      },
      "tok": {
       "home": "954655203735845637184563000903415167701366065640019395157686091435959386112",
@@ -9267,58 +9193,12 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2027-01-01T17:07:00Z",
+  "pinnfeed": "2027-01-01T17:17:00Z",
   "oddsapi": "2027-01-01T16:26:00Z"
  },
  "combo_bankroll": 93.3279,
  "combo_start": 100.0,
- "combos_open": [
-  {
-   "id": "C26",
-   "n": 2,
-   "prix": 0.2339,
-   "cote": 4.28,
-   "prediction": 0.2446,
-   "ev": 0.0459,
-   "mise": 1.0,
-   "parts": 4.2754,
-   "gain_potentiel": 3.28,
-   "ouvert_le": "2027-01-01T00:49:46Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "el2-yor-sal-2027-01-01",
-     "match": "York City FC vs. Salford City FC",
-     "ligue": "England - League 2",
-     "start": "2027-01-01T15:00:00Z",
-     "role": "home",
-     "pick": "York City FC",
-     "type": "victoire",
-     "token": "1178500712196189747035694175065470920642849748285367748659215986056381857792",
-     "marche": "8037402",
-     "prix": 0.44,
-     "proba": 0.446,
-     "resultat": null
-    },
-    {
-     "slug": "nba-nyk-phx-2026-12-31",
-     "match": "Knicks vs. Suns",
-     "ligue": "NBA",
-     "start": "2027-01-01T02:00:00Z",
-     "role": "away",
-     "pick": "Suns",
-     "type": "victoire",
-     "token": "737859727568704518316278835299286657587193678509934963866027465513199730689",
-     "marche": "7908709",
-     "prix": 0.48,
-     "proba": 0.5485,
-     "resultat": 1.0
-    }
-   ]
-  }
- ],
+ "combos_open": [],
  "combos_closed": [
   {
    "id": "C3",
@@ -10612,9 +10492,54 @@
      "resultat": null
     }
    ]
+  },
+  {
+   "id": "C26",
+   "n": 2,
+   "prix": 0.2339,
+   "cote": 4.28,
+   "prediction": 0.2446,
+   "ev": 0.0459,
+   "mise": 1.0,
+   "parts": 4.2754,
+   "gain_potentiel": 3.28,
+   "ouvert_le": "2027-01-01T00:49:46Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2027-01-01T17:16:00Z",
+   "legs": [
+    {
+     "slug": "el2-yor-sal-2027-01-01",
+     "match": "York City FC vs. Salford City FC",
+     "ligue": "England - League 2",
+     "start": "2027-01-01T15:00:00Z",
+     "role": "home",
+     "pick": "York City FC",
+     "type": "victoire",
+     "token": "1178500712196189747035694175065470920642849748285367748659215986056381857792",
+     "marche": "8037402",
+     "prix": 0.44,
+     "proba": 0.446,
+     "resultat": 0.0
+    },
+    {
+     "slug": "nba-nyk-phx-2026-12-31",
+     "match": "Knicks vs. Suns",
+     "ligue": "NBA",
+     "start": "2027-01-01T02:00:00Z",
+     "role": "away",
+     "pick": "Suns",
+     "type": "victoire",
+     "token": "737859727568704518316278835299286657587193678509934963866027465513199730689",
+     "marche": "7908709",
+     "prix": 0.48,
+     "proba": 0.5485,
+     "resultat": 1.0
+    }
+   ]
   }
  ],
- "combo_try": "2027-01-01T17:07:00Z",
+ "combo_try": "2027-01-01T17:17:00Z",
  "lab": {
   "open": [
    {
@@ -12220,7 +12145,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-01T17:07:00Z",
+  "last_watch": "2027-01-01T17:17:00Z",
   "last_totals": "2027-01-01T16:58:00Z",
   "bilan": {
    "laliga_outsiders": {
