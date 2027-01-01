@@ -1725,7 +1725,6 @@
   "2027-01-01": 72
  },
  "log": [
-  "2026-12-30T21:34:23Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T21:44:23Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T21:54:22Z foot : 8 matchs Polymarket, 404 Pinnacle, 7 appari\u00e9s, 0 pistes",
   "2026-12-30T22:04:22Z foot : 8 matchs Polymarket, 403 Pinnacle, 7 appari\u00e9s, 0 pistes",
@@ -1924,7 +1923,8 @@
   "2027-01-01T03:29:54Z foot : 101 matchs Polymarket, 550 Pinnacle, 85 appari\u00e9s, 15 pistes",
   "2027-01-01T03:39:55Z foot : 102 matchs Polymarket, 550 Pinnacle, 86 appari\u00e9s, 16 pistes",
   "2027-01-01T03:50:51Z foot : 102 matchs Polymarket, 550 Pinnacle, 86 appari\u00e9s, 15 pistes",
-  "2027-01-01T04:01:52Z foot : 106 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 15 pistes"
+  "2027-01-01T04:01:52Z foot : 106 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 15 pistes",
+  "2027-01-01T04:02:34Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 93.33 $"
  ],
  "last_scan": "2027-01-01T04:01:34Z",
  "odds_remaining": 499,
@@ -9309,65 +9309,6 @@
  "combo_start": 100.0,
  "combos_open": [
   {
-   "id": "C25",
-   "n": 3,
-   "prix": 0.0857,
-   "cote": 11.67,
-   "prediction": 0.0991,
-   "ev": 0.1572,
-   "mise": 1.0,
-   "parts": 11.6722,
-   "gain_potentiel": 10.67,
-   "ouvert_le": "2026-12-31T20:49:30Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": "",
-   "legs": [
-    {
-     "slug": "el2-cre-old-2027-01-01",
-     "match": "Crewe Alexandra FC vs. Oldham Athletic AFC",
-     "ligue": "England - League 2",
-     "start": "2027-01-01T15:00:00Z",
-     "role": "home",
-     "pick": "Crewe Alexandra FC",
-     "type": "victoire",
-     "token": "1124034792671796767410930288763010473979752289259134141561340585612249399296",
-     "marche": "8037411",
-     "prix": 0.37,
-     "proba": 0.3838,
-     "resultat": null
-    },
-    {
-     "slug": "nba-mia-okc-2026-12-31",
-     "match": "Heat vs. Thunder",
-     "ligue": "NBA",
-     "start": "2027-01-01T01:00:00Z",
-     "role": "home",
-     "pick": "Heat",
-     "type": "victoire",
-     "token": "821896621050127188706700849748500086460564845899438900464620487725505576960",
-     "marche": "7908830",
-     "prix": 0.45,
-     "proba": 0.4617,
-     "resultat": null
-    },
-    {
-     "slug": "nba-nyk-phx-2026-12-31",
-     "match": "Knicks vs. Suns",
-     "ligue": "NBA",
-     "start": "2027-01-01T02:00:00Z",
-     "role": "home",
-     "pick": "Knicks",
-     "type": "victoire",
-     "token": "737859727568704518316278835299286657587193678509934963866027465513199730688",
-     "marche": "7908709",
-     "prix": 0.45,
-     "proba": 0.5595,
-     "resultat": null
-    }
-   ]
-  },
-  {
    "id": "C26",
    "n": 2,
    "prix": 0.2339,
@@ -10645,6 +10586,65 @@
      "prix": 0.31,
      "proba": 0.3922,
      "resultat": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C25",
+   "n": 3,
+   "prix": 0.0857,
+   "cote": 11.67,
+   "prediction": 0.0991,
+   "ev": 0.1572,
+   "mise": 1.0,
+   "parts": 11.6722,
+   "gain_potentiel": 10.67,
+   "ouvert_le": "2026-12-31T20:49:30Z",
+   "statut": "perdu",
+   "gain": -1.0,
+   "regle_le": "2027-01-01T04:02:34Z",
+   "legs": [
+    {
+     "slug": "el2-cre-old-2027-01-01",
+     "match": "Crewe Alexandra FC vs. Oldham Athletic AFC",
+     "ligue": "England - League 2",
+     "start": "2027-01-01T15:00:00Z",
+     "role": "home",
+     "pick": "Crewe Alexandra FC",
+     "type": "victoire",
+     "token": "1124034792671796767410930288763010473979752289259134141561340585612249399296",
+     "marche": "8037411",
+     "prix": 0.37,
+     "proba": 0.3838,
+     "resultat": null
+    },
+    {
+     "slug": "nba-mia-okc-2026-12-31",
+     "match": "Heat vs. Thunder",
+     "ligue": "NBA",
+     "start": "2027-01-01T01:00:00Z",
+     "role": "home",
+     "pick": "Heat",
+     "type": "victoire",
+     "token": "821896621050127188706700849748500086460564845899438900464620487725505576960",
+     "marche": "7908830",
+     "prix": 0.45,
+     "proba": 0.4617,
+     "resultat": 0.0
+    },
+    {
+     "slug": "nba-nyk-phx-2026-12-31",
+     "match": "Knicks vs. Suns",
+     "ligue": "NBA",
+     "start": "2027-01-01T02:00:00Z",
+     "role": "home",
+     "pick": "Knicks",
+     "type": "victoire",
+     "token": "737859727568704518316278835299286657587193678509934963866027465513199730688",
+     "marche": "7908709",
+     "prix": 0.45,
+     "proba": 0.5595,
+     "resultat": null
     }
    ]
   }
