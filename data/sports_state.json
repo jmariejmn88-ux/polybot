@@ -1722,11 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2027-01-01": 18
+  "2027-01-01": 21
  },
  "log": [
-  "2026-12-30T18:24:14Z foot : 26 matchs Polymarket, 419 Pinnacle, 21 appari\u00e9s, 1 pistes",
-  "2026-12-30T18:34:12Z foot : 26 matchs Polymarket, 418 Pinnacle, 21 appari\u00e9s, 0 pistes",
   "2026-12-30T18:44:13Z foot : 26 matchs Polymarket, 420 Pinnacle, 21 appari\u00e9s, 0 pistes",
   "2026-12-30T18:54:17Z foot : 26 matchs Polymarket, 420 Pinnacle, 21 appari\u00e9s, 0 pistes",
   "2026-12-30T19:04:12Z foot : 26 matchs Polymarket, 416 Pinnacle, 21 appari\u00e9s, 0 pistes",
@@ -1924,14 +1922,16 @@
   "2027-01-01T00:39:44Z foot : 42 matchs Polymarket, 540 Pinnacle, 40 appari\u00e9s, 1 pistes",
   "2027-01-01T00:49:45Z foot : 42 matchs Polymarket, 540 Pinnacle, 40 appari\u00e9s, 1 pistes",
   "2027-01-01T00:49:46Z COMBO 2 matchs : York City FC + Suns \u2014 cote 4.28, pr\u00e9diction 24%, prix 0.234, avantage +5%, mise 1.00 $",
-  "2027-01-01T00:59:45Z foot : 44 matchs Polymarket, 540 Pinnacle, 42 appari\u00e9s, 3 pistes"
+  "2027-01-01T00:59:45Z foot : 44 matchs Polymarket, 540 Pinnacle, 42 appari\u00e9s, 3 pistes",
+  "2027-01-01T01:09:45Z foot : 48 matchs Polymarket, 539 Pinnacle, 46 appari\u00e9s, 3 pistes",
+  "2027-01-01T01:09:47Z LABO La Liga \u2013 outsiders cote 5 \u00e0 9 : Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid / Rayo Vallecano de Madrid gagne @ 0.190 (Pinnacle 19%, \u00e9cart -0.3%)"
  ],
- "last_scan": "2027-01-01T00:59:34Z",
+ "last_scan": "2027-01-01T01:09:34Z",
  "odds_remaining": 264,
  "odds_used": 236,
  "watch": {
   "foot": {
-   "at": "2027-01-01T00:59:45Z",
+   "at": "2027-01-01T01:09:45Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -2342,6 +2342,74 @@
      }
     },
     {
+     "slug": "lal-ray-mad-2027-01-02",
+     "match": "Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid",
+     "t1": "Rayo Vallecano de Madrid",
+     "t2": "Club Atl\u00e9tico de Madrid",
+     "start": "2027-01-02T13:00:00Z",
+     "ligue": "Spain - La Liga",
+     "pm": {
+      "home": 0.185,
+      "draw": 0.235,
+      "away": 0.575
+     },
+     "pin": {
+      "home": 0.1943,
+      "draw": 0.2348,
+      "away": 0.5709
+     },
+     "edge": {
+      "home": 0.0017,
+      "draw": -0.0092,
+      "away": -0.0163
+     },
+     "tok": {
+      "home": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+      "draw": "1216865871593103675426774088769977941934916585698119213950387602261129822464",
+      "away": "1216865871593103675426774088769977941934916585698119213950387602261129822720"
+     },
+     "mid": {
+      "home": "8034635",
+      "draw": "8034636",
+      "away": "8034637"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.065,
+        "away": 0.935
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8035018",
+       "tok": {
+        "home": "459979909793805156977754771098616931525977324148159515117589772631996891136",
+        "away": "459979909793805156977754771098616931525977324148159515117589772631996891137"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.555,
+        "under": 0.445
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8035030",
+       "tok": {
+        "over": "476097305601787879145196284659483969082466375777324846435204930555703459840",
+        "under": "476097305601787879145196284659483969082466375777324846435204930555703459841"
+       }
+      }
+     }
+    },
+    {
      "slug": "el1-wim-pet-2027-01-01",
      "match": "AFC Wimbledon vs. Peterborough United FC",
      "t1": "AFC Wimbledon",
@@ -2487,7 +2555,7 @@
      "pm": {
       "home": 0.36,
       "draw": 0.275,
-      "away": 0.37
+      "away": 0.365
      },
      "pin": {
       "home": 0.3587,
@@ -2497,7 +2565,7 @@
      "edge": {
       "home": -0.0128,
       "draw": -0.0134,
-      "away": -0.0119
+      "away": -0.0068
      },
      "tok": {
       "home": "1054886521896509702887286461096999477296968899828078914771470222253084377088",
@@ -3650,6 +3718,142 @@
      }
     },
     {
+     "slug": "enl-wea-ald-2027-01-02",
+     "match": "Wealdstone FC vs. Aldershot Town FC",
+     "t1": "Wealdstone FC",
+     "t2": "Aldershot Town FC",
+     "start": "2027-01-02T13:00:00Z",
+     "ligue": "England - National League",
+     "pm": {
+      "home": 0.56,
+      "draw": 0.23,
+      "away": 0.205
+     },
+     "pin": {
+      "home": 0.5519,
+      "draw": 0.231,
+      "away": 0.2171
+     },
+     "edge": {
+      "home": -0.0204,
+      "draw": -0.0079,
+      "away": 0.004
+     },
+     "tok": {
+      "home": "1080936954941806986918621932710256697686371255536017821607506648300641058816",
+      "draw": "1080936954941806986918621932710256697686371255536017821607506648300641059072",
+      "away": "1080936954941806986918621932710256697686371255536017821607506648300641059328"
+     },
+     "mid": {
+      "home": "8051693",
+      "draw": "8051694",
+      "away": "8051695"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.33,
+        "away": 0.67
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8072492",
+       "tok": {
+        "home": "896411923464208842951903207281475023144025523698932118649693596255350947840",
+        "away": "896411923464208842951903207281475023144025523698932118649693596255350947841"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.585,
+        "under": 0.415
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8072504",
+       "tok": {
+        "over": "829191594652118804278642795817491325933054466723893778901756638938051641344",
+        "under": "829191594652118804278642795817491325933054466723893778901756638938051641345"
+       }
+      }
+     }
+    },
+    {
+     "slug": "isr-mah-iks-2027-01-02",
+     "match": "Maccabi Haifa FC vs. Hapoel Ironi Kiryat Shmona FC",
+     "t1": "Maccabi Haifa FC",
+     "t2": "Hapoel Ironi Kiryat Shmona FC",
+     "start": "2027-01-02T13:00:00Z",
+     "ligue": "Israel - Premier League",
+     "pm": {
+      "home": 0.67,
+      "draw": 0.185,
+      "away": 0.135
+     },
+     "pin": {
+      "home": 0.6585,
+      "draw": 0.1986,
+      "away": 0.143
+     },
+     "edge": {
+      "home": -0.0226,
+      "draw": 0.006,
+      "away": 0.0022
+     },
+     "tok": {
+      "home": "1106297964486143385991204714847791871194622507880022397831801342041484427264",
+      "draw": "1106297964486143385991204714847791871194622507880022397831801342041484427520",
+      "away": "1106297964486143385991204714847791871194622507880022397831801342041484427776"
+     },
+     "mid": {
+      "home": "8052143",
+      "draw": "8052144",
+      "away": "8052145"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.43,
+        "away": 0.57
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8053273",
+       "tok": {
+        "home": "473329207368606542515478780062742325415471336532473066589953548958992171008",
+        "away": "473329207368606542515478780062742325415471336532473066589953548958992171009"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.62,
+        "under": 0.38
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8053285",
+       "tok": {
+        "over": "683619243313043496213280352835123207055916287835119791934479899116143902720",
+        "under": "683619243313043496213280352835123207055916287835119791934479899116143902721"
+       }
+      }
+     }
+    },
+    {
      "slug": "spl-abh-fat-2027-01-01",
      "match": "Abha Saudi Club vs. Al Fateh Saudi Club",
      "t1": "Abha Saudi Club",
@@ -3838,8 +4042,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.115,
-        "away": 0.885
+        "home": 0.11,
+        "away": 0.89
        },
        "pin": {},
        "edge": {},
@@ -4542,8 +4746,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.185,
-        "away": 0.815
+        "home": 0.18,
+        "away": 0.82
        },
        "pin": {},
        "edge": {},
@@ -4684,8 +4888,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.12,
-        "away": 0.88
+        "home": 0.125,
+        "away": 0.875
        },
        "pin": {},
        "edge": {},
@@ -4781,6 +4985,74 @@
        "tok": {
         "over": "786125781442375700349314451035859821696806338052612743226909409248081346560",
         "under": "786125781442375700349314451035859821696806338052612743226909409248081346561"
+       }
+      }
+     }
+    },
+    {
+     "slug": "es2-eib-rso-2027-01-02",
+     "match": "SD Eibar vs. Real Sociedad de F\u00fatbol B",
+     "t1": "SD Eibar",
+     "t2": "Real Sociedad de F\u00fatbol B",
+     "start": "2027-01-02T13:00:00Z",
+     "ligue": "Spain - Segunda Division",
+     "pm": {
+      "home": 0.555,
+      "draw": 0.24,
+      "away": 0.21
+     },
+     "pin": {
+      "home": 0.5448,
+      "draw": 0.2409,
+      "away": 0.2143
+     },
+     "edge": {
+      "home": -0.0225,
+      "draw": -0.0082,
+      "away": -0.004
+     },
+     "tok": {
+      "home": "1121596049224474732559398885697826004911504067438322153759933968128300548096",
+      "draw": "1121596049224474732559398885697826004911504067438322153759933968128300548352",
+      "away": "1121596049224474732559398885697826004911504067438322153759933968128300548608"
+     },
+     "mid": {
+      "home": "8112671",
+      "draw": "8112672",
+      "away": "8112673"
+     },
+     "rate": {
+      "home": 0.05,
+      "draw": 0.05,
+      "away": 0.05
+     },
+     "lines": {
+      "spread": {
+       "line": -1.5,
+       "pm": {
+        "home": 0.31,
+        "away": 0.69
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8125201",
+       "tok": {
+        "home": "573270546826310308003697086874020698845578296596307843158765365132336824320",
+        "away": "573270546826310308003697086874020698845578296596307843158765365132336824321"
+       }
+      },
+      "total": {
+       "line": 2.5,
+       "pm": {
+        "over": 0.55,
+        "under": 0.45
+       },
+       "pin": {},
+       "edge": {},
+       "mid": "8125213",
+       "tok": {
+        "over": "488208799500411999138600054149745601333747567666744621097757683973844107264",
+        "under": "488208799500411999138600054149745601333747567666744621097757683973844107265"
        }
       }
      }
@@ -5211,7 +5483,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2027-01-01T00:59:34Z",
+  "pinnfeed": "2027-01-01T01:09:34Z",
   "oddsapi": "2026-12-31T22:25:19Z"
  },
  "combo_bankroll": 93.3279,
@@ -6558,9 +6830,31 @@
    ]
   }
  ],
- "combo_try": "2027-01-01T00:59:34Z",
+ "combo_try": "2027-01-01T01:09:34Z",
  "lab": {
-  "open": [],
+  "open": [
+   {
+    "id": "L75",
+    "strategie": "laliga_outsiders",
+    "slug": "lal-ray-mad-2027-01-02",
+    "match": "Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid",
+    "ligue": "Spain - La Liga",
+    "coup_envoi": "2027-01-02T13:00:00Z",
+    "selection": "Rayo Vallecano de Madrid gagne",
+    "token": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+    "marche": "8034635",
+    "prix": 0.19,
+    "cout_part": 0.1977,
+    "parts": 5.0583,
+    "mise": 1.0,
+    "proba_pinnacle": 0.1943,
+    "ecart_pinnacle": -0.0034,
+    "ouvert_le": "2027-01-01T01:09:47Z",
+    "statut": "ouvert",
+    "gain": "",
+    "regle_le": ""
+   }
+  ],
   "closed": [
    {
     "id": "L4",
@@ -8121,16 +8415,16 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-01T00:59:34Z",
+  "last_watch": "2027-01-01T01:09:34Z",
   "last_totals": "2027-01-01T00:56:34Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
-    "paris": 14,
+    "paris": 15,
     "regles": 14,
     "gagnes": 2,
     "gain": -3.6,
-    "ecart_moyen": -0.0043
+    "ecart_moyen": -0.0042
    },
    "serieb_under25": {
     "nom": "Serie B \u2013 moins de 2,5 buts",
