@@ -1722,10 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2027-01-01": 24
+  "2027-01-01": 27
  },
  "log": [
-  "2026-12-30T19:04:12Z foot : 26 matchs Polymarket, 416 Pinnacle, 21 appari\u00e9s, 0 pistes",
   "2026-12-30T19:14:12Z foot : 26 matchs Polymarket, 416 Pinnacle, 21 appari\u00e9s, 0 pistes",
   "2026-12-30T19:24:13Z foot : 21 matchs Polymarket, 416 Pinnacle, 16 appari\u00e9s, 0 pistes",
   "2026-12-30T19:24:13Z nba : 7 matchs Polymarket, 6 Pinnacle, 6 appari\u00e9s, 0 pistes",
@@ -1924,14 +1923,15 @@
   "2027-01-01T01:09:45Z foot : 48 matchs Polymarket, 539 Pinnacle, 46 appari\u00e9s, 3 pistes",
   "2027-01-01T01:09:47Z LABO La Liga \u2013 outsiders cote 5 \u00e0 9 : Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid / Rayo Vallecano de Madrid gagne @ 0.190 (Pinnacle 19%, \u00e9cart -0.3%)",
   "2027-01-01T01:19:45Z foot : 48 matchs Polymarket, 539 Pinnacle, 46 appari\u00e9s, 3 pistes",
-  "2027-01-01T01:25:36Z nba : 5 matchs Polymarket, 3 Pinnacle, 1 appari\u00e9s, 0 pistes"
+  "2027-01-01T01:25:36Z nba : 5 matchs Polymarket, 3 Pinnacle, 1 appari\u00e9s, 0 pistes",
+  "2027-01-01T01:29:44Z foot : 48 matchs Polymarket, 539 Pinnacle, 46 appari\u00e9s, 3 pistes"
  ],
- "last_scan": "2027-01-01T01:25:34Z",
+ "last_scan": "2027-01-01T01:29:34Z",
  "odds_remaining": 499,
  "odds_used": 1,
  "watch": {
   "foot": {
-   "at": "2027-01-01T01:19:45Z",
+   "at": "2027-01-01T01:29:44Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -1943,7 +1943,7 @@
      "pm": {
       "home": 0.435,
       "draw": 0.245,
-      "away": 0.32
+      "away": 0.315
      },
      "pin": {
       "home": 0.4369,
@@ -1953,7 +1953,7 @@
      "edge": {
       "home": -0.0104,
       "draw": -0.0112,
-      "away": -0.0108
+      "away": -0.0057
      },
      "tok": {
       "home": "929015604533545792471197734197768697561380629334816085047552910803339313152",
@@ -1974,8 +1974,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.23,
-        "away": 0.77
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -3579,7 +3579,7 @@
      "pm": {
       "home": 0.395,
       "draw": 0.285,
-      "away": 0.325
+      "away": 0.32
      },
      "pin": {
       "home": 0.3897,
@@ -3589,7 +3589,7 @@
      "edge": {
       "home": -0.0173,
       "draw": -0.0105,
-      "away": -0.0103
+      "away": -0.0053
      },
      "tok": {
       "home": "1124034792671796767410930288763010473979752289259134141561340585612249399296",
@@ -4150,14 +4150,14 @@
       "away": 0.585
      },
      "pin": {
-      "home": 0.1898,
-      "draw": 0.2406,
-      "away": 0.5696
+      "home": 0.1884,
+      "draw": 0.2397,
+      "away": 0.5719
      },
      "edge": {
-      "home": 0.0076,
-      "draw": -0.0034,
-      "away": -0.0276
+      "home": 0.0062,
+      "draw": -0.0043,
+      "away": -0.0252
      },
      "tok": {
       "home": "1311837742800624606064607109437056881847668291702148725275735361552939745280",
@@ -4792,14 +4792,14 @@
       "away": 0.505
      },
      "pin": {
-      "home": 0.2577,
-      "draw": 0.2457,
-      "away": 0.4967
+      "home": 0.2568,
+      "draw": 0.2448,
+      "away": 0.4984
      },
      "edge": {
-      "home": -0.0171,
-      "draw": -0.0086,
-      "away": -0.0208
+      "home": -0.018,
+      "draw": -0.0094,
+      "away": -0.0191
      },
      "tok": {
       "home": "1302010846792565677088513064742333430571692885155969502497470130656456474624",
@@ -5378,7 +5378,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2027-01-01T01:19:34Z",
+  "pinnfeed": "2027-01-01T01:29:34Z",
   "oddsapi": "2027-01-01T01:25:34Z"
  },
  "combo_bankroll": 93.3279,
@@ -6725,7 +6725,7 @@
    ]
   }
  ],
- "combo_try": "2027-01-01T01:25:34Z",
+ "combo_try": "2027-01-01T01:29:34Z",
  "lab": {
   "open": [
    {
@@ -8310,8 +8310,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-01T01:25:34Z",
-  "last_totals": "2027-01-01T00:56:34Z",
+  "last_watch": "2027-01-01T01:29:34Z",
+  "last_totals": "2027-01-01T01:26:34Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
