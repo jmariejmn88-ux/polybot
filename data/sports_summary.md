@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2027-01-01T01:19:47Z
+Mis à jour : 2027-01-01T01:25:37Z
 
 - Bankroll disponible : **46.90 $** (départ 100 $)
 - En jeu : 3 pari(s), 5.66 $
@@ -39,4 +39,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 24 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 264 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 499 / 500
