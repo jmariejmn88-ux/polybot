@@ -1722,11 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2027-01-01": 12
+  "2027-01-01": 15
  },
  "log": [
-  "2026-12-30T17:54:10Z foot : 27 matchs Polymarket, 422 Pinnacle, 22 appari\u00e9s, 0 pistes",
-  "2026-12-30T18:04:11Z foot : 27 matchs Polymarket, 416 Pinnacle, 22 appari\u00e9s, 0 pistes",
   "2026-12-30T18:14:13Z foot : 27 matchs Polymarket, 420 Pinnacle, 22 appari\u00e9s, 0 pistes",
   "2026-12-30T18:24:14Z foot : 26 matchs Polymarket, 419 Pinnacle, 21 appari\u00e9s, 1 pistes",
   "2026-12-30T18:34:12Z foot : 26 matchs Polymarket, 418 Pinnacle, 21 appari\u00e9s, 0 pistes",
@@ -1924,14 +1922,16 @@
   "2027-01-01T00:09:30Z foot : 40 matchs Polymarket, 539 Pinnacle, 38 appari\u00e9s, 1 pistes",
   "2027-01-01T00:19:30Z foot : 40 matchs Polymarket, 540 Pinnacle, 38 appari\u00e9s, 1 pistes",
   "2027-01-01T00:29:29Z foot : 40 matchs Polymarket, 540 Pinnacle, 38 appari\u00e9s, 1 pistes",
-  "2027-01-01T00:39:44Z foot : 42 matchs Polymarket, 540 Pinnacle, 40 appari\u00e9s, 1 pistes"
+  "2027-01-01T00:39:44Z foot : 42 matchs Polymarket, 540 Pinnacle, 40 appari\u00e9s, 1 pistes",
+  "2027-01-01T00:49:45Z foot : 42 matchs Polymarket, 540 Pinnacle, 40 appari\u00e9s, 1 pistes",
+  "2027-01-01T00:49:46Z COMBO 2 matchs : York City FC + Suns \u2014 cote 4.28, pr\u00e9diction 24%, prix 0.234, avantage +5%, mise 1.00 $"
  ],
- "last_scan": "2027-01-01T00:39:34Z",
+ "last_scan": "2027-01-01T00:49:34Z",
  "odds_remaining": 264,
  "odds_used": 236,
  "watch": {
   "foot": {
-   "at": "2027-01-01T00:39:44Z",
+   "at": "2027-01-01T00:49:45Z",
    "games": [
     {
      "slug": "aus-auc-ade-2026-12-31",
@@ -1943,7 +1943,7 @@
      "pm": {
       "home": 0.435,
       "draw": 0.245,
-      "away": 0.315
+      "away": 0.32
      },
      "pin": {
       "home": 0.433,
@@ -1953,7 +1953,7 @@
      "edge": {
       "home": -0.0143,
       "draw": -0.0105,
-      "away": -0.0025
+      "away": -0.0076
      },
      "tok": {
       "home": "929015604533545792471197734197768697561380629334816085047552910803339313152",
@@ -1974,8 +1974,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.235,
-        "away": 0.765
+        "home": 0.225,
+        "away": 0.775
        },
        "pin": {},
        "edge": {},
@@ -2014,14 +2014,14 @@
       "away": 0.205
      },
      "pin": {
-      "home": 0.5818,
-      "draw": 0.2089,
-      "away": 0.2093
+      "home": 0.5846,
+      "draw": 0.2079,
+      "away": 0.2075
      },
      "edge": {
-      "home": -0.0153,
-      "draw": -0.0043,
-      "away": -0.0038
+      "home": -0.0125,
+      "draw": -0.0052,
+      "away": -0.0057
      },
      "tok": {
       "home": "1008452395117990983983843468479822237232921056592181931386131968271734276096",
@@ -3731,7 +3731,7 @@
      "start": "2027-01-01T12:30:00Z",
      "ligue": "England - Championship",
      "pm": {
-      "home": 0.275,
+      "home": 0.265,
       "draw": 0.265,
       "away": 0.465
      },
@@ -3741,7 +3741,7 @@
       "away": 0.4571
      },
      "edge": {
-      "home": -0.0105,
+      "home": -0.0002,
       "draw": -0.0063,
       "away": -0.0204
      },
@@ -4258,8 +4258,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.285,
-        "away": 0.715
+        "home": 0.295,
+        "away": 0.705
        },
        "pin": {},
        "edge": {},
@@ -4400,8 +4400,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.375,
-        "away": 0.625
+        "home": 0.38,
+        "away": 0.62
        },
        "pin": {},
        "edge": {},
@@ -5069,10 +5069,10 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2027-01-01T00:39:34Z",
+  "pinnfeed": "2027-01-01T00:49:34Z",
   "oddsapi": "2026-12-31T22:25:19Z"
  },
- "combo_bankroll": 94.3279,
+ "combo_bankroll": 93.3279,
  "combo_start": 100.0,
  "combos_open": [
   {
@@ -5130,6 +5130,51 @@
      "marche": "7908709",
      "prix": 0.45,
      "proba": 0.5595,
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "id": "C26",
+   "n": 2,
+   "prix": 0.2339,
+   "cote": 4.28,
+   "prediction": 0.2446,
+   "ev": 0.0459,
+   "mise": 1.0,
+   "parts": 4.2754,
+   "gain_potentiel": 3.28,
+   "ouvert_le": "2027-01-01T00:49:46Z",
+   "statut": "ouvert",
+   "gain": "",
+   "regle_le": "",
+   "legs": [
+    {
+     "slug": "el2-yor-sal-2027-01-01",
+     "match": "York City FC vs. Salford City FC",
+     "ligue": "England - League 2",
+     "start": "2027-01-01T15:00:00Z",
+     "role": "home",
+     "pick": "York City FC",
+     "type": "victoire",
+     "token": "1178500712196189747035694175065470920642849748285367748659215986056381857792",
+     "marche": "8037402",
+     "prix": 0.44,
+     "proba": 0.446,
+     "resultat": null
+    },
+    {
+     "slug": "nba-nyk-phx-2026-12-31",
+     "match": "Knicks vs. Suns",
+     "ligue": "NBA",
+     "start": "2027-01-01T02:00:00Z",
+     "role": "away",
+     "pick": "Suns",
+     "type": "victoire",
+     "token": "737859727568704518316278835299286657587193678509934963866027465513199730689",
+     "marche": "7908709",
+     "prix": 0.48,
+     "proba": 0.5485,
      "resultat": null
     }
    ]
@@ -6371,7 +6416,7 @@
    ]
   }
  ],
- "combo_try": "2027-01-01T00:39:34Z",
+ "combo_try": "2027-01-01T00:49:34Z",
  "lab": {
   "open": [],
   "closed": [
@@ -7934,7 +7979,7 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-01T00:39:34Z",
+  "last_watch": "2027-01-01T00:49:34Z",
   "last_totals": "2027-01-01T00:26:19Z",
   "bilan": {
    "laliga_outsiders": {
