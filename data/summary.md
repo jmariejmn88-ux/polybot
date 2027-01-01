@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2027-01-01 17:43:00 UTC_
+_Mis à jour : 2027-01-01 17:47:00 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,14 +36,6 @@ _Mis à jour : 2027-01-01 17:43:00 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2027-01-01 17:34:00 UTC  — exécution — MODE : PAPER
-2027-01-01 17:34:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-01 17:35:00 UTC  — exécution — MODE : PAPER
-2027-01-01 17:35:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-01 17:36:00 UTC  — exécution — MODE : PAPER
-2027-01-01 17:36:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-01 17:37:00 UTC  — exécution — MODE : PAPER
-2027-01-01 17:37:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 17:38:00 UTC  — exécution — MODE : PAPER
 2027-01-01 17:38:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 17:39:00 UTC  — exécution — MODE : PAPER
@@ -56,4 +48,12 @@ _Mis à jour : 2027-01-01 17:43:00 UTC_
 2027-01-01 17:42:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-01 17:43:00 UTC  — exécution — MODE : PAPER
 2027-01-01 17:43:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-01 17:44:00 UTC  — exécution — MODE : PAPER
+2027-01-01 17:44:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-01 17:45:00 UTC  — exécution — MODE : PAPER
+2027-01-01 17:45:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-01 17:46:00 UTC  — exécution — MODE : PAPER
+2027-01-01 17:46:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-01 17:47:00 UTC  — exécution — MODE : PAPER
+2027-01-01 17:47:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 ```
