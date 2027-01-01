@@ -19331,8 +19331,6 @@
     }
   ],
   "log": [
-    "2027-01-01 15:18:00 UTC  — exécution — MODE : PAPER",
-    "2027-01-01 15:18:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2027-01-01 15:19:00 UTC  — exécution — MODE : PAPER",
     "2027-01-01 15:19:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2027-01-01 15:20:00 UTC  — exécution — MODE : PAPER",
@@ -19630,7 +19628,9 @@
     "2027-01-01 17:46:00 UTC  — exécution — MODE : PAPER",
     "2027-01-01 17:46:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
     "2027-01-01 17:47:00 UTC  — exécution — MODE : PAPER",
-    "2027-01-01 17:47:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement"
+    "2027-01-01 17:47:00 UTC  ⛔ capital sous le minimum : bot arrêté définitivement",
+    "2027-01-01 17:48:09 UTC  — exécution — MODE : PAPER",
+    "2027-01-01 17:48:09 UTC  ⛔ capital sous le minimum : bot arrêté définitivement"
   ],
   "halted": true,
   "last_report": "2026-12-31",
