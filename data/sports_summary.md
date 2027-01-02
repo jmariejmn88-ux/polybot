@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2027-01-02T12:28:15Z
+Mis à jour : 2027-01-02T12:34:15Z
 
 - Bankroll disponible : **51.90 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.30 $
@@ -37,5 +37,5 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Brighton and Hove Albion WFC vs. Chelsea FC | Chelsea FC — NON | perdu | -2.00 $ |
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
 
-PinnFeed (foot) — requêtes aujourd'hui : 225 / 1 000
+PinnFeed (foot) — requêtes aujourd'hui : 228 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 488 / 500
