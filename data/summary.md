@@ -1,6 +1,6 @@
 # 📊 PolyBot — paper trading (argent fictif)
 
-_Mis à jour : 2027-01-02 17:38:26 UTC_
+_Mis à jour : 2027-01-02 17:43:26 UTC_
 
 | Indicateur | Valeur |
 |---|---|
@@ -36,16 +36,6 @@ _Mis à jour : 2027-01-02 17:38:26 UTC_
 ## Journal (20 dernières lignes)
 
 ```
-2027-01-02 17:29:15 UTC  — exécution — MODE : PAPER
-2027-01-02 17:29:15 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-02 17:30:15 UTC  — exécution — MODE : PAPER
-2027-01-02 17:30:15 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-02 17:31:15 UTC  — exécution — MODE : PAPER
-2027-01-02 17:31:15 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-02 17:32:26 UTC  — exécution — MODE : PAPER
-2027-01-02 17:32:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
-2027-01-02 17:33:26 UTC  — exécution — MODE : PAPER
-2027-01-02 17:33:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-02 17:34:26 UTC  — exécution — MODE : PAPER
 2027-01-02 17:34:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-02 17:35:26 UTC  — exécution — MODE : PAPER
@@ -56,4 +46,14 @@ _Mis à jour : 2027-01-02 17:38:26 UTC_
 2027-01-02 17:37:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 2027-01-02 17:38:26 UTC  — exécution — MODE : PAPER
 2027-01-02 17:38:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-02 17:39:26 UTC  — exécution — MODE : PAPER
+2027-01-02 17:39:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-02 17:40:26 UTC  — exécution — MODE : PAPER
+2027-01-02 17:40:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-02 17:41:26 UTC  — exécution — MODE : PAPER
+2027-01-02 17:41:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-02 17:42:26 UTC  — exécution — MODE : PAPER
+2027-01-02 17:42:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
+2027-01-02 17:43:26 UTC  — exécution — MODE : PAPER
+2027-01-02 17:43:26 UTC  ⛔ capital sous le minimum : bot arrêté définitivement
 ```
