@@ -1,6 +1,6 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2027-01-02T19:25:41Z
+Mis à jour : 2027-01-02T19:31:26Z
 
 - Bankroll disponible : **51.90 $** (départ 100 $)
 - En jeu : 2 pari(s), 3.30 $
@@ -38,4 +38,4 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 351 / 1 000
-The Odds API (nba) — crédits restants ce mois-ci : 486 / 500
+The Odds API (nba) — crédits restants ce mois-ci : 485 / 500
