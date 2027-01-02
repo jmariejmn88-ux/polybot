@@ -1,5 +1,5 @@
 {
- "bankroll": 46.8955,
+ "bankroll": 51.8955,
  "start_bankroll": 100.0,
  "open": [
   {
@@ -42,28 +42,6 @@
    "avantage": 0.1106,
    "kelly": 0.0793,
    "ouvert_le": "2026-12-19T04:17:19Z",
-   "statut": "ouvert",
-   "gain": "",
-   "regle_le": ""
-  },
-  {
-   "id": "S179875016877",
-   "sport": "foot",
-   "ligue": "Australia - A League Women",
-   "match": "Sydney FC vs. Brisbane Roar FC",
-   "evt": "aus-syd-bri-2027-01-02",
-   "coup_envoi": "2027-01-02T08:40:00Z",
-   "selection": "Sydney FC \u2014 NON",
-   "token": "1263892926660557874103639410946525449015779095197321260994231736200798928897",
-   "marche": "7930609",
-   "prix": 0.46,
-   "cout_part": 0.4724,
-   "parts": 5.0,
-   "mise": 2.3621,
-   "proba_pinnacle": 0.5597,
-   "avantage": 0.0873,
-   "kelly": 0.0414,
-   "ouvert_le": "2026-12-31T20:49:28Z",
    "statut": "ouvert",
    "gain": "",
    "regle_le": ""
@@ -1719,13 +1697,34 @@
    "statut": "perdu",
    "gain": -2.0,
    "regle_le": "2026-12-31T10:28:53Z"
+  },
+  {
+   "id": "S179875016877",
+   "sport": "foot",
+   "ligue": "Australia - A League Women",
+   "match": "Sydney FC vs. Brisbane Roar FC",
+   "evt": "aus-syd-bri-2027-01-02",
+   "coup_envoi": "2027-01-02T08:40:00Z",
+   "selection": "Sydney FC \u2014 NON",
+   "token": "1263892926660557874103639410946525449015779095197321260994231736200798928897",
+   "marche": "7930609",
+   "prix": 0.46,
+   "cout_part": 0.4724,
+   "parts": 5.0,
+   "mise": 2.3621,
+   "proba_pinnacle": 0.5597,
+   "avantage": 0.0873,
+   "kelly": 0.0414,
+   "ouvert_le": "2026-12-31T20:49:28Z",
+   "statut": "gagn\u00e9",
+   "gain": 2.6379,
+   "regle_le": "2027-01-02T11:18:43Z"
   }
  ],
  "pinn_calls": {
   "2027-01-02": 204
  },
  "log": [
-  "2027-01-01T04:02:34Z COMBO PERDU (0/3 bons) : -1.00 $ \u2192 cagnotte combos 93.33 $",
   "2027-01-01T04:11:57Z foot : 106 matchs Polymarket, 549 Pinnacle, 88 appari\u00e9s, 16 pistes",
   "2027-01-01T04:22:52Z foot : 106 matchs Polymarket, 550 Pinnacle, 88 appari\u00e9s, 18 pistes",
   "2027-01-01T04:25:35Z nba : 6 matchs Polymarket, 3 Pinnacle, 2 appari\u00e9s, 0 pistes",
@@ -1924,7 +1923,8 @@
   "2027-01-02T10:41:50Z foot : 160 matchs Polymarket, 627 Pinnacle, 140 appari\u00e9s, 17 pistes",
   "2027-01-02T10:51:51Z foot : 160 matchs Polymarket, 622 Pinnacle, 134 appari\u00e9s, 14 pistes",
   "2027-01-02T11:01:52Z foot : 160 matchs Polymarket, 620 Pinnacle, 134 appari\u00e9s, 14 pistes",
-  "2027-01-02T11:12:08Z foot : 160 matchs Polymarket, 622 Pinnacle, 134 appari\u00e9s, 13 pistes"
+  "2027-01-02T11:12:08Z foot : 160 matchs Polymarket, 622 Pinnacle, 134 appari\u00e9s, 13 pistes",
+  "2027-01-02T11:18:43Z GAGN\u00c9 Sydney FC vs. Brisbane Roar FC / Sydney FC \u2014 NON : +2.64 $ \u2192 bankroll 51.90 $"
  ],
  "last_scan": "2027-01-02T11:11:43Z",
  "odds_remaining": 488,

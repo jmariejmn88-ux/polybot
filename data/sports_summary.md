@@ -1,12 +1,12 @@
 # PolyBot Sport — simulation (argent virtuel)
 
-Mis à jour : 2027-01-02T11:15:43Z
+Mis à jour : 2027-01-02T11:18:43Z
 
-- Bankroll disponible : **46.90 $** (départ 100 $)
-- En jeu : 3 pari(s), 5.66 $
-- Réglés : 75 (gagnés 18, perdus 57)
-- Résultat réel : **-47.44 $** (ROI -30.6%)
-- Résultat « attendu » selon Pinnacle : +26.12 $
+- Bankroll disponible : **51.90 $** (départ 100 $)
+- En jeu : 2 pari(s), 3.30 $
+- Réglés : 76 (gagnés 19, perdus 57)
+- Résultat réel : **-44.80 $** (ROI -28.4%)
+- Résultat « attendu » selon Pinnacle : +26.56 $
 
 Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel varie beaucoup. Il faut plusieurs centaines de paris pour conclure.
 
@@ -16,12 +16,12 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 |---|---|---|---|---|
 | West Torrens Birkalla vs. Adelaide Olympic (2026-12-18T22:30) | West Torrens Birkalla — NON | 0.29 | 36% | 0.04 $ |
 | Farnham Town vs. Dagenham and Redbridge FC (2026-12-19T15:00) | Farnham Town — NON | 0.64 | 76% | 3.26 $ |
-| Sydney FC vs. Brisbane Roar FC (2027-01-02T08:40) | Sydney FC — NON | 0.46 | 56% | 2.36 $ |
 
 ## 15 derniers résultats
 
 | Match | Sélection | Statut | Gain |
 |---|---|---|---|
+| Sydney FC vs. Brisbane Roar FC | Sydney FC — NON | gagné | +2.64 $ |
 | Central Coast Mariners FC vs. Melbourne City FC | Central Coast Mariners FC — OUI | perdu | -2.00 $ |
 | Club Tijuana vs. FC Juarez | Club Tijuana — NON | gagné | +2.94 $ |
 | Rangers FC vs. Dundee FC | Rangers FC — NON | perdu | -2.00 $ |
@@ -36,7 +36,6 @@ Le résultat attendu sert de contrôle : sur peu de paris, le résultat réel va
 | KR Reykjavik vs. IA Akranes | KR Reykjavik — NON | gagné | +6.37 $ |
 | Brighton and Hove Albion WFC vs. Chelsea FC | Chelsea FC — NON | perdu | -2.00 $ |
 | Hornchurch FC vs. Harrogate Town AFC | Draw (Hornchurch FC vs. Harrogate Town AFC) — NON | perdu | -3.36 $ |
-| Woking FC vs. Eastleigh FC | Draw (Woking FC vs. Eastleigh FC) — NON | gagné | +1.94 $ |
 
 PinnFeed (foot) — requêtes aujourd'hui : 204 / 1 000
 The Odds API (nba) — crédits restants ce mois-ci : 488 / 500
