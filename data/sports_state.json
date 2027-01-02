@@ -1722,11 +1722,9 @@
   }
  ],
  "pinn_calls": {
-  "2027-01-02": 276
+  "2027-01-02": 279
  },
  "log": [
-  "2027-01-01T07:57:06Z foot : 125 matchs Polymarket, 550 Pinnacle, 104 appari\u00e9s, 17 pistes",
-  "2027-01-01T08:07:05Z foot : 132 matchs Polymarket, 548 Pinnacle, 109 appari\u00e9s, 19 pistes",
   "2027-01-01T08:17:07Z foot : 132 matchs Polymarket, 548 Pinnacle, 109 appari\u00e9s, 19 pistes",
   "2027-01-01T08:27:07Z foot : 132 matchs Polymarket, 548 Pinnacle, 109 appari\u00e9s, 19 pistes",
   "2027-01-01T08:37:08Z foot : 133 matchs Polymarket, 548 Pinnacle, 110 appari\u00e9s, 19 pistes",
@@ -1924,14 +1922,16 @@
   "2027-01-02T14:42:41Z foot : 142 matchs Polymarket, 588 Pinnacle, 117 appari\u00e9s, 13 pistes",
   "2027-01-02T14:52:31Z foot : 101 matchs Polymarket, 585 Pinnacle, 79 appari\u00e9s, 5 pistes",
   "2027-01-02T15:02:30Z foot : 99 matchs Polymarket, 449 Pinnacle, 77 appari\u00e9s, 5 pistes",
-  "2027-01-02T15:12:36Z foot : 99 matchs Polymarket, 467 Pinnacle, 77 appari\u00e9s, 5 pistes"
+  "2027-01-02T15:12:36Z foot : 99 matchs Polymarket, 467 Pinnacle, 77 appari\u00e9s, 5 pistes",
+  "2027-01-02T15:18:15Z LABO PERDU La Liga \u2013 outsiders cote 5 \u00e0 9 : Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid -1.00 $",
+  "2027-01-02T15:22:32Z foot : 97 matchs Polymarket, 471 Pinnacle, 76 appari\u00e9s, 4 pistes"
  ],
- "last_scan": "2027-01-02T15:12:15Z",
+ "last_scan": "2027-01-02T15:22:15Z",
  "odds_remaining": 487,
  "odds_used": 13,
  "watch": {
   "foot": {
-   "at": "2027-01-02T15:12:36Z",
+   "at": "2027-01-02T15:22:32Z",
    "games": [
     {
      "slug": "isp-ebe-ddy-2027-01-03",
@@ -2199,7 +2199,7 @@
      "pm": {
       "home": 0.335,
       "draw": 0.265,
-      "away": 0.395
+      "away": 0.405
      },
      "pin": {},
      "edge": {},
@@ -2222,8 +2222,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.155,
-        "away": 0.845
+        "home": 0.145,
+        "away": 0.855
        },
        "pin": {},
        "edge": {},
@@ -2540,14 +2540,14 @@
       "away": 0.265
      },
      "pin": {
-      "home": 0.4624,
-      "draw": 0.2681,
-      "away": 0.2695
+      "home": 0.4639,
+      "draw": 0.2677,
+      "away": 0.2684
      },
      "edge": {
-      "home": -0.015,
-      "draw": -0.0067,
-      "away": -0.0052
+      "home": -0.0135,
+      "draw": -0.0071,
+      "away": -0.0063
      },
      "tok": {
       "home": "904859743939186576535663863823275490341638594824417503654411398078615519232",
@@ -2736,14 +2736,14 @@
       "away": 0.165
      },
      "pin": {
-      "home": 0.5883,
-      "draw": 0.2469,
-      "away": 0.1648
+      "home": 0.5848,
+      "draw": 0.248,
+      "away": 0.1672
      },
      "edge": {
-      "home": -0.0088,
-      "draw": -0.0176,
-      "away": -0.0071
+      "home": -0.0123,
+      "draw": -0.0165,
+      "away": -0.0047
      },
      "tok": {
       "home": "1290613707567793368837724779377336122084018414487353700389024275730926665728",
@@ -2878,14 +2878,14 @@
       "away": 0.105
      },
      "pin": {
-      "home": 0.717,
-      "draw": 0.1747,
-      "away": 0.1083
+      "home": 0.7178,
+      "draw": 0.1744,
+      "away": 0.1078
      },
      "edge": {
-      "home": -0.0179,
-      "draw": -0.0075,
-      "away": -0.0014
+      "home": -0.0172,
+      "draw": -0.0078,
+      "away": -0.0019
      },
      "tok": {
       "home": "1092100149204931721525322367772977477909988501428255342655318149327956738048",
@@ -3494,66 +3494,6 @@
      }
     },
     {
-     "slug": "isr-mne-rgg-2027-01-02",
-     "match": "Maccabi Netanya FC vs. Hapoel Ramat Gan Givatayim FC",
-     "t1": "Maccabi Netanya FC",
-     "t2": "Hapoel Ramat Gan Givatayim FC",
-     "start": "2027-01-02T15:30:00Z",
-     "ligue": "israel-premier-league-2026",
-     "pm": {
-      "home": 0.64,
-      "draw": 0.2,
-      "away": 0.135
-     },
-     "pin": {},
-     "edge": {},
-     "tok": {
-      "home": "1054344752258628844267544995323570022579046593319799628871063758697222111232",
-      "draw": "1054344752258628844267544995323570022579046593319799628871063758697222111488",
-      "away": "1054344752258628844267544995323570022579046593319799628871063758697222111744"
-     },
-     "mid": {
-      "home": "8056141",
-      "draw": "8056142",
-      "away": "8056143"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.385,
-        "away": 0.615
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8056754",
-       "tok": {
-        "home": "512869336032587387602348734698487464071863860192655208285291291931192590336",
-        "away": "512869336032587387602348734698487464071863860192655208285291291931192590337"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.605,
-        "under": 0.395
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8056766",
-       "tok": {
-        "over": "666705156828715589214479706121335080109698102008540403994162695157472821248",
-        "under": "666705156828715589214479706121335080109698102008540403994162695157472821249"
-       }
-      }
-     }
-    },
-    {
      "slug": "isr-bns-hh-2027-01-02",
      "match": "Bnei Sakhnin FC vs. Hapoel Haifa FC",
      "t1": "Bnei Sakhnin FC",
@@ -3586,8 +3526,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.24,
-        "away": 0.76
+        "home": 0.235,
+        "away": 0.765
        },
        "pin": {},
        "edge": {},
@@ -3600,8 +3540,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.475,
-        "under": 0.525
+        "over": 0.43,
+        "under": 0.57
        },
        "pin": {},
        "edge": {},
@@ -3623,7 +3563,7 @@
      "pm": {
       "home": 0.445,
       "draw": 0.28,
-      "away": 0.255
+      "away": 0.25
      },
      "pin": {},
      "edge": {},
@@ -3646,8 +3586,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.23,
+        "away": 0.77
        },
        "pin": {},
        "edge": {},
@@ -3660,8 +3600,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.48,
-        "under": 0.52
+        "over": 0.49,
+        "under": 0.51
        },
        "pin": {},
        "edge": {},
@@ -3944,8 +3884,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.36,
-        "under": 0.64
+        "over": 0.355,
+        "under": 0.645
        },
        "pin": {},
        "edge": {},
@@ -4363,7 +4303,7 @@
      "start": "2027-01-02T17:30:00Z",
      "ligue": "israel-premier-league-2026",
      "pm": {
-      "home": 0.18,
+      "home": 0.19,
       "draw": 0.235,
       "away": 0.57
      },
@@ -4388,8 +4328,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.045,
-        "away": 0.955
+        "home": 0.04,
+        "away": 0.96
        },
        "pin": {},
        "edge": {},
@@ -4402,8 +4342,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.64,
-        "under": 0.36
+        "over": 0.6,
+        "under": 0.4
        },
        "pin": {},
        "edge": {},
@@ -4919,7 +4859,7 @@
      "pm": {
       "home": 0.325,
       "draw": 0.315,
-      "away": 0.36
+      "away": 0.365
      },
      "pin": {
       "home": 0.3228,
@@ -4929,7 +4869,7 @@
      "edge": {
       "home": -0.0131,
       "draw": -0.0116,
-      "away": -0.0085
+      "away": -0.0136
      },
      "tok": {
       "home": "1222216396777209249822329818702371924213895692713749264346628534468983390208",
@@ -5308,8 +5248,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.49,
-        "under": 0.51
+        "over": 0.485,
+        "under": 0.515
        },
        "pin": {},
        "edge": {},
@@ -5398,8 +5338,8 @@
      "ligue": "Italy - Serie C Group A",
      "pm": {
       "home": 0.185,
-      "draw": 0.27,
-      "away": 0.545
+      "draw": 0.275,
+      "away": 0.54
      },
      "pin": {
       "home": 0.1999,
@@ -5408,8 +5348,8 @@
      },
      "edge": {
       "home": 0.0073,
-      "draw": -0.0037,
-      "away": -0.0334
+      "draw": -0.0088,
+      "away": -0.0284
      },
      "tok": {
       "home": "1016705134343217652140996911770343863199554505172916297006230071015366459392",
@@ -5466,7 +5406,7 @@
      "ligue": "Italy - Serie C Group A",
      "pm": {
       "home": 0.43,
-      "draw": 0.29,
+      "draw": 0.285,
       "away": 0.28
      },
      "pin": {
@@ -5476,7 +5416,7 @@
      },
      "edge": {
       "home": -0.0197,
-      "draw": -0.0085,
+      "draw": -0.0033,
       "away": -0.0045
      },
      "tok": {
@@ -5744,7 +5684,7 @@
      "ligue": "israel-premier-league-2026",
      "pm": {
       "home": 0.725,
-      "draw": 0.175,
+      "draw": 0.18,
       "away": 0.11
      },
      "pin": {},
@@ -6052,8 +5992,8 @@
      "ligue": "morocco-1",
      "pm": {
       "home": 0.495,
-      "draw": 0.295,
-      "away": 0.21
+      "draw": 0.29,
+      "away": 0.215
      },
      "pin": {},
      "edge": {},
@@ -6113,7 +6053,7 @@
      "pm": {
       "home": 0.575,
       "draw": 0.275,
-      "away": 0.185
+      "away": 0.225
      },
      "pin": {},
      "edge": {},
@@ -6171,8 +6111,8 @@
      "start": "2027-01-03T18:00:00Z",
      "ligue": "morocco-1",
      "pm": {
-      "home": 0.48,
-      "draw": 0.48,
+      "home": 0.485,
+      "draw": 0.485,
       "away": 0.485
      },
      "pin": {},
@@ -6196,8 +6136,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.485,
-        "away": 0.515
+        "home": 0.49,
+        "away": 0.51
        },
        "pin": {},
        "edge": {},
@@ -6366,7 +6306,7 @@
      "ligue": "saudi-professional-league",
      "pm": {
       "home": 0.645,
-      "draw": 0.205,
+      "draw": 0.195,
       "away": 0.145
      },
      "pin": {},
@@ -6404,8 +6344,8 @@
       "total": {
        "line": 2.5,
        "pm": {
-        "over": 0.695,
-        "under": 0.305
+        "over": 0.705,
+        "under": 0.295
        },
        "pin": {},
        "edge": {},
@@ -6430,14 +6370,14 @@
       "away": 0.225
      },
      "pin": {
-      "home": 0.5006,
-      "draw": 0.2721,
-      "away": 0.2273
+      "home": 0.4982,
+      "draw": 0.2735,
+      "away": 0.2283
      },
      "edge": {
-      "home": -0.0169,
-      "draw": -0.0129,
-      "away": -0.0064
+      "home": -0.0193,
+      "draw": -0.0115,
+      "away": -0.0054
      },
      "tok": {
       "home": "1048070858164292333244809050388876372804240706250626634367984025759375163392",
@@ -6499,19 +6439,19 @@
      "start": "2027-01-02T15:45:00Z",
      "ligue": "UAE - Pro League",
      "pm": {
-      "home": 0.675,
+      "home": 0.685,
       "draw": 0.185,
       "away": 0.135
      },
      "pin": {
-      "home": 0.662,
-      "draw": 0.1865,
-      "away": 0.1515
+      "home": 0.6811,
+      "draw": 0.1759,
+      "away": 0.1431
      },
      "edge": {
-      "home": -0.0239,
-      "draw": -0.006,
-      "away": 0.0106
+      "home": -0.0147,
+      "draw": -0.0167,
+      "away": 0.0022
      },
      "tok": {
       "home": "1116194411877099763129659371753232401461037717311174187292012921679375237120",
@@ -6532,8 +6472,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.455,
-        "away": 0.545
+        "home": 0.46,
+        "away": 0.54
        },
        "pin": {},
        "edge": {},
@@ -6600,8 +6540,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.15,
-        "away": 0.85
+        "home": 0.145,
+        "away": 0.855
        },
        "pin": {},
        "edge": {},
@@ -6720,14 +6660,14 @@
       "away": 0.375
      },
      "pin": {
-      "home": 0.3294,
-      "draw": 0.2951,
-      "away": 0.3755
+      "home": 0.3276,
+      "draw": 0.2992,
+      "away": 0.3732
      },
      "edge": {
-      "home": -0.0066,
-      "draw": -0.0103,
-      "away": -0.0112
+      "home": -0.0083,
+      "draw": -0.0062,
+      "away": -0.0136
      },
      "tok": {
       "home": "1240116587593993756485306111295034936688144726623908907966065768428191350784",
@@ -6952,8 +6892,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.15,
-        "away": 0.85
+        "home": 0.145,
+        "away": 0.855
        },
        "pin": {},
        "edge": {},
@@ -7140,14 +7080,14 @@
       "away": 0.265
      },
      "pin": {
-      "home": 0.5051,
-      "draw": 0.2335,
-      "away": 0.2614
+      "home": 0.5061,
+      "draw": 0.2324,
+      "away": 0.2615
      },
      "edge": {
-      "home": -0.0123,
-      "draw": -0.0105,
-      "away": -0.0134
+      "home": -0.0113,
+      "draw": -0.0116,
+      "away": -0.0133
      },
      "tok": {
       "home": "1051042563630019721322604233311489871584218903077754183139526538527401574400",
@@ -7277,13 +7217,13 @@
      },
      "pin": {
       "home": 0.3619,
-      "draw": 0.2843,
-      "away": 0.3538
+      "draw": 0.2842,
+      "away": 0.3539
      },
      "edge": {
       "home": -0.0147,
-      "draw": -0.0006,
-      "away": -0.0126
+      "draw": -0.0008,
+      "away": -0.0125
      },
      "tok": {
       "home": "1190406951548275261207273492592850133401993810940514947263474597798325780480",
@@ -7322,12 +7262,12 @@
         "under": 0.49
        },
        "pin": {
-        "over": 0.5067,
-        "under": 0.4933
+        "over": 0.5068,
+        "under": 0.4932
        },
        "edge": {
-        "over": -0.0158,
-        "under": -0.0092
+        "over": -0.0157,
+        "under": -0.0093
        },
        "mid": "8144889",
        "tok": {
@@ -7506,8 +7446,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.046,
-        "away": 0.954
+        "home": 0.047,
+        "away": 0.953
        },
        "pin": {},
        "edge": {},
@@ -7893,7 +7833,7 @@
      "start": "2027-01-03T20:00:00Z",
      "ligue": "Spain - Segunda Division",
      "pm": {
-      "home": 0.535,
+      "home": 0.54,
       "draw": 0.265,
       "away": 0.2
      },
@@ -7903,7 +7843,7 @@
       "away": 0.2149
      },
      "edge": {
-      "home": -0.0168,
+      "home": -0.0218,
       "draw": -0.0202,
       "away": 0.0069
      },
@@ -8164,74 +8104,6 @@
      }
     },
     {
-     "slug": "es3-rma-eur-2027-01-02",
-     "match": "Real Madrid Castilla vs. CE Europa",
-     "t1": "Real Madrid Castilla",
-     "t2": "CE Europa",
-     "start": "2027-01-02T15:30:00Z",
-     "ligue": "Spain - Primera Federacion",
-     "pm": {
-      "home": 0.605,
-      "draw": 0.235,
-      "away": 0.16
-     },
-     "pin": {
-      "home": 0.5889,
-      "draw": 0.2412,
-      "away": 0.17
-     },
-     "edge": {
-      "home": -0.0281,
-      "draw": -0.0028,
-      "away": 0.0033
-     },
-     "tok": {
-      "home": "954655203735845637184563000903415167701366065640019395157686091435959386112",
-      "draw": "954655203735845637184563000903415167701366065640019395157686091435959386368",
-      "away": "954655203735845637184563000903415167701366065640019395157686091435959386624"
-     },
-     "mid": {
-      "home": "8176651",
-      "draw": "8176652",
-      "away": "8176653"
-     },
-     "rate": {
-      "home": 0.05,
-      "draw": 0.05,
-      "away": 0.05
-     },
-     "lines": {
-      "spread": {
-       "line": -1.5,
-       "pm": {
-        "home": 0.355,
-        "away": 0.645
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8176909",
-       "tok": {
-        "home": "661487363408218948753396983377068570705709487307347895312524299652141416448",
-        "away": "661487363408218948753396983377068570705709487307347895312524299652141416449"
-       }
-      },
-      "total": {
-       "line": 2.5,
-       "pm": {
-        "over": 0.525,
-        "under": 0.475
-       },
-       "pin": {},
-       "edge": {},
-       "mid": "8176921",
-       "tok": {
-        "over": "606363910982963815727486306363311514645763580856002061495919371075559882752",
-        "under": "606363910982963815727486306363311514645763580856002061495919371075559882753"
-       }
-      }
-     }
-    },
-    {
      "slug": "es3-gim-maj-2027-01-02",
      "match": "Gimnastic de Tarragona vs. CF Rayo Majadahonda",
      "t1": "Gimnastic de Tarragona",
@@ -8375,9 +8247,9 @@
      "start": "2027-01-02T17:45:00Z",
      "ligue": "Spain - Primera Federacion",
      "pm": {
-      "home": 0.25,
+      "home": 0.255,
       "draw": 0.275,
-      "away": 0.47
+      "away": 0.475
      },
      "pin": {
       "home": 0.2537,
@@ -8385,9 +8257,9 @@
       "away": 0.4628
      },
      "edge": {
-      "home": -0.0056,
+      "home": -0.0107,
       "draw": -0.0016,
-      "away": -0.0196
+      "away": -0.0246
      },
      "tok": {
       "home": "932195287105936965591043456894211556331697201364498324827788410865034723328",
@@ -9274,7 +9146,7 @@
   }
  },
  "last_scan_src": {
-  "pinnfeed": "2027-01-02T15:12:15Z",
+  "pinnfeed": "2027-01-02T15:22:15Z",
   "oddsapi": "2027-01-02T13:27:15Z"
  },
  "combo_bankroll": 93.3279,
@@ -10620,30 +10492,9 @@
    ]
   }
  ],
- "combo_try": "2027-01-02T15:12:15Z",
+ "combo_try": "2027-01-02T15:22:15Z",
  "lab": {
   "open": [
-   {
-    "id": "L75",
-    "strategie": "laliga_outsiders",
-    "slug": "lal-ray-mad-2027-01-02",
-    "match": "Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid",
-    "ligue": "Spain - La Liga",
-    "coup_envoi": "2027-01-02T13:00:00Z",
-    "selection": "Rayo Vallecano de Madrid gagne",
-    "token": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
-    "marche": "8034635",
-    "prix": 0.19,
-    "cout_part": 0.1977,
-    "parts": 5.0583,
-    "mise": 1.0,
-    "proba_pinnacle": 0.1943,
-    "ecart_pinnacle": -0.0034,
-    "ouvert_le": "2027-01-01T01:09:47Z",
-    "statut": "ouvert",
-    "gain": "",
-    "regle_le": ""
-   },
    {
     "id": "L76",
     "strategie": "laliga_outsiders",
@@ -12220,21 +12071,42 @@
     "statut": "perdu",
     "gain": -1.0,
     "regle_le": "2026-12-27T20:38:09Z"
+   },
+   {
+    "id": "L75",
+    "strategie": "laliga_outsiders",
+    "slug": "lal-ray-mad-2027-01-02",
+    "match": "Rayo Vallecano de Madrid vs. Club Atl\u00e9tico de Madrid",
+    "ligue": "Spain - La Liga",
+    "coup_envoi": "2027-01-02T13:00:00Z",
+    "selection": "Rayo Vallecano de Madrid gagne",
+    "token": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+    "marche": "8034635",
+    "prix": 0.19,
+    "cout_part": 0.1977,
+    "parts": 5.0583,
+    "mise": 1.0,
+    "proba_pinnacle": 0.1943,
+    "ecart_pinnacle": -0.0034,
+    "ouvert_le": "2027-01-01T01:09:47Z",
+    "statut": "perdu",
+    "gain": -1.0,
+    "regle_le": "2027-01-02T15:18:15Z"
    }
   ],
   "strategies": {
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-02T15:12:15Z",
+  "last_watch": "2027-01-02T15:22:15Z",
   "last_totals": "2027-01-02T15:00:15Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
     "paris": 16,
-    "regles": 14,
+    "regles": 15,
     "gagnes": 2,
-    "gain": -3.6,
+    "gain": -4.6,
     "ecart_moyen": -0.0044
    },
    "serieb_under25": {
