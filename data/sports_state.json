@@ -1725,7 +1725,6 @@
   "2027-01-02": 189
  },
  "log": [
-  "2027-01-01T03:09:50Z foot : 99 matchs Polymarket, 550 Pinnacle, 83 appari\u00e9s, 16 pistes",
   "2027-01-01T03:19:52Z foot : 101 matchs Polymarket, 550 Pinnacle, 85 appari\u00e9s, 15 pistes",
   "2027-01-01T03:29:54Z foot : 101 matchs Polymarket, 550 Pinnacle, 85 appari\u00e9s, 15 pistes",
   "2027-01-01T03:39:55Z foot : 102 matchs Polymarket, 550 Pinnacle, 86 appari\u00e9s, 16 pistes",
@@ -1924,11 +1923,12 @@
   "2027-01-02T09:51:56Z foot : 158 matchs Polymarket, 626 Pinnacle, 138 appari\u00e9s, 19 pistes",
   "2027-01-02T10:01:56Z foot : 160 matchs Polymarket, 623 Pinnacle, 139 appari\u00e9s, 20 pistes",
   "2027-01-02T10:11:58Z foot : 160 matchs Polymarket, 621 Pinnacle, 139 appari\u00e9s, 22 pistes",
-  "2027-01-02T10:21:58Z foot : 160 matchs Polymarket, 622 Pinnacle, 139 appari\u00e9s, 18 pistes"
+  "2027-01-02T10:21:58Z foot : 160 matchs Polymarket, 622 Pinnacle, 139 appari\u00e9s, 18 pistes",
+  "2027-01-02T10:26:32Z nba : 10 matchs Polymarket, 7 Pinnacle, 7 appari\u00e9s, 2 pistes"
  ],
- "last_scan": "2027-01-02T10:21:31Z",
- "odds_remaining": 489,
- "odds_used": 11,
+ "last_scan": "2027-01-02T10:26:31Z",
+ "odds_remaining": 488,
+ "odds_used": 12,
  "watch": {
   "foot": {
    "at": "2027-01-02T10:21:58Z",
@@ -12930,7 +12930,7 @@
    ]
   },
   "nba": {
-   "at": "2027-01-02T07:26:32Z",
+   "at": "2027-01-02T10:26:32Z",
    "games": [
     {
      "slug": "nba-cle-cha-2027-01-02",
@@ -12940,16 +12940,16 @@
      "start": "2027-01-02T18:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.575,
-      "away": 0.425
+      "home": 0.565,
+      "away": 0.435
      },
      "pin": {
-      "home": 0.5768,
-      "away": 0.4232
+      "home": 0.5779,
+      "away": 0.4221
      },
      "edge": {
-      "home": -0.0104,
-      "away": -0.014
+      "home": 0.0006,
+      "away": -0.0252
      },
      "tok": {
       "home": "849604313198600350365246619517971604238167230741134398059690527863865344000",
@@ -13002,16 +13002,16 @@
      "start": "2027-01-02T22:00:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.375,
-      "away": 0.625
+      "home": 0.365,
+      "away": 0.635
      },
      "pin": {
-      "home": 0.3768,
-      "away": 0.6232
+      "home": 0.3735,
+      "away": 0.6265
      },
      "edge": {
-      "home": -0.0099,
-      "away": -0.0135
+      "home": -0.0031,
+      "away": -0.0201
      },
      "tok": {
       "home": "459894080612495193249382940059532332500830571867977424027301504791684841472",
@@ -13029,8 +13029,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.35,
-        "away": 0.65
+        "home": 0.345,
+        "away": 0.655
        },
        "pin": {},
        "edge": {},
@@ -13068,12 +13068,12 @@
       "away": 0.425
      },
      "pin": {
-      "home": 0.5707,
-      "away": 0.4293
+      "home": 0.5682,
+      "away": 0.4318
      },
      "edge": {
-      "home": -0.0165,
-      "away": -0.0079
+      "home": -0.019,
+      "away": -0.0054
      },
      "tok": {
       "home": "576486987232922539315229602691365790719921954570973398613315863895418601472",
@@ -13091,8 +13091,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.555,
-        "away": 0.445
+        "home": 0.545,
+        "away": 0.455
        },
        "pin": {},
        "edge": {},
@@ -13130,12 +13130,12 @@
       "away": 0.295
      },
      "pin": {
-      "home": 0.6846,
-      "away": 0.3154
+      "home": 0.6896,
+      "away": 0.3104
      },
      "edge": {
-      "home": -0.0308,
-      "away": 0.01
+      "home": -0.0258,
+      "away": 0.005
      },
      "tok": {
       "home": "514042300566701637003537834692738891173799357075027044125250086306895101952",
@@ -13209,8 +13209,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.315,
+        "away": 0.685
        },
        "pin": {},
        "edge": {},
@@ -13223,8 +13223,8 @@
       "total": {
        "line": 197.5,
        "pm": {
-        "over": 0.95,
-        "under": 0.05
+        "over": 0.93,
+        "under": 0.07
        },
        "pin": {},
        "edge": {},
@@ -13248,12 +13248,12 @@
       "away": 0.275
      },
      "pin": {
-      "home": 0.706,
-      "away": 0.294
+      "home": 0.7,
+      "away": 0.3
      },
      "edge": {
-      "home": -0.029,
-      "away": 0.009
+      "home": -0.035,
+      "away": 0.015
      },
      "tok": {
       "home": "548343072338315666705710081567464613419803815451751357885927146443023319040",
@@ -13271,8 +13271,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.685,
-        "away": 0.315
+        "home": 0.69,
+        "away": 0.31
        },
        "pin": {},
        "edge": {},
@@ -13327,8 +13327,8 @@
       "spread": {
        "line": 1.5,
        "pm": {
-        "home": 0.205,
-        "away": 0.795
+        "home": 0.18,
+        "away": 0.82
        },
        "pin": {},
        "edge": {},
@@ -13341,8 +13341,8 @@
       "total": {
        "line": 202.5,
        "pm": {
-        "over": 0.94,
-        "under": 0.06
+        "over": 0.945,
+        "under": 0.055
        },
        "pin": {},
        "edge": {},
@@ -13362,16 +13362,16 @@
      "start": "2027-01-03T01:30:00Z",
      "ligue": "NBA",
      "pm": {
-      "home": 0.265,
-      "away": 0.735
+      "home": 0.275,
+      "away": 0.725
      },
      "pin": {
-      "home": 0.2636,
-      "away": 0.7364
+      "home": 0.2792,
+      "away": 0.7208
      },
      "edge": {
-      "home": -0.0112,
-      "away": -0.0083
+      "home": -0.0058,
+      "away": -0.0141
      },
      "tok": {
       "home": "882648154777380515446604986473282503740514214196533800060936210536172879872",
@@ -13389,8 +13389,8 @@
       "spread": {
        "line": 1.5,
        "pm": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.295,
+        "away": 0.705
        },
        "pin": {},
        "edge": {},
@@ -13507,8 +13507,8 @@
       "spread": {
        "line": -1.5,
        "pm": {
-        "home": 0.5,
-        "away": 0.5
+        "home": 0.515,
+        "away": 0.485
        },
        "pin": {},
        "edge": {},
@@ -13521,8 +13521,8 @@
       "total": {
        "line": 189.5,
        "pm": {
-        "over": 0.949,
-        "under": 0.051
+        "over": 0.9635,
+        "under": 0.0365
        },
        "pin": {},
        "edge": {},
@@ -13539,7 +13539,7 @@
  },
  "last_scan_src": {
   "pinnfeed": "2027-01-02T10:21:31Z",
-  "oddsapi": "2027-01-02T07:26:31Z"
+  "oddsapi": "2027-01-02T10:26:31Z"
  },
  "combo_bankroll": 93.3279,
  "combo_start": 100.0,
@@ -14884,7 +14884,7 @@
    ]
   }
  ],
- "combo_try": "2027-01-02T10:21:31Z",
+ "combo_try": "2027-01-02T10:26:31Z",
  "lab": {
   "open": [
    {
@@ -16490,8 +16490,8 @@
    "laliga_outsiders": "La Liga \u2013 outsiders cote 5 \u00e0 9",
    "serieb_under25": "Serie B \u2013 moins de 2,5 buts"
   },
-  "last_watch": "2027-01-02T10:21:31Z",
-  "last_totals": "2027-01-02T09:59:31Z",
+  "last_watch": "2027-01-02T10:26:31Z",
+  "last_totals": "2027-01-02T10:29:31Z",
   "bilan": {
    "laliga_outsiders": {
     "nom": "La Liga \u2013 outsiders cote 5 \u00e0 9",
